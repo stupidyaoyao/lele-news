@@ -1,884 +1,6 @@
 {
  "events": [
   {
-   "id": "53aaaa61",
-   "first": "2026-11-26T15:00:08.695Z",
-   "lines": [
-    {
-     "id": "53aaaa61-1",
-     "t": "特朗普关税对中国及供应链的冲击",
-     "ids": [
-      "8c98ac5048d7",
-      "c06ced3b2ac5",
-      "722a67ecc5ec",
-      "02d65ac20e4b",
-      "ada496f5ff87",
-      "633c64faba59",
-      "03bb72c6812c",
-      "25856d3f68be",
-      "51639c04dd7d"
-     ],
-     "w": {
-      "short": "美国宣布对多国加征新关税",
-      "key": "美国公布针对中国及多国的新关税计划，旨在重塑贸易格局并应对海外补贴。",
-      "title": "美国宣布对华及多国加征新关税，全球供应链与市场面临冲击",
-      "summary": "美国政府正式公布针对中国、欧盟及越南等14个经济体的新关税提议，税率最高可达40%。此举旨在应对海外补贴制造业并削弱中国供应链优势，新关税预计将于明年初正式生效。受此影响，亚洲多国及全球市场对此深感忧虑，并可能加速相关贸易谈判。",
-      "common": [
-       {
-        "t": "美国宣布对多国征收新关税",
-        "src": [
-         "AP News",
-         "France 24",
-         "BBC Business",
-         "CNBC Asia",
-         "纽约时报中文网"
-        ]
-       },
-       {
-        "t": "中国面临最高关税",
-        "src": [
-         "France 24",
-         "BBC Business",
-         "CNBC Asia",
-         "纽约时报中文网"
-        ]
-       },
-       {
-        "t": "新关税预计明年生效",
-        "src": [
-         "BBC Business",
-         "CNBC Asia",
-         "纽约时报中文网"
-        ]
-       },
-       {
-        "t": "美国以产能过剩为由",
-        "src": [
-         "France 24",
-         "CNBC Asia",
-         "纽约时报中文网"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "新加坡总理黄循财表示将依本国法律协助美国执行芯片禁令。",
-        "src": "Malay Mail"
-       },
-       {
-        "t": "分析称若美中贸易休战协议到期，中国商品面临的关税恐将翻倍。",
-        "src": "纽约时报中文网"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "BBC Business",
-         "CNBC Asia"
-        ],
-        "t": "关税可能推高消费价格并引发通货膨胀，但也有可能促使各国加速贸易谈判以锁定较低税率。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "BBC Business",
-         "AP News"
-        ],
-        "t": "关税有助于提振美国制造业、创造就业并为美国工人创造公平的竞争环境。"
-       }
-      ],
-      "unknown": "目前尚不确定美中贸易休战协议在明年1月到期后是否会延长。",
-      "impact": {
-       "my": "马来西亚等国面临税率可能从18%升至25%的压力。",
-       "sea": "越南和印度等东南亚及南亚国家面临高达35%的高额关税风险。",
-       "world": "全球贸易伙伴受到新关税冲击，供应链与全球经济走势受到影响。"
-      },
-      "people": [
-       "Donald Trump",
-       "Jamieson Greer"
-      ],
-      "photo": "container port",
-      "per": [
-       {
-        "id": "8c98ac5048d7",
-        "t": "针对补贴工厂 美国拟对中国、欧盟及巴西等加征关税",
-        "says": "美国计划针对获补贴工厂的产品，对多国提高关税，以应对海外补贴带来的竞争冲击。",
-        "same": [
-         "美国宣布新关税"
-        ],
-        "view": null
-       },
-       {
-        "id": "c06ced3b2ac5",
-        "t": "美国公布对欧盟及中国等主要伙伴征收新关税计划",
-        "says": "美国正式公布对14个经济体征收高达20%新关税的提议，是重塑贸易关系的重大动作。",
-        "same": [
-         "美国宣布新关税",
-         "产能过剩"
-        ],
-        "view": null
-       },
-       {
-        "id": "722a67ecc5ec",
-        "t": "美国准备对全球贸易伙伴推出新关税措施",
-        "says": "美国推出新关税措施，中国面临最高达40%的税率，新关税预计明年生效并需经公众咨询。",
-        "same": [
-         "美国宣布新关税",
-         "中国面临最高税率",
-         "明年生效"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "02d65ac20e4b",
-        "t": "美国加征关税施压伙伴国 迫使其签署贸易协议",
-        "says": "美国推出新关税旨在施压伙伴国，中国面临 capped rate 并在寻求通过对话解决。",
-        "same": [
-         "美国宣布新关税",
-         "中国面临最高税率",
-         "明年生效",
-         "产能过剩"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "ada496f5ff87",
-        "t": "关税阴影下全球市场回升，农户忧成本",
-        "says": "全球市场在关税阴影下有所回升，农户担忧成本。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "633c64faba59",
-        "t": "美新关税对新加坡短期影响有限 专家警告贸易壁垒持久",
-        "says": "美国新关税对新加坡短期影响有限，专家警告贸易壁垒持久。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "03bb72c6812c",
-        "t": "新加坡总理黄循财：将协助美国执行芯片禁令但依本国法律行事",
-        "says": "新加坡将在符合自身法律的前提下协助美国执行芯片出口管制措施。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "25856d3f68be",
-        "t": "特朗普新关税再针对北京，意在削弱供应链优势",
-        "says": "美国政府以产能过剩为由推出新关税，意在削弱中国供应链优势并孤立中国。",
-        "same": [
-         "美国宣布新关税",
-         "产能过剩",
-         "明年生效"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "4de5f7b7",
-     "v": 2,
-     "at": "2026-11-28T10:11:26.579Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "53aaaa61-2",
-     "t": "东南亚国家对美国关税的担忧与应对",
-     "ids": [
-      "a2c47c2f5eb4",
-      "8aa65f9d2fbf",
-      "7a0bfee3dd4c",
-      "96a67daecd42"
-     ],
-     "w": {
-      "short": "美国关税牵动泰国出口",
-      "key": "美国拟对泰国出口征收关税引发企业界与经济学家对出口增长放缓的担忧。",
-      "title": "美国新关税政策与全球市场：东南亚国家的担忧与应对",
-      "summary": "美国拟对泰国出口征收关税，引发当地企业界与经济学家对未来出口增长放缓的担忧。面对贸易战与全球经济碎片化，泰国政府转向投资驱动型增长以应对下行风险。同时，相关机构正密切关注美方关税政策的最新进展及对供应链的潜在影响。",
-      "common": [],
-      "single": [
-       {
-        "t": "泰国财政部计划将重心转向投资驱动型增长以提升国家长期竞争力。",
-        "src": "Bangkok Post"
-       },
-       {
-        "t": "马来亚银行证券预测食品可能是受关税影响最严重的行业之一。",
-        "src": "Bangkok Post"
-       }
-      ],
-      "views": [],
-      "unknown": "泰国最终的关税税率及是否能与美国达成更有利的协议目前尚不确定。",
-      "impact": {
-       "my": null,
-       "sea": "美国拟对泰国征收关税，引发对东南亚出口及供应链稳定性的担忧。",
-       "world": "美国关税政策及潜在的报复性措施可能进一步放大全球股市波动。"
-      },
-      "people": [],
-      "photo": "container port",
-      "per": [
-       {
-        "id": "a2c47c2f5eb4",
-        "t": "企业界担忧美国关税对泰国出口造成冲击",
-        "says": "美国拟议的18%关税可能拖累泰国明年的出口表现，若无法达成协议关税或升至25%。",
-        "same": [
-         "关税引发担忧"
-        ],
-        "view": null
-       },
-       {
-        "id": "8aa65f9d2fbf",
-        "t": "泰国转向投资驱动型增长以应对贸易战",
-        "says": "泰国政府决定将重心转向投资驱动型增长，以降低供应链断裂带来的下行风险。",
-        "same": [
-         "应对贸易战"
-        ],
-        "view": null
-       },
-       {
-        "id": "7a0bfee3dd4c",
-        "t": "泰国政府辩护18%美国关税提议",
-        "says": "相关报道未提供正文内容。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "96a67daecd42",
-        "t": "美国对泰贸易关系备受关注，关税政策引发担忧",
-        "says": "相关报道未提供正文内容。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "da93a727",
-     "v": 2,
-     "at": "2026-11-28T10:13:15.093Z",
-     "img": {
-      "src": "https://static.bangkokpost.com/media/content/20261127/c1_3362039_261127053331_700.jpg",
-      "credit": "Bangkok Post",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "53aaaa61-3",
-     "t": "新加坡高官呼吁抗衡经济民族主义",
-     "ids": [
-      "9a07a093bf37",
-      "67a8cd60005c",
-      "b02874b150e7",
-      "145c6e329ce1",
-      "9cd4059447dc"
-     ],
-     "w": {
-      "short": "颜金勇吁抗衡保护主义",
-      "key": "东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
-      "title": "颜金勇：面对经济民族主义升温，东盟必须保持开放与深化融合",
-      "summary": "新加坡副总理颜金勇指出，面对全球关税上升与经济民族主义加剧，东盟国家若筑起内部壁垒只会限制自身发展，必须通过深化区域一体化与扩大伙伴关系来应对。尽管美国实施额外关税，中美两国依然是区域重要的贸易与投资伙伴。新加坡强调，经济一体化与和平对于东盟的未来至关重要。",
-      "common": [
-       {
-        "t": "东盟必须抗衡日益加剧的经济民族主义。",
-        "src": [
-         "联合早报",
-         "Wisevoter",
-         "The Straits Times"
-        ]
-       },
-       {
-        "t": "东盟应通过深化区域融合与广泛伙伴关系来应对挑战。",
-        "src": [
-         "联合早报",
-         "The Straits Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "经济一体化与和平是新加坡担任东盟主席国成功的标志。",
-        "src": "The Business Times"
-       },
-       {
-        "t": "中小企业必须在四大领域进行转型。",
-        "src": "联合早报"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "大马作为东盟成员国之一，其区域贸易与供应链布局将受到东盟整体开放与抗衡经济民族主义策略的影响。",
-       "sea": "东南亚国家将面临保护主义压力，深化区域一体化与维持中美双向经贸关系成为区域经济韧性的关键。",
-       "world": "在全球关税壁垒提升与地缘经济竞争背景下，各大经济体的贸易政策走向将持续牵动全球供应链与投资流向。"
-      },
-      "people": [
-       "Gan Kim Yong"
-      ],
-      "photo": "container port",
-      "per": [
-       {
-        "id": "9a07a093bf37",
-        "t": "新加坡副总理颜金勇：面对经济民族主义，东盟须保持开放",
-        "says": "面对全球关税上升与经济民族主义，东盟必须通过深化区域一体化与扩大伙伴关系来应对，避免内部筑墙。",
-        "same": [
-         "抗衡经济民族主义",
-         "深化区域融合"
-        ],
-        "view": null
-       },
-       {
-        "id": "67a8cd60005c",
-        "t": "东盟受促联合应对日益加剧的经济民族主义",
-        "says": "东盟各方受促联合起来，共同应对不断升温的经济民族主义趋势。",
-        "same": [
-         "抗衡经济民族主义"
-        ],
-        "view": null
-       },
-       {
-        "id": "b02874b150e7",
-        "t": "颜金勇：东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
-        "says": "颜金勇强调东盟必须采取更深层次的融合与广泛伙伴关系，以抵御保护主义带来的冲击。",
-        "same": [
-         "抗衡经济民族主义",
-         "深化区域融合"
-        ],
-        "view": null
-       },
-       {
-        "id": "145c6e329ce1",
-        "t": "颜金勇：中小企业须在四大领域转型",
-        "says": "提及中小企业必须在四大领域积极转型以适应当前的经济环境。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "9cd4059447dc",
-        "t": "维文：经济一体化与和平是新加坡任东盟主席国成功标志",
-        "says": "经济一体化与和平被视为新加坡担任东盟主席国取得成功的关键标志。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "be072bbd",
-     "v": 2,
-     "at": "2026-11-28T10:11:55.707Z",
-     "img": {
-      "src": "https://cassette.sphdigital.com.sg/image/zaobao/44a3a05b2951abe35d5ec69d2af5ea9edd19414d461520b104783791dd343765",
-      "credit": "联合早报",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "53aaaa61-4",
-     "t": "东盟峰会与大马智库探讨产业链潜力",
-     "ids": [
-      "e8f289b276e6",
-      "bfda87828f27",
-      "07953b093f5c"
-     ],
-     "w": {
-      "short": "东盟升级自贸协定",
-      "key": "中国东盟自贸协定3.0版将释放产业链潜力",
-      "title": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
-      "summary": "中国东盟自贸协定3.0版预计于12月1日生效，大马智库指出这将推动区域内从芯片设计到人工智能制造的合作。新协议超越传统降税，将数字经济、绿色经济及供应链合作纳入框架，助力东南亚企业向更高附加值活动转型。",
-      "common": [
-       {
-        "t": "中国东盟自贸协定3.0版将带来新的合作机遇。",
-        "src": [
-         "Global Times",
-         "fulcrum.sg"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "菲律宾在东盟峰会上推介了重点投资项目。",
-        "src": "Facebook"
-       },
-       {
-        "t": "大马智库负责人指出制造业务必成为优先合作领域。",
-        "src": "Global Times"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "马中企业可在半导体和精密制造等领域深化人工智能合作。",
-       "sea": "升级版自贸协定有助于东南亚企业融入区域和全球价值链。",
-       "world": "数字与绿色转型正在重塑全球经济竞争格局。"
-      },
-      "people": [],
-      "photo": "industrial park",
-      "per": [
-       {
-        "id": "e8f289b276e6",
-        "t": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
-        "says": "中国东盟自贸协定3.0版将深化数字和绿色经济合作，助力区域产业链升级。",
-        "same": [
-         "自贸协定3.0"
-        ],
-        "view": null
-       },
-       {
-        "id": "bfda87828f27",
-        "t": "东盟峰会成投资热点，菲律宾推介重点项目",
-        "says": "东盟峰会期间吸引投资关注，菲律宾积极推介重点项目。",
-        "same": [
-         "东盟峰会"
-        ],
-        "view": null
-       },
-       {
-        "id": "07953b093f5c",
-        "t": "通过强化东盟全球价值链构建区域经济韧性",
-        "says": "探讨了通过强化东盟全球价值链来构建区域经济韧性。",
-        "same": [
-         "全球价值链"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "bff1078d",
-     "v": 2,
-     "at": "2026-11-27T08:07:30.487Z",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pol%C3%ADgono_Industrial_de_San_Cibrao_das_Vi%C3%B1as-R%C3%BAa_03.jpg/960px-Pol%C3%ADgono_Industrial_de_San_Cibrao_das_Vi%C3%B1as-R%C3%BAa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Tfeliz · Wikimedia Commons · CC BY-SA 3.0",
-      "kind": "B"
-     }
-    },
-    {
-     "id": "53aaaa61-5",
-     "t": "东盟太空合作与基础设施宣言",
-     "ids": [
-      "8ec4f3532275",
-      "2d7c38d0c3e9"
-     ],
-     "w": {
-      "short": "东盟太空合作宣言",
-      "key": "东盟通过首个区域太空合作宣言并推进卫星服务。",
-      "title": "东盟通过首个区域太空合作宣言与新卫星服务",
-      "summary": "东盟通过了首个区域太空合作宣言。同时，中国新电信卫星将为东南亚地区提供服务，进一步加强区域内的基础设施与太空合作。",
-      "common": [
-       {
-        "t": "东盟推动太空与电信合作。",
-        "src": [
-         "The Manila Times",
-         "Yeni Safak English"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "东盟通过了首个区域太空合作宣言。",
-        "src": "The Manila Times"
-       },
-       {
-        "t": "中国新电信卫星将服务东南亚。",
-        "src": "Yeni Safak English"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "马来西亚作为东盟成员国，将参与并受惠于区域内的太空合作与基础设施提升。",
-       "sea": "东盟通过太空合作宣言并引入新电信卫星服务，将深化东南亚区域的科技与基建互联互通。",
-       "world": "此举展现了东盟在太空领域的区域协作与国际合作进展。"
-      },
-      "people": [],
-      "photo": "satellite technology",
-      "per": [
-       {
-        "id": "8ec4f3532275",
-        "t": "东盟通过首个区域太空合作宣言",
-        "says": "东盟正式通过了首个区域太空合作宣言，标志着地区航天合作迈出新步伐。",
-        "same": [
-         "东盟太空合作"
-        ],
-        "view": null
-       },
-       {
-        "id": "2d7c38d0c3e9",
-        "t": "中国新电信卫星将服务东南亚",
-        "says": "中国的新电信卫星将为东南亚地区提供服务，助力当地通信与基础设施发展。",
-        "same": [
-         "东南亚电信服务"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "879e3e28",
-     "v": 2,
-     "at": "2026-11-28T18:51:43.823Z",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/SSTL-300-IMG_7888.jpg/960px-SSTL-300-IMG_7888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Rama · Wikimedia Commons · CC BY-SA 2.0 fr",
-      "kind": "B"
-     }
-    }
-   ],
-   "minor": [
-    "c7cc931c23d4",
-    "6374367e5315"
-   ],
-   "stories": {
-    "8c98ac5048d7": {
-     "id": "8c98ac5048d7",
-     "title": "US to hike tariffs on China, EU, Brazil and others over subsidized factories",
-     "zh": "针对补贴工厂 美国拟对中国、欧盟及巴西等加征关税",
-     "short": "美拟对中欧多方加征关税",
-     "url": "https://apnews.com/article/trump-tariffs-china-european-union-367083ea32f71fd7f70029ba7df66bf0",
-     "source": "AP News",
-     "cat": "finance",
-     "published": "2026-11-25T22:06:00.000Z",
-     "sum": "美国计划针对获补贴工厂的产品，对中国、欧盟、巴西等多国及地区提高关税。此举旨在应对海外补贴制造业对美国市场带来的竞争冲击。"
-    },
-    "c06ced3b2ac5": {
-     "id": "c06ced3b2ac5",
-     "title": "US unveils proposed tariffs on major partners, including EU and China",
-     "zh": "美国公布对欧盟及中国等主要伙伴征收新关税计划",
-     "short": "美国拟对多国征收新关税",
-     "url": "https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china",
-     "source": "France 24",
-     "cat": "finance",
-     "published": "2026-11-25T19:15:03.000Z",
-     "sum": "美国政府在经过数月针对所谓产能过剩的调查后，正式公布了对包括欧盟和中国在内的14个经济体征收高达20%新关税的提议。这是美国总统特朗普重塑华盛顿贸易关系的又一重大动作。"
-    },
-    "722a67ecc5ec": {
-     "id": "722a67ecc5ec",
-     "title": "US preparing to unveil new tariffs on global trading partners",
-     "zh": "美国准备对全球贸易伙伴推出新关税措施",
-     "short": "美国拟对全球推新关税",
-     "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC Business",
-     "cat": "world",
-     "published": "2026-11-25T00:38:01.000Z",
-     "sum": "美国正准备对多个全球主要贸易伙伴推出新的征税措施。新关税预计将打击包括中国和欧盟在内的大型贸易伙伴。此举可能加剧全球贸易紧张局势并影响供应链。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/511d/live/da29c130-e860-11f1-a330-6153c8fb2fad.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    "02d65ac20e4b": {
-     "id": "02d65ac20e4b",
-     "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-     "zh": "美国加征关税施压伙伴国 迫使其签署贸易协议",
-     "short": "美关税施压贸易协议",
-     "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-     "source": "CNBC Asia",
-     "cat": "world",
-     "published": "2026-11-26T12:46:55.000Z",
-     "sum": "美国计划对多个主要贸易伙伴实施新一轮关税，同时通过提供更低税率作为诱饵，迫使各国尽快与华盛顿达成贸易协议。此举显示美国正加码利用关税作为地缘经济谈判的施压工具。全球供应链可能面临进一步重塑的压力。",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108405958-1791937428704-gettyimages-2299263032-AFP_D2XV29Y.jpeg?v=1791937445&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    "ada496f5ff87": {
-     "id": "ada496f5ff87",
-     "title": "Tariffs: Global Markets Rally as Farmers Face Trade and Cost Uncertainty",
-     "zh": "关税阴影下全球市场回升，农户忧成本",
-     "short": "关税忧虑下股市反弹",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNl92LTdVUGxjVlV6ZnFTUE9XRzF2bklEZlc4SElEUG9XVEtaMWk1dEpaRnpZcGtVdlhidXRFUThyYnJ1UVlNYzBRbmM0OUR6NlRUSGRUSktXQmJvZ2Jld0dpWVotYTJQc2NINUhuTVNqZFJ3LVRxRzF6Sm85UC04cjdCYVdKanZZVkp5c0pZOWNqUTZsa052UGtpZTMycWJFNnUxc1FhWUpjeDVtaE9Z?oc=5",
-     "source": "AgroLatam",
-     "cat": "finance",
-     "published": "2026-11-26T13:44:31.000Z"
-    },
-    "633c64faba59": {
-     "id": "633c64faba59",
-     "title": "New US tariffs: Limited near-term impact on Singapore, but analysts warn of lasting trade barriers",
-     "zh": "美新关税对新加坡短期影响有限 专家警告贸易壁垒持久",
-     "short": "美新关税对新影响有限",
-     "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-economy-trade-6584716",
-     "source": "CNA Business",
-     "cat": "sea",
-     "published": "2026-11-26T12:50:05.000Z"
-    },
-    "a2c47c2f5eb4": {
-     "id": "a2c47c2f5eb4",
-     "title": "Executives wary of tariff effect on exports",
-     "zh": "企业界担忧美国关税对泰国出口造成冲击",
-     "short": "泰商界担忧美关税冲击",
-     "url": "https://www.bangkokpost.com/business/general/3362039/executives-wary-of-tariff-effect-on-exports",
-     "source": "Bangkok Post",
-     "cat": "sea",
-     "published": "2026-11-26T22:35:00.000Z",
-     "sum": "美国拟对泰国出口商品征收关税，尽管税率与竞争对手相若，但商界警告这仍将拖累未来的出口表现。分析指出，受贸易保护主义影响，泰国明年的经济增长动能可能明显放缓。企业正敦促政府争取更有利的双边关税条件。",
-     "img": {
-      "src": "https://static.bangkokpost.com/media/content/20261127/c1_3362039_261127053331_700.jpg",
-      "credit": "Bangkok Post",
-      "kind": "A"
-     }
-    },
-    "8aa65f9d2fbf": {
-     "id": "8aa65f9d2fbf",
-     "title": "Thailand shifts focus to investment-led growth",
-     "zh": "泰国转向投资驱动型增长以应对贸易战",
-     "short": "泰国转向投资驱动增长",
-     "url": "https://www.bangkokpost.com/business/general/3361974/thailand-shifts-focus-to-investmentled-growth",
-     "source": "Bangkok Post",
-     "cat": "sea",
-     "published": "2026-11-26T22:26:00.000Z",
-     "sum": "面对全球贸易战和经济碎片化加剧，泰国政府决定将发展重心转向投资驱动型增长。当局承诺积极寻求更有利的关税协议，以保障私营企业的国际竞争力。此举旨在降低供应链断裂对宏观经济带来的下行风险。",
-     "img": {
-      "src": "https://static.bangkokpost.com/media/content/dcx/2026/11/27/6318559_700.jpg",
-      "credit": "Bangkok Post",
-      "kind": "A"
-     }
-    },
-    "7a0bfee3dd4c": {
-     "id": "7a0bfee3dd4c",
-     "title": "Govt defends 18% US tariff proposal",
-     "zh": "泰国政府辩护18%美国关税提议",
-     "short": "泰方回应美关税提议",
-     "url": "https://www.bangkokpost.com/thailand/general/3361874/govt-defends-18-us-tariff-proposal",
-     "source": "Bangkok Post",
-     "cat": "sea",
-     "published": "2026-11-26T21:28:00.000Z"
-    },
-    "03bb72c6812c": {
-     "id": "03bb72c6812c",
-     "title": "PM Wong: Singapore will help US enforce chip curbs but uphold its own laws",
-     "zh": "新加坡总理黄循财：将协助美国执行芯片禁令但依本国法律行事",
-     "short": "新加坡配合美国芯片禁令",
-     "url": "https://www.malaymail.com/news/singapore/2026/11/25/pm-wong-singapore-will-help-us-enforce-chip-curbs-but-uphold-its-own-laws/244640",
-     "source": "Malay Mail",
-     "cat": "sea",
-     "published": "2026-11-25T01:45:47.000Z",
-     "sum": "新加坡总理黄循财表示，新加坡将在符合自身法律的前提下，协助美国执行针对芯片的出口管制措施。此举平衡了大国地缘政治压力与本国法治原则。",
-     "img": {
-      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/11/25/376185.webp",
-      "credit": "Malay Mail",
-      "kind": "A"
-     }
-    },
-    "c7cc931c23d4": {
-     "id": "c7cc931c23d4",
-     "title": "Stocks climb as traders shrug off latest US tariff salvo",
-     "zh": "无视美国最新关税冲击 交易员推动股市上涨",
-     "short": "无视美关税股市上涨",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/26/stocks-climb-as-traders-shrug-off-latest-us-tariff-salvo",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-11-26T12:50:12.000Z",
-     "sum": "美国白宫针对主要贸易伙伴的新关税提案未带来额外负担，打消了市场的担忧情绪。交易员选择消化这些消息，推动股市震荡攀升。分析认为关税政策未如预期般恶化，支撑了短期市场风险偏好。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/22a0a77e-dstodk-exchange-frankfurt-epa-t-09_04_26.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "25856d3f68be": {
-     "id": "25856d3f68be",
-     "title": "特朗普新关税再将矛头指向北京，旨在削弱中国供应链优势",
-     "zh": "特朗普新关税再针对北京，意在削弱供应链优势",
-     "short": "美新关税剑指中国供应链",
-     "url": "https://cn.nytimes.com/business/20261127/trump-tariffs-asia/?utm_source=RSS",
-     "source": "纽约时报中文网",
-     "cat": "china",
-     "published": "2026-11-27T02:47:16.000Z",
-     "sum": "美国特朗普政府以产能过剩为由，推出旨在削弱中国供应链优势的新关税措施。在相关政策报告中，中国被多次提及，凸显美方意图在关键产业链上孤立中国并重塑全球贸易格局。",
-     "img": {
-      "src": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Asia-Tariffs-01-fzkq/26Biz-Asia-Tariffs-01-fzkq-articleLarge.jpg",
-      "credit": "纽约时报中文网",
-      "kind": "A"
-     }
-    },
-    "9a07a093bf37": {
-     "id": "9a07a093bf37",
-     "title": "ASEAN must stay open as economic nationalism rises: DPM Gan",
-     "zh": "新加坡副总理颜金勇：面对经济民族主义，东盟须保持开放",
-     "short": "东盟须保持开放应对保护主义",
-     "url": "https://www.zaobao.com.sg/en/finance/singapore/asean-must-stay-open-economic-nationalism-rises-dpm-gan",
-     "source": "联合早报",
-     "cat": "sea",
-     "published": "2026-11-27T03:45:29.000Z",
-     "sum": "新加坡副总理颜金勇指出，在经济民族主义升温之际，东盟必须保持市场开放。区域国家应通过深化经济一体化和扩大外部合作，抵御保护主义带来的负面影响。",
-     "img": {
-      "src": "https://cassette.sphdigital.com.sg/image/zaobao/dccded9c73513664b29b9496314f1694d86d324c791801410ced0597f576b26e",
-      "credit": "联合早报",
-      "kind": "A"
-     }
-    },
-    "67a8cd60005c": {
-     "id": "67a8cd60005c",
-     "title": "ASEAN Urged to Counter Economic Nationalism",
-     "zh": "东盟受促联合应对日益加剧的经济民族主义",
-     "short": "东盟受促应对民族主义",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWtTSjhhSFd5MmVQQTI1SWt3QmxJUFJJa3p4T2tsOW9UaUJsV1prVGJyT05udTVUdHl6ejlaRTVHYnlFU2s0ajdNenR6T1NTazJFMXl2S0Z3SVMtVFpXck50RE9YanNaOTY1NllyYkhBeVR1am1ZajFTeHREWnB4RmVBQnZtNl9PVWtUbVNn?oc=5",
-     "source": "Wisevoter",
-     "cat": "sea",
-     "published": "2026-11-27T02:33:20.000Z"
-    },
-    "b02874b150e7": {
-     "id": "b02874b150e7",
-     "title": "ASEAN must counter economic nationalism with deeper integration, wider partnerships: DPM Gan",
-     "zh": "颜金勇：东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
-     "short": "星副总理吁东盟抗民粹",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQll3Z3g4RDlzRThfWXFCRUxfMVI5ZEtEcm1KNkZrVHBJendLS2NMWWVfVW5JVWYzX1ZkaFF0Vkh6dm0zMzVHM3pGNXVWU0hVU3RnNnAxLUl4SGM1VWJNaERMSkdqb2NuYWw3aFBEakpRYUkzVGNLR2QzTGdNbHh0bG5xOFZrOHFUd2lsSVN4c296cjM0ZVE2V0FEaEo5MkxhY3JyWTQtdEVFcXQ2clFxaHRVcmg4OFd1aVd5WlJoRDZmT2FneERoMHFueHE3UnJuRzlzMmpWaWM?oc=5",
-     "source": "The Straits Times",
-     "cat": "sea",
-     "published": "2026-11-27T01:45:00.000Z"
-    },
-    "145c6e329ce1": {
-     "id": "145c6e329ce1",
-     "title": "Tan See Leng: SMEs must transform in four key areas",
-     "zh": "颜金勇：中小企业须在四大领域转型",
-     "short": "星洲部长谈中小企业转型",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUd3VFluX2NMUFVKcElZR3hSWGlkTl9DZTFZT2Mtek5vcWk5djVscnAwdF8xQ2tuQ3A2T1JNdXV2d2pNQlpLZkpVTXJRbWxKWGJmYnQwRWJ2cHJFODdBR2tSOGZHbFpOeTRDR1l1bGRBN3NZalgweTJxTFpQNW5VMEgwRExXNnNNSDV1R2RCTkVfWjlEeGduSzNn?oc=5",
-     "source": "联合早报",
-     "cat": "sea",
-     "published": "2026-11-26T13:31:10.000Z"
-    },
-    "e8f289b276e6": {
-     "id": "e8f289b276e6",
-     "title": "Upgraded FTA to unlock China-ASEAN value chain potential amid US tech curbs: Malaysian think tank chief",
-     "zh": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
-     "short": "升级自贸协定释放链条潜力",
-     "url": "https://www.globaltimes.cn/page/202611/1375138.shtml",
-     "source": "Global Times",
-     "cat": "sea",
-     "published": "2026-11-26T14:36:00.000Z",
-     "sum": "大马智库负责人指出，在面对美国科技限制的背景下，升级后的自由贸易协定将进一步释放中国与东盟之间的产业链潜力。这有助于深化区域经济合作，并为双边贸易带来新的增长机遇。相关供应链的整合可能因政策升级而更具韧性。"
-    },
-    "bfda87828f27": {
-     "id": "bfda87828f27",
-     "title": "More than a high-level diplomatic event, the ASEAN Summit is also a hot spot for investment opportunities. Take a look at some of the Philippine projects pitched to foreign investors during the summit. Know more in the latest Readout newsletter by Rappler mu",
-     "zh": "东盟峰会成投资热点，菲律宾推介重点项目",
-     "short": "东盟峰会吸金推介项目",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2FmTWZDU3Vkc2JxWDFlekxmay1nNWUyYlV3YVduWVRJLWhkSWFmNFo5R2xReGE5dmxFaWFpOEk4QlRtdERnU2k3cUJtMHFFYklGbjlrdXdsSkFRbkphei1ERExKLUM4WUFqZGxfMFo0SUlEVnJLS1A5dE1zSmdrNVp4ZURlN3BvcVlhT2tFQnJUTkJ6QjBIN2RJc3Z5OUplUWRySEpXREZlWGdtd2xHTkZCcG42OF9sdTlKc2tfUVJBN3VJZ1VBbXZCdk4tOTEwbWt3MDRudlVJQQ?oc=5",
-     "source": "Facebook",
-     "cat": "sea",
-     "published": "2026-11-27T07:07:02.000Z"
-    },
-    "07953b093f5c": {
-     "id": "07953b093f5c",
-     "title": "Building Regional Economic Resilience by Strengthening ASEAN’s Global Value Chains",
-     "zh": "通过强化东盟全球价值链构建区域经济韧性",
-     "short": "强化东盟全球价值链",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHNCaF8yVTE1RmljWG1saThKdVZfNXR6YXF0ZGgxTWNjcXJqd0NRalFQRk1wd2dqNWtCU3VXVFlCd2RQeUlGc01PcU56MWJpRFRPZkxJam8tUkN1WkdHVnNGemF6TTRvRWZIVEFOTTRhMzQtQjBxS3FENmlZaF9GZHp4YTZvZWo0ZW16RXNFV2tPcHR1M19MbU96cWo0dGNGRTlIclhRTWdjVTk5UXUxZ3NpZnBmSjR4MlU5NUM2TQ?oc=5",
-     "source": "fulcrum.sg",
-     "cat": "sea",
-     "published": "2026-11-27T02:00:00.000Z"
-    },
-    "8ec4f3532275": {
-     "id": "8ec4f3532275",
-     "title": "Asean adopts first regional space cooperation declaration",
-     "zh": "东盟通过首个区域太空合作宣言",
-     "short": "东盟通过太空合作宣言",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTU0tZWlnYlRobzh6azlTVmhwSDBsdDlPVFVXcFVzUWZsbmtzWk03SkZIeXA4VElSd20xd1QtT28wWEtMd1lRcEhUbF9sOEV1LUtHOTlqWnBSeUJOR3FpeWN6ek5sQjhxRDlpMDZyemNJbjlEY0JRQUxpRW0za1lYd3BEN3Y1eEZvUDhGeEduZHBTUHYzU3NIcXlyUEdaN2hnOHZFWF80QllVUVlfZHd2U0NqbDh2QTRlcGxRSVZKVzEzRl9JT3YwNWoyMUxZendHNEHSAdIBQVVfeXFMT01NLWVpZ2JUaG84ems5U1ZocEgwbHQ5T1RVV3BVc1FmbG5rc1pNN0pGSHlwOFRJUndtMXdULU9vMFhLTHdZUXBIVGxfbDhFdS1LRzk5alpwUnlCTkdxaXljenpObEI4cUQ5aTA2cnpjSW45RGNCUUFMaUVtM2tZWHdwRDd2NXhGb1A4RnhHbmRwU1B2M1NzSHF5clBHWjdoZzh2RVhfNEJZVVFZX2R3dlNDamw4dkE0ZXBsUUlWSlcxM0ZfSU92MDVqMjFMWXp3RzRB?oc=5",
-     "source": "The Manila Times",
-     "cat": "sea",
-     "published": "2026-11-27T16:03:00.000Z"
-    },
-    "9cd4059447dc": {
-     "id": "9cd4059447dc",
-     "title": "Greater economic integration, peace will be success markers for S'pore as Asean chair: Vivian",
-     "zh": "维文：经济一体化与和平是新加坡任东盟主席国成功标志",
-     "short": "新加坡谈东盟主席国目标",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSTloYV9Jc1BSWnRUdGY2Yi1ETHZlMDZlNFhBMWFIVml6ZkYteXM3dm1sM1JydUlIYnFEczBKNS1CVHNYb1Q0UmQ4R1hiRHluMDRqdjlMeVFxcmI4eGpZNklsbVJDbXZITmctdW5lMXE3anctYnlPOERtRjRhUlRZSFJwOVhna2RlT3dkYlRubG8xNDhKNmtmX3BveVdXeDZmTEp3dWNYOGtKQjNEaWRYRkNnQnA5U3FqU3NWOHFveWZFQjY2WllMT0VlSDlMaS1MV3c?oc=5",
-     "source": "The Business Times",
-     "cat": "sea",
-     "published": "2026-11-27T14:32:00.000Z"
-    },
-    "6374367e5315": {
-     "id": "6374367e5315",
-     "title": "Lao Cai creates a new position on the economic corridor, reaching the status of a gateway between ASEAN and China.",
-     "zh": "老街省打造经济走廊新定位，成东盟与中国枢纽",
-     "short": "老街成东盟中国枢纽",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1RMDNZWlBvdVRlWUdsWk1qTVJvemRaUGpaaUE0ZVdGMElZY2NEMlh4Q05jaHM4Y2UwdmZITVB2LTFuSFdtZl9QRDJ0cGFMMENpVlA0QjBvZmtyY251QjZKV1ZnSDYzejQ2UDBYXzJyOGxoMWdBUGhUZ2R5YUhsRUh2Ykk1aEVZeldEcnl0clF6clAyNlduQ2FPT0dNRXJGdUp0Rg?oc=5",
-     "source": "Vietnam.vn",
-     "cat": "sea",
-     "published": "2026-11-27T02:41:21.000Z"
-    },
-    "2d7c38d0c3e9": {
-     "id": "2d7c38d0c3e9",
-     "title": "China’s new telecommunications satellite to serve Southeast Asia",
-     "zh": "中国新电信卫星将服务东南亚",
-     "short": "中国卫星服务东南亚",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlE1Tzd5REMzUVVOT0hSVkVYTmNwNGNYM043SWY3QXVhZE1CdkdycjdRMmlhVkVJNUhxQ2N6NWM5RXZOTmtMVDRzcDNkR2JMc3YtNXA1TWt6X1JkODBSQzhtdkV5eHdRNlRKaThROWV4d084TFRyUU5QQ0pFVUxSalI3U0xwN2NPWGoxT1gxanhCUkpJSExHUXdwSGJnbGRTVzVIbg?oc=5",
-     "source": "Yeni Safak English",
-     "cat": "sea",
-     "published": "2026-11-26T21:43:21.000Z"
-    },
-    "51639c04dd7d": {
-     "id": "51639c04dd7d",
-     "title": "Trump’s tariffs have become America’s new normal",
-     "zh": "特朗普的关税已成美国新常态，民主党政府也难以扭转",
-     "short": "关税成美政坛新常态",
-     "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-11-28T06:57:19.000Z",
-     "sum": "分析指出特朗普时期的关税政策已经演变为美国经济的新常态。即便未来由民主党执政，也很难彻底废除这些用以支撑减税计划的关税壁垒。这将对全球贸易格局产生深远影响。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-06T110126Z_2145072911_RC2XHOA6JC3U_RTRMADP_3_USA-TRUMP-TRUMPMEDIA-1795848849.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "96a67daecd42": {
-     "id": "96a67daecd42",
-     "title": "A closer look at US-Thai trade relations",
-     "zh": "美国对泰贸易关系备受关注，关税政策引发担忧",
-     "short": "美泰贸易关系受关注",
-     "url": "https://www.bangkokpost.com/business/general/3362649/a-closer-look-at-usthai-trade-relations",
-     "source": "Bangkok Post",
-     "cat": "sea",
-     "published": "2026-11-27T21:45:00.000Z"
-    }
-   },
-   "name": "特朗普新关税政策与全球市场",
-   "en": "Trump tariffs global markets trade",
-   "wiki": "Economic policy of Donald Trump",
-   "cat": "finance",
-   "last": "2026-11-28T10:11:20.733Z",
-   "hidden": false,
-   "heat": {
-    "score": 5,
-    "sources": 21,
-    "stories": 25,
-    "gdelt": null,
-    "wiki": {
-     "title": "Economic policy of Donald Trump",
-     "views": 0,
-     "ratio": 0
-    },
-    "at": "2026-11-29T00:28:09.543Z"
-   },
-   "short": "特朗普新关税冲击全球市场",
-   "key": "美国拟对多国征收新关税，东盟呼吁深化一体化应对",
-   "overview": "美国拟对多国实施高达40%的新关税以削弱中国供应链优势，引发全球及东南亚市场担忧。新加坡与东盟官员呼吁抗衡经济民族主义，通过区域一体化和自贸协定化解风险。",
-   "minorText": [
-    "无视美国最新关税冲击交易员推动股市上涨",
-    "老街省打造经济走廊新定位成东盟与中国枢纽"
-   ],
-   "links": [
-    {
-     "from": "53aaaa61-3",
-     "to": "53aaaa61-1",
-     "t": "新加坡高官针对美国实施额外关税的背景，强调东盟必须深化区域一体化来抵御冲击。"
-    }
-   ],
-   "img": {
-    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
-    "credit": "BBC Business",
-    "kind": "A"
-   }
-  },
-  {
    "id": "f4bb4b75",
    "first": "2026-11-21T03:41:42.627Z",
    "lines": [
@@ -1208,29 +330,30 @@
     },
     {
      "id": "f4bb4b75-3",
-     "t": "泽连斯基呼吁与战术局势评估",
+     "t": "黑海停火与外交呼吁",
      "ids": [
       "1cf14ec2e93b",
       "a7df677691a6",
       "9f40c2b1c24d",
       "ca7308b64fa8",
-      "4f350440cb77"
+      "4f350440cb77",
+      "1d5cc63f9b6d"
      ],
      "w": {
-      "short": "泽连斯基警告大规模袭击",
-      "key": "乌克兰警告面临俄军新一轮大规模导弹袭击，并呼吁美国加大施压",
-      "title": "乌克兰警告面临俄军大规模袭击，泽连斯基对美方涉俄态度表不满",
-      "summary": "乌克兰总统泽连斯基警告称俄军正准备新一轮的大规模袭击，同时敦促民众留意导弹威胁。与此同时，美国总统特朗普表示曾敦促普京收手，但泽连斯基对美方对俄施压不足及相关言论表示不满。此外，双方在战术局势与和平谈判方面继续保持动态博弈。",
+      "short": "俄乌战事升级与和平呼吁",
+      "key": "乌克兰警告俄军将发动大规模袭击，美国则敦促普京收手以期达成协议。",
+      "title": "乌克兰战事与外交动态：泽连斯基警示大规模袭击，美方呼吁俄方收手",
+      "summary": "乌克兰总统泽连斯基警告称俄军正准备在未来几天发动新的大规模袭击。与此同时，美国总统特朗普表示其敦促俄罗斯总统普京收手以缓和欧洲局势。此外，乌克兰向国际盟友提交了黑海停火提议以恢复粮食出口。",
       "common": [
        {
-        "t": "泽连斯基警告俄军将发动大规模袭击",
+        "t": "泽连斯基警告俄军将发动新袭击",
         "src": [
          "Al Jazeera",
          "BBC World"
         ]
        },
        {
-        "t": "特朗普敦促普京停止在欧洲军事侵略",
+        "t": "特朗普敦促普京停止军事攻击",
         "src": [
          "Al Jazeera",
          "BBC World"
@@ -1239,12 +362,12 @@
       ],
       "single": [
        {
-        "t": "乌克兰向国际盟友提交了一份黑海停火提议以恢复粮食出口",
+        "t": "乌克兰向国际盟友提交了一份黑海停火提议，旨在保障粮食安全出口",
         "src": "France 24"
        },
        {
-        "t": "乌克兰无人机袭击了俄罗斯多地的炼油厂及军事机场",
-        "src": "Al Jazeera"
+        "t": "泽连斯基批评美国对俄施压不足并对美方言论表示不满",
+        "src": "BBC World"
        }
       ],
       "views": [
@@ -1254,116 +377,142 @@
          "Al Jazeera",
          "BBC World"
         ],
-        "t": "特朗普认为通过与普京沟通有望迅速达成俄乌和平协议。"
+        "t": "认为俄罗斯与乌克兰之间有望通过外交途径较快达成和平协议。"
        },
        {
         "label": "看法 B",
         "src": [
          "BBC World"
         ],
-        "t": "泽连斯基批评美国对俄施压不够且美方特使立场更倾向莫斯科。"
+        "t": "认为俄罗斯在谈判中表现强硬且回归强硬立场，和平谈判进展困难。"
        }
       ],
-      "unknown": "目前尚不清楚欧洲谈判代表是否会如美方特使所宣布的那样出席即将到来的和平谈判。",
+      "unknown": "目前尚不清楚欧洲谈判代表是否会参加美国特使宣布的下一轮和平谈判。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "全球能源供应与粮食运输安全因乌克兰战争及黑海局势持续受到地缘政治风险的影响。"
+       "world": "俄乌冲突持续升级与外交斡旋对全球地缘政治及粮食安全产生重要影响。"
       },
       "people": [
        "Volodymyr Zelenskyy",
        "Donald Trump"
       ],
-      "photo": "missile attack",
+      "photo": "missile strike",
       "per": [
        {
         "id": "a7df677691a6",
         "t": "泽连斯基敦促美国向普京施压并质疑特朗普言论",
-        "says": "泽连斯基敦促美方施压并对相关言论提出质疑。",
+        "says": "泽连斯基敦促美国向普京施压并对相关言论提出质疑。",
         "same": [
-         "敦促美国施压"
+         "泽连斯基",
+         "美国"
         ],
-        "view": "看法 B"
+        "view": null
        },
        {
         "id": "1cf14ec2e93b",
         "t": "泽连斯基警告俄军将发动大规模袭击，特朗普敦促普京收手",
-        "says": "乌克兰警告俄军将发动新袭击，特朗普称已敦促普京缓和局势。",
+        "says": "泽连斯基警告俄将发动大规模袭击，特朗普称已敦促普京减少在欧洲的军事行动。",
         "same": [
-         "大规模袭击",
-         "敦促普京收手"
+         "泽连斯基",
+         "大规模袭击"
         ],
         "view": "看法 A"
        },
        {
         "id": "9f40c2b1c24d",
         "t": "泽连斯基称美方过分关注中东且对俄施压不足",
-        "says": "泽连斯基批评美国施压不足，特朗普则称和平协议大有可能。",
+        "says": "泽连斯基批评美国对俄施压不够，并对特朗普称普京为朋友感到不满。",
         "same": [
-         "对俄施压不足"
+         "泽连斯基",
+         "和平谈判"
         ],
         "view": "看法 B"
        },
        {
         "id": "ca7308b64fa8",
         "t": "乌克兰提交黑海停火方案以恢复粮食出口",
-        "says": "乌克兰提交黑海停火提议以保障粮食出口，正等待莫斯科回应。",
-        "same": null,
+        "says": "乌克兰已提交黑海停火提议以保障粮食安全出口，等待莫斯科回应。",
+        "same": [
+         "黑海停火"
+        ],
         "view": null
        },
        {
         "id": "4f350440cb77",
         "t": "乌克兰赞扬新军事行动，“熊陷”战术致俄军伤亡上升",
-        "says": "乌克兰赞扬新军事行动及相关战术。",
-        "same": null,
+        "says": "乌克兰赞扬新军事行动并提及相关战术。",
+        "same": [
+         "乌克兰"
+        ],
+        "view": null
+       },
+       {
+        "id": "1d5cc63f9b6d",
+        "t": "乌克兰总统称俄罗斯船只袭击后尊重利比亚主权",
+        "says": "乌克兰总统就船只袭击事件表态尊重利比亚主权。",
+        "same": [
+         "乌克兰"
+        ],
         "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "1442856a",
+     "sig": "b4910a22",
      "v": 2,
-     "at": "2026-11-28T10:12:08.683Z",
+     "at": "2026-11-29T08:38:46.276Z",
      "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-      "credit": "BBC World",
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b08bc55aa9c5-1795734613.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
       "kind": "A"
      }
     },
     {
      "id": "f4bb4b75-4",
-     "t": "无人机空战与防空拦截进展",
+     "t": "俄乌基础设施互袭与伤亡",
      "ids": [
       "5c5ccb0181f1",
       "539dc0d62ecf",
-      "cabe3a95b498"
+      "cabe3a95b498",
+      "4332f341f942"
      ],
      "w": {
-      "short": "俄乌无人机空战升级",
-      "key": "俄乌双方近期持续互袭并升级无人机空战与防空拦截",
-      "title": "乌克兰战争导弹与无人机袭击升级：双方密集互攻防空拦截",
-      "summary": "俄乌双方近期不断升级空中袭击频率，互相大规模发射无人机并展开防空拦截。俄罗斯国防部称拦截了大量乌克兰无人机，乌克兰也报告多地遭到大量俄军无人机袭击并有死伤。同时，美国推动停火的努力未能达成除换囚外的协议。",
+      "short": "俄乌大规模互袭基础设施",
+      "key": "俄乌近期频密使用无人机与导弹互袭基础设施，造成多起人员伤亡。",
+      "title": "俄乌基础设施互袭升级：夜间大规模无人机空袭造成伤亡",
+      "summary": "俄乌双方近期不断升级空袭频率，互相针对对方的能源与关键基础设施发动大规模无人机袭击。俄罗斯宣称拦截了大量乌克兰无人机，而乌克兰方面的袭击与俄军轰炸也造成了人员死伤。冲突持续引发国际社会关注。",
       "common": [
        {
-        "t": "俄乌双方近期不断升级空中袭击频率",
+        "t": "俄乌双方近期不断升级空袭频率与无人机袭击。",
         "src": [
          "France 24",
          "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "俄罗斯当局表示夜间拦截了大量针对莫斯科及其他地区的乌克兰无人机。",
+        "src": [
+         "France 24",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "俄罗斯与乌克兰持续互相袭击对方的能源与关键基础设施。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
         ]
        }
       ],
       "single": [
        {
-        "t": "乌克兰宣称成功使用激光技术击落了一架俄罗斯喷气动力无人机",
+        "t": "乌克兰宣称成功使用激光技术击落了一架俄罗斯喷气动力无人机。",
         "src": "France 24"
        },
        {
-        "t": "俄罗斯国防部称拦截并摧毁了逾千架乌克兰固定翼无人机",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "乌克兰扎波罗热官员称过去一天遭逾七百架俄军无人机袭击致死伤",
-        "src": "Free Malaysia Today"
+        "t": "俄罗斯国防部指出乌克兰无人机袭击了罗斯托夫、萨马拉和巴什科尔托斯坦等地的炼油厂及石油设施。",
+        "src": "Al Jazeera"
        }
       ],
       "views": [],
@@ -1371,50 +520,66 @@
       "impact": {
        "my": null,
        "sea": null,
-       "world": "俄乌战争持续并升级无人机空战，加剧了地缘政治紧张局势。"
+       "world": "俄乌双方持续升级基础设施袭击，加剧了全球能源供应链的动荡与地缘政治紧张局势。"
       },
-      "people": [
-       "Sergei Sobyanin",
-       "Ivan Fedorov"
-      ],
+      "people": [],
       "photo": "military drone",
       "per": [
        {
         "id": "5c5ccb0181f1",
         "t": "乌克兰使用激光技术击落俄罗斯无人机，莫斯科拦截夜间袭击",
-        "says": "乌克兰宣称用激光击落俄军无人机，俄罗斯表示夜间拦截针对莫斯科的袭击，双方升级袭击频率。",
+        "says": "乌克兰宣称使用激光击落俄军无人机，莫斯科则拦截夜间袭击，双方不断升级武器使用频率。",
         "same": [
-         "升级袭击频率"
+         "升级空袭频率",
+         "拦截无人机"
         ],
         "view": null
        },
        {
         "id": "539dc0d62ecf",
         "t": "俄罗斯称昨夜击落逾千架乌克兰无人机",
-        "says": "俄罗斯称击落上千架乌克兰无人机，乌克兰也报告遭到数百架俄无人机袭击造成死伤，双方近期升级空袭。",
+        "says": "俄罗斯国防部称拦截了逾千架乌克兰无人机，乌克兰也遭遇大规模空袭并出现人员伤亡。",
         "same": [
-         "升级空中袭击"
+         "拦截无人机",
+         "升级空袭频率"
         ],
         "view": null
        },
        {
         "id": "cabe3a95b498",
         "t": "莫斯科无人机入侵：波兰将在乌克兰边境设禁飞区",
-        "says": "波兰将在乌克兰边境设立禁飞区。",
+        "says": "（报道正文为空）",
         "same": [],
+        "view": null
+       },
+       {
+        "id": "4332f341f942",
+        "t": "俄乌互袭能源基础设施 造成10人死亡",
+        "says": "俄乌持续互袭能源基础设施，俄罗斯空袭造成乌克兰多人死伤，乌军也击中了俄方多处石油设施。",
+        "same": [
+         "互袭基础设施"
+        ],
         "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "cbdd82b6",
+     "loose": false,
+     "sig": "28108b03",
      "v": 2,
-     "at": "2026-11-28T18:51:32.865Z",
+     "at": "2026-11-29T08:39:23.706Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/10/bc455704-3919-4b0b-8344-4d6cc25a1ec0-EPA-Moscow-Drone-29102026.webp",
       "credit": "Free Malaysia Today",
       "kind": "A"
      }
+    },
+    {
+     "id": "f4bb4b75-5",
+     "t": "乌克兰战场战术与评估",
+     "ids": [
+      "f25774a0b413",
+      "c832b42f44e6"
+     ]
     }
    ],
    "minor": [
@@ -1874,17 +1039,64 @@
      "cat": "world",
      "published": "2026-11-27T21:09:12.000Z",
      "sum": "乌克兰向国际盟友提交了一份黑海停火提议，旨在保障粮食安全出口，目前正等待莫斯科方面的回应。此前不久，俄罗斯袭击了黑海附近的外国运粮船。"
+    },
+    "4332f341f942": {
+     "id": "4332f341f942",
+     "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+     "zh": "俄乌互袭能源基础设施 造成10人死亡",
+     "short": "俄乌互袭能源设施",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T18:06:10.000Z",
+     "sum": "俄罗斯与乌克兰之间针对能源基础设施的袭击日益频繁且趋于混合化。随着全面入侵五周年临近，最新一轮的空袭与冲突已造成至少10人死亡。双方正加码打击对方的供电及关键物资保障能力。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "f25774a0b413": {
+     "id": "f25774a0b413",
+     "title": "Ukraine restricts reporting on impact of Russian strikes",
+     "zh": "乌克兰限制报道俄军空袭影响",
+     "short": "乌克兰限制袭击报道",
+     "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T18:18:41.000Z",
+     "sum": "乌克兰政府宣布限制媒体发布俄军对关键基础设施袭击影响的详细信息。此举旨在最大限度地增加俄罗斯评估袭击成功率的难度。随着冬季临近，莫斯科近期正加剧对乌克兰的轰炸。"
+    },
+    "c832b42f44e6": {
+     "id": "c832b42f44e6",
+     "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
+     "zh": "乌克兰严冬将至，约翰·辛普森称乌国坚韧不屈",
+     "short": "乌克兰迎严冬考验",
+     "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-11-27T15:18:51.000Z"
+    },
+    "1d5cc63f9b6d": {
+     "id": "1d5cc63f9b6d",
+     "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+     "zh": "乌克兰总统称俄罗斯船只袭击后尊重利比亚主权",
+     "short": "乌克兰称尊重利比亚主权",
+     "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T08:30:03.000Z"
     }
    },
-   "name": "乌克兰战争导弹袭击",
-   "en": "Ukraine war drone strike Russia",
-   "wiki": "Russo-Ukrainian War",
+   "name": "乌克兰战争导弹与无人机袭击",
+   "en": "Ukraine war drone strike",
+   "wiki": "Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2026-11-28T10:11:20.733Z",
+   "last": "2026-11-29T08:38:38.376Z",
    "hidden": false,
-   "short": "乌克兰战争导弹袭击",
-   "key": "俄军大规模空袭基辅，战后安全保障陷僵局",
-   "overview": "俄罗斯对基辅等地发动大规模导弹袭击造成多人死伤，导弹落入波兰境内加剧区域紧张；同时，围绕乌克兰的安全保障构想与美俄领导人言论，各方在和平谈判与战术局势上持续博弈。",
+   "short": "乌克兰遭海空大战",
+   "key": "俄乌大规模空袭升级，安全保障陷僵局",
+   "overview": "俄军对基辅等地发动大规模导弹与无人机空袭造成多人死伤，波及欧洲使馆并引发波兰领空紧张；同时美欧俄就战后安全保证及黑海停火展开密集外交博弈。",
    "minorText": [
     "波兰称将在乌克兰边境设立无人区以防领空遭侵犯",
     "乌克兰使用激光系统击落俄军喷气式无人机，创全球首例"
@@ -1892,13 +1104,13 @@
    "links": [
     {
      "from": "f4bb4b75-1",
-     "to": "f4bb4b75-4",
-     "t": "基辅等地遭空袭的同时，俄乌双方近期不断升级空中袭击频率并展开无人机防空拦截"
+     "to": "f4bb4b75-3",
+     "t": "基辅遭空袭后，泽连斯基警告俄军将发动新的大规模袭击并推进黑海停火提议。"
     },
     {
      "from": "f4bb4b75-2",
      "to": "f4bb4b75-3",
-     "t": "特朗普的涉俄言论引发泽连斯基公开反驳与对美方施压不足的不满"
+     "t": "特朗普敦促普京缓和局势的言论，引发泽连斯基对安全保障及对俄立场的公开反驳。"
     }
    ],
    "img": {
@@ -1909,17 +1121,14 @@
    "heat": {
     "score": 3,
     "sources": 9,
-    "stories": 41,
-    "gdelt": {
-     "ratio": 0.2,
-     "share": 0.0272
-    },
+    "stories": 45,
+    "gdelt": null,
     "wiki": {
-     "title": "Russo-Ukrainian War",
-     "views": 791,
+     "title": "Russian invasion of Ukraine",
+     "views": 914,
      "ratio": 0.9
     },
-    "at": "2026-11-29T00:28:27.460Z"
+    "at": "2026-11-29T08:42:54.359Z"
    }
   },
   {
@@ -2122,7 +1331,7 @@
     },
     {
      "id": "83cfaa42-3",
-     "t": "科威特袭击事件与各方反应",
+     "t": "科威特致命袭击事件",
      "ids": [
       "048b74bcf53a",
       "eeddf84bd0b2",
@@ -2250,14 +1459,107 @@
       "credit": "Free Malaysia Today",
       "kind": "A"
      }
+    },
+    {
+     "id": "83cfaa42-4",
+     "t": "海湾航运安全与袭击",
+     "ids": [
+      "a3f251e0ff5f",
+      "06249cee5e7f",
+      "276e911c487e",
+      "3aeba5acc6f2"
+     ],
+     "w": {
+      "short": "霍尔木兹海峡袭击",
+      "key": "美军无人机袭击海峡渔船引发关注",
+      "title": "中东局势紧张：霍尔木兹海峡发生渔船遭袭击事件",
+      "summary": "中东冲突持续之际，霍尔木兹海峡的安全局势进一步恶化。伊朗方面称一艘渔船在海峡遭美军无人机袭击，同时该海域也发生了油轮触雷起火事件，航运安全面临严峻挑战。",
+      "common": [
+       {
+        "t": "伊朗军方称一艘渔船在霍尔木兹海峡遭到美国无人机袭击。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "伊朗表示只要华盛顿同意其诉求，霍尔木兹海峡可能在两天内重新开放。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "伊朗海军称一艘油轮在触雷后起火燃烧。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚霍尔木兹海峡的具体封锁状态及各项外交解决努力的最终走向。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东海湾局势紧张和航运受阻对全球能源供应及海上运输安全造成了直接影响。"
+      },
+      "people": [],
+      "photo": "container ship in strait",
+      "per": [
+       {
+        "id": "a3f251e0ff5f",
+        "t": "伊朗称美国无人机在霍尔木兹海峡袭击一艘渔船",
+        "says": "伊朗称美军无人机袭击了一艘载有三人的渔船，并表示若美国同意其要求，海峡或可在两天内开放。",
+        "same": [
+         "美军无人机袭击渔船"
+        ],
+        "view": null
+       },
+       {
+        "id": "06249cee5e7f",
+        "t": "霍尔木兹海峡油轮触雷起火",
+        "says": "伊朗军方证实美军无人机袭击了锡里克海岸附近的渔船，且伊朗海军称一艘油轮触雷起火。",
+        "same": [
+         "美军无人机袭击渔船"
+        ],
+        "view": null
+       },
+       {
+        "id": "276e911c487e",
+        "t": "美国美军拦截并瘫痪一艘试图突破伊朗海上封锁的商船",
+        "says": "Al Jazeera进行了相关实时滚动报道。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "3aeba5acc6f2",
+        "t": "美军称拦截并瘫痪一艘试图突破伊朗封锁的商船",
+        "says": "Al Jazeera对海湾局势进行了持续跟踪报道。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "fba7f713",
+     "v": 2,
+     "at": "2026-11-29T08:39:35.174Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/57faf245-strait-of-hormuz.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "83cfaa42-5",
+     "t": "加沙与也门冲突进展",
+     "ids": [
+      "6fb0ee140367",
+      "118fbae784b2"
+     ]
     }
    ],
    "minor": [
     "1750853b8f8d",
     "21cb030d8b53",
-    "16d0c819285a",
-    "276e911c487e",
-    "3aeba5acc6f2"
+    "16d0c819285a"
    ],
    "stories": {
     "f37901791947": {
@@ -2436,29 +1738,80 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-11-27T22:22:02.000Z"
+    },
+    "a3f251e0ff5f": {
+     "id": "a3f251e0ff5f",
+     "title": "Iran says US drone struck fishing boat in Hormuz",
+     "zh": "伊朗称美国无人机在霍尔木兹海峡袭击一艘渔船",
+     "short": "伊朗称美无人机袭击渔船",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-29T07:30:18.000Z",
+     "sum": "伊朗方面表示，一艘渔船在南部锡里克县外海遭美国无人机袭击。事件导致两人受伤送医，搜救人员正寻找船主下落。中东地区的军事摩擦持续引发国际社会关注。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/57faf245-strait-of-hormuz.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "06249cee5e7f": {
+     "id": "06249cee5e7f",
+     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+     "zh": "霍尔木兹海峡油轮触雷起火",
+     "short": "霍尔木兹油轮触雷",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T00:00:47.000Z",
+     "sum": "霍尔木兹海峡附近的一艘油轮因撞击海军水雷而起火燃烧。与此同时，也门战事仍在持续，伊朗海军证实了这一事件。该局势加剧了中东地区的紧张氛围，引发市场对能源运输安全的担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "6fb0ee140367": {
+     "id": "6fb0ee140367",
+     "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+     "zh": "加沙空袭致无国界医生两名员工丧生",
+     "short": "加沙空袭致医护亡",
+     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T14:31:26.000Z",
+     "sum": "加沙地带的一处诊所遭到以色列空袭，导致两名无国界医生组织员工不幸身亡。以军随后声称两人为哈马斯武装人员。此次袭击引发国际社会和世界卫生组织的谴责。"
+    },
+    "118fbae784b2": {
+     "id": "118fbae784b2",
+     "title": "Israeli strike killed two staff outside Gaza clinic, says MSF",
+     "zh": "无国界医生称以色列空袭导致加沙诊所外两名员工丧生",
+     "short": "以军空袭加沙诊所外两人死",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/israeli-strike-killed-two-staff-outside-gaza-clinic-says-msf",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-28T09:08:37.000Z"
     }
    },
    "name": "中东冲突与海湾局势",
-   "en": "Middle East conflict Kuwait attack",
-   "wiki": "Middle East crisis",
+   "en": "Middle East Strait Hormuz conflict",
+   "wiki": "Strait of Hormuz",
    "cat": "world",
-   "last": "2026-11-28T10:11:20.732Z",
+   "last": "2026-11-29T08:38:38.376Z",
    "hidden": false,
    "short": "中东冲突与海湾局势",
-   "key": "沙特炼油厂与科威特设施遭袭",
-   "overview": "也门胡塞武装袭击沙特炼油厂致人伤亡，科威特设施遭无人机袭击致外籍技工死亡，引发多国强烈反应与区域安全危机。",
+   "key": "海湾航运与炼油厂遭袭，多国局势紧张",
+   "overview": "中东冲突外溢，也门胡塞武装袭击沙特炼油厂，科威特设施遭无人机袭击致死引发外交交涉，霍尔木兹海峡航运安全持续恶化。",
    "minorText": [
     "纪录片揭露加沙医疗系统在战争中崩溃",
-    "加沙冬季降雨威胁上千避难所，市政吁更换20万顶帐篷",
-    "库什纳称加沙重建是仁慈之举",
-    "美军拦截并瘫痪一艘试图突破伊朗海上封锁的商船",
-    "美军称拦截并瘫痪一艘试图突破伊朗封锁的商船"
+    "加沙冬季降雨威胁上千避难所 市政吁更换20万顶帐篷",
+    "库什纳称加沙重建是仁慈之举"
    ],
    "links": [
     {
      "from": "83cfaa42-3",
-     "to": "83cfaa42-2",
-     "t": "科威特袭击事件背景与沙特炼油厂遭袭共同体现了海湾地区的安全严峻局势。"
+     "to": "83cfaa42-4",
+     "t": "科威特设施遭袭背景下，霍尔木兹海峡的安全局势也进一步恶化。"
     }
    ],
    "img": {
@@ -2468,881 +1821,15 @@
    },
    "heat": {
     "score": 2,
-    "sources": 4,
-    "stories": 17,
+    "sources": 5,
+    "stories": 21,
     "gdelt": null,
     "wiki": {
-     "title": "Middle East crisis",
-     "views": 0,
-     "ratio": 0
+     "title": "Strait of Hormuz",
+     "views": 1075,
+     "ratio": 0.8
     },
-    "at": "2026-11-29T00:29:12.674Z"
-   }
-  },
-  {
-   "id": "b3d30282",
-   "first": "2026-11-25T12:37:04.088Z",
-   "lines": [
-    {
-     "id": "b3d30282-1",
-     "t": "安华谈难民遣返与缅甸政策",
-     "ids": [
-      "7c80ac0e2ab5",
-      "a901cfe916ed",
-      "b4dce39ee3f3",
-      "43b1484a24fe"
-     ],
-     "w": {
-      "short": "安华谈遣返与难民政策",
-      "key": "大马计划12月遣返数千名缅甸非法移民，并指土耳其目前尚未准备好接纳1万名罗兴亚难民。",
-      "title": "安华：大马将遣返缅甸非法移民，土耳其称未准备好接纳罗兴亚难民",
-      "summary": "首相安华在国会表示，大马计划在12月通过海空遣返数千名缅甸公民，并会继续与缅甸政府合作处理难民事宜。同时，他澄清土耳其目前尚未准备好接纳大马提出的1万名罗兴亚难民安置请求。大马政府强调，由于国内难民负担沉重，将继续寻求第三方国家协助安置。",
-      "common": [
-       {
-        "t": "土耳其尚未准备好接纳1万名罗兴亚难民",
-        "src": [
-         "Malaysiakini",
-         "CNA Asia",
-         "The Straits Times"
-        ]
-       },
-       {
-        "t": "大马计划在12月遣返数千名缅甸公民",
-        "src": [
-         "CNA Asia",
-         "The Straits Times"
-        ]
-       },
-       {
-        "t": "大马承担了庞大的难民负担",
-        "src": [
-         "Malaysiakini",
-         "CNA Asia",
-         "The Straits Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "安华表示12月将由缅甸政府承担费用，以飞机遣返5303人",
-        "src": "CNA Asia"
-       },
-       {
-        "t": "安华指出与缅甸领导人的接触符合国际法院的裁决，旨在保障难民安全尊严地返回",
-        "src": "The Straits Times"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "大马将通过海空两路遣返数千名缅甸公民，以缓解国内难民带来的财务与安全压力。",
-       "sea": "涉及马来西亚与缅甸、土耳其等多国的难民安置与遣返外交政策调整。",
-       "world": "在联合国最高法院裁决缅甸对罗兴亚人实施种族灭绝背景下，引发国际社会对难民命运的关注。"
-      },
-      "people": [
-       "Anwar Ibrahim",
-       "Min Aung Hlaing"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "7c80ac0e2ab5",
-        "t": "安华：土耳其尚未准备好考虑接纳1万名罗兴亚难民",
-        "says": "安华在国会证实土耳其无意接纳1万名罗兴亚难民，并回应了副首相阿末扎希此前言论引起的争议。",
-        "same": [
-         "土耳其未准备好接纳"
-        ],
-        "view": null
-       },
-       {
-        "id": "b4dce39ee3f3",
-        "t": "大马计划在12月通过海空遣返数千名缅甸非法移民",
-        "says": "大马宣布将于12月通过海军舰艇和飞机遣返数千名缅甸公民，同时提及国际法院对缅甸罗兴亚人的裁决。",
-        "same": [
-         "12月遣返数千缅甸人",
-         "土耳其未准备好接纳"
-        ],
-        "view": null
-       },
-       {
-        "id": "43b1484a24fe",
-        "t": "安华：大马将继续就难民遣返与缅甸合作",
-        "says": "安华表示大马将继续与缅甸军政府合作遣返难民，并强调大马已无力继续承担庞大难民人口。",
-        "same": [
-         "继续与缅甸合作遣返",
-         "土耳其未准备好接纳"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "17e2c306",
-     "v": 2,
-     "at": "2026-11-25T22:27:30.245Z",
-     "img": {
-      "src": "https://s.malaysiakini.com/i/NeX1cdzGvbqFoxt4FgbCpZ1D_PU=/1200x0/filters:strip_exif()/file/1333/94c1365c168bcccf0fd2a977c2f22af7.jpeg",
-      "credit": "Malaysiakini",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "b3d30282-2",
-     "t": "砂拉越州选举各党动态与备战",
-     "ids": [
-      "ae569676b302",
-      "0d925af2cd14",
-      "6b2a92acb011",
-      "b0c97256108b"
-     ],
-     "w": {
-      "short": "砂拉越州选各党动态",
-      "key": "砂拉越州选提名在即，多党缺席引发政坛关注",
-      "title": "砂拉越州选各党动态与备战分析",
-      "summary": "砂拉越州选即将迎来提名日，执政党GPS将竞选全部82个议席。由于多支西马政党及伊斯兰党宣布缺席，引发外界对GPS可能不战而胜取得简单多数议席的讨论。各界分析认为，西马主要政党选择不参选是为了避免激怒GPS，并在未来的联邦政权博弈中保持合作空间。",
-      "common": [
-       {
-        "t": "砂拉越政党联盟（GPS）将竞选全部82个议席。",
-        "src": [
-         "Free Malaysia Today",
-         "CNA Asia"
-        ]
-       },
-       {
-        "t": "国阵（BN）、伊斯兰党（PAS）、公正党（PKR）和诚信党（Amanah）已宣布不参与砂拉越州选。",
-        "src": [
-         "Malaysiakini",
-         "Free Malaysia Today",
-         "CNA Asia"
-        ]
-       },
-       {
-        "t": "行动党（DAP）将参选部分议席并与其他政党展开竞选布局。",
-        "src": [
-         "Malaysiakini",
-         "CNA Asia"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "选举委员会正就GPS可能在提名日后直接不战而胜获得多数议席的法律后果向总检察署寻求意见。",
-        "src": "Malaysiakini"
-       },
-       {
-        "t": "公民社会组织Rise of Social Efforts曾警告GPS可能在提名日赢得高达44个不战而胜的议席。",
-        "src": "Malaysiakini"
-       },
-       {
-        "t": "分析指出，此次州选是一场“战略停火”，旨在避免保证金损失并为第16届大选后积累政治资本。",
-        "src": "CNA Asia"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚独立人士及其他小型地方政党是否会在剩余议席中参选并改变最终的对垒格局。",
-      "impact": {
-       "my": "砂拉越州选的动态与各党布局将直接影响未来大选后的联邦政府组建与政治格局。",
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Abang Johari Openg",
-       "Ramlan Harun"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "ae569676b302",
-        "t": "砂拉越州选：选举委员会备妥GPS无对手直接执政方案",
-        "says": "选委会正向总检察署征询意见，以应对砂政盟可能在提名日后不战而胜赢得多数议席的情况。",
-        "same": [
-         "不战而胜",
-         "选委会"
-        ],
-        "view": null
-       },
-       {
-        "id": "0d925af2cd14",
-        "t": "砂拉越州选各党动向揭示政治博弈",
-        "says": "国阵、伊斯兰党、公正党和诚信党缺席砂拉越州选，为GPS腾出了运作空间，也为未来的联邦政权埋下伏笔。",
-        "same": [
-         "国阵缺席",
-         "政治博弈"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "6b2a92acb011",
-        "t": "政党对砂拉越州选态度谨慎",
-        "says": "主要政治联盟不愿惹恼GPS，将其视为未来联邦政府的关键造王者，此次低调参选是一场精心计算的战略退让。",
-        "same": [
-         "造王者",
-         "战略退让"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "b0c97256108b",
-        "t": "砂拉越州选：当局促各政党拉票注意电气安全",
-        "says": "",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "1966d115",
-     "v": 2,
-     "at": "2026-11-27T18:07:48.895Z",
-     "img": {
-      "src": "https://s.malaysiakini.com/i/o8FECJVazmwEnDa6V-_oBtzBKAQ=/1200x0/filters:strip_exif()/file/attachments/orphans/GPS-GabunganPartiSarawakOfficial2_464043.jpg",
-      "credit": "Malaysiakini",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "b3d30282-3",
-     "t": "潘俭伟就特赦记录录供与相关质疑",
-     "ids": [
-      "42a229084cdf",
-      "e649dae8e2ba"
-     ],
-     "w": {
-      "short": "潘俭伟录供",
-      "key": "潘俭伟因发布特赦局会议记录到武吉阿曼录供",
-      "title": "潘俭伟就特赦会议记录贴文录供并质疑警方调查",
-      "summary": "行动党领袖潘俭伟因在脸书发布前首相纳吉居家拘禁相关的联邦直辖区特赦局会议记录，前往武吉阿曼警察总部录供。警方共接获55起针对该贴文的投报，并援引刑事法典及多媒体法令进行调查。潘俭伟坚称有关文件已经解密且部长已在国会回答，因此质疑警方为何还要展开调查。",
-      "common": [
-       {
-        "t": "潘俭伟因在脸书发布特赦局会议记录而前往武吉阿曼录供。",
-        "src": [
-         "Free Malaysia Today",
-         "Malaysiakini"
-        ]
-       },
-       {
-        "t": "警方共接获55起针对潘俭伟该贴文的投报。",
-        "src": [
-         "Free Malaysia Today",
-         "Malaysiakini"
-        ]
-       },
-       {
-        "t": "警方正援引刑事法典第203A条文及1998年通讯及多媒体法令第233条文展开调查。",
-        "src": [
-         "Free Malaysia Today",
-         "Malaysiakini"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "潘俭伟透露警方曾询问贴文内提及的“大盗王”一词所指何人。",
-        "src": "Malaysiakini"
-       },
-       {
-        "t": "安华否认文件由政府流传，内政部长赛夫丁则表示已动员资源彻查文件泄露。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不确定有关特赦局会议记录是如何在官方正式公开前被提前流传的。",
-      "impact": {
-       "my": "事件引发公众对特赦局文件保密与解密程序的关注，并牵动政党间的政治角力。",
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Tony Pua",
-       "Najib Razak"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "42a229084cdf",
-        "t": "潘俭伟就纳吉特赦会议记录贴文录供",
-        "says": "潘俭伟针对纳吉居家拘禁特赦局会议记录贴文到武吉阿曼录供，并确认自己全权负责发布该贴文。",
-        "same": [
-         "录供",
-         "55起投报",
-         "特赦局会议记录"
-        ],
-        "view": null
-       },
-       {
-        "id": "e649dae8e2ba",
-        "t": "潘俭伟就解密特赦记录录供后质疑警方调查",
-        "says": "潘俭伟在录供后质疑既然文件已解密且部长已在国会回答，警方为何还要展开调查。",
-        "same": [
-         "录供",
-         "55起投报",
-         "特赦局会议记录"
-        ],
-        "view": "看法 A"
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "994f5fee",
-     "v": 2,
-     "at": "2026-11-28T01:26:55.969Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/11/be2f6b00-tony-pua-051124.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "b3d30282-4",
-     "t": "空军人员涉毒案与安华彻查指示",
-     "ids": [
-      "17f545eedf45",
-      "9e3d419711cf",
-      "5bbde65fcfd5",
-      "a00d7582791a"
-     ],
-     "w": {
-      "short": "空军涉毒安华下令彻查",
-      "key": "首相安华下令彻底彻查空军资产遭滥用运毒案，警方已逮捕多人并提控部分嫌犯。",
-      "title": "大马空军人员涉毒案发酵：安华要求彻查，警方再捕多人",
-      "summary": "大马皇家空军人员涉嫌利用军机走私毒品案持续发酵，首相安华强调此案涉及国家资产遭滥用且可能发生多次，要求彻底调查绝不姑息。另一方面，武吉阿曼肃毒局证实涉案被捕人数已增至 18 人，部分嫌犯已在法庭面控，案件仍在深入调查中。",
-      "common": [
-       {
-        "t": "警方针对空军资产涉毒案已逮捕多人。",
-        "src": [
-         "Free Malaysia Today",
-         "Malay Mail"
-        ]
-       },
-       {
-        "t": "案件涉及大马皇家空军资产被利用进行毒品走私。",
-        "src": [
-         "Free Malaysia Today",
-         "Malay Mail"
-        ]
-       },
-       {
-        "t": "已有部分涉案人员被控上法庭。",
-        "src": [
-         "Free Malaysia Today",
-         "CNA Asia"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "首相安华透露此类非法运毒行为可能发生过数十次，并已与国防部长及武装部队总司令商讨应对。",
-        "src": "Malay Mail"
-       },
-       {
-        "t": "武吉阿曼肃毒局指出最新落网的包括一名在斗湖驻守的空军军官及四名平民。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "打击了国家国防机构的形象，促使政府高层下令全面整顿军事资产安全。",
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Anwar Ibrahim",
-       "Hussein Omar Khan"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "17f545eedf45",
-        "t": "另一名大马皇家空军军官因涉毒案被捕",
-        "says": "警方再逮捕一名空军军官及四名平民，累计落网人数达 18 人，揭发跨国毒品走私集团滥用军机。",
-        "same": [
-         "空军涉毒案",
-         "警方逮捕多人"
-        ],
-        "view": null
-       },
-       {
-        "id": "9e3d419711cf",
-        "t": "大马警方再捕5人包括1空军官员涉毒品走私",
-        "says": "警方持续展开逮捕行动，打击利用军用运输设施的走私活动。",
-        "same": [
-         "空军涉毒案",
-         "警方逮捕多人"
-        ],
-        "view": null
-       },
-       {
-        "id": "5bbde65fcfd5",
-        "t": "三名大马空军官兵涉嫌在雪兰莪空军基地走私96.2公斤冰毒被控",
-        "says": "包括三名空军军官在内的六人因在梳邦空军基地贩运冰毒而在法庭被控。",
-        "same": [
-         "部分人员被控",
-         "涉及空军基地"
-        ],
-        "view": null
-       },
-       {
-        "id": "a00d7582791a",
-        "t": "安华要求彻底彻查空军资产遭滥用运毒案，称事件发生过数十次",
-        "says": "首相安华下令彻查军机运毒案，强调绝不妥协并要求恢复国防机构声誉。",
-        "same": [
-         "安华要求彻查",
-         "空军资产涉毒"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "d09c772b",
-     "v": 2,
-     "at": "2026-11-28T18:51:20.829Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/a3bf4d83-hussein-omar-khan-bernamapic-020626.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "b3d30282-5",
-     "t": "森美兰州行政议会重组风波",
-     "ids": [
-      "7ba0aa8dfd19",
-      "bbd6d5be333f",
-      "86bba50832bb",
-      "bddec1585ef8",
-      "9492da244bd3",
-      "723c8a09eea7",
-      "58f80415aee6"
-     ],
-     "w": {
-      "short": "森州6新行政议员宣誓",
-      "key": "森美兰6名新行政议员在神安池大王宫宣誓就任，每人预计将兼任至少两个职务以确保行政顺畅。",
-      "title": "森美兰6名新行政议员宣誓就职，料每人兼管至少两职",
-      "summary": "森美兰州迎来6名新的行政议员并在神安池大王宫完成宣誓就任，以填补此前因行政僵局而被撤职的10名原行政议员空缺。新任大臣依斯迈拉欣表示，这6人预计将各自兼管至少两个职务，以解决近两个月未开会而积压的民生事务。同时，国阵主席阿末扎希也前往觐见森州最高统治者讨论政治危机。",
-      "common": [
-       {
-        "t": "森美兰6名新行政议员在神安池大王宫宣誓就职。",
-        "src": [
-         "Free Malaysia Today",
-         "Malaysiakini"
-        ]
-       },
-       {
-        "t": "新任行政议员预计将各自兼管至少两个职务以确保行政顺畅。",
-        "src": [
-         "Free Malaysia Today",
-         "Malaysiakini"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "新任行政议员包括苏海米、再迪、里祖安、阿都法达、卡尤姆和许金水。",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "国阵主席阿末扎希曾觐见森州最高统治者讨论州内的政治危机。",
-        "src": "Malaysiakini"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不确定依斯迈拉欣是否拥有多数州议员的支持以继续稳坐大臣之位。",
-      "impact": {
-       "my": "森美兰州行政议会重组并着手处理积压的民生与预算案事务。",
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Ismail Lasim",
-       "Tuanku Muhriz Tuanku Munawir"
-      ],
-      "photo": "state assembly swearing in ceremony",
-      "per": [
-       {
-        "id": "7ba0aa8dfd19",
-        "t": "森美兰6名新行政议员料各兼两职",
-        "says": "6名新行政议员预计各兼管两职，大臣依斯迈拉欣将在接下来一两天内公布分配详情，并计划每周多次开会解决积压事务。",
-        "same": [
-         "各兼两职",
-         "宣誓就任"
-        ],
-        "view": null
-       },
-       {
-        "id": "bbd6d5be333f",
-        "t": "森州行政议会每周开会两次以解决积压事务",
-        "says": "森州行政议会将安排每周多次开会以处理积压的文件与民生事务。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "86bba50832bb",
-        "t": "森美兰行政议员明日宣誓，大臣职位动向受关注",
-        "says": "新任行政议员在神安池大王宫宣誓，但依斯迈拉欣是否拥有多数支持仍受关注，国阵领袖此前已觐见统治者。",
-        "same": [
-         "宣誓就任"
-        ],
-        "view": null
-       },
-       {
-        "id": "bddec1585ef8",
-        "t": "首相安华保证森美兰发展项目不受影响",
-        "says": "首相保证森美兰的发展项目将顺利进行。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "9492da244bd3",
-        "t": "首相：布城将确保森美兰公务员薪金顺利发放",
-        "says": "布城将确保森州公务员薪金顺利发放。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "723c8a09eea7",
-        "t": "委任六名行政议员助森美兰恢复行政运作，扎希德如是说",
-        "says": "委任六名行政议员旨在帮助森美兰恢复行政运作。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "58f80415aee6",
-        "t": "从三成到零：森美兰州行政议员全男性惹非议",
-        "says": "新任森州行政议员阵容全为男性，引发外界议论。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "6d9192c0",
-     "v": 2,
-     "at": "2026-11-28T10:11:43.066Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/2b625a8e-5fbb-47bb-8821-08488bd35f45-ismail-lasim-istana-seri-menanti-bernama-271126.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "81fcc05204e4",
-    "4e929bbc26eb",
-    "04e2a80ab80a",
-    "f2101b83907b",
-    "9b9d283ab247"
-   ],
-   "stories": {
-    "81fcc05204e4": {
-     "id": "81fcc05204e4",
-     "title": "Loke flags voter fatigue, economic woes, racial politics as PH challenges",
-     "zh": "陆兆福指选民疲态及经济隐忧为希盟挑战",
-     "short": "陆兆福细数希盟挑战",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/loke-flags-voter-fatigue-economic-woes-racial-politics-as-ph-challenges",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-25T01:30:00.000Z"
-    },
-    "4e929bbc26eb": {
-     "id": "4e929bbc26eb",
-     "title": "Tak mampan jika kerjasama di Putrajaya, tapi bersaing di negeri, kata Loke",
-     "zh": "陆兆福：中央合作却在州属竞争并不可持续",
-     "short": "陆兆福称州选竞争不可持续",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/25/tak-mampan-jika-kerjasama-di-putrajaya-tapi-bersaing-di-negeri-kata-loke",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-25T01:29:00.000Z"
-    },
-    "04e2a80ab80a": {
-     "id": "04e2a80ab80a",
-     "title": "Unsustainable for unity govt to cooperate federally, clash in states, says Loke",
-     "zh": "陆兆福：团结政府中央合作、州选对抗不可持续",
-     "short": "陆兆福谈州选竞争",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/unsustainable-for-unity-govt-to-cooperate-federally-clash-in-states-says-loke",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-25T01:00:00.000Z"
-    },
-    "7c80ac0e2ab5": {
-     "id": "7c80ac0e2ab5",
-     "title": "Anwar: Turkiye not ready to consider taking in 10k Rohingya refugees",
-     "zh": "安华：土耳其尚未准备好考虑接纳1万名罗兴亚难民",
-     "short": "土耳其暂难接难民",
-     "url": "https://www.malaysiakini.com/news/889714-anwar-turkiye-not-ready-to-consider-taking-in-10k-rohingya-refugees",
-     "source": "Malaysiakini",
-     "cat": "sea",
-     "published": "2026-11-24T04:29:55.000Z"
-    },
-    "a901cfe916ed": {
-     "id": "a901cfe916ed",
-     "title": "Myanmar junta leader's visit warranted despite Rohingya persecution - Anwar",
-     "zh": "安华：尽管存在迫害，与缅甸军政府领导人会面仍有必要",
-     "short": "安华辩护缅甸会面",
-     "url": "https://www.malaysiakini.com/news/889719-anwar-myanmar-junta-leaders-visit-warranted-despite-rohingya-persecution",
-     "source": "Malaysiakini",
-     "cat": "sea",
-     "published": "2026-11-24T04:28:10.000Z"
-    },
-    "b4dce39ee3f3": {
-     "id": "b4dce39ee3f3",
-     "title": "Malaysia set to repatriate thousands more Myanmar migrants: PM",
-     "zh": "大马计划在12月通过海空遣返数千名缅甸非法移民",
-     "short": "大马将遣返缅移民",
-     "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-rohingya-migrants-myanmar-6577096",
-     "source": "CNA Asia",
-     "cat": "malaysia",
-     "published": "2026-11-24T04:25:00.000Z"
-    },
-    "43b1484a24fe": {
-     "id": "43b1484a24fe",
-     "title": "Malaysia to continue working with Myanmar on refugee repatriation, PM says after genocide ruling",
-     "zh": "安华：大马将继续就难民遣返与缅甸合作",
-     "short": "大马续与缅甸合作",
-     "url": "https://www.straitstimes.com/asia/malaysia-to-continue-working-with-myanmar-on-refugee-repatriation-pm-says-after-genocide-ruling",
-     "source": "The Straits Times",
-     "cat": "sea",
-     "published": "2026-11-24T04:17:50.000Z"
-    },
-    "f2101b83907b": {
-     "id": "f2101b83907b",
-     "title": "Google lambat bertindak, Anwar pertahan saman kerajaan",
-     "zh": "指谷歌处理缓慢，安华力挺政府采取法律行动",
-     "short": "安华力挺对谷歌采取行动",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/google-lambat-bertindak-anwar-pertahan-saman-kerajaan",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T07:02:15.000Z",
-     "sum": "马来西亚首相安华公开捍卫政府对谷歌采取法律行动的决定，批评对方对网络赌博内容的投诉长达六个月未作回应。首相强调政府打击网络犯罪的决心，绝不容许科技巨头忽视安全监管。此举显示大马政府对跨国互联网企业问责力度的加大。"
-    },
-    "9b9d283ab247": {
-     "id": "9b9d283ab247",
-     "title": "Anwar defends govt suit against Google, says tech giant slow to act",
-     "zh": "安华辩护政府对谷歌诉讼，指科技巨头行动迟缓",
-     "short": "安华批谷歌行动迟缓",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/anwar-defends-govt-suit-against-google-says-tech-giant-slow-to-act",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T06:55:17.000Z",
-     "sum": "马来西亚首相安华辩护政府对谷歌提起的诉讼，批评该科技巨头对在线赌博内容的投诉反应迟缓。他指出，部分相关投诉在长达六个月的时间里未获得实质回应。"
-    },
-    "ae569676b302": {
-     "id": "ae569676b302",
-     "title": "Sarawak polls: EC prepares for possible GPS win by uncontested simple majority",
-     "zh": "砂拉越州选：选举委员会备妥GPS无对手直接执政方案",
-     "short": "砂拉越选举迎无对手局面",
-     "url": "https://www.malaysiakini.com/news/889978-sarawak-polls-ec-prepares-for-possible-gps-win-by-uncontested-simple-majority",
-     "source": "Malaysiakini",
-     "cat": "malaysia",
-     "published": "2026-11-27T03:14:57.000Z"
-    },
-    "0d925af2cd14": {
-     "id": "0d925af2cd14",
-     "title": "Keeping the door to Kuching unlocked",
-     "zh": "砂拉越州选各党动向揭示政治博弈",
-     "short": "砂州选各党动向解析",
-     "url": "https://www.freemalaysiatoday.com/category/opinion/2026/11/27/keeping-the-door-to-kuching-unlocked",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-26T23:00:00.000Z"
-    },
-    "6b2a92acb011": {
-     "id": "6b2a92acb011",
-     "title": "Why Malaysia’s political rivals are tiptoeing around Sarawak’s upcoming state polls",
-     "zh": "政党对砂拉越州选态度谨慎",
-     "short": "政党谨慎看待砂州选",
-     "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-ph-6584196",
-     "source": "CNA Asia",
-     "cat": "malaysia",
-     "published": "2026-11-26T22:00:00.000Z"
-    },
-    "b0c97256108b": {
-     "id": "b0c97256108b",
-     "title": "Sarawak polls: Parties, campaign workers urged to observe strict electrical safety measures",
-     "zh": "砂拉越州选：当局促各政党拉票注意电气安全",
-     "short": "砂拉越州选关注安全",
-     "url": "https://www.straitstimes.com/asia/se-asia/sarawak-polls-parties-campaign-workers-urged-to-observe-strict-electrical-safety-measures",
-     "source": "The Straits Times",
-     "cat": "malaysia",
-     "published": "2026-11-27T03:45:00.000Z"
-    },
-    "42a229084cdf": {
-     "id": "42a229084cdf",
-     "title": "Pua gives statement to cops over FB post on Najib pardon minutes",
-     "zh": "潘俭伟就纳吉特赦会议记录贴文录供",
-     "short": "潘俭伟录供助查贴文",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/pua-gives-statement-to-cops-over-fb-post-on-najib-pardon-minutes",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T07:08:00.000Z",
-     "sum": "行动党领袖潘俭伟因脸书发布有关纳吉特赦局会议记录的贴文，遭到警方传召录供。警方主要追问他是否知道该文件已被解密。事件引发对政府机密文件处理及言论自由的讨论。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/11/be2f6b00-tony-pua-051124.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "e649dae8e2ba": {
-     "id": "e649dae8e2ba",
-     "title": "Pua questions police probe after giving statement over declassified pardon minutes",
-     "zh": "潘俭伟就解密特赦记录录供后质疑警方调查",
-     "short": "潘俭伟质疑警方调查",
-     "url": "https://www.malaysiakini.com/news/889998-pua-questions-police-probe-after-giving-statement-over-declassified-pardon-minutes",
-     "source": "Malaysiakini",
-     "cat": "malaysia",
-     "published": "2026-11-27T06:53:51.000Z"
-    },
-    "17f545eedf45": {
-     "id": "17f545eedf45",
-     "title": "Another RMAF officer nabbed in drugs probe",
-     "zh": "另一名大马皇家空军军官因涉毒案被捕",
-     "short": "又一空军军官涉毒被捕",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/another-rmaf-officer-nabbed-in-drugs-probe",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T15:25:00.000Z"
-    },
-    "9e3d419711cf": {
-     "id": "9e3d419711cf",
-     "title": "5 lagi termasuk 1 pegawai TUDM ditahan berkait kes seludup dadah",
-     "zh": "大马警方再捕5人包括1空军官员涉毒品走私",
-     "short": "5人涉毒走私被捕",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/5-lagi-termasuk-1-pegawai-tudm-ditahan-berkait-kes-seludup-dadah",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T14:34:49.000Z"
-    },
-    "5bbde65fcfd5": {
-     "id": "5bbde65fcfd5",
-     "title": "Three Malaysian air force officers charged with trafficking 96.2kg of meth at Selangor airbase",
-     "zh": "三名大马空军官兵涉嫌在雪兰莪空军基地走私96.2公斤冰毒被控",
-     "short": "三空军涉贩毒被控",
-     "url": "https://www.channelnewsasia.com/asia/malaysia-air-force-officers-charged-drug-trafficking-death-penalty-6587031",
-     "source": "CNA Asia",
-     "cat": "malaysia",
-     "published": "2026-11-27T07:48:00.000Z"
-    },
-    "7ba0aa8dfd19": {
-     "id": "7ba0aa8dfd19",
-     "title": "6 new exco members to hold at least 2 portfolios each, says MB",
-     "zh": "森美兰6名新行政议员料各兼两职",
-     "short": "森州新行政议员兼职",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/6-new-exco-members-to-hold-at-least-2-portfolios-each-says-mb",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T07:15:00.000Z"
-    },
-    "bbd6d5be333f": {
-     "id": "bbd6d5be333f",
-     "title": "Mesyuarat exco 2 kali seminggu selesai perkara tertunggak, kata Ismail",
-     "zh": "森州行政议会每周开会两次以解决积压事务",
-     "short": "森州行政议会每周两会",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/mesyuarat-exco-2-kali-seminggu-selesai-perkara-tertunggak-kata-ismail",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-27T06:56:26.000Z"
-    },
-    "86bba50832bb": {
-     "id": "86bba50832bb",
-     "title": "N Sembilan exco swearing-in tomorrow as questions linger over MB's position",
-     "zh": "森美兰行政议员明日宣誓，大臣职位动向受关注",
-     "short": "森州行政议员明日宣誓",
-     "url": "https://www.malaysiakini.com/news/889964-n-sembilan-exco-swearing-in-tomorrow-as-questions-linger-over-mbs-position",
-     "source": "Malaysiakini",
-     "cat": "malaysia",
-     "published": "2026-11-26T14:30:53.000Z"
-    },
-    "bddec1585ef8": {
-     "id": "bddec1585ef8",
-     "title": "PM beri jaminan projek pembangunan N Sembilan tak terjejas",
-     "zh": "首相安华保证森美兰发展项目不受影响",
-     "short": "安华保森州项目进行",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/pm-beri-jaminan-projek-pembangunan-n-sembilan-tak-terjejas",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-11-28T07:59:39.000Z"
-    },
-    "9492da244bd3": {
-     "id": "9492da244bd3",
-     "title": "PM: Putrajaya will ensure N Sembilan civil servants' salaries are paid",
-     "zh": "首相：布城将确保森美兰公务员薪金顺利发放",
-     "short": "布城确保森州发薪",
-     "url": "https://www.malaysiakini.com/news/890060-pm-putrajaya-will-ensure-n-sembilan-civil-servants-salaries-are-paid",
-     "source": "Malaysiakini",
-     "cat": "malaysia",
-     "published": "2026-11-28T06:56:37.000Z"
-    },
-    "723c8a09eea7": {
-     "id": "723c8a09eea7",
-     "title": "Pelantikan enam EXCO pulihkan pentadbiran Negeri Sembilan – Ahmad Zahid - Berita Harian (BHarian Online)",
-     "zh": "委任六名行政议员助森美兰恢复行政运作，扎希德如是说",
-     "short": "森美兰委任六行政议员",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ya3RvT1N1Vk1sUUY1N0JlZ3ZvUmktM0p0TVNsaGd5VVFmblF2bDdSczdJMkJKLVh3ZnV2RXdVc1h2TXVJSFMzMjZ5R1hLVGRsd0JZTzRR?oc=5",
-     "source": "Berita Harian",
-     "cat": "malaysia",
-     "published": "2026-11-28T06:48:07.000Z"
-    },
-    "58f80415aee6": {
-     "id": "58f80415aee6",
-     "title": "From 30pct to zero: Former exco, NGO lament current N Sembilan all-male exco team",
-     "zh": "从三成到零：森美兰州行政议员全男性惹非议",
-     "short": "森州行政议员无女性",
-     "url": "https://www.malaysiakini.com/news/890041-from-30pct-to-zero-former-exco-ngo-lament-current-n-sembilan-all-male-exco-team",
-     "source": "Malaysiakini",
-     "cat": "malaysia",
-     "published": "2026-11-27T23:00:00.000Z"
-    },
-    "a00d7582791a": {
-     "id": "a00d7582791a",
-     "title": "Anwar demands full probe into abuse of RMAF assets for drug smuggling, says it happened ‘dozens of times’",
-     "zh": "安华要求彻底彻查空军资产遭滥用运毒案，称事件发生过数十次",
-     "short": "安华要求彻查军机运毒",
-     "url": "https://www.malaymail.com/news/malaysia/2026/11/28/anwar-demands-full-probe-into-abuse-of-rmaf-assets-for-drug-smuggling-says-it-happened-dozens-of-times/245095",
-     "source": "Malay Mail",
-     "cat": "malaysia",
-     "published": "2026-11-28T07:00:35.000Z",
-     "sum": "大马首相安华公开要求对空军资产遭滥用进行全面彻底的调查。他指出此类走私毒品事件已经发生了数十次之多。政府强调在执法和打击走私上绝不妥协、绝不包庇。",
-     "img": {
-      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/11/28/376776.webp",
-      "credit": "Malay Mail",
-      "kind": "A"
-     }
-    }
-   },
-   "name": "马来西亚政治与政策",
-   "en": "Malaysia politics Anwar Ibrahim",
-   "wiki": "Politics of Malaysia",
-   "cat": "malaysia",
-   "last": "2026-11-28T10:11:20.732Z",
-   "hidden": false,
-   "short": "马来西亚政坛与政策动态",
-   "key": "安华力主遣返难民，多州政治与贪腐案频发",
-   "overview": "首相安华宣布12月遣返缅甸难民，并严查军机走私毒品案；同时，砂拉越州选各党动态引发政局博弈，潘俭伟因涉纳吉特赦记录录供，森美兰完成行政议会重组。",
-   "minorText": [
-    "陆兆福指选民疲态及经济隐忧为希盟挑战",
-    "陆兆福：中央合作却在州属竞争并不可持续",
-    "陆兆福：团结政府中央合作、州选对抗不可持续",
-    "指谷歌处理缓慢，安华力挺政府采取法律行动",
-    "安华辩护政府对谷歌诉讼，指科技巨头行动迟缓"
-   ],
-   "links": [],
-   "img": {
-    "src": "https://s.malaysiakini.com/i/NeX1cdzGvbqFoxt4FgbCpZ1D_PU=/1200x0/filters:strip_exif()/file/1333/94c1365c168bcccf0fd2a977c2f22af7.jpeg",
-    "credit": "Malaysiakini",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 2,
-    "sources": 6,
-    "stories": 26,
-    "gdelt": null,
-    "wiki": {
-     "title": "Politics of Malaysia",
-     "views": 62,
-     "ratio": 1
-    },
-    "at": "2026-11-29T00:29:51.758Z"
+    "at": "2026-11-29T08:43:41.127Z"
    }
   },
   {
@@ -5260,6 +3747,29 @@
       "credit": "CNA Business",
       "kind": "A"
      }
+    },
+    {
+     "id": "3700168d-16",
+     "t": "英伟达面临国会质询与禁令",
+     "ids": [
+      "8e2adf05d0e5"
+     ]
+    },
+    {
+     "id": "3700168d-17",
+     "t": "人工智能板块与股市表现",
+     "ids": [
+      "7a567599e772",
+      "57c224bace69"
+     ]
+    },
+    {
+     "id": "3700168d-18",
+     "t": "AI 巨头竞争与法律诉讼",
+     "ids": [
+      "5abb7c783700",
+      "82207b12919d"
+     ]
     }
    ],
    "minor": [
@@ -6760,13 +5270,71 @@
       "credit": "Bangkok Post",
       "kind": "A"
      }
+    },
+    "8e2adf05d0e5": {
+     "id": "8e2adf05d0e5",
+     "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+     "zh": "芯片、中国、间谍：英伟达老板将面临美国国会质询",
+     "short": "黄仁勋将受国会质询",
+     "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+     "source": "CNA Asia",
+     "cat": "tech",
+     "published": "2026-11-29T06:42:07.000Z",
+     "sum": "英伟达总裁黄仁勋在短暂辞职复出后，因涉及间谍传闻及与中国的关系面临美国国会严格质询。这可能导致美国收紧对高性能人工智能芯片的出口管制政策。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--6RKLsb9P--/c_crop,h_450,w_800,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T033733Z_1_LYNXNPEMAP07Z_RTROPTP_3_NVIDIA-CEO-ALICE-CHIPS.JPG?itok=yl5GVxk_",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
+    },
+    "7a567599e772": {
+     "id": "7a567599e772",
+     "title": "S&P500 Forecast: SPX falls as Anthropic drops post IPO",
+     "zh": "标普500指数预测：Anthropic上市后下跌拖累大盘",
+     "short": "标普指数受累下跌",
+     "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp500-forecast-spx-falls-as-anthropic-drops-post-ipo/",
+     "source": "StoneX",
+     "cat": "finance",
+     "published": "2026-11-29T06:47:49.000Z",
+     "sum": "标普500指数因Anthropic公司首次公开招股后下跌而承压。科技板块的波动近期持续对整体美股大盘走势产生影响。"
+    },
+    "57c224bace69": {
+     "id": "57c224bace69",
+     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+     "zh": "美股震荡收高，受人工智能板块反弹提振",
+     "short": "美股震荡收高",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-11-27T22:07:00.000Z",
+     "sum": "经历了一周的剧烈波动后，美国股市最终收高。人工智能相关股票在震荡中回升，缓解了此前市场对科技股估值的担忧。"
+    },
+    "5abb7c783700": {
+     "id": "5abb7c783700",
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "zh": "OpenAI反诉苹果施压供应商",
+     "short": "OpenAI反诉苹果",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-11-28T17:46:47.000Z"
+    },
+    "82207b12919d": {
+     "id": "82207b12919d",
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "zh": "人工智能公司Anthropic否认Claude被训练用于破坏工作",
+     "short": "Anthropic否认抹黑工作",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-11-28T20:45:00.000Z"
     }
    },
    "name": "人工智能与英伟达风波",
-   "en": "Nvidia chip ban artificial intelligence",
+   "en": "Nvidia artificial intelligence antitrust",
    "wiki": "Nvidia",
    "cat": "tech",
-   "last": "2026-11-28T10:11:20.732Z",
+   "last": "2026-11-29T08:38:38.376Z",
    "hidden": false,
    "short": "人工智能与英伟达风波",
    "key": "英伟达卷入调查与出口限制，黄仁勋在特朗普干预下戏剧性复职",
@@ -6793,15 +5361,2415 @@
    },
    "heat": {
     "score": 5,
-    "sources": 45,
-    "stories": 124,
+    "sources": 47,
+    "stories": 129,
     "gdelt": null,
     "wiki": {
      "title": "Nvidia",
-     "views": 15932,
-     "ratio": 0.4
+     "views": 11566,
+     "ratio": 0.3
     },
-    "at": "2026-11-29T00:30:26.243Z"
+    "at": "2026-11-29T08:45:13.829Z"
+   }
+  },
+  {
+   "id": "50b008c0",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "50b008c0-1",
+     "t": "九合一选举投票与结果",
+     "ids": [
+      "c153ab49fda9",
+      "d0f1193933c8",
+      "d783c34fef4f",
+      "b60093c72770"
+     ],
+     "w": {
+      "short": "台湾九合一选举落幕",
+      "key": "台湾九合一选举落幕并顺利完成核电公投",
+      "title": "台湾九合一地方选举落幕：蒋万安连任台北市长，核电公投获通过",
+      "summary": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，蓝绿在六都市长席位上平分秋色。与此同时，废除「非核家園」的全国性公投获得过半同意票通过。各界学者正密切关注选举结果对2028年大选及两岸关系的影响。",
+      "common": [
+       {
+        "t": "国民党籍蒋万安顺利连任台北市长",
+        "src": [
+         "BBC 中文",
+         "France 24"
+        ]
+       },
+       {
+        "t": "台湾举行九合一地方选举",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "废除「非核家園」公投获得通过",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "国民党与民进党在六都市长中各得三个席位",
+        "src": "BBC 中文"
+       },
+       {
+        "t": "选民就核电公投进行投票，以应对晶片产业激增的用电需求",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "学者认为选举结果对两岸关系的直接影响相对有限，属于蓝、绿、红三方皆可接受的局面。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "学者指出民进党在多县市取胜对2028年大选属利多，但可能加深北京的焦慮感並引發更多對台行動。"
+       }
+      ],
+      "unknown": "未来两岸关系会否因选举结果及核电政策调整而出现实质性变化尚不明确。",
+      "impact": {
+       "my": "选举及能源政策的调整对马来西亚无直接影响。",
+       "sea": "台湾的政局变动与两岸关系走向备受东南亚关注。",
+       "world": "台湾的选举结果与半导体产业用电政策牵动国际地缘政治与经济神经。"
+      },
+      "people": [
+       "Chiang Wan-an",
+       "Tsai Ing-wen"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "c153ab49fda9",
+        "t": "台湾“九合一”选举开始投票，核电政策公投同步举行",
+        "says": "报道九合一选举结果，蒋万安连任台北市长，以及废除「非核家園」公投获得通过。",
+        "same": [
+         "蒋万安连任",
+         "核电公投通过"
+        ],
+        "view": null
+       },
+       {
+        "id": "d0f1193933c8",
+        "t": "台湾将就是否重启核电进行公投并关乎人工智能发展",
+        "says": "报道台湾举行地方选举的同时进行核电公投，以满足晶片产业的电力需求。",
+        "same": [
+         "核电公投"
+        ],
+        "view": null
+       },
+       {
+        "id": "d783c34fef4f",
+        "t": "台湾九合一地方选举落幕 蒋万安连任",
+        "says": "简要报道蒋万安连任台北市长。",
+        "same": [
+         "蒋万安连任"
+        ],
+        "view": null
+       },
+       {
+        "id": "b60093c72770",
+        "t": "台北市长蒋万安在激烈竞选角力中成功连任",
+        "says": "报道蒋万安在激烈竞争中成功连任台北市长。",
+        "same": [
+         "蒋万安连任"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d05b3d2c",
+     "v": 2,
+     "at": "2026-11-29T08:40:19.407Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "c153ab49fda9": {
+     "id": "c153ab49fda9",
+     "title": "台灣「九合一」選舉開始投票 核電政策公投同步舉行",
+     "zh": "台湾“九合一”选举开始投票，核电政策公投同步举行",
+     "short": "台湾九合一选举投票",
+     "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-11-28T00:00:00.000Z",
+     "sum": "台湾地区今日举行规模庞大的“九合一”地方选举，近两千万选民将选出上万名地方公职人员。与此同时，关乎未来能源走向的核电政策公投也同步举行。外界正密切关注此次选举结果，以评估各政党实力及对2028年大选的影响。"
+    },
+    "d0f1193933c8": {
+     "id": "d0f1193933c8",
+     "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+     "zh": "台湾将就是否重启核电进行公投并关乎人工智能发展",
+     "short": "台湾核电公投备受关注",
+     "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-27T23:09:04.000Z",
+     "sum": "台湾即将投票决定是否废除无核家园政策，重新评估核能发展。这项公投结果不仅关乎岛内能源供应，也对未来人工智能数据中心的电力需求产生深远影响。能源政策的转变将直接影响高科技产业的营运成本。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "d783c34fef4f": {
+     "id": "d783c34fef4f",
+     "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+     "zh": "台湾九合一地方选举落幕 蒋万安连任",
+     "short": "台湾九合一选举落幕",
+     "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-11-28T18:21:05.000Z"
+    },
+    "b60093c72770": {
+     "id": "b60093c72770",
+     "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+     "zh": "台北市长蒋万安在激烈竞选角力中成功连任",
+     "short": "蒋万安连任台北市长",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T14:35:57.000Z"
+    }
+   },
+   "name": "台湾九合一地方选举",
+   "en": "Taiwan local elections voting",
+   "wiki": "2026 Taiwanese local elections",
+   "cat": "world",
+   "last": "2026-11-29T08:38:38.376Z",
+   "hidden": false,
+   "short": "台湾九合一选举落幕",
+   "key": "国民党蒋万安连任台北市长",
+   "overview": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，六都市长席位蓝绿平分秋色，废除「非核家园」公投获得通过。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   }
+  },
+  {
+   "id": "de343293",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "de343293-1",
+     "t": "西班牙举行大选",
+     "ids": [
+      "eefbdbd460ec",
+      "e176fbcdbcbb",
+      "01382a1f564c",
+      "876a3e91932e",
+      "d247045e2e0b"
+     ],
+     "w": {
+      "short": "西班牙举行大选",
+      "key": "西班牙举行大选，现任首相面临严峻竞争。",
+      "title": "西班牙举行大选：桑切斯面临严峻竞争，极右翼势力备受关注",
+      "summary": "西班牙举行提前大选，现任首相桑切斯面临来自保守派人民党的严峻竞争，选举结果可能让极右翼政党进入国家政府。住房危机和生活成本是本次大选的核心议题。初步选举结果预计将在投票结束后陆续出炉。",
+      "common": [
+       {
+        "t": "西班牙举行大选投票",
+        "src": [
+         "BBC World",
+         "Rappler"
+        ]
+       },
+       {
+        "t": "首相桑切斯提前举行大选",
+        "src": [
+         "BBC World",
+         "Rappler"
+        ]
+       },
+       {
+        "t": "住房危机是选举焦点",
+        "src": [
+         "BBC World",
+         "Rappler",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "人民党可能需要极右翼的沃克斯党支持以获得多数席位",
+        "src": "BBC World"
+       },
+       {
+        "t": "若桑切斯落败，极右翼将首次进入国家政府",
+        "src": "Rappler"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC World"
+        ],
+        "t": "桑切斯在国际上反对以色列加沙行动等立场提升了知名度，但在国内受到住房危机、腐败丑闻和铁路事故的打击。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "西班牙经济增速虽超多数欧洲国家，但利益未惠及民众，房价飙升而工资增长滞后导致民众不满。"
+       }
+      ],
+      "unknown": "大选的最终官方结果以及是否会产生右翼联合政府尚未完全确定。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "西班牙大选可能使极右翼政党自1975年以来首次进入国家政府，反映出欧洲各地极右翼崛起的更广泛趋势。"
+      },
+      "people": [
+       "Pedro Sánchez",
+       "Alberto Núñez Feijóo"
+      ],
+      "photo": "Spanish Parliament",
+      "per": [
+       {
+        "id": "eefbdbd460ec",
+        "t": "西班牙举行大选，首相桑切斯面临严峻竞争",
+        "says": "西班牙举行提前大选，首相桑切斯面临保守派人民党的强力竞争，住房危机成为大选主导议题。",
+        "same": [
+         "举行大选",
+         "首相桑切斯",
+         "住房危机"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "e176fbcdbcbb",
+        "t": "西班牙迎来大选，极右翼政党有望参政",
+        "says": "西班牙选民投票决定是否连任首相桑切斯，败选可能将极右翼政党带入国家政府。",
+        "same": [
+         "举行大选",
+         "首相桑切斯",
+         "住房危机"
+        ],
+        "view": null
+       },
+       {
+        "id": "01382a1f564c",
+        "t": "西班牙会否在50年来首次投票支持右翼？",
+        "says": "西班牙经济增长率超过多数欧洲国家，但住房负担能力问题引发选民对桑切斯政府的不满。",
+        "same": [
+         "首相桑切斯",
+         "住房危机"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "876a3e91932e",
+        "t": "极右翼势力抬头，西班牙面临政治转型",
+        "says": "西班牙面临极右翼势力抬头和政治转型的局面。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "d247045e2e0b",
+        "t": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
+        "says": "桑切斯寄希望于左翼选民激增来逆转落后的民调。",
+        "same": [
+         "首相桑切斯"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "f1659edb",
+     "v": 2,
+     "at": "2026-11-29T08:39:11.548Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "eefbdbd460ec": {
+     "id": "eefbdbd460ec",
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "zh": "西班牙举行大选，首相桑切斯面临严峻竞争",
+     "short": "西班牙举行大选",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-11-29T08:04:28.000Z"
+    },
+    "e176fbcdbcbb": {
+     "id": "e176fbcdbcbb",
+     "title": "Spain heads to polls with far right in sight of power",
+     "zh": "西班牙迎来大选，极右翼政党有望参政",
+     "short": "西班牙大选极右翼崛起",
+     "url": "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/",
+     "source": "Rappler",
+     "cat": "world",
+     "published": "2026-11-29T05:00:00.000Z"
+    },
+    "01382a1f564c": {
+     "id": "01382a1f564c",
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "zh": "西班牙会否在50年来首次投票支持右翼？",
+     "short": "西班牙面临右翼抉择",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T20:47:34.000Z"
+    },
+    "876a3e91932e": {
+     "id": "876a3e91932e",
+     "title": "Spain faces political shift as far right gains ground",
+     "zh": "极右翼势力抬头，西班牙面临政治转型",
+     "short": "西班牙极右翼势力抬头",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T08:54:02.000Z"
+    },
+    "d247045e2e0b": {
+     "id": "d247045e2e0b",
+     "title": "Spain’s Pedro Sanchez bets on left-wing voting surge to defy election polls",
+     "zh": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
+     "short": "西首相寄望左翼逆转",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-27T17:15:35.000Z"
+    }
+   },
+   "name": "西班牙大选与政局",
+   "en": "Spain general election government",
+   "wiki": "Spanish general election",
+   "cat": "world",
+   "last": "2026-11-29T08:38:38.376Z",
+   "hidden": false,
+   "short": "西班牙大选与政局",
+   "key": "桑切斯面临严峻挑战，极右翼或入阁",
+   "overview": "西班牙举行提前大选，现任首相桑切斯面临保守派人民党的激烈竞争，住房危机与生活成本成为核心议题，选举结果可能将极右翼政党带入政府。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+    "credit": "BBC World",
+    "kind": "A"
+   }
+  },
+  {
+   "id": "aa5dd4e3",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "aa5dd4e3-1",
+     "t": "亚太与欧美股市反弹",
+     "ids": [
+      "6b07f0030e67",
+      "6abe63511d9c",
+      "4e084fa75c12",
+      "3c13c9223d94"
+     ],
+     "w": {
+      "short": "全球股市强劲反弹",
+      "key": "全球金融市场与股市迎来反弹，科技股与人工智能股领涨。",
+      "title": "全球金融市场与股市反弹：亚太与欧美股市全面回升",
+      "summary": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，亚太、欧洲和美股市场均显著回升。科技股和人工智能相关股份成为本轮反弹的主要领涨动力。与此同时，投资者对美联储未来利率政策及通胀的担忧依然存在。",
+      "common": [
+       {
+        "t": "全球股市与亚太地区迎来反弹",
+        "src": [
+         "VT Markets",
+         "France 24",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "科技股表现领先并带动市场回升",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "市场正面临美联储潜在加息及通胀的关注",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "现货黄金价格突破3650美元，白银也大幅飙升。",
+        "src": "Kitco"
+       },
+       {
+        "t": "华尔街三大股指开盘大幅走高，纳斯达克指数开盘上涨1.5%。",
+        "src": "TradingView"
+       },
+       {
+        "t": "投资者正密切等待即将发布的美国就业数据。",
+        "src": "VT Markets"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "TradingView"
+        ],
+        "t": "股市的复苏似乎是技术性的，此前引发市场恐慌的根本问题仍然没有得到解答。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "TradingView"
+        ],
+        "t": "投资者认为此前进入上周五的抛售过度了，接下来可能会是一个稳步推升的过程。"
+       }
+      ],
+      "unknown": "目前尚不清楚周五的涨幅能否持续以及人工智能交易的热情是否真正回归。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与股市迎来反弹，带动周线有望收高。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Kathleen Brooks",
+       "David Morrison"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "6b07f0030e67",
+        "t": "亚太股市反弹 科技股领涨",
+        "says": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。",
+        "same": [
+         "亚太股市反弹",
+         "科技股领涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "6abe63511d9c",
+        "t": "美股强势反弹之际黄金突破3650美元白银飙升",
+        "says": "在科技股领涨的股市反弹带动下，现货黄金和白银价格在美股盘后大幅走高，延续了从近期低点的复苏。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": null
+       },
+       {
+        "id": "4e084fa75c12",
+        "t": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+        "says": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹，华尔街强劲表现带动周线有望收高。",
+        "same": [
+         "亚太股市反弹"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c13c9223d94",
+        "t": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+        "says": "美股在感恩节假期后强势高开，科技与人工智能股份领涨，同时亚洲及欧洲市场也呈现买盘兴趣。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "67d6f2e4",
+     "v": 2,
+     "at": "2026-11-29T08:40:32.499Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Jensen Huang"
+       }
+      ]
+     }
+    },
+    {
+     "id": "aa5dd4e3-2",
+     "t": "黄金价格波动与宏观预期",
+     "ids": [
+      "05adcce61433",
+      "bed5f9fa90f9",
+      "1c96fe76828e"
+     ]
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "6b07f0030e67": {
+     "id": "6b07f0030e67",
+     "title": "Asia-Pac shares rally, tech leads as yields rise, oil gains and investors await US jobs data",
+     "zh": "亚太股市反弹 科技股领涨",
+     "short": "亚太股市反弹科技领涨",
+     "url": "https://www.vtmarkets.com/en-eu/live-updates/asia-pac-shares-rally-tech-leads-as-yields-rise-oil-gains-and-investors-await-us-jobs-data/",
+     "source": "VT Markets",
+     "cat": "finance",
+     "published": "2026-11-28T17:31:55.000Z",
+     "sum": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。目前投资者正密切等待即将发布的美国就业数据。市场整体情绪偏向谨慎乐观。"
+    },
+    "6abe63511d9c": {
+     "id": "6abe63511d9c",
+     "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
+     "zh": "美股强势反弹之际黄金突破3650美元白银飙升",
+     "short": "金价突破3650美元",
+     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:32:39.000Z",
+     "sum": "随着华尔街股市强劲反弹，国际黄金价格突破每盎司3650美元，白银价格也出现显著飙升。贵金属在市场波动中再度受到投资者的青睐。"
+    },
+    "4e084fa75c12": {
+     "id": "4e084fa75c12",
+     "title": "Asia and Europe stocks rally after volatile week",
+     "zh": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+     "short": "亚欧股市经历震荡反弹",
+     "url": "https://www.france24.com/en/video/20261127-asia-and-europe-stocks-rally-after-volatile-week",
+     "source": "France 24",
+     "cat": "finance",
+     "published": "2026-11-27T16:43:55.000Z",
+     "sum": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹。华尔街股市的强劲表现带动全球市场周线有望收高。分析师指出，市场情绪在震荡中正逐步企稳。"
+    },
+    "3c13c9223d94": {
+     "id": "3c13c9223d94",
+     "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility",
+     "zh": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+     "short": "纳斯达克开盘上涨1.5%",
+     "url": "https://www.tradingview.com/news/invezz:9d4501ecc094b:0-nasdaq-opens-1-5-higher-as-us-equities-head-for-weekly-gains-despite-volatility/",
+     "source": "TradingView",
+     "cat": "finance",
+     "published": "2026-11-27T14:44:49.000Z",
+     "sum": "随着市场波动持续，美国股市有望在本周录得涨幅。纳斯达克指数在开盘时上涨1.5%。"
+    },
+    "05adcce61433": {
+     "id": "05adcce61433",
+     "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
+     "zh": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
+     "short": "通胀后黄金守住高位",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
+     "source": "StoneX",
+     "cat": "finance",
+     "published": "2026-11-29T05:49:25.000Z"
+    },
+    "bed5f9fa90f9": {
+     "id": "bed5f9fa90f9",
+     "title": "US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations",
+     "zh": "美联储降息预期升温，美元有望实现周线收涨",
+     "short": "美元有望实现周线收涨",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFc5LVN5MjJ0LXlHdU9ScjVqYmdDSEZmUkJBcUc0X2RQdVpuU3ZXclFuN01UYWd5Rl84WW53NmIxbVdiQmxobjB6UHNMSEkxMVNoYjRUeTY4QTRJM1hyOVRxZjJzRmhkbDBVRG9JM0dvbnE3MWwweE1PemtJMEpZNExqbUpHTFBoODlPd2Via3NiQ1ZjSnZVQXN6WWR5RVNaeXNQZTd0bEVZalhiX0hEWUVXVGlHckhFcVotVFBTdEtnQWFTcGc?oc=5",
+     "source": "Forbes Middle East",
+     "cat": "finance",
+     "published": "2026-11-28T07:32:01.000Z"
+    },
+    "1c96fe76828e": {
+     "id": "1c96fe76828e",
+     "title": "Gold may get a relief rally following the Fed, but Warsh’s tone could still hammer prices lower – BubbleBubble Report’s Colombo",
+     "zh": "美联储决议后黄金或迎反弹，但言论恐压低价格",
+     "short": "美联储决议牵动金价",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJNeDA1dXJNNGlXVlNfbEg5aXBWZVlhNTRDVnFBSjllblA3c1NWY1JIMUxfY202RC1nMDhEdjRXa25xNGttVVVKWElVYXpKWXc1ZXVNaTVGYWFqZnBQZEpTR2V1T3VHRW1rN2NSTVZES3J3YndCbTFTYlY5N0g0MWc2MVZ2LURRbTM2Um5aOFpDak9taHVFWDJMNUJPb3g3TmJxWEJMalpwSjRpQ1hMUFJSNnBFMUE?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:03:48.000Z"
+    }
+   },
+   "name": "全球金融市场与股市反弹",
+   "en": "global stock market rebound",
+   "wiki": "Stock market",
+   "cat": "finance",
+   "last": "2026-11-29T08:38:38.376Z",
+   "hidden": false,
+   "short": "全球股市集体反弹",
+   "key": "科技股领涨全球股市反弹",
+   "overview": "经历近期抛售后，周五全球股市迎来集体反弹，亚太、欧洲和美股市场均显著回升，科技与人工智能板块成为主要领涨动力。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/960px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Carlos Delgado · Wikimedia Commons · CC BY-SA 3.0",
+    "kind": "B"
+   }
+  },
+  {
+   "id": "53aaaa61",
+   "first": "2026-11-26T15:00:08.695Z",
+   "lines": [
+    {
+     "id": "53aaaa61-1",
+     "t": "特朗普关税对中国及供应链的冲击",
+     "ids": [
+      "8c98ac5048d7",
+      "c06ced3b2ac5",
+      "722a67ecc5ec",
+      "02d65ac20e4b",
+      "ada496f5ff87",
+      "633c64faba59",
+      "03bb72c6812c",
+      "25856d3f68be",
+      "51639c04dd7d"
+     ],
+     "w": {
+      "short": "美国宣布对多国加征新关税",
+      "key": "美国公布针对中国及多国的新关税计划，旨在重塑贸易格局并应对海外补贴。",
+      "title": "美国宣布对华及多国加征新关税，全球供应链与市场面临冲击",
+      "summary": "美国政府正式公布针对中国、欧盟及越南等14个经济体的新关税提议，税率最高可达40%。此举旨在应对海外补贴制造业并削弱中国供应链优势，新关税预计将于明年初正式生效。受此影响，亚洲多国及全球市场对此深感忧虑，并可能加速相关贸易谈判。",
+      "common": [
+       {
+        "t": "美国宣布对多国征收新关税",
+        "src": [
+         "AP News",
+         "France 24",
+         "BBC Business",
+         "CNBC Asia",
+         "纽约时报中文网"
+        ]
+       },
+       {
+        "t": "中国面临最高关税",
+        "src": [
+         "France 24",
+         "BBC Business",
+         "CNBC Asia",
+         "纽约时报中文网"
+        ]
+       },
+       {
+        "t": "新关税预计明年生效",
+        "src": [
+         "BBC Business",
+         "CNBC Asia",
+         "纽约时报中文网"
+        ]
+       },
+       {
+        "t": "美国以产能过剩为由",
+        "src": [
+         "France 24",
+         "CNBC Asia",
+         "纽约时报中文网"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新加坡总理黄循财表示将依本国法律协助美国执行芯片禁令。",
+        "src": "Malay Mail"
+       },
+       {
+        "t": "分析称若美中贸易休战协议到期，中国商品面临的关税恐将翻倍。",
+        "src": "纽约时报中文网"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC Business",
+         "CNBC Asia"
+        ],
+        "t": "关税可能推高消费价格并引发通货膨胀，但也有可能促使各国加速贸易谈判以锁定较低税率。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC Business",
+         "AP News"
+        ],
+        "t": "关税有助于提振美国制造业、创造就业并为美国工人创造公平的竞争环境。"
+       }
+      ],
+      "unknown": "目前尚不确定美中贸易休战协议在明年1月到期后是否会延长。",
+      "impact": {
+       "my": "马来西亚等国面临税率可能从18%升至25%的压力。",
+       "sea": "越南和印度等东南亚及南亚国家面临高达35%的高额关税风险。",
+       "world": "全球贸易伙伴受到新关税冲击，供应链与全球经济走势受到影响。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jamieson Greer"
+      ],
+      "photo": "container port",
+      "per": [
+       {
+        "id": "8c98ac5048d7",
+        "t": "针对补贴工厂 美国拟对中国、欧盟及巴西等加征关税",
+        "says": "美国计划针对获补贴工厂的产品，对多国提高关税，以应对海外补贴带来的竞争冲击。",
+        "same": [
+         "美国宣布新关税"
+        ],
+        "view": null
+       },
+       {
+        "id": "c06ced3b2ac5",
+        "t": "美国公布对欧盟及中国等主要伙伴征收新关税计划",
+        "says": "美国正式公布对14个经济体征收高达20%新关税的提议，是重塑贸易关系的重大动作。",
+        "same": [
+         "美国宣布新关税",
+         "产能过剩"
+        ],
+        "view": null
+       },
+       {
+        "id": "722a67ecc5ec",
+        "t": "美国准备对全球贸易伙伴推出新关税措施",
+        "says": "美国推出新关税措施，中国面临最高达40%的税率，新关税预计明年生效并需经公众咨询。",
+        "same": [
+         "美国宣布新关税",
+         "中国面临最高税率",
+         "明年生效"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "02d65ac20e4b",
+        "t": "美国加征关税施压伙伴国 迫使其签署贸易协议",
+        "says": "美国推出新关税旨在施压伙伴国，中国面临 capped rate 并在寻求通过对话解决。",
+        "same": [
+         "美国宣布新关税",
+         "中国面临最高税率",
+         "明年生效",
+         "产能过剩"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "ada496f5ff87",
+        "t": "关税阴影下全球市场回升，农户忧成本",
+        "says": "全球市场在关税阴影下有所回升，农户担忧成本。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "633c64faba59",
+        "t": "美新关税对新加坡短期影响有限 专家警告贸易壁垒持久",
+        "says": "美国新关税对新加坡短期影响有限，专家警告贸易壁垒持久。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "03bb72c6812c",
+        "t": "新加坡总理黄循财：将协助美国执行芯片禁令但依本国法律行事",
+        "says": "新加坡将在符合自身法律的前提下协助美国执行芯片出口管制措施。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "25856d3f68be",
+        "t": "特朗普新关税再针对北京，意在削弱供应链优势",
+        "says": "美国政府以产能过剩为由推出新关税，意在削弱中国供应链优势并孤立中国。",
+        "same": [
+         "美国宣布新关税",
+         "产能过剩",
+         "明年生效"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "4de5f7b7",
+     "v": 2,
+     "at": "2026-11-28T10:11:26.579Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "53aaaa61-2",
+     "t": "东南亚国家对美国关税的担忧与应对",
+     "ids": [
+      "a2c47c2f5eb4",
+      "8aa65f9d2fbf",
+      "7a0bfee3dd4c",
+      "96a67daecd42"
+     ],
+     "w": {
+      "short": "美国关税牵动泰国出口",
+      "key": "美国拟对泰国出口征收关税引发企业界与经济学家对出口增长放缓的担忧。",
+      "title": "美国新关税政策与全球市场：东南亚国家的担忧与应对",
+      "summary": "美国拟对泰国出口征收关税，引发当地企业界与经济学家对未来出口增长放缓的担忧。面对贸易战与全球经济碎片化，泰国政府转向投资驱动型增长以应对下行风险。同时，相关机构正密切关注美方关税政策的最新进展及对供应链的潜在影响。",
+      "common": [],
+      "single": [
+       {
+        "t": "泰国财政部计划将重心转向投资驱动型增长以提升国家长期竞争力。",
+        "src": "Bangkok Post"
+       },
+       {
+        "t": "马来亚银行证券预测食品可能是受关税影响最严重的行业之一。",
+        "src": "Bangkok Post"
+       }
+      ],
+      "views": [],
+      "unknown": "泰国最终的关税税率及是否能与美国达成更有利的协议目前尚不确定。",
+      "impact": {
+       "my": null,
+       "sea": "美国拟对泰国征收关税，引发对东南亚出口及供应链稳定性的担忧。",
+       "world": "美国关税政策及潜在的报复性措施可能进一步放大全球股市波动。"
+      },
+      "people": [],
+      "photo": "container port",
+      "per": [
+       {
+        "id": "a2c47c2f5eb4",
+        "t": "企业界担忧美国关税对泰国出口造成冲击",
+        "says": "美国拟议的18%关税可能拖累泰国明年的出口表现，若无法达成协议关税或升至25%。",
+        "same": [
+         "关税引发担忧"
+        ],
+        "view": null
+       },
+       {
+        "id": "8aa65f9d2fbf",
+        "t": "泰国转向投资驱动型增长以应对贸易战",
+        "says": "泰国政府决定将重心转向投资驱动型增长，以降低供应链断裂带来的下行风险。",
+        "same": [
+         "应对贸易战"
+        ],
+        "view": null
+       },
+       {
+        "id": "7a0bfee3dd4c",
+        "t": "泰国政府辩护18%美国关税提议",
+        "says": "相关报道未提供正文内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "96a67daecd42",
+        "t": "美国对泰贸易关系备受关注，关税政策引发担忧",
+        "says": "相关报道未提供正文内容。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "da93a727",
+     "v": 2,
+     "at": "2026-11-28T10:13:15.093Z",
+     "img": {
+      "src": "https://static.bangkokpost.com/media/content/20261127/c1_3362039_261127053331_700.jpg",
+      "credit": "Bangkok Post",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "53aaaa61-3",
+     "t": "新加坡高官呼吁抗衡经济民族主义",
+     "ids": [
+      "9a07a093bf37",
+      "67a8cd60005c",
+      "b02874b150e7",
+      "145c6e329ce1",
+      "9cd4059447dc"
+     ],
+     "w": {
+      "short": "颜金勇吁抗衡保护主义",
+      "key": "东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
+      "title": "颜金勇：面对经济民族主义升温，东盟必须保持开放与深化融合",
+      "summary": "新加坡副总理颜金勇指出，面对全球关税上升与经济民族主义加剧，东盟国家若筑起内部壁垒只会限制自身发展，必须通过深化区域一体化与扩大伙伴关系来应对。尽管美国实施额外关税，中美两国依然是区域重要的贸易与投资伙伴。新加坡强调，经济一体化与和平对于东盟的未来至关重要。",
+      "common": [
+       {
+        "t": "东盟必须抗衡日益加剧的经济民族主义。",
+        "src": [
+         "联合早报",
+         "Wisevoter",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "东盟应通过深化区域融合与广泛伙伴关系来应对挑战。",
+        "src": [
+         "联合早报",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "经济一体化与和平是新加坡担任东盟主席国成功的标志。",
+        "src": "The Business Times"
+       },
+       {
+        "t": "中小企业必须在四大领域进行转型。",
+        "src": "联合早报"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "大马作为东盟成员国之一，其区域贸易与供应链布局将受到东盟整体开放与抗衡经济民族主义策略的影响。",
+       "sea": "东南亚国家将面临保护主义压力，深化区域一体化与维持中美双向经贸关系成为区域经济韧性的关键。",
+       "world": "在全球关税壁垒提升与地缘经济竞争背景下，各大经济体的贸易政策走向将持续牵动全球供应链与投资流向。"
+      },
+      "people": [
+       "Gan Kim Yong"
+      ],
+      "photo": "container port",
+      "per": [
+       {
+        "id": "9a07a093bf37",
+        "t": "新加坡副总理颜金勇：面对经济民族主义，东盟须保持开放",
+        "says": "面对全球关税上升与经济民族主义，东盟必须通过深化区域一体化与扩大伙伴关系来应对，避免内部筑墙。",
+        "same": [
+         "抗衡经济民族主义",
+         "深化区域融合"
+        ],
+        "view": null
+       },
+       {
+        "id": "67a8cd60005c",
+        "t": "东盟受促联合应对日益加剧的经济民族主义",
+        "says": "东盟各方受促联合起来，共同应对不断升温的经济民族主义趋势。",
+        "same": [
+         "抗衡经济民族主义"
+        ],
+        "view": null
+       },
+       {
+        "id": "b02874b150e7",
+        "t": "颜金勇：东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
+        "says": "颜金勇强调东盟必须采取更深层次的融合与广泛伙伴关系，以抵御保护主义带来的冲击。",
+        "same": [
+         "抗衡经济民族主义",
+         "深化区域融合"
+        ],
+        "view": null
+       },
+       {
+        "id": "145c6e329ce1",
+        "t": "颜金勇：中小企业须在四大领域转型",
+        "says": "提及中小企业必须在四大领域积极转型以适应当前的经济环境。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "9cd4059447dc",
+        "t": "维文：经济一体化与和平是新加坡任东盟主席国成功标志",
+        "says": "经济一体化与和平被视为新加坡担任东盟主席国取得成功的关键标志。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "be072bbd",
+     "v": 2,
+     "at": "2026-11-28T10:11:55.707Z",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/zaobao/44a3a05b2951abe35d5ec69d2af5ea9edd19414d461520b104783791dd343765",
+      "credit": "联合早报",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "53aaaa61-4",
+     "t": "东盟峰会与大马智库探讨产业链潜力",
+     "ids": [
+      "e8f289b276e6",
+      "bfda87828f27",
+      "07953b093f5c"
+     ],
+     "w": {
+      "short": "东盟升级自贸协定",
+      "key": "中国东盟自贸协定3.0版将释放产业链潜力",
+      "title": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
+      "summary": "中国东盟自贸协定3.0版预计于12月1日生效，大马智库指出这将推动区域内从芯片设计到人工智能制造的合作。新协议超越传统降税，将数字经济、绿色经济及供应链合作纳入框架，助力东南亚企业向更高附加值活动转型。",
+      "common": [
+       {
+        "t": "中国东盟自贸协定3.0版将带来新的合作机遇。",
+        "src": [
+         "Global Times",
+         "fulcrum.sg"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "菲律宾在东盟峰会上推介了重点投资项目。",
+        "src": "Facebook"
+       },
+       {
+        "t": "大马智库负责人指出制造业务必成为优先合作领域。",
+        "src": "Global Times"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "马中企业可在半导体和精密制造等领域深化人工智能合作。",
+       "sea": "升级版自贸协定有助于东南亚企业融入区域和全球价值链。",
+       "world": "数字与绿色转型正在重塑全球经济竞争格局。"
+      },
+      "people": [],
+      "photo": "industrial park",
+      "per": [
+       {
+        "id": "e8f289b276e6",
+        "t": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
+        "says": "中国东盟自贸协定3.0版将深化数字和绿色经济合作，助力区域产业链升级。",
+        "same": [
+         "自贸协定3.0"
+        ],
+        "view": null
+       },
+       {
+        "id": "bfda87828f27",
+        "t": "东盟峰会成投资热点，菲律宾推介重点项目",
+        "says": "东盟峰会期间吸引投资关注，菲律宾积极推介重点项目。",
+        "same": [
+         "东盟峰会"
+        ],
+        "view": null
+       },
+       {
+        "id": "07953b093f5c",
+        "t": "通过强化东盟全球价值链构建区域经济韧性",
+        "says": "探讨了通过强化东盟全球价值链来构建区域经济韧性。",
+        "same": [
+         "全球价值链"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "bff1078d",
+     "v": 2,
+     "at": "2026-11-27T08:07:30.487Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pol%C3%ADgono_Industrial_de_San_Cibrao_das_Vi%C3%B1as-R%C3%BAa_03.jpg/960px-Pol%C3%ADgono_Industrial_de_San_Cibrao_das_Vi%C3%B1as-R%C3%BAa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tfeliz · Wikimedia Commons · CC BY-SA 3.0",
+      "kind": "B"
+     }
+    },
+    {
+     "id": "53aaaa61-5",
+     "t": "东盟太空合作与基础设施宣言",
+     "ids": [
+      "8ec4f3532275",
+      "2d7c38d0c3e9"
+     ],
+     "w": {
+      "short": "东盟太空合作宣言",
+      "key": "东盟通过首个区域太空合作宣言并推进卫星服务。",
+      "title": "东盟通过首个区域太空合作宣言与新卫星服务",
+      "summary": "东盟通过了首个区域太空合作宣言。同时，中国新电信卫星将为东南亚地区提供服务，进一步加强区域内的基础设施与太空合作。",
+      "common": [
+       {
+        "t": "东盟推动太空与电信合作。",
+        "src": [
+         "The Manila Times",
+         "Yeni Safak English"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "东盟通过了首个区域太空合作宣言。",
+        "src": "The Manila Times"
+       },
+       {
+        "t": "中国新电信卫星将服务东南亚。",
+        "src": "Yeni Safak English"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "马来西亚作为东盟成员国，将参与并受惠于区域内的太空合作与基础设施提升。",
+       "sea": "东盟通过太空合作宣言并引入新电信卫星服务，将深化东南亚区域的科技与基建互联互通。",
+       "world": "此举展现了东盟在太空领域的区域协作与国际合作进展。"
+      },
+      "people": [],
+      "photo": "satellite technology",
+      "per": [
+       {
+        "id": "8ec4f3532275",
+        "t": "东盟通过首个区域太空合作宣言",
+        "says": "东盟正式通过了首个区域太空合作宣言，标志着地区航天合作迈出新步伐。",
+        "same": [
+         "东盟太空合作"
+        ],
+        "view": null
+       },
+       {
+        "id": "2d7c38d0c3e9",
+        "t": "中国新电信卫星将服务东南亚",
+        "says": "中国的新电信卫星将为东南亚地区提供服务，助力当地通信与基础设施发展。",
+        "same": [
+         "东南亚电信服务"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "879e3e28",
+     "v": 2,
+     "at": "2026-11-28T18:51:43.823Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/SSTL-300-IMG_7888.jpg/960px-SSTL-300-IMG_7888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rama · Wikimedia Commons · CC BY-SA 2.0 fr",
+      "kind": "B"
+     }
+    }
+   ],
+   "minor": [
+    "c7cc931c23d4",
+    "6374367e5315"
+   ],
+   "stories": {
+    "8c98ac5048d7": {
+     "id": "8c98ac5048d7",
+     "title": "US to hike tariffs on China, EU, Brazil and others over subsidized factories",
+     "zh": "针对补贴工厂 美国拟对中国、欧盟及巴西等加征关税",
+     "short": "美拟对中欧多方加征关税",
+     "url": "https://apnews.com/article/trump-tariffs-china-european-union-367083ea32f71fd7f70029ba7df66bf0",
+     "source": "AP News",
+     "cat": "finance",
+     "published": "2026-11-25T22:06:00.000Z",
+     "sum": "美国计划针对获补贴工厂的产品，对中国、欧盟、巴西等多国及地区提高关税。此举旨在应对海外补贴制造业对美国市场带来的竞争冲击。"
+    },
+    "c06ced3b2ac5": {
+     "id": "c06ced3b2ac5",
+     "title": "US unveils proposed tariffs on major partners, including EU and China",
+     "zh": "美国公布对欧盟及中国等主要伙伴征收新关税计划",
+     "short": "美国拟对多国征收新关税",
+     "url": "https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china",
+     "source": "France 24",
+     "cat": "finance",
+     "published": "2026-11-25T19:15:03.000Z",
+     "sum": "美国政府在经过数月针对所谓产能过剩的调查后，正式公布了对包括欧盟和中国在内的14个经济体征收高达20%新关税的提议。这是美国总统特朗普重塑华盛顿贸易关系的又一重大动作。"
+    },
+    "722a67ecc5ec": {
+     "id": "722a67ecc5ec",
+     "title": "US preparing to unveil new tariffs on global trading partners",
+     "zh": "美国准备对全球贸易伙伴推出新关税措施",
+     "short": "美国拟对全球推新关税",
+     "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "world",
+     "published": "2026-11-25T00:38:01.000Z",
+     "sum": "美国正准备对多个全球主要贸易伙伴推出新的征税措施。新关税预计将打击包括中国和欧盟在内的大型贸易伙伴。此举可能加剧全球贸易紧张局势并影响供应链。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/511d/live/da29c130-e860-11f1-a330-6153c8fb2fad.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "02d65ac20e4b": {
+     "id": "02d65ac20e4b",
+     "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
+     "zh": "美国加征关税施压伙伴国 迫使其签署贸易协议",
+     "short": "美关税施压贸易协议",
+     "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
+     "source": "CNBC Asia",
+     "cat": "world",
+     "published": "2026-11-26T12:46:55.000Z",
+     "sum": "美国计划对多个主要贸易伙伴实施新一轮关税，同时通过提供更低税率作为诱饵，迫使各国尽快与华盛顿达成贸易协议。此举显示美国正加码利用关税作为地缘经济谈判的施压工具。全球供应链可能面临进一步重塑的压力。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108405958-1791937428704-gettyimages-2299263032-AFP_D2XV29Y.jpeg?v=1791937445&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "ada496f5ff87": {
+     "id": "ada496f5ff87",
+     "title": "Tariffs: Global Markets Rally as Farmers Face Trade and Cost Uncertainty",
+     "zh": "关税阴影下全球市场回升，农户忧成本",
+     "short": "关税忧虑下股市反弹",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNl92LTdVUGxjVlV6ZnFTUE9XRzF2bklEZlc4SElEUG9XVEtaMWk1dEpaRnpZcGtVdlhidXRFUThyYnJ1UVlNYzBRbmM0OUR6NlRUSGRUSktXQmJvZ2Jld0dpWVotYTJQc2NINUhuTVNqZFJ3LVRxRzF6Sm85UC04cjdCYVdKanZZVkp5c0pZOWNqUTZsa052UGtpZTMycWJFNnUxc1FhWUpjeDVtaE9Z?oc=5",
+     "source": "AgroLatam",
+     "cat": "finance",
+     "published": "2026-11-26T13:44:31.000Z"
+    },
+    "633c64faba59": {
+     "id": "633c64faba59",
+     "title": "New US tariffs: Limited near-term impact on Singapore, but analysts warn of lasting trade barriers",
+     "zh": "美新关税对新加坡短期影响有限 专家警告贸易壁垒持久",
+     "short": "美新关税对新影响有限",
+     "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-economy-trade-6584716",
+     "source": "CNA Business",
+     "cat": "sea",
+     "published": "2026-11-26T12:50:05.000Z"
+    },
+    "a2c47c2f5eb4": {
+     "id": "a2c47c2f5eb4",
+     "title": "Executives wary of tariff effect on exports",
+     "zh": "企业界担忧美国关税对泰国出口造成冲击",
+     "short": "泰商界担忧美关税冲击",
+     "url": "https://www.bangkokpost.com/business/general/3362039/executives-wary-of-tariff-effect-on-exports",
+     "source": "Bangkok Post",
+     "cat": "sea",
+     "published": "2026-11-26T22:35:00.000Z",
+     "sum": "美国拟对泰国出口商品征收关税，尽管税率与竞争对手相若，但商界警告这仍将拖累未来的出口表现。分析指出，受贸易保护主义影响，泰国明年的经济增长动能可能明显放缓。企业正敦促政府争取更有利的双边关税条件。",
+     "img": {
+      "src": "https://static.bangkokpost.com/media/content/20261127/c1_3362039_261127053331_700.jpg",
+      "credit": "Bangkok Post",
+      "kind": "A"
+     }
+    },
+    "8aa65f9d2fbf": {
+     "id": "8aa65f9d2fbf",
+     "title": "Thailand shifts focus to investment-led growth",
+     "zh": "泰国转向投资驱动型增长以应对贸易战",
+     "short": "泰国转向投资驱动增长",
+     "url": "https://www.bangkokpost.com/business/general/3361974/thailand-shifts-focus-to-investmentled-growth",
+     "source": "Bangkok Post",
+     "cat": "sea",
+     "published": "2026-11-26T22:26:00.000Z",
+     "sum": "面对全球贸易战和经济碎片化加剧，泰国政府决定将发展重心转向投资驱动型增长。当局承诺积极寻求更有利的关税协议，以保障私营企业的国际竞争力。此举旨在降低供应链断裂对宏观经济带来的下行风险。",
+     "img": {
+      "src": "https://static.bangkokpost.com/media/content/dcx/2026/11/27/6318559_700.jpg",
+      "credit": "Bangkok Post",
+      "kind": "A"
+     }
+    },
+    "7a0bfee3dd4c": {
+     "id": "7a0bfee3dd4c",
+     "title": "Govt defends 18% US tariff proposal",
+     "zh": "泰国政府辩护18%美国关税提议",
+     "short": "泰方回应美关税提议",
+     "url": "https://www.bangkokpost.com/thailand/general/3361874/govt-defends-18-us-tariff-proposal",
+     "source": "Bangkok Post",
+     "cat": "sea",
+     "published": "2026-11-26T21:28:00.000Z"
+    },
+    "03bb72c6812c": {
+     "id": "03bb72c6812c",
+     "title": "PM Wong: Singapore will help US enforce chip curbs but uphold its own laws",
+     "zh": "新加坡总理黄循财：将协助美国执行芯片禁令但依本国法律行事",
+     "short": "新加坡配合美国芯片禁令",
+     "url": "https://www.malaymail.com/news/singapore/2026/11/25/pm-wong-singapore-will-help-us-enforce-chip-curbs-but-uphold-its-own-laws/244640",
+     "source": "Malay Mail",
+     "cat": "sea",
+     "published": "2026-11-25T01:45:47.000Z",
+     "sum": "新加坡总理黄循财表示，新加坡将在符合自身法律的前提下，协助美国执行针对芯片的出口管制措施。此举平衡了大国地缘政治压力与本国法治原则。",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/11/25/376185.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    },
+    "c7cc931c23d4": {
+     "id": "c7cc931c23d4",
+     "title": "Stocks climb as traders shrug off latest US tariff salvo",
+     "zh": "无视美国最新关税冲击 交易员推动股市上涨",
+     "short": "无视美关税股市上涨",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/26/stocks-climb-as-traders-shrug-off-latest-us-tariff-salvo",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-11-26T12:50:12.000Z",
+     "sum": "美国白宫针对主要贸易伙伴的新关税提案未带来额外负担，打消了市场的担忧情绪。交易员选择消化这些消息，推动股市震荡攀升。分析认为关税政策未如预期般恶化，支撑了短期市场风险偏好。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/22a0a77e-dstodk-exchange-frankfurt-epa-t-09_04_26.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "25856d3f68be": {
+     "id": "25856d3f68be",
+     "title": "特朗普新关税再将矛头指向北京，旨在削弱中国供应链优势",
+     "zh": "特朗普新关税再针对北京，意在削弱供应链优势",
+     "short": "美新关税剑指中国供应链",
+     "url": "https://cn.nytimes.com/business/20261127/trump-tariffs-asia/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "china",
+     "published": "2026-11-27T02:47:16.000Z",
+     "sum": "美国特朗普政府以产能过剩为由，推出旨在削弱中国供应链优势的新关税措施。在相关政策报告中，中国被多次提及，凸显美方意图在关键产业链上孤立中国并重塑全球贸易格局。",
+     "img": {
+      "src": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Asia-Tariffs-01-fzkq/26Biz-Asia-Tariffs-01-fzkq-articleLarge.jpg",
+      "credit": "纽约时报中文网",
+      "kind": "A"
+     }
+    },
+    "9a07a093bf37": {
+     "id": "9a07a093bf37",
+     "title": "ASEAN must stay open as economic nationalism rises: DPM Gan",
+     "zh": "新加坡副总理颜金勇：面对经济民族主义，东盟须保持开放",
+     "short": "东盟须保持开放应对保护主义",
+     "url": "https://www.zaobao.com.sg/en/finance/singapore/asean-must-stay-open-economic-nationalism-rises-dpm-gan",
+     "source": "联合早报",
+     "cat": "sea",
+     "published": "2026-11-27T03:45:29.000Z",
+     "sum": "新加坡副总理颜金勇指出，在经济民族主义升温之际，东盟必须保持市场开放。区域国家应通过深化经济一体化和扩大外部合作，抵御保护主义带来的负面影响。",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/zaobao/dccded9c73513664b29b9496314f1694d86d324c791801410ced0597f576b26e",
+      "credit": "联合早报",
+      "kind": "A"
+     }
+    },
+    "67a8cd60005c": {
+     "id": "67a8cd60005c",
+     "title": "ASEAN Urged to Counter Economic Nationalism",
+     "zh": "东盟受促联合应对日益加剧的经济民族主义",
+     "short": "东盟受促应对民族主义",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWtTSjhhSFd5MmVQQTI1SWt3QmxJUFJJa3p4T2tsOW9UaUJsV1prVGJyT05udTVUdHl6ejlaRTVHYnlFU2s0ajdNenR6T1NTazJFMXl2S0Z3SVMtVFpXck50RE9YanNaOTY1NllyYkhBeVR1am1ZajFTeHREWnB4RmVBQnZtNl9PVWtUbVNn?oc=5",
+     "source": "Wisevoter",
+     "cat": "sea",
+     "published": "2026-11-27T02:33:20.000Z"
+    },
+    "b02874b150e7": {
+     "id": "b02874b150e7",
+     "title": "ASEAN must counter economic nationalism with deeper integration, wider partnerships: DPM Gan",
+     "zh": "颜金勇：东盟须以更深融合与广泛伙伴关系抗衡经济民族主义",
+     "short": "星副总理吁东盟抗民粹",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQll3Z3g4RDlzRThfWXFCRUxfMVI5ZEtEcm1KNkZrVHBJendLS2NMWWVfVW5JVWYzX1ZkaFF0Vkh6dm0zMzVHM3pGNXVWU0hVU3RnNnAxLUl4SGM1VWJNaERMSkdqb2NuYWw3aFBEakpRYUkzVGNLR2QzTGdNbHh0bG5xOFZrOHFUd2lsSVN4c296cjM0ZVE2V0FEaEo5MkxhY3JyWTQtdEVFcXQ2clFxaHRVcmg4OFd1aVd5WlJoRDZmT2FneERoMHFueHE3UnJuRzlzMmpWaWM?oc=5",
+     "source": "The Straits Times",
+     "cat": "sea",
+     "published": "2026-11-27T01:45:00.000Z"
+    },
+    "145c6e329ce1": {
+     "id": "145c6e329ce1",
+     "title": "Tan See Leng: SMEs must transform in four key areas",
+     "zh": "颜金勇：中小企业须在四大领域转型",
+     "short": "星洲部长谈中小企业转型",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUd3VFluX2NMUFVKcElZR3hSWGlkTl9DZTFZT2Mtek5vcWk5djVscnAwdF8xQ2tuQ3A2T1JNdXV2d2pNQlpLZkpVTXJRbWxKWGJmYnQwRWJ2cHJFODdBR2tSOGZHbFpOeTRDR1l1bGRBN3NZalgweTJxTFpQNW5VMEgwRExXNnNNSDV1R2RCTkVfWjlEeGduSzNn?oc=5",
+     "source": "联合早报",
+     "cat": "sea",
+     "published": "2026-11-26T13:31:10.000Z"
+    },
+    "e8f289b276e6": {
+     "id": "e8f289b276e6",
+     "title": "Upgraded FTA to unlock China-ASEAN value chain potential amid US tech curbs: Malaysian think tank chief",
+     "zh": "大马智库：升级版自贸协定助中国东盟释放产业链潜力",
+     "short": "升级自贸协定释放链条潜力",
+     "url": "https://www.globaltimes.cn/page/202611/1375138.shtml",
+     "source": "Global Times",
+     "cat": "sea",
+     "published": "2026-11-26T14:36:00.000Z",
+     "sum": "大马智库负责人指出，在面对美国科技限制的背景下，升级后的自由贸易协定将进一步释放中国与东盟之间的产业链潜力。这有助于深化区域经济合作，并为双边贸易带来新的增长机遇。相关供应链的整合可能因政策升级而更具韧性。"
+    },
+    "bfda87828f27": {
+     "id": "bfda87828f27",
+     "title": "More than a high-level diplomatic event, the ASEAN Summit is also a hot spot for investment opportunities. Take a look at some of the Philippine projects pitched to foreign investors during the summit. Know more in the latest Readout newsletter by Rappler mu",
+     "zh": "东盟峰会成投资热点，菲律宾推介重点项目",
+     "short": "东盟峰会吸金推介项目",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2FmTWZDU3Vkc2JxWDFlekxmay1nNWUyYlV3YVduWVRJLWhkSWFmNFo5R2xReGE5dmxFaWFpOEk4QlRtdERnU2k3cUJtMHFFYklGbjlrdXdsSkFRbkphei1ERExKLUM4WUFqZGxfMFo0SUlEVnJLS1A5dE1zSmdrNVp4ZURlN3BvcVlhT2tFQnJUTkJ6QjBIN2RJc3Z5OUplUWRySEpXREZlWGdtd2xHTkZCcG42OF9sdTlKc2tfUVJBN3VJZ1VBbXZCdk4tOTEwbWt3MDRudlVJQQ?oc=5",
+     "source": "Facebook",
+     "cat": "sea",
+     "published": "2026-11-27T07:07:02.000Z"
+    },
+    "07953b093f5c": {
+     "id": "07953b093f5c",
+     "title": "Building Regional Economic Resilience by Strengthening ASEAN’s Global Value Chains",
+     "zh": "通过强化东盟全球价值链构建区域经济韧性",
+     "short": "强化东盟全球价值链",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHNCaF8yVTE1RmljWG1saThKdVZfNXR6YXF0ZGgxTWNjcXJqd0NRalFQRk1wd2dqNWtCU3VXVFlCd2RQeUlGc01PcU56MWJpRFRPZkxJam8tUkN1WkdHVnNGemF6TTRvRWZIVEFOTTRhMzQtQjBxS3FENmlZaF9GZHp4YTZvZWo0ZW16RXNFV2tPcHR1M19MbU96cWo0dGNGRTlIclhRTWdjVTk5UXUxZ3NpZnBmSjR4MlU5NUM2TQ?oc=5",
+     "source": "fulcrum.sg",
+     "cat": "sea",
+     "published": "2026-11-27T02:00:00.000Z"
+    },
+    "8ec4f3532275": {
+     "id": "8ec4f3532275",
+     "title": "Asean adopts first regional space cooperation declaration",
+     "zh": "东盟通过首个区域太空合作宣言",
+     "short": "东盟通过太空合作宣言",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTU0tZWlnYlRobzh6azlTVmhwSDBsdDlPVFVXcFVzUWZsbmtzWk03SkZIeXA4VElSd20xd1QtT28wWEtMd1lRcEhUbF9sOEV1LUtHOTlqWnBSeUJOR3FpeWN6ek5sQjhxRDlpMDZyemNJbjlEY0JRQUxpRW0za1lYd3BEN3Y1eEZvUDhGeEduZHBTUHYzU3NIcXlyUEdaN2hnOHZFWF80QllVUVlfZHd2U0NqbDh2QTRlcGxRSVZKVzEzRl9JT3YwNWoyMUxZendHNEHSAdIBQVVfeXFMT01NLWVpZ2JUaG84ems5U1ZocEgwbHQ5T1RVV3BVc1FmbG5rc1pNN0pGSHlwOFRJUndtMXdULU9vMFhLTHdZUXBIVGxfbDhFdS1LRzk5alpwUnlCTkdxaXljenpObEI4cUQ5aTA2cnpjSW45RGNCUUFMaUVtM2tZWHdwRDd2NXhGb1A4RnhHbmRwU1B2M1NzSHF5clBHWjdoZzh2RVhfNEJZVVFZX2R3dlNDamw4dkE0ZXBsUUlWSlcxM0ZfSU92MDVqMjFMWXp3RzRB?oc=5",
+     "source": "The Manila Times",
+     "cat": "sea",
+     "published": "2026-11-27T16:03:00.000Z"
+    },
+    "9cd4059447dc": {
+     "id": "9cd4059447dc",
+     "title": "Greater economic integration, peace will be success markers for S'pore as Asean chair: Vivian",
+     "zh": "维文：经济一体化与和平是新加坡任东盟主席国成功标志",
+     "short": "新加坡谈东盟主席国目标",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSTloYV9Jc1BSWnRUdGY2Yi1ETHZlMDZlNFhBMWFIVml6ZkYteXM3dm1sM1JydUlIYnFEczBKNS1CVHNYb1Q0UmQ4R1hiRHluMDRqdjlMeVFxcmI4eGpZNklsbVJDbXZITmctdW5lMXE3anctYnlPOERtRjRhUlRZSFJwOVhna2RlT3dkYlRubG8xNDhKNmtmX3BveVdXeDZmTEp3dWNYOGtKQjNEaWRYRkNnQnA5U3FqU3NWOHFveWZFQjY2WllMT0VlSDlMaS1MV3c?oc=5",
+     "source": "The Business Times",
+     "cat": "sea",
+     "published": "2026-11-27T14:32:00.000Z"
+    },
+    "6374367e5315": {
+     "id": "6374367e5315",
+     "title": "Lao Cai creates a new position on the economic corridor, reaching the status of a gateway between ASEAN and China.",
+     "zh": "老街省打造经济走廊新定位，成东盟与中国枢纽",
+     "short": "老街成东盟中国枢纽",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1RMDNZWlBvdVRlWUdsWk1qTVJvemRaUGpaaUE0ZVdGMElZY2NEMlh4Q05jaHM4Y2UwdmZITVB2LTFuSFdtZl9QRDJ0cGFMMENpVlA0QjBvZmtyY251QjZKV1ZnSDYzejQ2UDBYXzJyOGxoMWdBUGhUZ2R5YUhsRUh2Ykk1aEVZeldEcnl0clF6clAyNlduQ2FPT0dNRXJGdUp0Rg?oc=5",
+     "source": "Vietnam.vn",
+     "cat": "sea",
+     "published": "2026-11-27T02:41:21.000Z"
+    },
+    "2d7c38d0c3e9": {
+     "id": "2d7c38d0c3e9",
+     "title": "China’s new telecommunications satellite to serve Southeast Asia",
+     "zh": "中国新电信卫星将服务东南亚",
+     "short": "中国卫星服务东南亚",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlE1Tzd5REMzUVVOT0hSVkVYTmNwNGNYM043SWY3QXVhZE1CdkdycjdRMmlhVkVJNUhxQ2N6NWM5RXZOTmtMVDRzcDNkR2JMc3YtNXA1TWt6X1JkODBSQzhtdkV5eHdRNlRKaThROWV4d084TFRyUU5QQ0pFVUxSalI3U0xwN2NPWGoxT1gxanhCUkpJSExHUXdwSGJnbGRTVzVIbg?oc=5",
+     "source": "Yeni Safak English",
+     "cat": "sea",
+     "published": "2026-11-26T21:43:21.000Z"
+    },
+    "51639c04dd7d": {
+     "id": "51639c04dd7d",
+     "title": "Trump’s tariffs have become America’s new normal",
+     "zh": "特朗普的关税已成美国新常态，民主党政府也难以扭转",
+     "short": "关税成美政坛新常态",
+     "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T06:57:19.000Z",
+     "sum": "分析指出特朗普时期的关税政策已经演变为美国经济的新常态。即便未来由民主党执政，也很难彻底废除这些用以支撑减税计划的关税壁垒。这将对全球贸易格局产生深远影响。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-06T110126Z_2145072911_RC2XHOA6JC3U_RTRMADP_3_USA-TRUMP-TRUMPMEDIA-1795848849.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "96a67daecd42": {
+     "id": "96a67daecd42",
+     "title": "A closer look at US-Thai trade relations",
+     "zh": "美国对泰贸易关系备受关注，关税政策引发担忧",
+     "short": "美泰贸易关系受关注",
+     "url": "https://www.bangkokpost.com/business/general/3362649/a-closer-look-at-usthai-trade-relations",
+     "source": "Bangkok Post",
+     "cat": "sea",
+     "published": "2026-11-27T21:45:00.000Z"
+    }
+   },
+   "name": "特朗普新关税政策与全球市场",
+   "en": "Trump tariffs global markets trade",
+   "wiki": "Economic policy of Donald Trump",
+   "cat": "finance",
+   "last": "2026-11-28T10:11:20.733Z",
+   "hidden": false,
+   "heat": {
+    "score": 5,
+    "sources": 21,
+    "stories": 25,
+    "gdelt": null,
+    "wiki": {
+     "title": "Economic policy of Donald Trump",
+     "views": 2,
+     "ratio": 1.5
+    },
+    "at": "2026-11-29T08:42:06.262Z"
+   },
+   "short": "特朗普新关税冲击全球市场",
+   "key": "美国拟对多国征收新关税，东盟呼吁深化一体化应对",
+   "overview": "美国拟对多国实施高达40%的新关税以削弱中国供应链优势，引发全球及东南亚市场担忧。新加坡与东盟官员呼吁抗衡经济民族主义，通过区域一体化和自贸协定化解风险。",
+   "minorText": [
+    "无视美国最新关税冲击交易员推动股市上涨",
+    "老街省打造经济走廊新定位成东盟与中国枢纽"
+   ],
+   "links": [
+    {
+     "from": "53aaaa61-3",
+     "to": "53aaaa61-1",
+     "t": "新加坡高官针对美国实施额外关税的背景，强调东盟必须深化区域一体化来抵御冲击。"
+    }
+   ],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
+    "credit": "BBC Business",
+    "kind": "A"
+   }
+  },
+  {
+   "id": "b3d30282",
+   "first": "2026-11-25T12:37:04.088Z",
+   "lines": [
+    {
+     "id": "b3d30282-1",
+     "t": "安华谈难民遣返与缅甸政策",
+     "ids": [
+      "7c80ac0e2ab5",
+      "a901cfe916ed",
+      "b4dce39ee3f3",
+      "43b1484a24fe"
+     ],
+     "w": {
+      "short": "安华谈遣返与难民政策",
+      "key": "大马计划12月遣返数千名缅甸非法移民，并指土耳其目前尚未准备好接纳1万名罗兴亚难民。",
+      "title": "安华：大马将遣返缅甸非法移民，土耳其称未准备好接纳罗兴亚难民",
+      "summary": "首相安华在国会表示，大马计划在12月通过海空遣返数千名缅甸公民，并会继续与缅甸政府合作处理难民事宜。同时，他澄清土耳其目前尚未准备好接纳大马提出的1万名罗兴亚难民安置请求。大马政府强调，由于国内难民负担沉重，将继续寻求第三方国家协助安置。",
+      "common": [
+       {
+        "t": "土耳其尚未准备好接纳1万名罗兴亚难民",
+        "src": [
+         "Malaysiakini",
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "大马计划在12月遣返数千名缅甸公民",
+        "src": [
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "大马承担了庞大的难民负担",
+        "src": [
+         "Malaysiakini",
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "安华表示12月将由缅甸政府承担费用，以飞机遣返5303人",
+        "src": "CNA Asia"
+       },
+       {
+        "t": "安华指出与缅甸领导人的接触符合国际法院的裁决，旨在保障难民安全尊严地返回",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "大马将通过海空两路遣返数千名缅甸公民，以缓解国内难民带来的财务与安全压力。",
+       "sea": "涉及马来西亚与缅甸、土耳其等多国的难民安置与遣返外交政策调整。",
+       "world": "在联合国最高法院裁决缅甸对罗兴亚人实施种族灭绝背景下，引发国际社会对难民命运的关注。"
+      },
+      "people": [
+       "Anwar Ibrahim",
+       "Min Aung Hlaing"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "7c80ac0e2ab5",
+        "t": "安华：土耳其尚未准备好考虑接纳1万名罗兴亚难民",
+        "says": "安华在国会证实土耳其无意接纳1万名罗兴亚难民，并回应了副首相阿末扎希此前言论引起的争议。",
+        "same": [
+         "土耳其未准备好接纳"
+        ],
+        "view": null
+       },
+       {
+        "id": "b4dce39ee3f3",
+        "t": "大马计划在12月通过海空遣返数千名缅甸非法移民",
+        "says": "大马宣布将于12月通过海军舰艇和飞机遣返数千名缅甸公民，同时提及国际法院对缅甸罗兴亚人的裁决。",
+        "same": [
+         "12月遣返数千缅甸人",
+         "土耳其未准备好接纳"
+        ],
+        "view": null
+       },
+       {
+        "id": "43b1484a24fe",
+        "t": "安华：大马将继续就难民遣返与缅甸合作",
+        "says": "安华表示大马将继续与缅甸军政府合作遣返难民，并强调大马已无力继续承担庞大难民人口。",
+        "same": [
+         "继续与缅甸合作遣返",
+         "土耳其未准备好接纳"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "17e2c306",
+     "v": 2,
+     "at": "2026-11-25T22:27:30.245Z",
+     "img": {
+      "src": "https://s.malaysiakini.com/i/NeX1cdzGvbqFoxt4FgbCpZ1D_PU=/1200x0/filters:strip_exif()/file/1333/94c1365c168bcccf0fd2a977c2f22af7.jpeg",
+      "credit": "Malaysiakini",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-2",
+     "t": "砂拉越州选举各党动态与备战",
+     "ids": [
+      "ae569676b302",
+      "0d925af2cd14",
+      "6b2a92acb011",
+      "b0c97256108b"
+     ],
+     "w": {
+      "short": "砂拉越州选各党动态",
+      "key": "砂拉越州选提名在即，多党缺席引发政坛关注",
+      "title": "砂拉越州选各党动态与备战分析",
+      "summary": "砂拉越州选即将迎来提名日，执政党GPS将竞选全部82个议席。由于多支西马政党及伊斯兰党宣布缺席，引发外界对GPS可能不战而胜取得简单多数议席的讨论。各界分析认为，西马主要政党选择不参选是为了避免激怒GPS，并在未来的联邦政权博弈中保持合作空间。",
+      "common": [
+       {
+        "t": "砂拉越政党联盟（GPS）将竞选全部82个议席。",
+        "src": [
+         "Free Malaysia Today",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "国阵（BN）、伊斯兰党（PAS）、公正党（PKR）和诚信党（Amanah）已宣布不参与砂拉越州选。",
+        "src": [
+         "Malaysiakini",
+         "Free Malaysia Today",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "行动党（DAP）将参选部分议席并与其他政党展开竞选布局。",
+        "src": [
+         "Malaysiakini",
+         "CNA Asia"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "选举委员会正就GPS可能在提名日后直接不战而胜获得多数议席的法律后果向总检察署寻求意见。",
+        "src": "Malaysiakini"
+       },
+       {
+        "t": "公民社会组织Rise of Social Efforts曾警告GPS可能在提名日赢得高达44个不战而胜的议席。",
+        "src": "Malaysiakini"
+       },
+       {
+        "t": "分析指出，此次州选是一场“战略停火”，旨在避免保证金损失并为第16届大选后积累政治资本。",
+        "src": "CNA Asia"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚独立人士及其他小型地方政党是否会在剩余议席中参选并改变最终的对垒格局。",
+      "impact": {
+       "my": "砂拉越州选的动态与各党布局将直接影响未来大选后的联邦政府组建与政治格局。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Abang Johari Openg",
+       "Ramlan Harun"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "ae569676b302",
+        "t": "砂拉越州选：选举委员会备妥GPS无对手直接执政方案",
+        "says": "选委会正向总检察署征询意见，以应对砂政盟可能在提名日后不战而胜赢得多数议席的情况。",
+        "same": [
+         "不战而胜",
+         "选委会"
+        ],
+        "view": null
+       },
+       {
+        "id": "0d925af2cd14",
+        "t": "砂拉越州选各党动向揭示政治博弈",
+        "says": "国阵、伊斯兰党、公正党和诚信党缺席砂拉越州选，为GPS腾出了运作空间，也为未来的联邦政权埋下伏笔。",
+        "same": [
+         "国阵缺席",
+         "政治博弈"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "6b2a92acb011",
+        "t": "政党对砂拉越州选态度谨慎",
+        "says": "主要政治联盟不愿惹恼GPS，将其视为未来联邦政府的关键造王者，此次低调参选是一场精心计算的战略退让。",
+        "same": [
+         "造王者",
+         "战略退让"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "b0c97256108b",
+        "t": "砂拉越州选：当局促各政党拉票注意电气安全",
+        "says": "",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "1966d115",
+     "v": 2,
+     "at": "2026-11-27T18:07:48.895Z",
+     "img": {
+      "src": "https://s.malaysiakini.com/i/o8FECJVazmwEnDa6V-_oBtzBKAQ=/1200x0/filters:strip_exif()/file/attachments/orphans/GPS-GabunganPartiSarawakOfficial2_464043.jpg",
+      "credit": "Malaysiakini",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-3",
+     "t": "潘俭伟就特赦记录录供与相关质疑",
+     "ids": [
+      "42a229084cdf",
+      "e649dae8e2ba"
+     ],
+     "w": {
+      "short": "潘俭伟录供",
+      "key": "潘俭伟因发布特赦局会议记录到武吉阿曼录供",
+      "title": "潘俭伟就特赦会议记录贴文录供并质疑警方调查",
+      "summary": "行动党领袖潘俭伟因在脸书发布前首相纳吉居家拘禁相关的联邦直辖区特赦局会议记录，前往武吉阿曼警察总部录供。警方共接获55起针对该贴文的投报，并援引刑事法典及多媒体法令进行调查。潘俭伟坚称有关文件已经解密且部长已在国会回答，因此质疑警方为何还要展开调查。",
+      "common": [
+       {
+        "t": "潘俭伟因在脸书发布特赦局会议记录而前往武吉阿曼录供。",
+        "src": [
+         "Free Malaysia Today",
+         "Malaysiakini"
+        ]
+       },
+       {
+        "t": "警方共接获55起针对潘俭伟该贴文的投报。",
+        "src": [
+         "Free Malaysia Today",
+         "Malaysiakini"
+        ]
+       },
+       {
+        "t": "警方正援引刑事法典第203A条文及1998年通讯及多媒体法令第233条文展开调查。",
+        "src": [
+         "Free Malaysia Today",
+         "Malaysiakini"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "潘俭伟透露警方曾询问贴文内提及的“大盗王”一词所指何人。",
+        "src": "Malaysiakini"
+       },
+       {
+        "t": "安华否认文件由政府流传，内政部长赛夫丁则表示已动员资源彻查文件泄露。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定有关特赦局会议记录是如何在官方正式公开前被提前流传的。",
+      "impact": {
+       "my": "事件引发公众对特赦局文件保密与解密程序的关注，并牵动政党间的政治角力。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Tony Pua",
+       "Najib Razak"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "42a229084cdf",
+        "t": "潘俭伟就纳吉特赦会议记录贴文录供",
+        "says": "潘俭伟针对纳吉居家拘禁特赦局会议记录贴文到武吉阿曼录供，并确认自己全权负责发布该贴文。",
+        "same": [
+         "录供",
+         "55起投报",
+         "特赦局会议记录"
+        ],
+        "view": null
+       },
+       {
+        "id": "e649dae8e2ba",
+        "t": "潘俭伟就解密特赦记录录供后质疑警方调查",
+        "says": "潘俭伟在录供后质疑既然文件已解密且部长已在国会回答，警方为何还要展开调查。",
+        "same": [
+         "录供",
+         "55起投报",
+         "特赦局会议记录"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "994f5fee",
+     "v": 2,
+     "at": "2026-11-28T01:26:55.969Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/11/be2f6b00-tony-pua-051124.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-4",
+     "t": "空军人员涉毒案与安华彻查指示",
+     "ids": [
+      "17f545eedf45",
+      "9e3d419711cf",
+      "5bbde65fcfd5",
+      "a00d7582791a"
+     ],
+     "w": {
+      "short": "空军涉毒安华下令彻查",
+      "key": "首相安华下令彻底彻查空军资产遭滥用运毒案，警方已逮捕多人并提控部分嫌犯。",
+      "title": "大马空军人员涉毒案发酵：安华要求彻查，警方再捕多人",
+      "summary": "大马皇家空军人员涉嫌利用军机走私毒品案持续发酵，首相安华强调此案涉及国家资产遭滥用且可能发生多次，要求彻底调查绝不姑息。另一方面，武吉阿曼肃毒局证实涉案被捕人数已增至 18 人，部分嫌犯已在法庭面控，案件仍在深入调查中。",
+      "common": [
+       {
+        "t": "警方针对空军资产涉毒案已逮捕多人。",
+        "src": [
+         "Free Malaysia Today",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "案件涉及大马皇家空军资产被利用进行毒品走私。",
+        "src": [
+         "Free Malaysia Today",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "已有部分涉案人员被控上法庭。",
+        "src": [
+         "Free Malaysia Today",
+         "CNA Asia"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "首相安华透露此类非法运毒行为可能发生过数十次，并已与国防部长及武装部队总司令商讨应对。",
+        "src": "Malay Mail"
+       },
+       {
+        "t": "武吉阿曼肃毒局指出最新落网的包括一名在斗湖驻守的空军军官及四名平民。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "打击了国家国防机构的形象，促使政府高层下令全面整顿军事资产安全。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Anwar Ibrahim",
+       "Hussein Omar Khan"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "17f545eedf45",
+        "t": "另一名大马皇家空军军官因涉毒案被捕",
+        "says": "警方再逮捕一名空军军官及四名平民，累计落网人数达 18 人，揭发跨国毒品走私集团滥用军机。",
+        "same": [
+         "空军涉毒案",
+         "警方逮捕多人"
+        ],
+        "view": null
+       },
+       {
+        "id": "9e3d419711cf",
+        "t": "大马警方再捕5人包括1空军官员涉毒品走私",
+        "says": "警方持续展开逮捕行动，打击利用军用运输设施的走私活动。",
+        "same": [
+         "空军涉毒案",
+         "警方逮捕多人"
+        ],
+        "view": null
+       },
+       {
+        "id": "5bbde65fcfd5",
+        "t": "三名大马空军官兵涉嫌在雪兰莪空军基地走私96.2公斤冰毒被控",
+        "says": "包括三名空军军官在内的六人因在梳邦空军基地贩运冰毒而在法庭被控。",
+        "same": [
+         "部分人员被控",
+         "涉及空军基地"
+        ],
+        "view": null
+       },
+       {
+        "id": "a00d7582791a",
+        "t": "安华要求彻底彻查空军资产遭滥用运毒案，称事件发生过数十次",
+        "says": "首相安华下令彻查军机运毒案，强调绝不妥协并要求恢复国防机构声誉。",
+        "same": [
+         "安华要求彻查",
+         "空军资产涉毒"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d09c772b",
+     "v": 2,
+     "at": "2026-11-28T18:51:20.829Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/a3bf4d83-hussein-omar-khan-bernamapic-020626.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-5",
+     "t": "森美兰州行政议会重组风波",
+     "ids": [
+      "7ba0aa8dfd19",
+      "bbd6d5be333f",
+      "86bba50832bb",
+      "bddec1585ef8",
+      "9492da244bd3",
+      "723c8a09eea7",
+      "58f80415aee6"
+     ],
+     "w": {
+      "short": "森州6新行政议员宣誓",
+      "key": "森美兰6名新行政议员在神安池大王宫宣誓就任，每人预计将兼任至少两个职务以确保行政顺畅。",
+      "title": "森美兰6名新行政议员宣誓就职，料每人兼管至少两职",
+      "summary": "森美兰州迎来6名新的行政议员并在神安池大王宫完成宣誓就任，以填补此前因行政僵局而被撤职的10名原行政议员空缺。新任大臣依斯迈拉欣表示，这6人预计将各自兼管至少两个职务，以解决近两个月未开会而积压的民生事务。同时，国阵主席阿末扎希也前往觐见森州最高统治者讨论政治危机。",
+      "common": [
+       {
+        "t": "森美兰6名新行政议员在神安池大王宫宣誓就职。",
+        "src": [
+         "Free Malaysia Today",
+         "Malaysiakini"
+        ]
+       },
+       {
+        "t": "新任行政议员预计将各自兼管至少两个职务以确保行政顺畅。",
+        "src": [
+         "Free Malaysia Today",
+         "Malaysiakini"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新任行政议员包括苏海米、再迪、里祖安、阿都法达、卡尤姆和许金水。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "国阵主席阿末扎希曾觐见森州最高统治者讨论州内的政治危机。",
+        "src": "Malaysiakini"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定依斯迈拉欣是否拥有多数州议员的支持以继续稳坐大臣之位。",
+      "impact": {
+       "my": "森美兰州行政议会重组并着手处理积压的民生与预算案事务。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Ismail Lasim",
+       "Tuanku Muhriz Tuanku Munawir"
+      ],
+      "photo": "state assembly swearing in ceremony",
+      "per": [
+       {
+        "id": "7ba0aa8dfd19",
+        "t": "森美兰6名新行政议员料各兼两职",
+        "says": "6名新行政议员预计各兼管两职，大臣依斯迈拉欣将在接下来一两天内公布分配详情，并计划每周多次开会解决积压事务。",
+        "same": [
+         "各兼两职",
+         "宣誓就任"
+        ],
+        "view": null
+       },
+       {
+        "id": "bbd6d5be333f",
+        "t": "森州行政议会每周开会两次以解决积压事务",
+        "says": "森州行政议会将安排每周多次开会以处理积压的文件与民生事务。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "86bba50832bb",
+        "t": "森美兰行政议员明日宣誓，大臣职位动向受关注",
+        "says": "新任行政议员在神安池大王宫宣誓，但依斯迈拉欣是否拥有多数支持仍受关注，国阵领袖此前已觐见统治者。",
+        "same": [
+         "宣誓就任"
+        ],
+        "view": null
+       },
+       {
+        "id": "bddec1585ef8",
+        "t": "首相安华保证森美兰发展项目不受影响",
+        "says": "首相保证森美兰的发展项目将顺利进行。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "9492da244bd3",
+        "t": "首相：布城将确保森美兰公务员薪金顺利发放",
+        "says": "布城将确保森州公务员薪金顺利发放。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "723c8a09eea7",
+        "t": "委任六名行政议员助森美兰恢复行政运作，扎希德如是说",
+        "says": "委任六名行政议员旨在帮助森美兰恢复行政运作。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "58f80415aee6",
+        "t": "从三成到零：森美兰州行政议员全男性惹非议",
+        "says": "新任森州行政议员阵容全为男性，引发外界议论。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "6d9192c0",
+     "v": 2,
+     "at": "2026-11-28T10:11:43.066Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/2b625a8e-5fbb-47bb-8821-08488bd35f45-ismail-lasim-istana-seri-menanti-bernama-271126.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "81fcc05204e4",
+    "4e929bbc26eb",
+    "04e2a80ab80a",
+    "f2101b83907b",
+    "9b9d283ab247"
+   ],
+   "stories": {
+    "81fcc05204e4": {
+     "id": "81fcc05204e4",
+     "title": "Loke flags voter fatigue, economic woes, racial politics as PH challenges",
+     "zh": "陆兆福指选民疲态及经济隐忧为希盟挑战",
+     "short": "陆兆福细数希盟挑战",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/loke-flags-voter-fatigue-economic-woes-racial-politics-as-ph-challenges",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-25T01:30:00.000Z"
+    },
+    "4e929bbc26eb": {
+     "id": "4e929bbc26eb",
+     "title": "Tak mampan jika kerjasama di Putrajaya, tapi bersaing di negeri, kata Loke",
+     "zh": "陆兆福：中央合作却在州属竞争并不可持续",
+     "short": "陆兆福称州选竞争不可持续",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/25/tak-mampan-jika-kerjasama-di-putrajaya-tapi-bersaing-di-negeri-kata-loke",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-25T01:29:00.000Z"
+    },
+    "04e2a80ab80a": {
+     "id": "04e2a80ab80a",
+     "title": "Unsustainable for unity govt to cooperate federally, clash in states, says Loke",
+     "zh": "陆兆福：团结政府中央合作、州选对抗不可持续",
+     "short": "陆兆福谈州选竞争",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/unsustainable-for-unity-govt-to-cooperate-federally-clash-in-states-says-loke",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-25T01:00:00.000Z"
+    },
+    "7c80ac0e2ab5": {
+     "id": "7c80ac0e2ab5",
+     "title": "Anwar: Turkiye not ready to consider taking in 10k Rohingya refugees",
+     "zh": "安华：土耳其尚未准备好考虑接纳1万名罗兴亚难民",
+     "short": "土耳其暂难接难民",
+     "url": "https://www.malaysiakini.com/news/889714-anwar-turkiye-not-ready-to-consider-taking-in-10k-rohingya-refugees",
+     "source": "Malaysiakini",
+     "cat": "sea",
+     "published": "2026-11-24T04:29:55.000Z"
+    },
+    "a901cfe916ed": {
+     "id": "a901cfe916ed",
+     "title": "Myanmar junta leader's visit warranted despite Rohingya persecution - Anwar",
+     "zh": "安华：尽管存在迫害，与缅甸军政府领导人会面仍有必要",
+     "short": "安华辩护缅甸会面",
+     "url": "https://www.malaysiakini.com/news/889719-anwar-myanmar-junta-leaders-visit-warranted-despite-rohingya-persecution",
+     "source": "Malaysiakini",
+     "cat": "sea",
+     "published": "2026-11-24T04:28:10.000Z"
+    },
+    "b4dce39ee3f3": {
+     "id": "b4dce39ee3f3",
+     "title": "Malaysia set to repatriate thousands more Myanmar migrants: PM",
+     "zh": "大马计划在12月通过海空遣返数千名缅甸非法移民",
+     "short": "大马将遣返缅移民",
+     "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-rohingya-migrants-myanmar-6577096",
+     "source": "CNA Asia",
+     "cat": "malaysia",
+     "published": "2026-11-24T04:25:00.000Z"
+    },
+    "43b1484a24fe": {
+     "id": "43b1484a24fe",
+     "title": "Malaysia to continue working with Myanmar on refugee repatriation, PM says after genocide ruling",
+     "zh": "安华：大马将继续就难民遣返与缅甸合作",
+     "short": "大马续与缅甸合作",
+     "url": "https://www.straitstimes.com/asia/malaysia-to-continue-working-with-myanmar-on-refugee-repatriation-pm-says-after-genocide-ruling",
+     "source": "The Straits Times",
+     "cat": "sea",
+     "published": "2026-11-24T04:17:50.000Z"
+    },
+    "f2101b83907b": {
+     "id": "f2101b83907b",
+     "title": "Google lambat bertindak, Anwar pertahan saman kerajaan",
+     "zh": "指谷歌处理缓慢，安华力挺政府采取法律行动",
+     "short": "安华力挺对谷歌采取行动",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/google-lambat-bertindak-anwar-pertahan-saman-kerajaan",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T07:02:15.000Z",
+     "sum": "马来西亚首相安华公开捍卫政府对谷歌采取法律行动的决定，批评对方对网络赌博内容的投诉长达六个月未作回应。首相强调政府打击网络犯罪的决心，绝不容许科技巨头忽视安全监管。此举显示大马政府对跨国互联网企业问责力度的加大。"
+    },
+    "9b9d283ab247": {
+     "id": "9b9d283ab247",
+     "title": "Anwar defends govt suit against Google, says tech giant slow to act",
+     "zh": "安华辩护政府对谷歌诉讼，指科技巨头行动迟缓",
+     "short": "安华批谷歌行动迟缓",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/anwar-defends-govt-suit-against-google-says-tech-giant-slow-to-act",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T06:55:17.000Z",
+     "sum": "马来西亚首相安华辩护政府对谷歌提起的诉讼，批评该科技巨头对在线赌博内容的投诉反应迟缓。他指出，部分相关投诉在长达六个月的时间里未获得实质回应。"
+    },
+    "ae569676b302": {
+     "id": "ae569676b302",
+     "title": "Sarawak polls: EC prepares for possible GPS win by uncontested simple majority",
+     "zh": "砂拉越州选：选举委员会备妥GPS无对手直接执政方案",
+     "short": "砂拉越选举迎无对手局面",
+     "url": "https://www.malaysiakini.com/news/889978-sarawak-polls-ec-prepares-for-possible-gps-win-by-uncontested-simple-majority",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-11-27T03:14:57.000Z"
+    },
+    "0d925af2cd14": {
+     "id": "0d925af2cd14",
+     "title": "Keeping the door to Kuching unlocked",
+     "zh": "砂拉越州选各党动向揭示政治博弈",
+     "short": "砂州选各党动向解析",
+     "url": "https://www.freemalaysiatoday.com/category/opinion/2026/11/27/keeping-the-door-to-kuching-unlocked",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-26T23:00:00.000Z"
+    },
+    "6b2a92acb011": {
+     "id": "6b2a92acb011",
+     "title": "Why Malaysia’s political rivals are tiptoeing around Sarawak’s upcoming state polls",
+     "zh": "政党对砂拉越州选态度谨慎",
+     "short": "政党谨慎看待砂州选",
+     "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-ph-6584196",
+     "source": "CNA Asia",
+     "cat": "malaysia",
+     "published": "2026-11-26T22:00:00.000Z"
+    },
+    "b0c97256108b": {
+     "id": "b0c97256108b",
+     "title": "Sarawak polls: Parties, campaign workers urged to observe strict electrical safety measures",
+     "zh": "砂拉越州选：当局促各政党拉票注意电气安全",
+     "short": "砂拉越州选关注安全",
+     "url": "https://www.straitstimes.com/asia/se-asia/sarawak-polls-parties-campaign-workers-urged-to-observe-strict-electrical-safety-measures",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2026-11-27T03:45:00.000Z"
+    },
+    "42a229084cdf": {
+     "id": "42a229084cdf",
+     "title": "Pua gives statement to cops over FB post on Najib pardon minutes",
+     "zh": "潘俭伟就纳吉特赦会议记录贴文录供",
+     "short": "潘俭伟录供助查贴文",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/pua-gives-statement-to-cops-over-fb-post-on-najib-pardon-minutes",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T07:08:00.000Z",
+     "sum": "行动党领袖潘俭伟因脸书发布有关纳吉特赦局会议记录的贴文，遭到警方传召录供。警方主要追问他是否知道该文件已被解密。事件引发对政府机密文件处理及言论自由的讨论。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/11/be2f6b00-tony-pua-051124.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "e649dae8e2ba": {
+     "id": "e649dae8e2ba",
+     "title": "Pua questions police probe after giving statement over declassified pardon minutes",
+     "zh": "潘俭伟就解密特赦记录录供后质疑警方调查",
+     "short": "潘俭伟质疑警方调查",
+     "url": "https://www.malaysiakini.com/news/889998-pua-questions-police-probe-after-giving-statement-over-declassified-pardon-minutes",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-11-27T06:53:51.000Z"
+    },
+    "17f545eedf45": {
+     "id": "17f545eedf45",
+     "title": "Another RMAF officer nabbed in drugs probe",
+     "zh": "另一名大马皇家空军军官因涉毒案被捕",
+     "short": "又一空军军官涉毒被捕",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/another-rmaf-officer-nabbed-in-drugs-probe",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T15:25:00.000Z"
+    },
+    "9e3d419711cf": {
+     "id": "9e3d419711cf",
+     "title": "5 lagi termasuk 1 pegawai TUDM ditahan berkait kes seludup dadah",
+     "zh": "大马警方再捕5人包括1空军官员涉毒品走私",
+     "short": "5人涉毒走私被捕",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/5-lagi-termasuk-1-pegawai-tudm-ditahan-berkait-kes-seludup-dadah",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T14:34:49.000Z"
+    },
+    "5bbde65fcfd5": {
+     "id": "5bbde65fcfd5",
+     "title": "Three Malaysian air force officers charged with trafficking 96.2kg of meth at Selangor airbase",
+     "zh": "三名大马空军官兵涉嫌在雪兰莪空军基地走私96.2公斤冰毒被控",
+     "short": "三空军涉贩毒被控",
+     "url": "https://www.channelnewsasia.com/asia/malaysia-air-force-officers-charged-drug-trafficking-death-penalty-6587031",
+     "source": "CNA Asia",
+     "cat": "malaysia",
+     "published": "2026-11-27T07:48:00.000Z"
+    },
+    "7ba0aa8dfd19": {
+     "id": "7ba0aa8dfd19",
+     "title": "6 new exco members to hold at least 2 portfolios each, says MB",
+     "zh": "森美兰6名新行政议员料各兼两职",
+     "short": "森州新行政议员兼职",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/6-new-exco-members-to-hold-at-least-2-portfolios-each-says-mb",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T07:15:00.000Z"
+    },
+    "bbd6d5be333f": {
+     "id": "bbd6d5be333f",
+     "title": "Mesyuarat exco 2 kali seminggu selesai perkara tertunggak, kata Ismail",
+     "zh": "森州行政议会每周开会两次以解决积压事务",
+     "short": "森州行政议会每周两会",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/mesyuarat-exco-2-kali-seminggu-selesai-perkara-tertunggak-kata-ismail",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-27T06:56:26.000Z"
+    },
+    "86bba50832bb": {
+     "id": "86bba50832bb",
+     "title": "N Sembilan exco swearing-in tomorrow as questions linger over MB's position",
+     "zh": "森美兰行政议员明日宣誓，大臣职位动向受关注",
+     "short": "森州行政议员明日宣誓",
+     "url": "https://www.malaysiakini.com/news/889964-n-sembilan-exco-swearing-in-tomorrow-as-questions-linger-over-mbs-position",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-11-26T14:30:53.000Z"
+    },
+    "bddec1585ef8": {
+     "id": "bddec1585ef8",
+     "title": "PM beri jaminan projek pembangunan N Sembilan tak terjejas",
+     "zh": "首相安华保证森美兰发展项目不受影响",
+     "short": "安华保森州项目进行",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/pm-beri-jaminan-projek-pembangunan-n-sembilan-tak-terjejas",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-11-28T07:59:39.000Z"
+    },
+    "9492da244bd3": {
+     "id": "9492da244bd3",
+     "title": "PM: Putrajaya will ensure N Sembilan civil servants' salaries are paid",
+     "zh": "首相：布城将确保森美兰公务员薪金顺利发放",
+     "short": "布城确保森州发薪",
+     "url": "https://www.malaysiakini.com/news/890060-pm-putrajaya-will-ensure-n-sembilan-civil-servants-salaries-are-paid",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-11-28T06:56:37.000Z"
+    },
+    "723c8a09eea7": {
+     "id": "723c8a09eea7",
+     "title": "Pelantikan enam EXCO pulihkan pentadbiran Negeri Sembilan – Ahmad Zahid - Berita Harian (BHarian Online)",
+     "zh": "委任六名行政议员助森美兰恢复行政运作，扎希德如是说",
+     "short": "森美兰委任六行政议员",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ya3RvT1N1Vk1sUUY1N0JlZ3ZvUmktM0p0TVNsaGd5VVFmblF2bDdSczdJMkJKLVh3ZnV2RXdVc1h2TXVJSFMzMjZ5R1hLVGRsd0JZTzRR?oc=5",
+     "source": "Berita Harian",
+     "cat": "malaysia",
+     "published": "2026-11-28T06:48:07.000Z"
+    },
+    "58f80415aee6": {
+     "id": "58f80415aee6",
+     "title": "From 30pct to zero: Former exco, NGO lament current N Sembilan all-male exco team",
+     "zh": "从三成到零：森美兰州行政议员全男性惹非议",
+     "short": "森州行政议员无女性",
+     "url": "https://www.malaysiakini.com/news/890041-from-30pct-to-zero-former-exco-ngo-lament-current-n-sembilan-all-male-exco-team",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-11-27T23:00:00.000Z"
+    },
+    "a00d7582791a": {
+     "id": "a00d7582791a",
+     "title": "Anwar demands full probe into abuse of RMAF assets for drug smuggling, says it happened ‘dozens of times’",
+     "zh": "安华要求彻底彻查空军资产遭滥用运毒案，称事件发生过数十次",
+     "short": "安华要求彻查军机运毒",
+     "url": "https://www.malaymail.com/news/malaysia/2026/11/28/anwar-demands-full-probe-into-abuse-of-rmaf-assets-for-drug-smuggling-says-it-happened-dozens-of-times/245095",
+     "source": "Malay Mail",
+     "cat": "malaysia",
+     "published": "2026-11-28T07:00:35.000Z",
+     "sum": "大马首相安华公开要求对空军资产遭滥用进行全面彻底的调查。他指出此类走私毒品事件已经发生了数十次之多。政府强调在执法和打击走私上绝不妥协、绝不包庇。",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/11/28/376776.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    }
+   },
+   "name": "马来西亚政治与政策",
+   "en": "Malaysia politics Anwar Ibrahim",
+   "wiki": "Politics of Malaysia",
+   "cat": "malaysia",
+   "last": "2026-11-28T10:11:20.732Z",
+   "hidden": false,
+   "short": "马来西亚政坛与政策动态",
+   "key": "安华力主遣返难民，多州政治与贪腐案频发",
+   "overview": "首相安华宣布12月遣返缅甸难民，并严查军机走私毒品案；同时，砂拉越州选各党动态引发政局博弈，潘俭伟因涉纳吉特赦记录录供，森美兰完成行政议会重组。",
+   "minorText": [
+    "陆兆福指选民疲态及经济隐忧为希盟挑战",
+    "陆兆福：中央合作却在州属竞争并不可持续",
+    "陆兆福：团结政府中央合作、州选对抗不可持续",
+    "指谷歌处理缓慢，安华力挺政府采取法律行动",
+    "安华辩护政府对谷歌诉讼，指科技巨头行动迟缓"
+   ],
+   "links": [],
+   "img": {
+    "src": "https://s.malaysiakini.com/i/NeX1cdzGvbqFoxt4FgbCpZ1D_PU=/1200x0/filters:strip_exif()/file/1333/94c1365c168bcccf0fd2a977c2f22af7.jpeg",
+    "credit": "Malaysiakini",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 2,
+    "sources": 6,
+    "stories": 26,
+    "gdelt": null,
+    "wiki": {
+     "title": "Politics of Malaysia",
+     "views": 63,
+     "ratio": 1
+    },
+    "at": "2026-11-29T08:44:27.504Z"
    }
   },
   {
@@ -7156,10 +8124,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Cyberattack",
-     "views": 361,
-     "ratio": 1.4
+     "views": 450,
+     "ratio": 1.6
     },
-    "at": "2026-11-29T00:30:42.745Z"
+    "at": "2026-11-29T08:45:30.260Z"
    },
    "short": "FBI等机构遭黑客袭击",
    "key": "联邦调查局与国际足联接连遭黑客攻击",
@@ -10079,5 +11047,5 @@
    }
   }
  ],
- "updated": "2026-11-29T00:30:42.745Z"
+ "updated": "2026-11-29T08:45:30.261Z"
 }
