@@ -330,7 +330,7 @@
     },
     {
      "id": "f4bb4b75-3",
-     "t": "黑海停火与外交呼吁",
+     "t": "黑海停火与粮食出口方案",
      "ids": [
       "1cf14ec2e93b",
       "a7df677691a6",
@@ -470,38 +470,42 @@
     },
     {
      "id": "f4bb4b75-4",
-     "t": "俄乌基础设施互袭与伤亡",
+     "t": "俄军空袭与基辅无人机反击",
      "ids": [
       "5c5ccb0181f1",
       "539dc0d62ecf",
       "cabe3a95b498",
-      "4332f341f942"
+      "4332f341f942",
+      "7e30d460fa6f",
+      "f25774a0b413"
      ],
      "w": {
-      "short": "俄乌大规模互袭基础设施",
-      "key": "俄乌近期频密使用无人机与导弹互袭基础设施，造成多起人员伤亡。",
-      "title": "俄乌基础设施互袭升级：夜间大规模无人机空袭造成伤亡",
-      "summary": "俄乌双方近期不断升级空袭频率，互相针对对方的能源与关键基础设施发动大规模无人机袭击。俄罗斯宣称拦截了大量乌克兰无人机，而乌克兰方面的袭击与俄军轰炸也造成了人员死伤。冲突持续引发国际社会关注。",
+      "short": "俄乌互袭能源设施",
+      "key": "俄乌持续进行大规模导弹与无人机互袭，造成人员伤亡与能源设施受损。",
+      "title": "俄乌导弹与无人机互袭升级：双方密集空袭能源与关键基础设施",
+      "summary": "俄罗斯与乌克兰近日不断升级空袭频率，双方利用大量无人机互袭。俄军对乌克兰多个地区及基辅等地的能源和关键基础设施展开猛烈轰炸，造成多人死伤；乌克兰则出动无人机对俄罗斯本土及莫斯科方向实施反击，并袭击了俄罗斯境内的多处炼油设施。",
       "common": [
        {
         "t": "俄乌双方近期不断升级空袭频率与无人机袭击。",
         "src": [
          "France 24",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "俄罗斯当局表示夜间拦截了大量针对莫斯科及其他地区的乌克兰无人机。",
-        "src": [
-         "France 24",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "俄罗斯与乌克兰持续互相袭击对方的能源与关键基础设施。",
-        "src": [
          "Free Malaysia Today",
          "Al Jazeera"
+        ]
+       },
+       {
+        "t": "俄罗斯当局报告夜间拦截了大量针对莫斯科及多个地区的乌克兰无人机。",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "俄乌双方持续互相攻击对方的能源与关键基础设施。",
+        "src": [
+         "Al Jazeera",
+         "France 24"
         ]
        }
       ],
@@ -511,8 +515,8 @@
         "src": "France 24"
        },
        {
-        "t": "俄罗斯国防部指出乌克兰无人机袭击了罗斯托夫、萨马拉和巴什科尔托斯坦等地的炼油厂及石油设施。",
-        "src": "Al Jazeera"
+        "t": "乌克兰政府宣布限制媒体发布俄军对关键基础设施袭击影响的详细信息，以增加俄方评估难度。",
+        "src": "France 24"
        }
       ],
       "views": [],
@@ -520,28 +524,33 @@
       "impact": {
        "my": null,
        "sea": null,
-       "world": "俄乌双方持续升级基础设施袭击，加剧了全球能源供应链的动荡与地缘政治紧张局势。"
+       "world": "俄乌战事持续升级并频繁互袭能源设施，继续对全球能源市场与地缘政治产生压力。"
       },
-      "people": [],
+      "people": [
+       "Sergei Sobyanin",
+       "Vitali Klitschko"
+      ],
       "photo": "military drone",
       "per": [
        {
         "id": "5c5ccb0181f1",
         "t": "乌克兰使用激光技术击落俄罗斯无人机，莫斯科拦截夜间袭击",
-        "says": "乌克兰宣称使用激光击落俄军无人机，莫斯科则拦截夜间袭击，双方不断升级武器使用频率。",
+        "says": "乌克兰宣称使用激光击落俄无人机，俄罗斯表示夜间拦截了大量针对莫斯科的袭击，双方升级袭击频率。",
         "same": [
-         "升级空袭频率",
-         "拦截无人机"
+         "激光击落无人机",
+         "拦截莫斯科袭击",
+         "升级袭击频率"
         ],
         "view": null
        },
        {
         "id": "539dc0d62ecf",
         "t": "俄罗斯称昨夜击落逾千架乌克兰无人机",
-        "says": "俄罗斯国防部称拦截了逾千架乌克兰无人机，乌克兰也遭遇大规模空袭并出现人员伤亡。",
+        "says": "俄罗斯国防部称拦截并摧毁了上千架乌克兰无人机，乌克兰也报告了大规模袭击并造成人员伤亡。",
         "same": [
          "拦截无人机",
-         "升级空袭频率"
+         "乌克兰袭击",
+         "造成人员伤亡"
         ],
         "view": null
        },
@@ -555,18 +564,41 @@
        {
         "id": "4332f341f942",
         "t": "俄乌互袭能源基础设施 造成10人死亡",
-        "says": "俄乌持续互袭能源基础设施，俄罗斯空袭造成乌克兰多人死伤，乌军也击中了俄方多处石油设施。",
+        "says": "俄乌持续互袭能源基础设施，乌军袭击了俄罗斯多处炼油设施，俄军则轰炸了基辅及其他地区的关键设施并造成平民伤亡。",
         "same": [
-         "互袭基础设施"
+         "互袭能源设施",
+         "袭击炼油厂",
+         "造成平民伤亡"
+        ],
+        "view": null
+       },
+       {
+        "id": "7e30d460fa6f",
+        "t": "俄军持续猛烈空袭乌克兰，基辅则以无人机反击",
+        "says": "俄乌边境冲突持续升级，双方周末的导弹与无人机互袭造成死伤，战事继续对全球能源市场产生压力。",
+        "same": [
+         "冲突持续升级",
+         "导弹无人机互袭",
+         "全球能源压力"
+        ],
+        "view": null
+       },
+       {
+        "id": "f25774a0b413",
+        "t": "乌克兰限制报道俄军空袭影响",
+        "says": "乌克兰政府限制媒体发布俄军袭击影响的详细信息，旨在增加俄罗斯评估袭击成功率的难度。",
+        "same": [
+         "限制报道影响",
+         "增加评估难度"
         ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "28108b03",
+     "sig": "dd7f6b62",
      "v": 2,
-     "at": "2026-11-29T08:39:23.706Z",
+     "at": "2026-11-29T17:42:11.870Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/10/bc455704-3919-4b0b-8344-4d6cc25a1ec0-EPA-Moscow-Drone-29102026.webp",
       "credit": "Free Malaysia Today",
@@ -577,7 +609,6 @@
      "id": "f4bb4b75-5",
      "t": "乌克兰战场战术与评估",
      "ids": [
-      "f25774a0b413",
       "c832b42f44e6"
      ]
     }
@@ -1086,17 +1117,28 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-11-29T08:30:03.000Z"
+    },
+    "7e30d460fa6f": {
+     "id": "7e30d460fa6f",
+     "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+     "zh": "俄军持续猛烈空袭乌克兰，基辅则以无人机反击",
+     "short": "俄乌持续互相空袭",
+     "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T15:10:56.000Z",
+     "sum": "俄罗斯与乌克兰边境冲突持续升级，双方在周末的导弹与无人机互袭中造成至少四人死亡。莫斯科继续对乌克兰进行猛烈轰炸，基辅则坚持实施无人机打击战略。持续的战事继续对地缘政治及全球能源市场产生压力。"
     }
    },
    "name": "乌克兰战争导弹与无人机袭击",
-   "en": "Ukraine war drone strike",
+   "en": "Ukraine Russia missile drone attacks",
    "wiki": "Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2026-11-29T08:38:38.376Z",
+   "last": "2026-11-29T17:41:24.573Z",
    "hidden": false,
-   "short": "乌克兰遭海空大战",
-   "key": "俄乌大规模空袭升级，安全保障陷僵局",
-   "overview": "俄军对基辅等地发动大规模导弹与无人机空袭造成多人死伤，波及欧洲使馆并引发波兰领空紧张；同时美欧俄就战后安全保证及黑海停火展开密集外交博弈。",
+   "short": "乌克兰遭遇空袭与战事升级",
+   "key": "俄军大规模空袭基辅，乌美就安全保障与停火展开博弈",
+   "overview": "俄罗斯对基辅等地发动大规模导弹与无人机空袭造成伤亡，波及欧洲多国使馆并引发波兰领空紧张；同时美欧俄围绕乌克兰安全保障及黑海粮食出口停火方案展开密集交锋。",
    "minorText": [
     "波兰称将在乌克兰边境设立无人区以防领空遭侵犯",
     "乌克兰使用激光系统击落俄军喷气式无人机，创全球首例"
@@ -1104,13 +1146,18 @@
    "links": [
     {
      "from": "f4bb4b75-1",
-     "to": "f4bb4b75-3",
-     "t": "基辅遭空袭后，泽连斯基警告俄军将发动新的大规模袭击并推进黑海停火提议。"
+     "to": "f4bb4b75-2",
+     "t": "基辅等地的空袭与使馆受损，加剧了国际社会对战局的焦虑，并直接引发各方对战后安全保障及领土安排的争端。"
     },
     {
-     "from": "f4bb4b75-2",
-     "to": "f4bb4b75-3",
-     "t": "特朗普敦促普京缓和局势的言论，引发泽连斯基对安全保障及对俄立场的公开反驳。"
+     "from": "f4bb4b75-3",
+     "to": "f4bb4b75-1",
+     "t": "泽连斯基警告俄军将发动新的大规模袭击，呼应了此前基辅等多地遭受导弹与无人机轰炸的严峻形势。"
+    },
+    {
+     "from": "f4bb4b75-4",
+     "to": "f4bb4b75-1",
+     "t": "双方不断升级的空袭频率包括俄军对基辅能源设施的轰炸以及乌军对俄本土的反击。"
     }
    ],
    "img": {
@@ -1121,15 +1168,1206 @@
    "heat": {
     "score": 3,
     "sources": 9,
-    "stories": 45,
+    "stories": 46,
     "gdelt": null,
     "wiki": {
      "title": "Russian invasion of Ukraine",
      "views": 914,
      "ratio": 0.9
     },
-    "at": "2026-11-29T08:42:54.359Z"
+    "at": "2026-11-29T17:44:04.955Z"
    }
+  },
+  {
+   "id": "50b008c0",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "50b008c0-1",
+     "t": "选举投票与核电公投",
+     "ids": [
+      "c153ab49fda9",
+      "d0f1193933c8",
+      "d783c34fef4f",
+      "b60093c72770"
+     ],
+     "w": {
+      "short": "台湾九合一选举落幕",
+      "key": "台湾九合一选举落幕并顺利完成核电公投",
+      "title": "台湾九合一地方选举落幕：蒋万安连任台北市长，核电公投获通过",
+      "summary": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，蓝绿在六都市长席位上平分秋色。与此同时，废除「非核家園」的全国性公投获得过半同意票通过。各界学者正密切关注选举结果对2028年大选及两岸关系的影响。",
+      "common": [
+       {
+        "t": "国民党籍蒋万安顺利连任台北市长",
+        "src": [
+         "BBC 中文",
+         "France 24"
+        ]
+       },
+       {
+        "t": "台湾举行九合一地方选举",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "废除「非核家園」公投获得通过",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "国民党与民进党在六都市长中各得三个席位",
+        "src": "BBC 中文"
+       },
+       {
+        "t": "选民就核电公投进行投票，以应对晶片产业激增的用电需求",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "学者认为选举结果对两岸关系的直接影响相对有限，属于蓝、绿、红三方皆可接受的局面。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "学者指出民进党在多县市取胜对2028年大选属利多，但可能加深北京的焦慮感並引發更多對台行動。"
+       }
+      ],
+      "unknown": "未来两岸关系会否因选举结果及核电政策调整而出现实质性变化尚不明确。",
+      "impact": {
+       "my": "选举及能源政策的调整对马来西亚无直接影响。",
+       "sea": "台湾的政局变动与两岸关系走向备受东南亚关注。",
+       "world": "台湾的选举结果与半导体产业用电政策牵动国际地缘政治与经济神经。"
+      },
+      "people": [
+       "Chiang Wan-an",
+       "Tsai Ing-wen"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "c153ab49fda9",
+        "t": "台湾“九合一”选举开始投票，核电政策公投同步举行",
+        "says": "报道九合一选举结果，蒋万安连任台北市长，以及废除「非核家園」公投获得通过。",
+        "same": [
+         "蒋万安连任",
+         "核电公投通过"
+        ],
+        "view": null
+       },
+       {
+        "id": "d0f1193933c8",
+        "t": "台湾将就是否重启核电进行公投并关乎人工智能发展",
+        "says": "报道台湾举行地方选举的同时进行核电公投，以满足晶片产业的电力需求。",
+        "same": [
+         "核电公投"
+        ],
+        "view": null
+       },
+       {
+        "id": "d783c34fef4f",
+        "t": "台湾九合一地方选举落幕 蒋万安连任",
+        "says": "简要报道蒋万安连任台北市长。",
+        "same": [
+         "蒋万安连任"
+        ],
+        "view": null
+       },
+       {
+        "id": "b60093c72770",
+        "t": "台北市长蒋万安在激烈竞选角力中成功连任",
+        "says": "报道蒋万安在激烈竞争中成功连任台北市长。",
+        "same": [
+         "蒋万安连任"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d05b3d2c",
+     "v": 2,
+     "at": "2026-11-29T08:40:19.407Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "50b008c0-2",
+     "t": "选举后政党盘点与民情分析",
+     "ids": [
+      "2e51f1327fd2",
+      "450f1fdef67e",
+      "128742efff3e"
+     ]
+    },
+    {
+     "id": "50b008c0-3",
+     "t": "韩国情报机构否认涉台情报",
+     "ids": [
+      "8faeda3c92db",
+      "0b7c68bec1a3"
+     ]
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "c153ab49fda9": {
+     "id": "c153ab49fda9",
+     "title": "台灣「九合一」選舉開始投票 核電政策公投同步舉行",
+     "zh": "台湾“九合一”选举开始投票，核电政策公投同步举行",
+     "short": "台湾九合一选举投票",
+     "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-11-28T00:00:00.000Z",
+     "sum": "台湾地区今日举行规模庞大的“九合一”地方选举，近两千万选民将选出上万名地方公职人员。与此同时，关乎未来能源走向的核电政策公投也同步举行。外界正密切关注此次选举结果，以评估各政党实力及对2028年大选的影响。"
+    },
+    "d0f1193933c8": {
+     "id": "d0f1193933c8",
+     "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+     "zh": "台湾将就是否重启核电进行公投并关乎人工智能发展",
+     "short": "台湾核电公投备受关注",
+     "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-27T23:09:04.000Z",
+     "sum": "台湾即将投票决定是否废除无核家园政策，重新评估核能发展。这项公投结果不仅关乎岛内能源供应，也对未来人工智能数据中心的电力需求产生深远影响。能源政策的转变将直接影响高科技产业的营运成本。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "d783c34fef4f": {
+     "id": "d783c34fef4f",
+     "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+     "zh": "台湾九合一地方选举落幕 蒋万安连任",
+     "short": "台湾九合一选举落幕",
+     "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-11-28T18:21:05.000Z"
+    },
+    "b60093c72770": {
+     "id": "b60093c72770",
+     "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+     "zh": "台北市长蒋万安在激烈竞选角力中成功连任",
+     "short": "蒋万安连任台北市长",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T14:35:57.000Z"
+    },
+    "2e51f1327fd2": {
+     "id": "2e51f1327fd2",
+     "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
+     "zh": "台湾“九合一”选举后民情与分析：蓝绿阵营如何盘点得失",
+     "short": "台湾九合一选举分析",
+     "url": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-11-29T14:12:01.000Z"
+    },
+    "450f1fdef67e": {
+     "id": "450f1fdef67e",
+     "title": "DPP’s Liu Chien-kuo wins Yunlin by 173 votes; KMT’s Chang Chia-chun plans recount request",
+     "zh": "民进党刘建国险胜云林立委，国民党将重新计票",
+     "short": "云林立委选举争议",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLXpGVEp1VTVvMUx5dGxQZ2tjbUJheTNVVExJZ3V1T0FHZ0FIRnlqSzhUYmcyOVNzcVYtNXF2N0lFXzZPYzNIWXhKY0FPQ05PeXZQQm4ycFhmZmN6NDVUY21WNXBQTXJ1aXlwdDJSM01VdzlnX3JYTkZYYkpWMmRxXzNOODFRWHItSzRfQ3QzZFJOakJqeUNRY3hTTXMtcnVtNEplbDVsdHlSbUpFeWcxT05LRTB2WE5HbEpWWkktS3o?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-11-28T23:05:02.000Z"
+    },
+    "128742efff3e": {
+     "id": "128742efff3e",
+     "title": "United Daily News commentary: KMT faces more than a shift in local political control",
+     "zh": "国民党面临地方政治版图变迁的考验",
+     "short": "国民党面临政治考验",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUQzTHViTW9PMFl1NmlrMHlPSjItcWo0QmY2UlEtcGFTRElVRk9icThZQzZFM19TME80N2ZVNTBmYmpoUHMzTEVhZEtDdlRrRjdjaUNva2xQeU93amRtb1RQZkVIYkFYS0FjZEdVVXFkcFVQUHMyUjA0LVBMdHpoN3BOM1ZJclFTaGt6eEFaVkZkREVhVXh4RHFYTVh1andsU0EyOWd6anhZbVI2NEIyQ29UOA?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-11-28T23:03:03.000Z"
+    },
+    "8faeda3c92db": {
+     "id": "8faeda3c92db",
+     "title": "South Korean intelligence agency denies offering Taiwan intelligence to Beijing",
+     "zh": "韩国情报机构否认向北京提供台湾情报",
+     "short": "韩情报机构否认泄台密",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWtRQUcwZUR1ZGoyVjNJNDI3aExkUm16dHBpRkd2UTFScFNFcFdaVTBuVXpfemVFanRlRldpWmNfLUEzci14dGtDM2poaHRjRlMwU0k2b08yV3NaR2RHX3ZDRVMwSnpzMU5oSVVRS0NPMmc3VnhGQXZzSkUzTEFVVkdGV2FOOExlZHBqQ3AyNlFDS2xBekVweHZpYVA0UVhiTjJLSV8tbV9xbG80a3RrUUV5dFZUVlE?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-11-29T07:15:07.000Z"
+    },
+    "0b7c68bec1a3": {
+     "id": "0b7c68bec1a3",
+     "title": "South Korea spy agency denies offering China intel on Taiwan",
+     "zh": "韩国间谍机构否认向中国提供台湾情报",
+     "short": "韩国否认向中国提供情报",
+     "url": "https://www.straitstimes.com/asia/east-asia/south-korea-spy-agency-denies-offering-china-intel-on-taiwan",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-11-29T07:30:00.000Z"
+    }
+   },
+   "name": "台湾九合一地方选举",
+   "en": "Taiwan local elections 2026",
+   "wiki": "2026 Taiwanese local elections",
+   "cat": "china",
+   "last": "2026-11-29T17:41:24.573Z",
+   "hidden": false,
+   "short": "台湾九合一选举落幕",
+   "key": "国民党蒋万安连任台北市长",
+   "overview": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，六都市长席位蓝绿平分秋色，废除「非核家园」公投获得通过。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 5,
+    "stories": 9,
+    "gdelt": null,
+    "wiki": {
+     "title": "2026 Taiwanese local elections",
+     "views": 21801,
+     "ratio": 17.2
+    },
+    "at": "2026-11-29T17:45:41.808Z"
+   }
+  },
+  {
+   "id": "de343293",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "de343293-1",
+     "t": "大选投票率与极右翼动向",
+     "ids": [
+      "eefbdbd460ec",
+      "e176fbcdbcbb",
+      "01382a1f564c",
+      "876a3e91932e",
+      "d247045e2e0b",
+      "dec205c28471",
+      "87600e6efb33",
+      "b83ef62b044f"
+     ],
+     "w": {
+      "short": "西班牙大选极右翼或上台",
+      "key": "西班牙大选投票率创历史新高，极右翼政党有望参与国家政府。",
+      "title": "西班牙大选投票率与极右翼动向",
+      "summary": "西班牙举行提前大选，民调显示首相桑切斯面临严峻挑战，保守派人民党有望胜出并可能需要极右翼Vox党支持以组建政府。本次大选投票率创下历史新高，住房危机和生活成本是选举的核心议题。",
+      "common": [
+       {
+        "t": "西班牙举行大选，首相桑切斯面临来自保守派和极右翼的竞争。",
+        "src": [
+         "BBC World",
+         "Rappler"
+        ]
+       },
+       {
+        "t": "住房危机和生活成本是本次大选的核心议题。",
+        "src": [
+         "BBC World",
+         "Rappler"
+        ]
+       },
+       {
+        "t": "极右翼Vox党有望在保守派胜出后协助组建政府。",
+        "src": [
+         "BBC World",
+         "Rappler"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "西班牙大选投票率创历史新高。",
+        "src": "France 24"
+       },
+       {
+        "t": "过去十年西班牙房价上涨近80%，而工资增长不到一半。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "西班牙政局右转可能重塑欧洲权力平衡，并成为欧洲一系列可能迎来极右翼斩获选举的风向标。"
+      },
+      "people": [
+       "Pedro Sanchez",
+       "Alberto Nunez Feijoo"
+      ],
+      "photo": "polling station",
+      "per": [
+       {
+        "id": "eefbdbd460ec",
+        "t": "西班牙举行大选，首相桑切斯面临严峻竞争",
+        "says": "首相桑切斯提前举行大选，其社会党面临人民党与极右翼Vox党的强劲竞争。",
+        "same": [
+         "首相桑切斯",
+         "极右翼Vox"
+        ],
+        "view": null
+       },
+       {
+        "id": "e176fbcdbcbb",
+        "t": "西班牙迎来大选，极右翼政党有望参政",
+        "says": "西班牙选民投票决定是否让首相桑切斯连任，极右翼政党有望自民主恢复以来首次进入国家政府。",
+        "same": [
+         "首相桑切斯",
+         "极右翼Vox"
+        ],
+        "view": null
+       },
+       {
+        "id": "01382a1f564c",
+        "t": "西班牙会否在50年来首次投票支持右翼？",
+        "says": "西班牙经济虽然增长，但住房危机导致民众无法置业，首相桑切斯寄望提前大选获胜。",
+        "same": [
+         "首相桑切斯",
+         "住房危机"
+        ],
+        "view": null
+       },
+       {
+        "id": "876a3e91932e",
+        "t": "极右翼势力抬头，西班牙面临政治转型",
+        "says": "极右翼势力抬头，西班牙面临政治转型。",
+        "same": [
+         "极右翼势力"
+        ],
+        "view": null
+       },
+       {
+        "id": "d247045e2e0b",
+        "t": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
+        "says": "西班牙首相桑切斯寄望左翼选民激增以逆转民调。",
+        "same": [
+         "首相桑切斯"
+        ],
+        "view": null
+       },
+       {
+        "id": "dec205c28471",
+        "t": "西班牙大选投票率创历史新高，极右翼或上台",
+        "says": "西班牙大选投票率创历史新高，极右翼或上台。",
+        "same": [
+         "投票率创新高",
+         "极右翼或上台"
+        ],
+        "view": null
+       },
+       {
+        "id": "87600e6efb33",
+        "t": "西班牙大选受住房议题及极右翼潜在斩获主导",
+        "says": "西班牙大选受住房议题及极右翼潜在斩获主导。",
+        "same": [
+         "住房议题",
+         "极右翼潜在斩获"
+        ],
+        "view": null
+       },
+       {
+        "id": "b83ef62b044f",
+        "t": "西班牙极右翼领导人呼吁民众“无畏投票”",
+        "says": "西班牙极右翼领导人呼吁民众无畏投票。",
+        "same": [
+         "极右翼领导人"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "f88d74fc",
+     "v": 2,
+     "at": "2026-11-29T17:41:45.426Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "eefbdbd460ec": {
+     "id": "eefbdbd460ec",
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "zh": "西班牙举行大选，首相桑切斯面临严峻竞争",
+     "short": "西班牙举行大选",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-11-29T08:04:28.000Z"
+    },
+    "e176fbcdbcbb": {
+     "id": "e176fbcdbcbb",
+     "title": "Spain heads to polls with far right in sight of power",
+     "zh": "西班牙迎来大选，极右翼政党有望参政",
+     "short": "西班牙大选极右翼崛起",
+     "url": "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/",
+     "source": "Rappler",
+     "cat": "world",
+     "published": "2026-11-29T05:00:00.000Z"
+    },
+    "01382a1f564c": {
+     "id": "01382a1f564c",
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "zh": "西班牙会否在50年来首次投票支持右翼？",
+     "short": "西班牙面临右翼抉择",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T20:47:34.000Z"
+    },
+    "876a3e91932e": {
+     "id": "876a3e91932e",
+     "title": "Spain faces political shift as far right gains ground",
+     "zh": "极右翼势力抬头，西班牙面临政治转型",
+     "short": "西班牙极右翼势力抬头",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T08:54:02.000Z"
+    },
+    "d247045e2e0b": {
+     "id": "d247045e2e0b",
+     "title": "Spain’s Pedro Sanchez bets on left-wing voting surge to defy election polls",
+     "zh": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
+     "short": "西首相寄望左翼逆转",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-27T17:15:35.000Z"
+    },
+    "dec205c28471": {
+     "id": "dec205c28471",
+     "title": "Spain election live: Turnout hits record high in pivotal vote as far right eyes power",
+     "zh": "西班牙大选投票率创历史新高，极右翼或上台",
+     "short": "西班牙大选投票率创新高",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T16:40:41.000Z"
+    },
+    "87600e6efb33": {
+     "id": "87600e6efb33",
+     "title": "Spanish election dominated by housing issues and potential far-right gains",
+     "zh": "西班牙大选受住房议题及极右翼潜在斩获主导",
+     "short": "西大选关注住房议题",
+     "url": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T14:10:19.000Z"
+    },
+    "b83ef62b044f": {
+     "id": "b83ef62b044f",
+     "title": "Spanish far-right leader tells people to ‘vote without fear’",
+     "zh": "西班牙极右翼领导人呼吁民众“无畏投票”",
+     "short": "西极右翼呼吁投票",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T14:57:25.000Z"
+    }
+   },
+   "name": "西班牙大选与政局",
+   "en": "Spain general election right wing",
+   "wiki": "Spanish general election",
+   "cat": "world",
+   "last": "2026-11-29T17:41:24.573Z",
+   "hidden": false,
+   "short": "西班牙大选与极右翼动向",
+   "key": "首相桑切斯面临严峻挑战",
+   "overview": "西班牙举行创历史高投票率的提前大选，保守派人民党有望胜出，极右翼Vox党或将参政，住房危机与生活成本成核心议题。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+    "credit": "BBC World",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 4,
+    "stories": 8,
+    "gdelt": {
+     "ratio": 4.6,
+     "share": 0.2008
+    },
+    "wiki": {
+     "title": "Spanish general election",
+     "views": 5,
+     "ratio": 1.7
+    },
+    "at": "2026-11-29T17:46:02.294Z"
+   }
+  },
+  {
+   "id": "aa5dd4e3",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "aa5dd4e3-1",
+     "t": "亚太与欧美股市反弹",
+     "ids": [
+      "6b07f0030e67",
+      "6abe63511d9c",
+      "4e084fa75c12",
+      "3c13c9223d94"
+     ],
+     "w": {
+      "short": "全球股市强劲反弹",
+      "key": "全球金融市场与股市迎来反弹，科技股与人工智能股领涨。",
+      "title": "全球金融市场与股市反弹：亚太与欧美股市全面回升",
+      "summary": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，亚太、欧洲和美股市场均显著回升。科技股和人工智能相关股份成为本轮反弹的主要领涨动力。与此同时，投资者对美联储未来利率政策及通胀的担忧依然存在。",
+      "common": [
+       {
+        "t": "全球股市与亚太地区迎来反弹",
+        "src": [
+         "VT Markets",
+         "France 24",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "科技股表现领先并带动市场回升",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "市场正面临美联储潜在加息及通胀的关注",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "现货黄金价格突破3650美元，白银也大幅飙升。",
+        "src": "Kitco"
+       },
+       {
+        "t": "华尔街三大股指开盘大幅走高，纳斯达克指数开盘上涨1.5%。",
+        "src": "TradingView"
+       },
+       {
+        "t": "投资者正密切等待即将发布的美国就业数据。",
+        "src": "VT Markets"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "TradingView"
+        ],
+        "t": "股市的复苏似乎是技术性的，此前引发市场恐慌的根本问题仍然没有得到解答。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "TradingView"
+        ],
+        "t": "投资者认为此前进入上周五的抛售过度了，接下来可能会是一个稳步推升的过程。"
+       }
+      ],
+      "unknown": "目前尚不清楚周五的涨幅能否持续以及人工智能交易的热情是否真正回归。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与股市迎来反弹，带动周线有望收高。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Kathleen Brooks",
+       "David Morrison"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "6b07f0030e67",
+        "t": "亚太股市反弹 科技股领涨",
+        "says": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。",
+        "same": [
+         "亚太股市反弹",
+         "科技股领涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "6abe63511d9c",
+        "t": "美股强势反弹之际黄金突破3650美元白银飙升",
+        "says": "在科技股领涨的股市反弹带动下，现货黄金和白银价格在美股盘后大幅走高，延续了从近期低点的复苏。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": null
+       },
+       {
+        "id": "4e084fa75c12",
+        "t": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+        "says": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹，华尔街强劲表现带动周线有望收高。",
+        "same": [
+         "亚太股市反弹"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c13c9223d94",
+        "t": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+        "says": "美股在感恩节假期后强势高开，科技与人工智能股份领涨，同时亚洲及欧洲市场也呈现买盘兴趣。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "67d6f2e4",
+     "v": 2,
+     "at": "2026-11-29T08:40:32.499Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Jensen Huang"
+       }
+      ]
+     }
+    },
+    {
+     "id": "aa5dd4e3-2",
+     "t": "黄金白银价格走势与美元预期",
+     "ids": [
+      "05adcce61433",
+      "bed5f9fa90f9",
+      "1c96fe76828e",
+      "740d66451ce3"
+     ]
+    },
+    {
+     "id": "aa5dd4e3-3",
+     "t": "美股震荡与科技板块反弹",
+     "ids": [
+      "d7e4ebb09122",
+      "57c224bace69",
+      "16967bcf845f"
+     ]
+    },
+    {
+     "id": "aa5dd4e3-4",
+     "t": "海湾与新兴市场股市表现",
+     "ids": [
+      "3825a2043a6c",
+      "e320bc17291e"
+     ]
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "6b07f0030e67": {
+     "id": "6b07f0030e67",
+     "title": "Asia-Pac shares rally, tech leads as yields rise, oil gains and investors await US jobs data",
+     "zh": "亚太股市反弹 科技股领涨",
+     "short": "亚太股市反弹科技领涨",
+     "url": "https://www.vtmarkets.com/en-eu/live-updates/asia-pac-shares-rally-tech-leads-as-yields-rise-oil-gains-and-investors-await-us-jobs-data/",
+     "source": "VT Markets",
+     "cat": "finance",
+     "published": "2026-11-28T17:31:55.000Z",
+     "sum": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。目前投资者正密切等待即将发布的美国就业数据。市场整体情绪偏向谨慎乐观。"
+    },
+    "6abe63511d9c": {
+     "id": "6abe63511d9c",
+     "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
+     "zh": "美股强势反弹之际黄金突破3650美元白银飙升",
+     "short": "金价突破3650美元",
+     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:32:39.000Z",
+     "sum": "随着华尔街股市强劲反弹，国际黄金价格突破每盎司3650美元，白银价格也出现显著飙升。贵金属在市场波动中再度受到投资者的青睐。"
+    },
+    "4e084fa75c12": {
+     "id": "4e084fa75c12",
+     "title": "Asia and Europe stocks rally after volatile week",
+     "zh": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+     "short": "亚欧股市经历震荡反弹",
+     "url": "https://www.france24.com/en/video/20261127-asia-and-europe-stocks-rally-after-volatile-week",
+     "source": "France 24",
+     "cat": "finance",
+     "published": "2026-11-27T16:43:55.000Z",
+     "sum": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹。华尔街股市的强劲表现带动全球市场周线有望收高。分析师指出，市场情绪在震荡中正逐步企稳。"
+    },
+    "3c13c9223d94": {
+     "id": "3c13c9223d94",
+     "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility",
+     "zh": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+     "short": "纳斯达克开盘上涨1.5%",
+     "url": "https://www.tradingview.com/news/invezz:9d4501ecc094b:0-nasdaq-opens-1-5-higher-as-us-equities-head-for-weekly-gains-despite-volatility/",
+     "source": "TradingView",
+     "cat": "finance",
+     "published": "2026-11-27T14:44:49.000Z",
+     "sum": "随着市场波动持续，美国股市有望在本周录得涨幅。纳斯达克指数在开盘时上涨1.5%。"
+    },
+    "05adcce61433": {
+     "id": "05adcce61433",
+     "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
+     "zh": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
+     "short": "通胀后黄金守住高位",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
+     "source": "StoneX",
+     "cat": "finance",
+     "published": "2026-11-29T05:49:25.000Z"
+    },
+    "bed5f9fa90f9": {
+     "id": "bed5f9fa90f9",
+     "title": "US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations",
+     "zh": "美联储降息预期升温，美元有望实现周线收涨",
+     "short": "美元有望实现周线收涨",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFc5LVN5MjJ0LXlHdU9ScjVqYmdDSEZmUkJBcUc0X2RQdVpuU3ZXclFuN01UYWd5Rl84WW53NmIxbVdiQmxobjB6UHNMSEkxMVNoYjRUeTY4QTRJM1hyOVRxZjJzRmhkbDBVRG9JM0dvbnE3MWwweE1PemtJMEpZNExqbUpHTFBoODlPd2Via3NiQ1ZjSnZVQXN6WWR5RVNaeXNQZTd0bEVZalhiX0hEWUVXVGlHckhFcVotVFBTdEtnQWFTcGc?oc=5",
+     "source": "Forbes Middle East",
+     "cat": "finance",
+     "published": "2026-11-28T07:32:01.000Z"
+    },
+    "1c96fe76828e": {
+     "id": "1c96fe76828e",
+     "title": "Gold may get a relief rally following the Fed, but Warsh’s tone could still hammer prices lower – BubbleBubble Report’s Colombo",
+     "zh": "美联储决议后黄金或迎反弹，但言论恐压低价格",
+     "short": "美联储决议牵动金价",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJNeDA1dXJNNGlXVlNfbEg5aXBWZVlhNTRDVnFBSjllblA3c1NWY1JIMUxfY202RC1nMDhEdjRXa25xNGttVVVKWElVYXpKWXc1ZXVNaTVGYWFqZnBQZEpTR2V1T3VHRW1rN2NSTVZES3J3YndCbTFTYlY5N0g0MWc2MVZ2LURRbTM2Um5aOFpDak9taHVFWDJMNUJPb3g3TmJxWEJMalpwSjRpQ1hMUFJSNnBFMUE?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:03:48.000Z"
+    },
+    "d7e4ebb09122": {
+     "id": "d7e4ebb09122",
+     "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+     "zh": "人工智能股票动荡与美联储降息担忧：华尔街投资者下周聚焦何方",
+     "short": "华尔街聚焦AI与利率",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
+     "source": "The Times of India",
+     "cat": "finance",
+     "published": "2026-11-29T14:43:00.000Z",
+     "sum": "华尔街投资者正密切关注人工智能板块的动荡局面，以及美联储未来利率政策走向带来的潜在风险。市场情绪受到通胀预期和科技股估值的双重考验，波动性可能加剧。",
+     "img": {
+      "src": "https://static.toiimg.com/thumb/msid-136269605,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "credit": "The Times of India",
+      "kind": "A"
+     }
+    },
+    "57c224bace69": {
+     "id": "57c224bace69",
+     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+     "zh": "美股震荡收高，受人工智能板块反弹提振",
+     "short": "美股震荡收高",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-11-27T22:07:00.000Z",
+     "sum": "经历了一周的剧烈波动后，美国股市最终收高。人工智能相关股票在震荡中回升，缓解了此前市场对科技股估值的担忧。"
+    },
+    "16967bcf845f": {
+     "id": "16967bcf845f",
+     "title": "SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime",
+     "zh": "法国兴业银行：股市3月前难迎持续反弹，建议两项稳健交易",
+     "short": "法兴称股市3月前难涨",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBGNy1JT1VxU09pQ1NVR1JsNHBDcElLTFRKa3lfbEw2Ml95bXM4a0p2NFo3ZHVNSDhTOURzRmZWVzM2QUUyNnhGcjY5ajdfWllVR2FOZTgwVXp3UU10SkdmMmhYNWpKdkZOUzBKQXluYm9ESDNacktSaXhOOEhUcVk2VUt3LUd0STB2ckY5S3hfVld0dzVKQW9nY2U2a24yUFdWZzJGdw?oc=5",
+     "source": "Business Insider",
+     "cat": "finance",
+     "published": "2026-11-29T15:10:00.000Z"
+    },
+    "740d66451ce3": {
+     "id": "740d66451ce3",
+     "title": "Gold, silver prices outlook: US jobs data, Fed signals to test recovery next week",
+     "zh": "黄金与白银价格展望：美国就业数据与美联储信号将考验市场复苏",
+     "short": "金银价格面临考验",
+     "url": "https://english.mathrubhumi.com/news/money/gold-silver-price-outlook-us-jobs-data-bullion-recovery-pti6l2l9z1i",
+     "source": "Mathrubhumi English",
+     "cat": "finance",
+     "published": "2026-11-29T14:31:12.000Z",
+     "sum": "贵金属市场正等待美国最新就业数据以及美联储的政策暗示，这些因素将直接测试近期金银价格的复苏动能。宏观经济数据的表现将决定贵金属的短期走向。",
+     "img": {
+      "src": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vfu7nmehsgrrd9mpq7/0/gold-silver-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+      "credit": "Mathrubhumi English",
+      "kind": "A"
+     }
+    },
+    "3825a2043a6c": {
+     "id": "3825a2043a6c",
+     "title": "Emerging markets will overtake developed economies by 2034, report says",
+     "zh": "报告称新兴市场经济体将在2034年前超越发达经济体",
+     "short": "新兴市场将超发达国",
+     "url": "https://www.reuters.com/world/china/emerging-markets-will-overtake-developed-economies-by-2034-report-says-2026-11-29/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-11-29T15:04:12.000Z",
+     "sum": "最新报告预测，新兴市场经济体的整体规模有望在2034年之前超越发达经济体。这一趋势预示着全球经济重心的长期转移。未来十年内，发展中国家在全球贸易和投资中的角色将更加关键。"
+    },
+    "e320bc17291e": {
+     "id": "e320bc17291e",
+     "title": "Most Gulf stock markets close higher, buoyed by gains in global markets and gold",
+     "zh": "海湾股市多数收高，受全球市场与黄金涨势提振",
+     "short": "海湾股市随全球涨",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBbTY2eW5uQ0w5ZENXZFNSdTk4TVdHRHpjYmtKMUhlaDRMUURoMHJTbWpfTEV0Z0I1ZDJrZFZDcFNGVGd4LUdQWHVlNjBZeGNzdWhmZjZIcTFJMDY0X2hYdlZaUkNIOHF5WElKOWQtdw?oc=5",
+     "source": "صحيفة مال",
+     "cat": "finance",
+     "published": "2026-11-29T15:12:15.000Z"
+    }
+   },
+   "name": "全球金融市场与股市反弹",
+   "en": "Global stock market rebound Fed rates",
+   "wiki": "Stock market index",
+   "cat": "finance",
+   "last": "2026-11-29T17:41:24.573Z",
+   "hidden": false,
+   "short": "全球股市集体反弹",
+   "key": "科技股领涨全球股市反弹",
+   "overview": "经历近期抛售后，周五全球股市迎来集体反弹，亚太、欧洲和美股市场均显著回升，科技与人工智能板块成为主要领涨动力。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/960px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Carlos Delgado · Wikimedia Commons · CC BY-SA 3.0",
+    "kind": "B"
+   },
+   "heat": {
+    "score": 4,
+    "sources": 12,
+    "stories": 13,
+    "gdelt": null,
+    "wiki": {
+     "title": "Stock market index",
+     "views": 150,
+     "ratio": 0.6
+    },
+    "at": "2026-11-29T17:46:18.781Z"
+   }
+  },
+  {
+   "id": "6e80af0b",
+   "first": "2026-11-29T17:41:24.573Z",
+   "lines": [
+    {
+     "id": "6e80af0b-1",
+     "t": "缅甸各地空袭造成重大平民伤亡",
+     "ids": [
+      "cc903cae5edf",
+      "f95296a983c8",
+      "ad4c03cb78f8",
+      "36226212355e",
+      "1982eddaed64"
+     ],
+     "w": {
+      "short": "缅甸各地空袭死伤重",
+      "key": "缅甸军方近期空袭婚礼场地、学校与民宅，造成数十名平民死亡。",
+      "title": "缅甸各地密集空袭造成重大平民伤亡",
+      "summary": "缅甸军方近日对多地发动空袭与炮击，其中针对若开邦、克耶邦及马圭省等地的攻击波及婚礼场地、学校和住宅区。袭击造成数十名平民丧生及多人受伤，引发地方组织与国际关注。目前军方尚未对相关指控作出即时回应。",
+      "common": [
+       {
+        "t": "缅甸军方空袭造成数十人死亡",
+        "src": [
+         "Al Jazeera",
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "袭击目标包括婚礼场地与平民区",
+        "src": [
+         "Al Jazeera",
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "军方过去曾指责抵抗力量为恐怖分子并声称只攻击合法目标",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "若开邦姆劳乌的袭击包括下午和晚上的两次轰炸",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Al Jazeera",
+         "CNA Asia",
+         "The Straits Times"
+        ],
+        "t": "地方救援人员与反对派组织指责军方蓄意攻击平民并犯下战争罪。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "军方以往则坚称其仅针对战争中的合法目标，并反指抵抗力量为恐怖分子。"
+       }
+      ],
+      "unknown": "各方报道的精确伤亡总数存在差异，且独立媒体尚无法全面核实所有伤亡数字。",
+      "impact": {
+       "my": null,
+       "sea": "缅甸内战持续升级并造成大量平民伤亡，再次凸显东盟在落实和平共识上面临的严峻挑战。",
+       "world": null
+      },
+      "people": [
+       "Aung San Suu Kyi",
+       "Wai Hun Aung"
+      ],
+      "photo": "destroyed buildings and debris from airstrike",
+      "per": [
+       {
+        "id": "cc903cae5edf",
+        "t": "缅甸空袭造成至少70名平民死亡",
+        "says": "缅甸军方在多日的全国空袭中轰炸了婚礼场地、居民区和学校，造成大量平民伤亡。",
+        "same": [
+         "空袭造成平民死伤",
+         "袭击婚礼学校"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "f95296a983c8",
+        "t": "缅甸周末空袭造成的死亡人数上升至50人",
+        "says": "周末的军事空袭导致死亡人数上升至约50人，炸弹击中了战乱国家的婚礼场地和市场。",
+        "same": [
+         "空袭造成平民死伤",
+         "袭击婚礼学校"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "ad4c03cb78f8",
+        "t": "缅甸军方空袭若开邦与克耶邦，造成数十人死亡",
+        "says": "缅甸军方在若开邦与克耶邦的反叛武装控制区发动空袭与炮击，造成数十人死伤。",
+        "same": [
+         "空袭造成平民死伤",
+         "袭击婚礼学校"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "36226212355e",
+        "t": "缅甸多起空袭据报造成数十人死亡",
+        "says": "缅甸发生多起据报造成数十人死亡的空袭事件。",
+        "same": [
+         "空袭造成平民死伤"
+        ],
+        "view": null
+       },
+       {
+        "id": "1982eddaed64",
+        "t": "缅甸婚礼场地遭空袭造成重大死伤",
+        "says": "缅甸的婚礼场地遭到空袭，引发重大人员伤亡。",
+        "same": [
+         "袭击婚礼学校"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "77a2b4f0",
+     "v": 2,
+     "at": "2026-11-29T17:42:42.288Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--XeMfeIkW--/c_crop,h_720,w_1280,x_0,y_66/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/29/ap26333204132393.jpg?itok=qLhUlZyL",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "663125951d2b"
+   ],
+   "stories": {
+    "cc903cae5edf": {
+     "id": "cc903cae5edf",
+     "title": "Myanmar air raids kill at least 70 civilians, including children",
+     "zh": "缅甸空袭造成至少70名平民死亡",
+     "short": "缅甸空袭致70死",
+     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "sea",
+     "published": "2026-11-29T17:32:53.000Z",
+     "sum": "缅甸军方在多日的全国空袭中轰炸了婚礼现场、居民区和学校，造成至少70名平民（包括儿童）死亡。冲突持续升级引发地区人道主义关切。"
+    },
+    "f95296a983c8": {
+     "id": "f95296a983c8",
+     "title": "Death toll from Myanmar weekend airstrikes rises to 50",
+     "zh": "缅甸周末空袭造成的死亡人数上升至50人",
+     "short": "缅甸空袭死伤增至50",
+     "url": "https://www.channelnewsasia.com/asia/myanmar-military-airstrikes-death-toll-6590861",
+     "source": "CNA Asia",
+     "cat": "sea",
+     "published": "2026-11-29T15:05:30.000Z",
+     "sum": "缅甸周末发生的空袭事件导致死亡人数已上升至约50人。此前，该国战乱地区的婚礼举办地点和集市遭到炸弹袭击。这凸显了当地日益严峻的安全危机与平民面临的严重威胁。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--XeMfeIkW--/c_crop,h_720,w_1280,x_0,y_66/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/29/ap26333204132393.jpg?itok=qLhUlZyL",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
+    },
+    "ad4c03cb78f8": {
+     "id": "ad4c03cb78f8",
+     "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
+     "zh": "缅甸军方空袭若开邦与克耶邦，造成数十人死亡",
+     "short": "缅甸军方空袭致数十死",
+     "url": "https://www.straitstimes.com/asia/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
+     "source": "The Straits Times",
+     "cat": "sea",
+     "published": "2026-11-29T08:22:10.000Z",
+     "sum": "缅甸军方在若开邦和克耶邦发动空袭及炮击，造成数十人死伤。当地居民和救援人员证实了相关袭击事件。这显示出缅甸内乱持续升级。"
+    },
+    "36226212355e": {
+     "id": "36226212355e",
+     "title": "Dozens reported killed in series of Myanmar air attacks",
+     "zh": "缅甸多起空袭据报造成数十人死亡",
+     "short": "缅甸空袭数十人死",
+     "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "sea",
+     "published": "2026-11-28T17:29:28.000Z"
+    },
+    "1982eddaed64": {
+     "id": "1982eddaed64",
+     "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+     "zh": "缅甸婚礼场地遭空袭造成重大死伤",
+     "short": "缅甸婚礼遭空袭多人死伤",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "sea",
+     "published": "2026-11-28T15:59:08.000Z"
+    },
+    "663125951d2b": {
+     "id": "663125951d2b",
+     "title": "Myanmar nationalists protest against UN court’s genocide ruling",
+     "zh": "缅甸民族主义者抗议联合国法院的灭绝种族裁决",
+     "short": "缅甸抗议国际法院裁决",
+     "url": "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling",
+     "source": "The Straits Times",
+     "cat": "sea",
+     "published": "2026-11-29T07:35:00.000Z"
+    }
+   },
+   "name": "缅甸空袭与冲突灾难",
+   "en": "Myanmar airstrikes civilian casualties",
+   "wiki": "Myanmar civil war",
+   "cat": "world",
+   "last": "2026-11-29T17:41:24.573Z",
+   "hidden": false,
+   "short": "缅甸空袭平民伤亡惨重",
+   "key": "军方空袭多地致数十名平民伤亡",
+   "overview": "缅甸军方近日对若开邦、克耶邦及马圭省等地的反叛武装控制区发动空袭与炮击，轰炸波及婚礼场地、学校和住宅区，造成数十人平民丧生及多人受伤，引发国际关注。",
+   "minorText": [
+    "缅甸民族主义者抗议联合国法院的灭绝种族裁决"
+   ],
+   "links": [],
+   "img": null
+  },
+  {
+   "id": "7292b98c",
+   "first": "2026-11-29T17:41:24.573Z",
+   "lines": [
+    {
+     "id": "7292b98c-1",
+     "t": "地中海难民获救与登陆克里特岛",
+     "ids": [
+      "1d57d035ac9b",
+      "605dbab21450",
+      "05458544ecca",
+      "0bd98c198885"
+     ]
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "1d57d035ac9b": {
+     "id": "1d57d035ac9b",
+     "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+     "zh": "希腊克里特岛外海搜救超千名难民",
+     "short": "希腊外海救千名难民",
+     "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T17:35:01.000Z"
+    },
+    "605dbab21450": {
+     "id": "605dbab21450",
+     "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
+     "zh": "希腊克里特岛迎大规模难民潮，海岸警卫队救起千人",
+     "short": "希腊克里特岛迎难民潮",
+     "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T15:51:34.000Z"
+    },
+    "05458544ecca": {
+     "id": "05458544ecca",
+     "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+     "zh": "数百名难民在希腊海域获救，两日内已有两人不幸遇难",
+     "short": "大批难民涌入希腊海域",
+     "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T21:34:07.000Z"
+    },
+    "0bd98c198885": {
+     "id": "0bd98c198885",
+     "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
+     "zh": "两天内逾1200名难民抵达希腊克里特岛",
+     "short": "千名难民抵达希腊",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU9LVnpJZzNNaUw1bVdYSWdDVkJOSDZ5eFJGZlZlZXNqZVByS3UyS0NBY0p4Ym9kVVg0T0xFWUxtTUhmQnNHSmRXNFlPcWs3dG44YXBEbVA2WmJ0X2V4MW5Xd3RDRGRkYlloNHZBQkZGWFFBMERuNXA2WjdSc2VrV0dQSFllbVFKLXFWQlEzWm9WaU91SjBYa3JqTGdYdHdaYVQzR0hoQnhrVlE?oc=5",
+     "source": "AP News",
+     "cat": "world",
+     "published": "2026-11-28T17:44:00.000Z"
+    }
+   },
+   "name": "希腊克里特岛难民潮",
+   "en": "Greece Crete migrant rescue",
+   "wiki": "European migrant crisis",
+   "cat": "world",
+   "last": "2026-11-29T17:41:24.573Z",
+   "hidden": false
   },
   {
    "id": "83cfaa42",
@@ -1462,85 +2700,122 @@
     },
     {
      "id": "83cfaa42-4",
-     "t": "海湾航运安全与袭击",
+     "t": "伊朗与美国军事摩擦",
      "ids": [
       "a3f251e0ff5f",
       "06249cee5e7f",
       "276e911c487e",
-      "3aeba5acc6f2"
+      "3aeba5acc6f2",
+      "9e2509034c66",
+      "e92cdff21d36",
+      "7bceaa832e2d"
      ],
      "w": {
-      "short": "霍尔木兹海峡袭击",
-      "key": "美军无人机袭击海峡渔船引发关注",
-      "title": "中东局势紧张：霍尔木兹海峡发生渔船遭袭击事件",
-      "summary": "中东冲突持续之际，霍尔木兹海峡的安全局势进一步恶化。伊朗方面称一艘渔船在海峡遭美军无人机袭击，同时该海域也发生了油轮触雷起火事件，航运安全面临严峻挑战。",
+      "short": "美伊军事摩擦与海湾局势",
+      "key": "伊朗被指在针对美军的袭击中使用星链网络，引发太空探索技术公司关注",
+      "title": "中东局势升级：伊朗与美国军事摩擦及星链网络争议",
+      "summary": "中东冲突持续，伊朗与美国在霍尔木兹海峡及军事层面摩擦不断，伊朗称美军无人机袭击了渔船。与此同时，有报道指出伊朗在针对美军的袭击中非法使用了星链网络，引发了太空探索技术公司及总裁埃隆·马斯克的强烈反应并采取了限制措施。外交解决努力目前陷入僵局。",
       "common": [
        {
-        "t": "伊朗军方称一艘渔船在霍尔木兹海峡遭到美国无人机袭击。",
+        "t": "伊朗被指在对美袭击中使用星链",
         "src": [
-         "Free Malaysia Today",
-         "Al Jazeera"
+         "The Verge",
+         "Rappler",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "太空探索技术公司总裁埃隆·马斯克对此感到愤怒",
+        "src": [
+         "The Verge",
+         "Rappler"
         ]
        }
       ],
       "single": [
        {
-        "t": "伊朗表示只要华盛顿同意其诉求，霍尔木兹海峡可能在两天内重新开放。",
+        "t": "伊朗称美国无人机在霍尔木兹海峡袭击了一艘渔船",
         "src": "Free Malaysia Today"
        },
        {
-        "t": "伊朗海军称一艘油轮在触雷后起火燃烧。",
+        "t": "霍尔木兹海峡油轮触雷起火",
         "src": "Al Jazeera"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚霍尔木兹海峡的具体封锁状态及各项外交解决努力的最终走向。",
+      "unknown": "目前尚不清楚国防部长皮特·海格塞斯是否收到了关于伊朗军事使用星链的机密报告。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "中东海湾局势紧张和航运受阻对全球能源供应及海上运输安全造成了直接影响。"
+       "world": "中东军事冲突与关键能源通道的对峙加剧了全球地缘政治紧张局势，并引发了民用卫星网络在冲突地区被滥用的监管审视。"
       },
-      "people": [],
-      "photo": "container ship in strait",
+      "people": [
+       "Elon Musk",
+       "Pete Hegseth"
+      ],
+      "photo": "military drone",
       "per": [
        {
         "id": "a3f251e0ff5f",
         "t": "伊朗称美国无人机在霍尔木兹海峡袭击一艘渔船",
-        "says": "伊朗称美军无人机袭击了一艘载有三人的渔船，并表示若美国同意其要求，海峡或可在两天内开放。",
-        "same": [
-         "美军无人机袭击渔船"
-        ],
+        "says": "伊朗称一架美国无人机在霍尔木兹海峡袭击了一艘载有三人的渔船。外交解决努力已陷入僵局。",
+        "same": [],
         "view": null
        },
        {
         "id": "06249cee5e7f",
         "t": "霍尔木兹海峡油轮触雷起火",
-        "says": "伊朗军方证实美军无人机袭击了锡里克海岸附近的渔船，且伊朗海军称一艘油轮触雷起火。",
-        "same": [
-         "美军无人机袭击渔船"
-        ],
+        "says": "伊朗军方称一架美国无人机在锡里克海岸附近袭击了一艘渔船，此前伊朗海军称一艘油轮触雷起火。",
+        "same": [],
         "view": null
        },
        {
         "id": "276e911c487e",
         "t": "美国美军拦截并瘫痪一艘试图突破伊朗海上封锁的商船",
-        "says": "Al Jazeera进行了相关实时滚动报道。",
+        "says": "",
         "same": [],
         "view": null
        },
        {
         "id": "3aeba5acc6f2",
         "t": "美军称拦截并瘫痪一艘试图突破伊朗封锁的商船",
-        "says": "Al Jazeera对海湾局势进行了持续跟踪报道。",
+        "says": "",
         "same": [],
+        "view": null
+       },
+       {
+        "id": "9e2509034c66",
+        "t": "报道称伊朗在对美战争中曾使用星链",
+        "says": "伊朗在对美军事基地的袭击中使用了星链卫星，这让总裁埃隆·马斯克感到愤怒，太空探索技术公司随后收紧了身份验证要求。",
+        "same": [
+         "伊朗在对美袭击中使用星链"
+        ],
+        "view": null
+       },
+       {
+        "id": "e92cdff21d36",
+        "t": "报道称伊朗在袭击美军时使用了星链网络",
+        "says": "在美以对伊朗发动打击后，伊朗在对美军的袭击中使用了星链服务，引发总裁埃隆·马斯克的强烈不满与公司审查。",
+        "same": [
+         "伊朗在对美袭击中使用星链"
+        ],
+        "view": null
+       },
+       {
+        "id": "7bceaa832e2d",
+        "t": "报道称伊朗在针对美国的军事行动中使用星链服务",
+        "says": "",
+        "same": [
+         "伊朗在对美袭击中使用星链"
+        ],
         "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "fba7f713",
+     "sig": "dcfc48e9",
      "v": 2,
-     "at": "2026-11-29T08:39:35.174Z",
+     "at": "2026-11-29T17:41:59.290Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/57faf245-strait-of-hormuz.jpg",
       "credit": "Free Malaysia Today",
@@ -1549,17 +2824,229 @@
     },
     {
      "id": "83cfaa42-5",
-     "t": "加沙与也门冲突进展",
+     "t": "加沙冲突与无国界医生伤亡",
      "ids": [
       "6fb0ee140367",
       "118fbae784b2"
+     ]
+    },
+    {
+     "id": "83cfaa42-6",
+     "t": "以色列政坛组阁与内塔尼亚胡提议",
+     "ids": [
+      "e37e606649ed",
+      "e4a8e88b1b7d",
+      "b90554438315",
+      "5d848cfe6c68",
+      "184ee87b88a0",
+      "993c82de58c2",
+      "0742996d31d0",
+      "a2ab8d77af59"
+     ],
+     "w": {
+      "short": "以政坛领导人会面商讨组阁",
+      "key": "内塔尼亚胡提议组建轮替总理政府，以打破以色列大选后的政治僵局。",
+      "title": "以色列政坛陷入僵局：内塔尼亚胡提议与埃森科特轮流担任总理",
+      "summary": "以色列看守总理内塔尼亚胡与政坛对手埃森科特举行会谈，双方就组建全国团结政府及轮流担任总理的提议展开讨论。由于上月大选后两大阵营均未能在120个议席中取得多数席位，埃森科特正面临12月6日的组阁期限。尽管双方进行了务实会谈，但重大分歧依然存在。",
+      "common": [
+       {
+        "t": "以色列看守总理内塔尼亚胡与政坛对手埃森科特举行会谈以打破僵局。",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World",
+         "联合早报"
+        ]
+       },
+       {
+        "t": "内塔尼亚胡提议组建全国团结政府，并让埃森科特先担任总理，随后进行轮替。",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World",
+         "联合早报"
+        ]
+       },
+       {
+        "t": "在10月下旬的大选后，两大政治阵营均未能获得过半数议席。",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World",
+         "联合早报"
+        ]
+       },
+       {
+        "t": "埃森科特被总统赫尔佐格授权组阁，须在12月6日之前完成。",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World",
+         "联合早报"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "以色列媒体报道称，由于严重分歧持续，双方谈判团队暂无进一步会谈计划。",
+        "src": "BBC World"
+       },
+       {
+        "t": "埃森科特此前指责利库德集团在组阁谈判中拖延时间，企图引发新选举。",
+        "src": "BBC World"
+       },
+       {
+        "t": "埃森科特已与民主党和以色列家园党签署了单独的联合组阁协议。",
+        "src": "联合早报"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World",
+         "联合早报"
+        ],
+        "t": "认为内塔尼亚胡提出轮流担任总理的让步，是为了打破选举僵局并争取利库德集团加入新政府的机会。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "联合早报"
+        ],
+        "t": "埃森科特阵营内部对是否接受内塔尼亚胡的提议存在分歧，部分领导人持反对态度。"
+       }
+      ],
+      "unknown": "目前尚不清楚内塔尼亚胡的具体轮替总理方案中，双方各自担任总理的详细任期时长如何分配。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "e37e606649ed",
+        "t": "以色列领导层对手在联合政府谈判中面临严重分歧",
+        "says": "内塔尼亚胡提议由埃森科特担任总理，自己担任副总理兼轮替总理，两人在特拉维夫进行了会谈以弥合分歧。",
+        "same": [
+         "组建团结政府",
+         "面临严重分歧"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "e4a8e88b1b7d",
+        "t": "以色列领导层对手讨论分歧，但报道称暂无进一步会谈计划",
+        "says": "内塔尼亚胡与埃森科特举行会谈商讨轮替总理方案，但希伯来语媒体称严重差距依然存在，暂无下一步会谈计划。",
+        "same": [
+         "大选未获多数",
+         "轮替总理"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "b90554438315",
+        "t": "以色列政治对手内塔尼亚胡与埃森科特会面讨论组阁",
+        "says": "双方会面讨论组阁事宜。",
+        "same": [
+         "会面讨论组阁"
+        ],
+        "view": null
+       },
+       {
+        "id": "5d848cfe6c68",
+        "t": "以色列领导层对手举行关键会谈以打破选举僵局",
+        "says": "双方举行关键会谈以打破选举僵局。",
+        "same": [
+         "打破选举僵局"
+        ],
+        "view": null
+       },
+       {
+        "id": "184ee87b88a0",
+        "t": "内塔尼亚胡提议组建轮替总理联合政府",
+        "says": "内塔尼亚胡提议让埃森科特先担任总理，双方会面寻求弥合分歧，但埃森科特阵营内部对此反应不一。",
+        "same": [
+         "埃森科特先当总理",
+         "12月6日期限"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "993c82de58c2",
+        "t": "内塔尼亚胡提议埃森科特轮流任总理",
+        "says": "内塔尼亚胡提议与埃森科特轮流担任总理。",
+        "same": [
+         "轮流任总理"
+        ],
+        "view": null
+       },
+       {
+        "id": "0742996d31d0",
+        "t": "内塔尼亚胡提议轮流担任以色列总理",
+        "says": "内塔尼亚胡提出轮流担任总理的提议。",
+        "same": [
+         "轮流担任总理"
+        ],
+        "view": null
+       },
+       {
+        "id": "a2ab8d77af59",
+        "t": "内塔尼亚胡提议与埃森科特轮流担任以色列总理",
+        "says": "内塔尼亚胡提出与埃森科特轮流担任总理的方案。",
+        "same": [
+         "轮流担任总理"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "a6581fc2",
+     "v": 2,
+     "at": "2026-11-29T17:41:31.773Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/75efaa99-58e8-4bcb-9cdb-b1f955bdcb30-EPA-Images---Israel---Eisenkot---Netanyahu---10112026.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "83cfaa42-7",
+     "t": "以色列极端言论与定居者冲突",
+     "ids": [
+      "a655c3bd5e68",
+      "76369970e495",
+      "76086d354142"
+     ]
+    },
+    {
+     "id": "83cfaa42-8",
+     "t": "呼吁巴勒斯坦举行选举",
+     "ids": [
+      "daa1b0777daf",
+      "ce8a6cac762f",
+      "403512e66bdd"
+     ]
+    },
+    {
+     "id": "83cfaa42-9",
+     "t": "伊拉克边境安全与警告",
+     "ids": [
+      "41179e81519d",
+      "4613dbf7c153",
+      "9072a95d823b",
+      "9716ca0a7367"
      ]
     }
    ],
    "minor": [
     "1750853b8f8d",
     "21cb030d8b53",
-    "16d0c819285a"
+    "16d0c819285a",
+    "7c1257e880cd"
    ],
    "stories": {
     "f37901791947": {
@@ -1791,27 +3278,261 @@
      "source": "Free Malaysia Today",
      "cat": "world",
      "published": "2026-11-28T09:08:37.000Z"
+    },
+    "9e2509034c66": {
+     "id": "9e2509034c66",
+     "title": "Iran reportedly used Starlink in war with US",
+     "zh": "报道称伊朗在对美战争中曾使用星链",
+     "short": "传伊朗战时曾用星链",
+     "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+     "source": "The Verge",
+     "cat": "world",
+     "published": "2026-11-29T16:07:29.000Z",
+     "sum": "有报道称，伊朗在与美国的早期冲突中利用星链卫星协助袭击美军基地。该事件据指激怒了太空探索技术公司总裁马斯克，随后该公司收紧了身份验证要求。",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    "e92cdff21d36": {
+     "id": "e92cdff21d36",
+     "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+     "zh": "报道称伊朗在袭击美军时使用了星链网络",
+     "short": "传伊朗袭击美军用星链",
+     "url": "https://www.rappler.com/world/middle-east/iran-used-starlink-attacks-usa-forces/",
+     "source": "Rappler",
+     "cat": "world",
+     "published": "2026-11-29T05:29:38.000Z",
+     "sum": "据华盛顿邮报报道，伊朗在针对美军的袭击中使用了星链卫星互联网服务。在乌克兰和中东战事背景下，星链在冲突地区的运用及其管辖权问题再次受到国际社会的严格审视。"
+    },
+    "7bceaa832e2d": {
+     "id": "7bceaa832e2d",
+     "title": "Iran reportedly used Starlink in military operations against U.S.",
+     "zh": "报道称伊朗在针对美国的军事行动中使用星链服务",
+     "short": "传伊朗用星链对付美军",
+     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "source": "TechCrunch",
+     "cat": "world",
+     "published": "2026-11-28T22:28:01.000Z"
+    },
+    "7c1257e880cd": {
+     "id": "7c1257e880cd",
+     "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+     "zh": "受通胀与制裁打击，伊朗里亚尔兑美元汇率跌至300万历史新低",
+     "short": "伊朗货币创历史新低",
+     "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-11-28T19:34:42.000Z",
+     "sum": "受严厉制裁与恶性通胀双重打击，伊朗货币里亚尔兑美元汇率跌破300万大关，创下历史新低。该国经济长期面临外部压力，民生状况进一步恶化。"
+    },
+    "e37e606649ed": {
+     "id": "e37e606649ed",
+     "title": "Israel leadership rivals face deep divide at coalition talks",
+     "zh": "以色列领导层对手在联合政府谈判中面临严重分歧",
+     "short": "以领导层谈判分歧深",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/israel-leadership-rivals-face-deep-divide-at-coalition-talks",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-29T15:08:21.000Z"
+    },
+    "e4a8e88b1b7d": {
+     "id": "e4a8e88b1b7d",
+     "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+     "zh": "以色列领导层对手讨论分歧，但报道称暂无进一步会谈计划",
+     "short": "以领导层分歧难合",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-11-29T14:47:03.000Z"
+    },
+    "b90554438315": {
+     "id": "b90554438315",
+     "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
+     "zh": "以色列政治对手内塔尼亚胡与埃森科特会面讨论组阁",
+     "short": "以政坛对手会面谈组阁",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T07:41:15.000Z"
+    },
+    "5d848cfe6c68": {
+     "id": "5d848cfe6c68",
+     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+     "zh": "以色列领导层对手举行关键会谈以打破选举僵局",
+     "short": "以政坛将举行关键会谈",
+     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-11-29T07:19:21.000Z"
+    },
+    "184ee87b88a0": {
+     "id": "184ee87b88a0",
+     "title": "Netanyahu proposes unity government with rotating premiership",
+     "zh": "内塔尼亚胡提议组建轮替总理联合政府",
+     "short": "内塔尼亚胡提议组阁",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1V1UDlvcUNWXzFMR1Bnemp3Q3FYNmJNYWxWdWU3ZDZCQWlXUTUtMVhEQ3YxSGtoQkRZYzYyZ1Zvb0lCMlFjX2pQSmdFN0JNWGpkcEFRSjh3LTdPUV96aEtyTm4xRjdldS1CajV6bW1FM2ZoMGRELUdLdTVnNC1BWmctaDgwOXV3Z2dRYUhMY240NWRxdVVJMG5GUG4?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-11-29T00:02:54.000Z"
+    },
+    "993c82de58c2": {
+     "id": "993c82de58c2",
+     "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+     "zh": "内塔尼亚胡提议埃森科特轮流任总理",
+     "short": "内塔尼亚胡提议轮流执政",
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T16:52:58.000Z"
+    },
+    "0742996d31d0": {
+     "id": "0742996d31d0",
+     "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+     "zh": "内塔尼亚胡提议轮流担任以色列总理",
+     "short": "内塔尼亚胡提议轮流执政",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T17:10:25.000Z"
+    },
+    "a2ab8d77af59": {
+     "id": "a2ab8d77af59",
+     "title": "Netanyahu offers to rotate Israeli premiership with Eisenkot",
+     "zh": "内塔尼亚胡提议与埃森科特轮流担任以色列总理",
+     "short": "内塔尼亚胡提议轮流执政",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/netanyahu-offers-to-rotate-israeli-premiership-with-eisenkot",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-28T22:11:00.000Z"
+    },
+    "a655c3bd5e68": {
+     "id": "a655c3bd5e68",
+     "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+     "zh": "以色列政客誓言在阿克萨清真寺建犹太神庙",
+     "short": "以政客拟建犹太神庙",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T17:20:51.000Z"
+    },
+    "76369970e495": {
+     "id": "76369970e495",
+     "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
+     "zh": "以极右翼部长赞赏寻求对巴勒斯坦人死刑",
+     "short": "以色列寻求死刑判决",
+     "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-29T16:46:57.000Z"
+    },
+    "76086d354142": {
+     "id": "76086d354142",
+     "title": "Israeli settlers assault Spanish journalist as troops stand by",
+     "zh": "以色列定居者在军方注视下袭击西班牙记者",
+     "short": "以定居者袭击记者",
+     "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T15:58:52.000Z"
+    },
+    "daa1b0777daf": {
+     "id": "daa1b0777daf",
+     "title": "Eight European countries call on Palestinian Authority to hold elections",
+     "zh": "八个欧洲国家呼吁巴勒斯坦权力机构举行选举",
+     "short": "八国促巴勒斯坦选举",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-29T04:40:10.000Z"
+    },
+    "ce8a6cac762f": {
+     "id": "ce8a6cac762f",
+     "title": "France and seven other countries call for Palestinian elections in early 2027",
+     "zh": "法国等八国呼吁巴勒斯坦于2027年初举行选举",
+     "short": "八国促巴国举行选举",
+     "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-11-28T20:04:16.000Z"
+    },
+    "403512e66bdd": {
+     "id": "403512e66bdd",
+     "title": "Eight countries call for Palestinian Authority to hold elections by early 2027",
+     "zh": "八国呼吁巴勒斯坦自治政府在2027年初前举行大选",
+     "short": "八国吁巴国举行大选",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/eight-countries-call-for-palestinian-authority-to-hold-elections-by-early-2027",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-28T22:52:05.000Z"
+    },
+    "41179e81519d": {
+     "id": "41179e81519d",
+     "title": "Iran presses for border security as Iraqi security official visits Tehran",
+     "zh": "伊拉克安全官员访问德黑兰，伊朗敦促加强边境安全合作",
+     "short": "伊拉克官员访伊朗",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-11-29T14:35:44.000Z"
+    },
+    "4613dbf7c153": {
+     "id": "4613dbf7c153",
+     "title": "Iran security chief warns against 'foreigners' impacting economic ties with Iraq",
+     "zh": "伊朗安全主管警告“外国人”不要影响伊拉克经济关系",
+     "short": "伊朗警告外力干预",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2Q1bEw5YmtVZXM5Z3dXT1c2MUpjeTZ4bWkteFZvSjc4RWtZQ0N5RzdNWWhkMlJ1OHFLbWF5RmZGVWwxem41cTdKUXZtSzBRQmRSMDhGQUFxMFRHVVd3ZGFOaWQ2WTdOdVhQMDdsbmZPdGthdHJNSFNwbWw5V2tSRklKRTJ1N3VsbnNGSmlpcTR5LUQ3MlkxYjZQTmJ4TC1IZE9EYkVYM0dTNmh1Q3lFVGc2TVFxaXdUdnFGdkhuNTHSAcABQVVfeXFMT0tkNWxMOWJrVWVzOWd3V09XNjFKY3k2eG1pLXhWb0o3OEVrWUNDeUc3TVloZDJSdThxS21heUZmRlVsMXpuNXE3SlF2bUswUUJkUjA4RkFBcTBUR1VXd2RhTmlkNlk3TnVYUDA3bG5mT3RrYXRyTUhTcG1sOVdrUkZJSkUydTd1bG5zRkppaXE0eS1ENzJZMWI2UE5ieEwtSGRPRGJFWDNHUzZodUN5RVRnNk1RcWl3VHZxRnZIbjUx?oc=5",
+     "source": "NST Online",
+     "cat": "world",
+     "published": "2026-11-29T06:53:04.000Z"
+    },
+    "9072a95d823b": {
+     "id": "9072a95d823b",
+     "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+     "zh": "伊朗警告伊拉克勿成特朗普工具",
+     "short": "伊朗警告伊拉克",
+     "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-11-28T23:57:47.000Z"
+    },
+    "9716ca0a7367": {
+     "id": "9716ca0a7367",
+     "title": "Iran’s security chief warns against ‘foreigners’ impacting ties with Iraq",
+     "zh": "伊朗安全负责人警告防范外国势力破坏伊拉克关系",
+     "short": "伊拉克伊核关系受警告",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/iran-security-chief-warns-against-foreigners-impacting-ties-with-iraq",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-11-28T22:00:04.000Z"
     }
    },
    "name": "中东冲突与海湾局势",
-   "en": "Middle East Strait Hormuz conflict",
-   "wiki": "Strait of Hormuz",
+   "en": "Middle East conflict Iran US drone",
+   "wiki": "Iran–Israel proxy conflict",
    "cat": "world",
-   "last": "2026-11-29T08:38:38.376Z",
+   "last": "2026-11-29T17:41:24.572Z",
    "hidden": false,
    "short": "中东冲突与海湾局势",
-   "key": "海湾航运与炼油厂遭袭，多国局势紧张",
-   "overview": "中东冲突外溢，也门胡塞武装袭击沙特炼油厂，科威特设施遭无人机袭击致死引发外交交涉，霍尔木兹海峡航运安全持续恶化。",
+   "key": "也门与科威特遭袭，美伊摩擦持续升级",
+   "overview": "也门胡塞武装袭击沙特炼油厂，科威特设施遭无人机袭击致意大利人死亡引发外交风波，美伊在霍尔木兹海峡及军事层面摩擦不断，以色列则面临组阁僵局。",
    "minorText": [
     "纪录片揭露加沙医疗系统在战争中崩溃",
     "加沙冬季降雨威胁上千避难所 市政吁更换20万顶帐篷",
-    "库什纳称加沙重建是仁慈之举"
+    "库什纳称加沙重建是仁慈之举",
+    "受通胀与制裁打击，伊朗里亚尔兑美元汇率跌至300万历史新低"
    ],
    "links": [
     {
      "from": "83cfaa42-3",
      "to": "83cfaa42-4",
-     "t": "科威特设施遭袭背景下，霍尔木兹海峡的安全局势也进一步恶化。"
+     "t": "科威特设施遭袭事件中，科威特与意大利指责伊朗涉事，而伊朗则处于高度军事戒备及与美摩擦状态。"
+    },
+    {
+     "from": "83cfaa42-2",
+     "to": "83cfaa42-3",
+     "t": "多国高级官员谴责也门胡塞武装及相关海湾地区的持续袭击事件。"
     }
    ],
    "img": {
@@ -1820,16 +3541,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 2,
-    "sources": 5,
-    "stories": 21,
+    "score": 3,
+    "sources": 11,
+    "stories": 43,
     "gdelt": null,
     "wiki": {
-     "title": "Strait of Hormuz",
-     "views": 1075,
-     "ratio": 0.8
+     "title": "Iran–Israel proxy conflict",
+     "views": 249,
+     "ratio": 1.1
     },
-    "at": "2026-11-29T08:43:41.127Z"
+    "at": "2026-11-29T17:44:50.890Z"
    }
   },
   {
@@ -3302,40 +5023,55 @@
     },
     {
      "id": "3700168d-12",
-     "t": "英伟达芯片对华限制及东南亚影响",
+     "t": "英伟达面临国会质询与禁令影响",
      "ids": [
       "2487d6eb1404",
       "6ed5996d6c40",
       "6dcda87fc24e",
       "b9d884663e8a",
-      "0bff16a62262"
+      "0bff16a62262",
+      "8e2adf05d0e5"
      ],
      "w": {
-      "short": "英伟达暂停东南亚芯片销售",
-      "key": "美国加紧对华限制，英伟达暂停东南亚部分芯片销售",
-      "title": "英伟达暂停向东南亚部分国家销售芯片以配合美国对华限制",
-      "summary": "随着美国加紧切断中国企业获取美国算力的渠道，英伟达已暂停向马来西亚、新加坡、泰国和印度尼西亚等东南亚四国销售部分最先进人工智能芯片。马来西亚等国的数据中心运营商订单被搁置，威胁到当地增长迅速的数据中心市场。不过，部分地区的授权分销商和政府官员表示尚未收到正式通知或未受到实质性干扰。",
+      "short": "英伟达卷入风波",
+      "key": "英伟达暂停东南亚部分芯片销售以配合美国出口管制政策",
+      "title": "英伟达面临国会质询与禁令影响，暂停部分东南亚芯片销售",
+      "summary": "随着美国收紧对华人工智能芯片出口管制，英伟达已暂停向马来西亚、新加坡、泰国和印度尼西亚四个东南亚国家的数据中心运营商销售部分先进芯片。与此同时，英伟达总裁黄仁勋因间谍传闻与中国关系面临美国国会质询，此前他曾短暂辞职后复职。各地企业与政府正密切评估该政策对区域供应链与高科技产业布局的实际冲击。",
       "common": [
        {
-        "t": "英伟达暂停向东南亚部分国家销售芯片",
+        "t": "英伟达面临美国国会质询与出口管制压力",
+        "src": [
+         "纽约时报中文网",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "英伟达暂停向部分东南亚国家销售先进人工智能芯片",
         "src": [
          "纽约时报中文网",
          "Bangkok Post"
+        ]
+       },
+       {
+        "t": "黄仁勋卷入间谍传闻并曾短暂辞职复职",
+        "src": [
+         "纽约时报中文网",
+         "CNA Asia"
         ]
        }
       ],
       "single": [
        {
-        "t": "马来西亚、新加坡、泰国和印度尼西亚的数据中心运营商订单被搁置",
-        "src": "纽约时报中文网"
-       },
-       {
-        "t": "新加坡正就芯片出口限制与本地企业展开接触",
+        "t": "新加坡正与本地企业就美国芯片限制措施进行沟通，评估对供应链的实际冲击。",
         "src": "NST Online"
        },
        {
-        "t": "泰国授权分销商表示未收到英伟达发出的禁令和取消订单通知",
+        "t": "泰国授权分销商英迈表示目前未收到英伟达的禁令或取消订单通知，供应链未受实质性干扰。",
         "src": "Bangkok Post"
+       },
+       {
+        "t": "副总理颜金勇表示辉达供应暂停未获证实，正咨询企业影响。",
+        "src": "联合早报"
        }
       ],
       "views": [
@@ -3344,73 +5080,88 @@
         "src": [
          "纽约时报中文网"
         ],
-        "t": "英伟达暂停对东南亚部分芯片销售，订单被搁置，威胁当地数据中心市场。"
+        "t": "美国商务部的新措施旨在堵住漏洞，若东南亚运营商向中国等高风险企业提供算力，须获得许可证，这威胁到了东南亚增长最快的数据中心市场。"
        },
        {
         "label": "看法 B",
         "src": [
          "Bangkok Post"
         ],
-        "t": "泰国授权分销商表示供应未受实质性干扰，现有订单正常推进。"
+        "t": "部分分销商认为业务主要集中在政府和教育领域，受转口贸易影响相对较小，供应链未受实质性干扰。"
        }
       ],
-      "unknown": "目前尚不清楚此次芯片销售暂停将持续多久。",
+      "unknown": "此次芯片销售暂停将持续多久目前尚不清楚，是一项权宜之计还是长期政策仍待特朗普政府明确。",
       "impact": {
-       "my": "马来西亚的数十亿美元数据中心建设计划和投资可能陷入停滞。",
-       "sea": "威胁到东南亚增长最快的数据中心市场之一，并对供应链带来不确定性。",
-       "world": "影响全球高科技产业布局及美国对华人工智能芯片的出口限制政策。"
+       "my": "马来西亚作为全球规模最宏大的数据中心计划之一，芯片供应中断可能使建设和扩张计划陷入停滞，危及投资并给放贷机构带来压力。",
+       "sea": "威胁到东南亚增长最快的数据中心市场，部分依赖中国科技公司需求的新云服务商面临业务动荡。",
+       "world": "加剧了中美在人工智能与算力领域的竞争，并对全球高科技产业布局与半导体供应链带来不确定性。"
       },
       "people": [
        "Jensen Huang",
        "Alice Huang"
       ],
-      "photo": "AI server chip",
+      "photo": "microchip server",
       "per": [
        {
         "id": "2487d6eb1404",
         "t": "英伟达暂停向东南亚销售部分芯片以配合美对华限制",
-        "says": "英伟达已暂停向东南亚四国销售部分最先进人工智能芯片，马来西亚等国订单被搁置。",
+        "says": "英伟达已暂停向马来西亚、新加坡、泰国和印度尼西亚销售部分最先进人工智能芯片，以配合美国对华限制。",
         "same": [
-         "暂停向东南亚销售芯片"
+         "暂停向东南亚销售芯片",
+         "配合美对华限制"
         ],
         "view": "看法 A"
        },
        {
         "id": "6ed5996d6c40",
         "t": "副总理颜金勇：辉达供应暂停未获证实，正咨询企业影响",
-        "says": "供应暂停未获证实，正咨询企业影响。",
-        "same": [],
+        "says": "辉达供应暂停未获证实，正咨询企业影响。",
+        "same": [
+         "咨询企业影响"
+        ],
         "view": null
        },
        {
         "id": "6dcda87fc24e",
         "t": "新加坡正与本地企业就美国芯片限制措施进行沟通",
-        "says": "新加坡正就美国实施的芯片出口限制与本地企业展开接触，评估供应链冲击。",
-        "same": [],
+        "says": "新加坡正就美国芯片限制与本地企业接触，评估供应链冲击。",
+        "same": [
+         "评估供应链冲击"
+        ],
         "view": null
        },
        {
         "id": "b9d884663e8a",
         "t": "什么是人工智能芯片？英伟达产品有何特别之处？",
-        "says": "介绍了图形处理器在人工智能发展中的核心地位及英伟达的优势。",
+        "says": "探讨了英伟达图形处理器在人工智能时代的重要地位及技术演变。",
         "same": [],
         "view": null
        },
        {
         "id": "0bff16a62262",
         "t": "分销商淡化英伟达芯片禁令对东南亚的影响",
-        "says": "泰国授权分销商表示人工智能服务器供应链未受实质性干扰，未收到禁令或取消订单通知。",
+        "says": "泰国授权分销商否认收到禁令，称人工智能服务器供应链未受实质性干扰。",
         "same": [
-         "东南亚销售芯片"
+         "供应链未受干扰"
         ],
         "view": "看法 B"
+       },
+       {
+        "id": "8e2adf05d0e5",
+        "t": "芯片、中国、间谍：英伟达老板将面临美国国会质询",
+        "says": "英伟达总裁黄仁勋因间谍传闻及与中国的关系将面临美国国会质询。",
+        "same": [
+         "面临国会质询",
+         "黄仁勋"
+        ],
+        "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "6e699f7e",
+     "loose": false,
+     "sig": "85a1345e",
      "v": 2,
-     "at": "2026-11-28T10:13:00.273Z",
+     "at": "2026-11-29T17:42:27.305Z",
      "img": {
       "src": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/0E7E42AB8BF1C8C7FE9F698A6D0AFF40_data.jpg",
       "credit": "NST Online",
@@ -3749,26 +5500,19 @@
      }
     },
     {
-     "id": "3700168d-16",
-     "t": "英伟达面临国会质询与禁令",
-     "ids": [
-      "8e2adf05d0e5"
-     ]
-    },
-    {
      "id": "3700168d-17",
-     "t": "人工智能板块与股市表现",
+     "t": "Anthropic上市表现与相关争议",
      "ids": [
       "7a567599e772",
-      "57c224bace69"
+      "57c224bace69",
+      "82207b12919d"
      ]
     },
     {
      "id": "3700168d-18",
      "t": "AI 巨头竞争与法律诉讼",
      "ids": [
-      "5abb7c783700",
-      "82207b12919d"
+      "5abb7c783700"
      ]
     }
    ],
@@ -5331,14 +7075,14 @@
     }
    },
    "name": "人工智能与英伟达风波",
-   "en": "Nvidia artificial intelligence antitrust",
+   "en": "Nvidia US congressional probe AI chips",
    "wiki": "Nvidia",
    "cat": "tech",
    "last": "2026-11-29T08:38:38.376Z",
    "hidden": false,
    "short": "人工智能与英伟达风波",
-   "key": "英伟达卷入调查与出口限制，黄仁勋在特朗普干预下戏剧性复职",
-   "overview": "全球股市近期因人工智能板块抛售与估值担忧遭遇重挫，其中英伟达因芯片违规流入中国等问题面临调查，并遭美国暂停向东南亚部分国家销售先进芯片。在特朗普等高层斡旋下，黄仁勋闪电复职推升股价反弹，但政商干预、数据中心能耗与供应链黑名单也引发广泛争议。",
+   "key": "黄仁勋复职与芯片禁令引发全球股市震荡",
+   "overview": "人工智能板块遭抛售引发全球股市剧烈调整，英伟达陷入调查与高层动荡，黄仁勋在特朗普干预下复职。同时美国收紧对东南亚芯片出口管制，引发供应链与基建压力。",
    "minorText": [
     "美联邦通讯委员会批准SpaceX将人工智能数据中心部署在太空"
    ],
@@ -5346,12 +7090,12 @@
     {
      "from": "3700168d-3",
      "to": "3700168d-12",
-     "t": "英伟达因芯片违规流入问题面临调查，并暂停向东南亚等国销售先进芯片"
+     "t": "英伟达调查与美国出口限制影响了东南亚数据中心供应链"
     },
     {
      "from": "3700168d-7",
      "to": "3700168d-13",
-     "t": "特朗普介入干预并力挺黄仁勋复职，引发政界与市场强烈反弹"
+     "t": "特朗普干预黄仁勋复职引发政界争议并震动产业链"
     }
    ],
    "img": {
@@ -5369,663 +7113,7 @@
      "views": 11566,
      "ratio": 0.3
     },
-    "at": "2026-11-29T08:45:13.829Z"
-   }
-  },
-  {
-   "id": "50b008c0",
-   "first": "2026-11-29T08:38:38.376Z",
-   "lines": [
-    {
-     "id": "50b008c0-1",
-     "t": "九合一选举投票与结果",
-     "ids": [
-      "c153ab49fda9",
-      "d0f1193933c8",
-      "d783c34fef4f",
-      "b60093c72770"
-     ],
-     "w": {
-      "short": "台湾九合一选举落幕",
-      "key": "台湾九合一选举落幕并顺利完成核电公投",
-      "title": "台湾九合一地方选举落幕：蒋万安连任台北市长，核电公投获通过",
-      "summary": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，蓝绿在六都市长席位上平分秋色。与此同时，废除「非核家園」的全国性公投获得过半同意票通过。各界学者正密切关注选举结果对2028年大选及两岸关系的影响。",
-      "common": [
-       {
-        "t": "国民党籍蒋万安顺利连任台北市长",
-        "src": [
-         "BBC 中文",
-         "France 24"
-        ]
-       },
-       {
-        "t": "台湾举行九合一地方选举",
-        "src": [
-         "BBC 中文",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "废除「非核家園」公投获得通过",
-        "src": [
-         "BBC 中文",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "国民党与民进党在六都市长中各得三个席位",
-        "src": "BBC 中文"
-       },
-       {
-        "t": "选民就核电公投进行投票，以应对晶片产业激增的用电需求",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "BBC 中文"
-        ],
-        "t": "学者认为选举结果对两岸关系的直接影响相对有限，属于蓝、绿、红三方皆可接受的局面。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "BBC 中文"
-        ],
-        "t": "学者指出民进党在多县市取胜对2028年大选属利多，但可能加深北京的焦慮感並引發更多對台行動。"
-       }
-      ],
-      "unknown": "未来两岸关系会否因选举结果及核电政策调整而出现实质性变化尚不明确。",
-      "impact": {
-       "my": "选举及能源政策的调整对马来西亚无直接影响。",
-       "sea": "台湾的政局变动与两岸关系走向备受东南亚关注。",
-       "world": "台湾的选举结果与半导体产业用电政策牵动国际地缘政治与经济神经。"
-      },
-      "people": [
-       "Chiang Wan-an",
-       "Tsai Ing-wen"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "c153ab49fda9",
-        "t": "台湾“九合一”选举开始投票，核电政策公投同步举行",
-        "says": "报道九合一选举结果，蒋万安连任台北市长，以及废除「非核家園」公投获得通过。",
-        "same": [
-         "蒋万安连任",
-         "核电公投通过"
-        ],
-        "view": null
-       },
-       {
-        "id": "d0f1193933c8",
-        "t": "台湾将就是否重启核电进行公投并关乎人工智能发展",
-        "says": "报道台湾举行地方选举的同时进行核电公投，以满足晶片产业的电力需求。",
-        "same": [
-         "核电公投"
-        ],
-        "view": null
-       },
-       {
-        "id": "d783c34fef4f",
-        "t": "台湾九合一地方选举落幕 蒋万安连任",
-        "says": "简要报道蒋万安连任台北市长。",
-        "same": [
-         "蒋万安连任"
-        ],
-        "view": null
-       },
-       {
-        "id": "b60093c72770",
-        "t": "台北市长蒋万安在激烈竞选角力中成功连任",
-        "says": "报道蒋万安在激烈竞争中成功连任台北市长。",
-        "same": [
-         "蒋万安连任"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "d05b3d2c",
-     "v": 2,
-     "at": "2026-11-29T08:40:19.407Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "c153ab49fda9": {
-     "id": "c153ab49fda9",
-     "title": "台灣「九合一」選舉開始投票 核電政策公投同步舉行",
-     "zh": "台湾“九合一”选举开始投票，核电政策公投同步举行",
-     "short": "台湾九合一选举投票",
-     "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-11-28T00:00:00.000Z",
-     "sum": "台湾地区今日举行规模庞大的“九合一”地方选举，近两千万选民将选出上万名地方公职人员。与此同时，关乎未来能源走向的核电政策公投也同步举行。外界正密切关注此次选举结果，以评估各政党实力及对2028年大选的影响。"
-    },
-    "d0f1193933c8": {
-     "id": "d0f1193933c8",
-     "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-     "zh": "台湾将就是否重启核电进行公投并关乎人工智能发展",
-     "short": "台湾核电公投备受关注",
-     "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-11-27T23:09:04.000Z",
-     "sum": "台湾即将投票决定是否废除无核家园政策，重新评估核能发展。这项公投结果不仅关乎岛内能源供应，也对未来人工智能数据中心的电力需求产生深远影响。能源政策的转变将直接影响高科技产业的营运成本。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "d783c34fef4f": {
-     "id": "d783c34fef4f",
-     "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
-     "zh": "台湾九合一地方选举落幕 蒋万安连任",
-     "short": "台湾九合一选举落幕",
-     "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-11-28T18:21:05.000Z"
-    },
-    "b60093c72770": {
-     "id": "b60093c72770",
-     "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
-     "zh": "台北市长蒋万安在激烈竞选角力中成功连任",
-     "short": "蒋万安连任台北市长",
-     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-11-28T14:35:57.000Z"
-    }
-   },
-   "name": "台湾九合一地方选举",
-   "en": "Taiwan local elections voting",
-   "wiki": "2026 Taiwanese local elections",
-   "cat": "world",
-   "last": "2026-11-29T08:38:38.376Z",
-   "hidden": false,
-   "short": "台湾九合一选举落幕",
-   "key": "国民党蒋万安连任台北市长",
-   "overview": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，六都市长席位蓝绿平分秋色，废除「非核家园」公投获得通过。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b09705fad-1795780703.jpg?resize=1920%2C1440",
-    "credit": "Al Jazeera",
-    "kind": "A"
-   }
-  },
-  {
-   "id": "de343293",
-   "first": "2026-11-29T08:38:38.376Z",
-   "lines": [
-    {
-     "id": "de343293-1",
-     "t": "西班牙举行大选",
-     "ids": [
-      "eefbdbd460ec",
-      "e176fbcdbcbb",
-      "01382a1f564c",
-      "876a3e91932e",
-      "d247045e2e0b"
-     ],
-     "w": {
-      "short": "西班牙举行大选",
-      "key": "西班牙举行大选，现任首相面临严峻竞争。",
-      "title": "西班牙举行大选：桑切斯面临严峻竞争，极右翼势力备受关注",
-      "summary": "西班牙举行提前大选，现任首相桑切斯面临来自保守派人民党的严峻竞争，选举结果可能让极右翼政党进入国家政府。住房危机和生活成本是本次大选的核心议题。初步选举结果预计将在投票结束后陆续出炉。",
-      "common": [
-       {
-        "t": "西班牙举行大选投票",
-        "src": [
-         "BBC World",
-         "Rappler"
-        ]
-       },
-       {
-        "t": "首相桑切斯提前举行大选",
-        "src": [
-         "BBC World",
-         "Rappler"
-        ]
-       },
-       {
-        "t": "住房危机是选举焦点",
-        "src": [
-         "BBC World",
-         "Rappler",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "人民党可能需要极右翼的沃克斯党支持以获得多数席位",
-        "src": "BBC World"
-       },
-       {
-        "t": "若桑切斯落败，极右翼将首次进入国家政府",
-        "src": "Rappler"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "BBC World"
-        ],
-        "t": "桑切斯在国际上反对以色列加沙行动等立场提升了知名度，但在国内受到住房危机、腐败丑闻和铁路事故的打击。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "西班牙经济增速虽超多数欧洲国家，但利益未惠及民众，房价飙升而工资增长滞后导致民众不满。"
-       }
-      ],
-      "unknown": "大选的最终官方结果以及是否会产生右翼联合政府尚未完全确定。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "西班牙大选可能使极右翼政党自1975年以来首次进入国家政府，反映出欧洲各地极右翼崛起的更广泛趋势。"
-      },
-      "people": [
-       "Pedro Sánchez",
-       "Alberto Núñez Feijóo"
-      ],
-      "photo": "Spanish Parliament",
-      "per": [
-       {
-        "id": "eefbdbd460ec",
-        "t": "西班牙举行大选，首相桑切斯面临严峻竞争",
-        "says": "西班牙举行提前大选，首相桑切斯面临保守派人民党的强力竞争，住房危机成为大选主导议题。",
-        "same": [
-         "举行大选",
-         "首相桑切斯",
-         "住房危机"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "e176fbcdbcbb",
-        "t": "西班牙迎来大选，极右翼政党有望参政",
-        "says": "西班牙选民投票决定是否连任首相桑切斯，败选可能将极右翼政党带入国家政府。",
-        "same": [
-         "举行大选",
-         "首相桑切斯",
-         "住房危机"
-        ],
-        "view": null
-       },
-       {
-        "id": "01382a1f564c",
-        "t": "西班牙会否在50年来首次投票支持右翼？",
-        "says": "西班牙经济增长率超过多数欧洲国家，但住房负担能力问题引发选民对桑切斯政府的不满。",
-        "same": [
-         "首相桑切斯",
-         "住房危机"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "876a3e91932e",
-        "t": "极右翼势力抬头，西班牙面临政治转型",
-        "says": "西班牙面临极右翼势力抬头和政治转型的局面。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "d247045e2e0b",
-        "t": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
-        "says": "桑切斯寄希望于左翼选民激增来逆转落后的民调。",
-        "same": [
-         "首相桑切斯"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "f1659edb",
-     "v": 2,
-     "at": "2026-11-29T08:39:11.548Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
-      "credit": "BBC World",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "eefbdbd460ec": {
-     "id": "eefbdbd460ec",
-     "title": "Spaniards vote in general election with PM Sanchez in tight race",
-     "zh": "西班牙举行大选，首相桑切斯面临严峻竞争",
-     "short": "西班牙举行大选",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-11-29T08:04:28.000Z"
-    },
-    "e176fbcdbcbb": {
-     "id": "e176fbcdbcbb",
-     "title": "Spain heads to polls with far right in sight of power",
-     "zh": "西班牙迎来大选，极右翼政党有望参政",
-     "short": "西班牙大选极右翼崛起",
-     "url": "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/",
-     "source": "Rappler",
-     "cat": "world",
-     "published": "2026-11-29T05:00:00.000Z"
-    },
-    "01382a1f564c": {
-     "id": "01382a1f564c",
-     "title": "Will Spain vote in the right wing for the first time in 50 years?",
-     "zh": "西班牙会否在50年来首次投票支持右翼？",
-     "short": "西班牙面临右翼抉择",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-11-28T20:47:34.000Z"
-    },
-    "876a3e91932e": {
-     "id": "876a3e91932e",
-     "title": "Spain faces political shift as far right gains ground",
-     "zh": "极右翼势力抬头，西班牙面临政治转型",
-     "short": "西班牙极右翼势力抬头",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-11-28T08:54:02.000Z"
-    },
-    "d247045e2e0b": {
-     "id": "d247045e2e0b",
-     "title": "Spain’s Pedro Sanchez bets on left-wing voting surge to defy election polls",
-     "zh": "西班牙首相桑切斯寄望左翼选民激增以逆转民调",
-     "short": "西首相寄望左翼逆转",
-     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-11-27T17:15:35.000Z"
-    }
-   },
-   "name": "西班牙大选与政局",
-   "en": "Spain general election government",
-   "wiki": "Spanish general election",
-   "cat": "world",
-   "last": "2026-11-29T08:38:38.376Z",
-   "hidden": false,
-   "short": "西班牙大选与政局",
-   "key": "桑切斯面临严峻挑战，极右翼或入阁",
-   "overview": "西班牙举行提前大选，现任首相桑切斯面临保守派人民党的激烈竞争，住房危机与生活成本成为核心议题，选举结果可能将极右翼政党带入政府。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
-    "credit": "BBC World",
-    "kind": "A"
-   }
-  },
-  {
-   "id": "aa5dd4e3",
-   "first": "2026-11-29T08:38:38.376Z",
-   "lines": [
-    {
-     "id": "aa5dd4e3-1",
-     "t": "亚太与欧美股市反弹",
-     "ids": [
-      "6b07f0030e67",
-      "6abe63511d9c",
-      "4e084fa75c12",
-      "3c13c9223d94"
-     ],
-     "w": {
-      "short": "全球股市强劲反弹",
-      "key": "全球金融市场与股市迎来反弹，科技股与人工智能股领涨。",
-      "title": "全球金融市场与股市反弹：亚太与欧美股市全面回升",
-      "summary": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，亚太、欧洲和美股市场均显著回升。科技股和人工智能相关股份成为本轮反弹的主要领涨动力。与此同时，投资者对美联储未来利率政策及通胀的担忧依然存在。",
-      "common": [
-       {
-        "t": "全球股市与亚太地区迎来反弹",
-        "src": [
-         "VT Markets",
-         "France 24",
-         "TradingView"
-        ]
-       },
-       {
-        "t": "科技股表现领先并带动市场回升",
-        "src": [
-         "VT Markets",
-         "Kitco",
-         "TradingView"
-        ]
-       },
-       {
-        "t": "市场正面临美联储潜在加息及通胀的关注",
-        "src": [
-         "VT Markets",
-         "Kitco",
-         "TradingView"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "现货黄金价格突破3650美元，白银也大幅飙升。",
-        "src": "Kitco"
-       },
-       {
-        "t": "华尔街三大股指开盘大幅走高，纳斯达克指数开盘上涨1.5%。",
-        "src": "TradingView"
-       },
-       {
-        "t": "投资者正密切等待即将发布的美国就业数据。",
-        "src": "VT Markets"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "TradingView"
-        ],
-        "t": "股市的复苏似乎是技术性的，此前引发市场恐慌的根本问题仍然没有得到解答。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "TradingView"
-        ],
-        "t": "投资者认为此前进入上周五的抛售过度了，接下来可能会是一个稳步推升的过程。"
-       }
-      ],
-      "unknown": "目前尚不清楚周五的涨幅能否持续以及人工智能交易的热情是否真正回归。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场与股市迎来反弹，带动周线有望收高。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Kathleen Brooks",
-       "David Morrison"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "6b07f0030e67",
-        "t": "亚太股市反弹 科技股领涨",
-        "says": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。",
-        "same": [
-         "亚太股市反弹",
-         "科技股领涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "6abe63511d9c",
-        "t": "美股强势反弹之际黄金突破3650美元白银飙升",
-        "says": "在科技股领涨的股市反弹带动下，现货黄金和白银价格在美股盘后大幅走高，延续了从近期低点的复苏。",
-        "same": [
-         "科技股领涨",
-         "美联储加息"
-        ],
-        "view": null
-       },
-       {
-        "id": "4e084fa75c12",
-        "t": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
-        "says": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹，华尔街强劲表现带动周线有望收高。",
-        "same": [
-         "亚太股市反弹"
-        ],
-        "view": null
-       },
-       {
-        "id": "3c13c9223d94",
-        "t": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
-        "says": "美股在感恩节假期后强势高开，科技与人工智能股份领涨，同时亚洲及欧洲市场也呈现买盘兴趣。",
-        "same": [
-         "科技股领涨",
-         "美联储加息"
-        ],
-        "view": "看法 A"
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "67d6f2e4",
-     "v": 2,
-     "at": "2026-11-29T08:40:32.499Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
-        "kind": "B",
-        "person": "Jensen Huang"
-       }
-      ]
-     }
-    },
-    {
-     "id": "aa5dd4e3-2",
-     "t": "黄金价格波动与宏观预期",
-     "ids": [
-      "05adcce61433",
-      "bed5f9fa90f9",
-      "1c96fe76828e"
-     ]
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "6b07f0030e67": {
-     "id": "6b07f0030e67",
-     "title": "Asia-Pac shares rally, tech leads as yields rise, oil gains and investors await US jobs data",
-     "zh": "亚太股市反弹 科技股领涨",
-     "short": "亚太股市反弹科技领涨",
-     "url": "https://www.vtmarkets.com/en-eu/live-updates/asia-pac-shares-rally-tech-leads-as-yields-rise-oil-gains-and-investors-await-us-jobs-data/",
-     "source": "VT Markets",
-     "cat": "finance",
-     "published": "2026-11-28T17:31:55.000Z",
-     "sum": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。目前投资者正密切等待即将发布的美国就业数据。市场整体情绪偏向谨慎乐观。"
-    },
-    "6abe63511d9c": {
-     "id": "6abe63511d9c",
-     "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-     "zh": "美股强势反弹之际黄金突破3650美元白银飙升",
-     "short": "金价突破3650美元",
-     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-11-27T22:32:39.000Z",
-     "sum": "随着华尔街股市强劲反弹，国际黄金价格突破每盎司3650美元，白银价格也出现显著飙升。贵金属在市场波动中再度受到投资者的青睐。"
-    },
-    "4e084fa75c12": {
-     "id": "4e084fa75c12",
-     "title": "Asia and Europe stocks rally after volatile week",
-     "zh": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
-     "short": "亚欧股市经历震荡反弹",
-     "url": "https://www.france24.com/en/video/20261127-asia-and-europe-stocks-rally-after-volatile-week",
-     "source": "France 24",
-     "cat": "finance",
-     "published": "2026-11-27T16:43:55.000Z",
-     "sum": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹。华尔街股市的强劲表现带动全球市场周线有望收高。分析师指出，市场情绪在震荡中正逐步企稳。"
-    },
-    "3c13c9223d94": {
-     "id": "3c13c9223d94",
-     "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility",
-     "zh": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
-     "short": "纳斯达克开盘上涨1.5%",
-     "url": "https://www.tradingview.com/news/invezz:9d4501ecc094b:0-nasdaq-opens-1-5-higher-as-us-equities-head-for-weekly-gains-despite-volatility/",
-     "source": "TradingView",
-     "cat": "finance",
-     "published": "2026-11-27T14:44:49.000Z",
-     "sum": "随着市场波动持续，美国股市有望在本周录得涨幅。纳斯达克指数在开盘时上涨1.5%。"
-    },
-    "05adcce61433": {
-     "id": "05adcce61433",
-     "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
-     "zh": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
-     "short": "通胀后黄金守住高位",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
-     "source": "StoneX",
-     "cat": "finance",
-     "published": "2026-11-29T05:49:25.000Z"
-    },
-    "bed5f9fa90f9": {
-     "id": "bed5f9fa90f9",
-     "title": "US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations",
-     "zh": "美联储降息预期升温，美元有望实现周线收涨",
-     "short": "美元有望实现周线收涨",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFc5LVN5MjJ0LXlHdU9ScjVqYmdDSEZmUkJBcUc0X2RQdVpuU3ZXclFuN01UYWd5Rl84WW53NmIxbVdiQmxobjB6UHNMSEkxMVNoYjRUeTY4QTRJM1hyOVRxZjJzRmhkbDBVRG9JM0dvbnE3MWwweE1PemtJMEpZNExqbUpHTFBoODlPd2Via3NiQ1ZjSnZVQXN6WWR5RVNaeXNQZTd0bEVZalhiX0hEWUVXVGlHckhFcVotVFBTdEtnQWFTcGc?oc=5",
-     "source": "Forbes Middle East",
-     "cat": "finance",
-     "published": "2026-11-28T07:32:01.000Z"
-    },
-    "1c96fe76828e": {
-     "id": "1c96fe76828e",
-     "title": "Gold may get a relief rally following the Fed, but Warsh’s tone could still hammer prices lower – BubbleBubble Report’s Colombo",
-     "zh": "美联储决议后黄金或迎反弹，但言论恐压低价格",
-     "short": "美联储决议牵动金价",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJNeDA1dXJNNGlXVlNfbEg5aXBWZVlhNTRDVnFBSjllblA3c1NWY1JIMUxfY202RC1nMDhEdjRXa25xNGttVVVKWElVYXpKWXc1ZXVNaTVGYWFqZnBQZEpTR2V1T3VHRW1rN2NSTVZES3J3YndCbTFTYlY5N0g0MWc2MVZ2LURRbTM2Um5aOFpDak9taHVFWDJMNUJPb3g3TmJxWEJMalpwSjRpQ1hMUFJSNnBFMUE?oc=5",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-11-27T22:03:48.000Z"
-    }
-   },
-   "name": "全球金融市场与股市反弹",
-   "en": "global stock market rebound",
-   "wiki": "Stock market",
-   "cat": "finance",
-   "last": "2026-11-29T08:38:38.376Z",
-   "hidden": false,
-   "short": "全球股市集体反弹",
-   "key": "科技股领涨全球股市反弹",
-   "overview": "经历近期抛售后，周五全球股市迎来集体反弹，亚太、欧洲和美股市场均显著回升，科技与人工智能板块成为主要领涨动力。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/960px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Carlos Delgado · Wikimedia Commons · CC BY-SA 3.0",
-    "kind": "B"
+    "at": "2026-11-29T17:45:25.317Z"
    }
   },
   {
@@ -11047,5 +12135,5 @@
    }
   }
  ],
- "updated": "2026-11-29T08:45:30.261Z"
+ "updated": "2026-11-29T17:46:18.781Z"
 }
