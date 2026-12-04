@@ -553,7 +553,91 @@
      "ids": [
       "0667d2ac4aa8",
       "9b9f54b088f7"
-     ]
+     ],
+     "w": {
+      "short": "元首谕令陆兆福重返内阁",
+      "key": "大马国家元首下令前交通部长陆兆福回归内阁继续履职。",
+      "title": "大马国家元首谕令前交通部长陆兆福回归内阁",
+      "summary": "马来西亚国家元首下令前交通部长陆兆福回归内阁并继续履行交通部长职务。首相安华表示元首认为此举能确保政府计划与交通发展议程顺利推进。此前陆兆福曾因抗议纳吉获得特赦居家服刑而宣布辞职。",
+      "common": [
+       {
+        "t": "大马国家元首下令前交通部长回归内阁。",
+        "src": [
+         "The Straits Times",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "首相安华表示元首认为此举有助于确保政府政策与领导层的延续性。",
+        "src": [
+         "The Straits Times",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "陆兆福此前因抗议前首相纳吉获得特赦居家服刑而辞职。",
+        "src": [
+         "The Straits Times",
+         "CNA Asia"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "分析认为陆兆福留任内阁可避免内阁改组并维持联合政府的稳定性。",
+        "src": "CNA Asia"
+       },
+       {
+        "t": "行动党对特赦纳吉的决定持严厉批评态度，其回归内阁可能引发外界对政府处理高调贪腐案反应的批评。",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "有助于稳定大马联合政府政局并确保交通发展计划顺利推行。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Anthony Loke",
+       "Anwar Ibrahim"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "0667d2ac4aa8",
+        "t": "大马首相宣布国家元首下令前交通部长回归内阁",
+        "says": "大马国家元首下令前交通部长陆兆福回归内阁，此前他因抗议纳吉获特赦而辞职。首相安华称元首谕令体现了领导层延续性的重要性。",
+        "same": [
+         "元首下令回归内阁",
+         "抗议纳吉特赦辞职",
+         "强调领导延续性"
+        ],
+        "view": null
+       },
+       {
+        "id": "9b9f54b088f7",
+        "t": "大马国王谕令陆兆福续任交通部长",
+        "says": "国王下令陆兆福续任交通部长以确保持续履行交通发展议程。分析指出此举助安华维持联合政府稳定并避免内阁改组。",
+        "same": [
+         "元首下令回归内阁",
+         "抗议纳吉特赦辞职",
+         "强调领导延续性"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "10055160",
+     "v": 2,
+     "at": "2026-12-04T07:47:30.838Z",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/straitstimes/bf97185a3afe64f1b0cac09c8910ff02d9e9f3814cd16df9f58ecadbcad58c6c?t=og",
+      "credit": "The Straits Times",
+      "kind": "A"
+     }
     },
     {
      "id": "b3d30282-7",
@@ -1103,16 +1187,19 @@
     "kind": "A"
    },
    "heat": {
-    "score": 2,
-    "sources": 6,
-    "stories": 26,
-    "gdelt": null,
+    "score": 3,
+    "sources": 8,
+    "stories": 38,
+    "gdelt": {
+     "ratio": 0.5,
+     "share": 0.0031
+    },
     "wiki": {
      "title": "Politics of Malaysia",
-     "views": 63,
+     "views": 64,
      "ratio": 1
     },
-    "at": "2026-11-29T08:44:27.504Z"
+    "at": "2026-12-04T07:51:45.270Z"
    }
   },
   {
@@ -1383,10 +1470,10 @@
     "gdelt": null,
     "wiki": {
      "title": "International Criminal Court investigation in the Philippines",
-     "views": 226,
-     "ratio": 1.4
+     "views": 139,
+     "ratio": 0.7
     },
-    "at": "2026-12-03T11:21:44.723Z"
+    "at": "2026-12-04T07:52:34.379Z"
    }
   },
   {
@@ -1755,7 +1842,8 @@
      "url": "https://www.malaysiakini.com/news/889909-deutsche-bank-financed-deal-linked-to-myanmar-junta-leaked-documents-show",
      "source": "Malaysiakini",
      "cat": "sea",
-     "published": "2026-11-28T23:00:00.000Z"
+     "published": "2026-11-28T23:00:00.000Z",
+     "_img": "https://s.malaysiakini.com/i/mRyb6D4xDVLp-aVmaJf7Kt_Z0VU=/1200x0/filters:strip_exif()/file/attachments/890/image8_323686.jpeg"
     },
     "d1f318cc052b": {
      "id": "d1f318cc052b",
@@ -1817,10 +1905,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Internal conflict in Myanmar",
-     "views": 91,
-     "ratio": 0.8
+     "views": 104,
+     "ratio": 1
     },
-    "at": "2026-12-03T11:22:01.201Z"
+    "at": "2026-12-04T07:53:23.854Z"
    }
   },
   {
@@ -1991,7 +2079,44 @@
      "t": "大选投票率与各方反应",
      "ids": [
       "4b478559e700"
-     ]
+     ],
+     "w": {
+      "short": "西班牙列车事故满月",
+      "key": "西班牙民众悼念列车事故遇难者满一个月",
+      "title": "西班牙民众悼念列车事故遇难者满一个月",
+      "summary": "当地民众悼念西班牙列车事故遇难者满一个月。社会各界举行悼念活动以表达哀思。",
+      "common": [],
+      "single": [],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "西班牙民众悼念列车事故遇难者满一个月。"
+      },
+      "people": [],
+      "photo": "train accident memorial",
+      "per": [
+       {
+        "id": "4b478559e700",
+        "t": "当地民众悼念西班牙列车事故遇难者满一个月",
+        "says": "报道了当地民众悼念西班牙列车事故遇难者满一个月的事态。",
+        "same": [
+         "列车事故满月"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "7d1d2822",
+     "v": 2,
+     "at": "2026-12-04T07:50:35.038Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Train_accident_in_Spalov_memorial_%285580%29.jpg/960px-Train_accident_in_Spalov_memorial_%285580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "gampe · Wikimedia Commons · CC BY-SA 3.0",
+      "kind": "B"
+     }
     }
    ],
    "minor": [],
@@ -2186,8 +2311,8 @@
    "last": "2026-12-01T10:41:57.186Z",
    "hidden": false,
    "short": "西班牙大选与政局右转",
-   "key": "西班牙提前举行大选，政局面临右转压力",
-   "overview": "西班牙迎来关键的提前大选，现任首相桑切斯面临中右翼与极右翼的强力挑战，住房危机、生活成本与移民政策成为核心焦点，选举结果可能重塑欧洲政治版图。",
+   "key": "西班牙提前大选迎政坛右转压力",
+   "overview": "西班牙迎来提前大选，现任首相桑切斯面临中右翼与极右翼的严峻挑战，住房危机与生活成本成焦点，高投票率下极右翼有望首次进入政府。",
    "minorText": [],
    "links": [],
    "img": {
@@ -2202,10 +2327,10 @@
     "gdelt": null,
     "wiki": {
      "title": "1977 Spanish general election",
-     "views": 803,
-     "ratio": 0.8
+     "views": 616,
+     "ratio": 0.6
     },
-    "at": "2026-12-03T11:22:48.887Z"
+    "at": "2026-12-04T07:54:10.738Z"
    }
   },
   {
@@ -2716,7 +2841,58 @@
      "t": "全球股市与科技股反弹",
      "ids": [
       "57db7ef4fd3f"
-     ]
+     ],
+     "w": {
+      "short": "全球金融市场与股市下跌",
+      "key": "三大因素导致全球金融市场遭遇集体下跌",
+      "title": "三大因素拖累全球市场集体下跌与股市动荡",
+      "summary": "全球股市与金融市场近日遭遇下跌，投资者正探究市场动荡的原因。分析指出三大关键因素，包括利率预期的转变、国会选举结果以及企业对人工智能投资的资金来源疑虑。美联储的货币政策动向也持续影响着全球股票、债券和美元市场。",
+      "common": [],
+      "single": [
+       {
+        "t": "民主党在美国中期选举中横扫国会，对特朗普政府的亲商放松监管立场构成了挑战。",
+        "src": "The Telegraph"
+       },
+       {
+        "t": "英伟达总裁黄仁勋回归掌舵，或能缓解部分市场对选举与人工智能投资的担忧。",
+        "src": "The Telegraph"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与多国股市受到利率预期转变、政治变数及人工智能投资疑虑的拖累而出现集体下跌。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Kevin Warsh"
+      ],
+      "photo": "stock market crash",
+      "per": [
+       {
+        "id": "57db7ef4fd3f",
+        "t": "三大因素拖累全球市场集体下跌",
+        "says": "分析了十一月份全球市场动荡的背景，并指出利率上升、国会选举及人工智能投资资金来源是三大拖累主因。",
+        "same": [
+         "全球股市下跌",
+         "利率预期转变",
+         "人工智能疑虑"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "496bb750",
+     "v": 2,
+     "at": "2026-12-04T07:50:46.233Z",
+     "img": {
+      "src": "https://www.telegraph.co.uk/content/dam/money/2026/11/27/TELEMMGLPICT000510151412_17957830159770_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwSX5rhseiWKOo9p9OQ-ymek.jpeg?impolicy=OG-Standard",
+      "credit": "The Telegraph",
+      "kind": "A"
+     }
     },
     {
      "id": "aa5dd4e3-6",
@@ -3056,23 +3232,18 @@
    "hidden": false,
    "short": "全球金融市场与股市反弹",
    "key": "科技股领涨全球股市，美联储政策受关注",
-   "overview": "经历近期抛售后，亚太、欧洲和美股在周五迎来集体反弹，科技与人工智能板块成为主要领涨动力，同时金银价格复苏，市场密切关注美联储货币政策与即将公布的经济数据。",
+   "overview": "经历近期剧烈震荡后，亚太、欧洲与美股在科技股及人工智能板块带动下迎来集体反弹，同时贵金属价格走高，市场正密切关注美联储政策与美国经济数据。",
    "minorText": [],
    "links": [
     {
      "from": "aa5dd4e3-1",
      "to": "aa5dd4e3-3",
-     "t": "亚太与欧美股市反弹的报道提到了美股在感恩节假期后由科技与人工智能股份领涨的情况。"
+     "t": "亚太与欧美股市反弹提及美股在感恩节假期后强势高开，呼应了美股震荡与科技板块反弹的走势"
     },
     {
      "from": "aa5dd4e3-4",
      "to": "aa5dd4e3-1",
-     "t": "全球股市反弹的报道提到了芯片股走强带动全球科技股反弹及亚洲股市走高。"
-    },
-    {
-     "from": "aa5dd4e3-5",
-     "to": "aa5dd4e3-3",
-     "t": "华尔街与美联储降息担忧的报道提到了人工智能相关股票在经历波动后有所反弹。"
+     "t": "全球股市反弹与美元走势提到科技股与芯片股强劲表现推动全球市场普遍回升"
     }
    ],
    "img": {
@@ -3087,10 +3258,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Stock market",
-     "views": 463,
-     "ratio": 1
+     "views": 538,
+     "ratio": 1.2
     },
-    "at": "2026-12-03T11:23:36.834Z"
+    "at": "2026-12-04T07:54:58.165Z"
    }
   },
   {
@@ -3290,10 +3461,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Kim Jong-un",
-     "views": 281,
-     "ratio": 1.7
+     "views": 261,
+     "ratio": 1.4
     },
-    "at": "2026-12-03T11:24:12.178Z"
+    "at": "2026-12-04T07:55:14.941Z"
    }
   },
   {
@@ -15326,5 +15497,5 @@
    }
   }
  ],
- "updated": "2026-12-03T11:24:59.084Z"
+ "updated": "2026-12-04T07:55:14.941Z"
 }
