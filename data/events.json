@@ -2441,77 +2441,143 @@
     },
     {
      "id": "3700168d-21",
-     "t": "黄仁勋听证会承认芯片曾被走私",
+     "t": "黄仁勋听证会与调查",
      "ids": [
       "2fe51e432ffd",
-      "7553fcfcb8e5"
+      "7553fcfcb8e5",
+      "2645a696f296",
+      "cf62b914f085",
+      "0bb84037de3a",
+      "ef0ca9148124"
      ],
      "w": {
-      "short": "黄仁勋听证会承认芯片走私",
-      "key": "黄仁勋在参议院听证会上承认人工智能芯片曾被走私到中国。",
-      "title": "英伟达总裁黄仁勋出席听证会承认人工智能芯片曾被走私到中国",
-      "summary": "英伟达总裁黄仁勋出席美国参议院听证会，承认人工智能芯片曾被走私到中国，并面临议员们的质询。听证会内容还涉及其个人绯闻丑闻以及与涉嫌违规公司的关联。多家媒体对此事进行了报道。",
+      "short": "英伟达总裁出席听证会",
+      "key": "英伟达总裁黄仁勋因绯闻及出口管制问题出席美国国会听证会。",
+      "title": "英伟达总裁黄仁勋出席国会听证会 面临质询与董事会调查",
+      "summary": "英伟达总裁黄仁勋因与被指涉嫌联系中国情报部门的女子有染，以及公司人工智能芯片流向中国的问题，近日出席了美国参议院公开听证会及众议院闭门听证会。英伟达董事会正对他的行为及出口管制合规性展开调查，并推迟发布季度财报。多名议员对其表示强烈质疑，而美国总统特朗普则对其表达了支持并希望听证会早日结束。",
       "common": [
        {
-        "t": "英伟达总裁出席参议院听证会。",
+        "t": "英伟达总裁黄仁勋出席国会听证会",
         "src": [
-         "Reuters",
-         "BBC World"
+         "BBC World",
+         "The Straits Times",
+         "Al Jazeera"
         ]
        },
        {
-        "t": "听证会涉及绯闻与走私质询。",
+        "t": "听证会涉及与其绯闻对象及芯片出口管制相关的调查",
         "src": [
          "Reuters",
-         "BBC World"
+         "BBC World",
+         "Al Jazeera"
         ]
        }
       ],
       "single": [
        {
-        "t": "黄仁勋承认人工智能芯片曾被走私到中国。",
+        "t": "黄仁勋在闭门听证会上多次回答不知道或不记得",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "英伟达董事会正在对总裁及出口管制合规行为展开调查并推迟提交季度财报",
+        "src": "Reuters"
+       },
+       {
+        "t": "黄仁勋承认人工智能芯片曾被走私到中国但否认自身知情或分享机密",
         "src": "BBC World"
        }
       ],
-      "views": [],
-      "unknown": "目前尚不清楚涉案公司是否真正将先进芯片走私转运至中国。",
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "国会议员认为黄仁勋表现出「蓄意盲目」，对国家安全和基本事实无法回答感到严重关切。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World",
+         "Al Jazeera"
+        ],
+        "t": "美国总统特朗普认为黄仁勋犯了错误并已道歉，希望听证会能结束让他重新投入工作。"
+       }
+      ],
+      "unknown": "目前尚不清楚涉事的Megaspeed公司是否确实将先进芯片转运至中国以及各方调查的最终合规结论。",
       "impact": {
-       "my": "英伟达在马来西亚设有数据中心业务的相关调查受到关注。",
-       "sea": "东南亚最大买家Megaspeed涉及的芯片去向问题引发区域关注。",
-       "world": "美国对尖端人工智能芯片出口管制的漏洞引发全球广泛讨论。"
+       "my": "英伟达员工曾对Megaspeed在马来西亚运营的数据中心进行实地考察。",
+       "sea": "美国当局一直在调查作为英伟达在东南亚最大买家的Megaspeed。",
+       "world": "事件引发了国际社会对美国人工智能芯片出口管制及跨国企业供应链安全的广泛关注。"
       },
       "people": [
        "Jensen Huang",
        "Alice Huang"
       ],
-      "photo": "Nvidia chip",
+      "photo": "microchip",
       "per": [
        {
         "id": "7553fcfcb8e5",
         "t": "辉达总裁因绯闻丑闻面临两党嘲讽与谴责",
         "says": "辉达总裁因绯闻丑闻面临两党嘲讽与谴责。",
+        "same": null,
+        "view": null
+       },
+       {
+        "id": "2645a696f296",
+        "t": "英伟达推迟发布季报 董事会调查总裁黄仁勋及出口管制行为",
+        "says": "芯片巨头英伟达推迟提交季度财报，因董事会正在对总裁黄仁勋及公司的出口管制合规行为展开调查。",
         "same": [
-         "绯闻丑闻",
-         "两党嘲讽"
+         "董事会调查总裁",
+         "出口管制合规行为"
         ],
         "view": null
        },
        {
         "id": "2fe51e432ffd",
         "t": "黄仁勋参议院听证会承认：人工智能芯片曾被走私到中国",
-        "says": "黄仁勋在参议院听证会上承认人工智能芯片曾被走私到中国，并就个人绯闻及公司关联接受质询。",
+        "says": "黄仁勋在参议院听证会上承认与涉事女子有染，但否认分享敏感信息或知晓芯片被转运至中国。",
         "same": [
          "参议院听证会",
-         "人工智能芯片"
+         "承认与涉事女子有染"
         ],
         "view": null
+       },
+       {
+        "id": "cf62b914f085",
+        "t": "英伟达总裁黄仁勋将于12月10日出席美国众议院情报委员会闭门听证",
+        "says": "英伟达CEO黄仁勋将出席众议院情报委员会闭门听证会，此前已完成多场国会听证。",
+        "same": [
+         "出席听证会",
+         "回答质询"
+        ],
+        "view": null
+       },
+       {
+        "id": "0bb84037de3a",
+        "t": "英伟达总裁黄仁勋闭门听证会答辩 称不知情达122次遭批",
+        "says": "根据公布的文字记录，黄仁勋在闭门听证会上多次回答不记得或不知道，遭到国会议员批评。",
+        "same": [
+         "闭门听证会",
+         "遭到国会议员批评"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "ef0ca9148124",
+        "t": "特朗普再次重申支持黄仁勋 无需辞去英伟达总裁职务",
+        "says": "特朗普重申支持黄仁勋，认为无需辞去职务。",
+        "same": [
+         "支持黄仁勋"
+        ],
+        "view": "看法 B"
        }
       ]
      },
      "loose": true,
-     "sig": "fd921031",
+     "sig": "dc46b84d",
      "v": 2,
-     "at": "2026-12-04T16:53:57.494Z",
+     "at": "2026-12-05T07:31:09.385Z",
      "img": {
       "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
       "credit": "BBC World",
@@ -4342,7 +4408,7 @@
      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
      "zh": "辉达总裁因绯闻丑闻面临两党嘲讽与谴责",
      "short": "辉达总裁陷丑闻风波",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+     "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
      "source": "Reuters",
      "cat": "tech",
      "published": "2026-12-04T05:28:24.000Z"
@@ -4372,35 +4438,79 @@
      "source": "Free Malaysia Today",
      "cat": "malaysia",
      "published": "2026-12-04T06:01:00.000Z"
+    },
+    "2645a696f296": {
+     "id": "2645a696f296",
+     "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+     "zh": "英伟达推迟发布季报 董事会调查总裁黄仁勋及出口管制行为",
+     "short": "英伟达查黄仁勋推迟季报",
+     "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/",
+     "source": "Reuters",
+     "cat": "tech",
+     "published": "2026-12-04T23:13:23.000Z",
+     "sum": "芯片巨头英伟达推迟提交季度财报，因董事会正在对总裁黄仁勋及公司的出口管制合规行为展开调查。"
+    },
+    "cf62b914f085": {
+     "id": "cf62b914f085",
+     "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+     "zh": "英伟达总裁黄仁勋将于12月10日出席美国众议院情报委员会闭门听证",
+     "short": "英伟达黄仁勋赴美闭门听证",
+     "url": "https://www.straitstimes.com/asia/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10",
+     "source": "The Straits Times",
+     "cat": "tech",
+     "published": "2026-12-04T23:11:37.000Z",
+     "sum": "美国众议院情报委员会表示，英伟达总裁黄仁勋将于12月10日出席该委员会的机密闭门听证会。",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/straitstimes/13bef6e8886afbfa6d092e1e802222dac3685ec35cd5296854d4339346e3737c?t=og",
+      "credit": "The Straits Times",
+      "kind": "A"
+     }
+    },
+    "0bb84037de3a": {
+     "id": "0bb84037de3a",
+     "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+     "zh": "英伟达总裁黄仁勋闭门听证会答辩 称不知情达122次遭批",
+     "short": "黄仁勋听证会频答不知情",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-05T03:48:59.000Z"
+    },
+    "ef0ca9148124": {
+     "id": "ef0ca9148124",
+     "title": "Trump again says no reason for Huang to leave Nvidia",
+     "zh": "特朗普再次重申支持黄仁勋 无需辞去英伟达总裁职务",
+     "short": "特朗普力挺黄仁勋留任",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vQmM2VTNraHUwUmt0bHYwWnBEZVFwYktidk9zNnUyeHJWcUdoaWdzdzVqdl8yRTZMUzY0S1BQV1BvdVBuSDhlT04tNXFHS0lEMVRNYWt0bHBGdEhzbHZVbVJsVQ?oc=5",
+     "source": "NHKニュース",
+     "cat": "tech",
+     "published": "2026-12-05T03:50:47.000Z"
     }
    },
    "name": "英伟达及芯片管制风波",
-   "en": "Nvidia US semiconductor export controls",
-   "wiki": "Export controls on semiconductor technology",
+   "en": "Nvidia chip export control Jensen Huang",
+   "wiki": "Nvidia",
    "cat": "tech",
-   "last": "2026-12-04T16:53:44.840Z",
+   "last": "2026-12-05T07:31:03.223Z",
    "hidden": false,
-   "short": "英伟达与芯片风波",
-   "key": "黄仁勋复职与美芯片管制引发全球科技股剧烈震荡",
-   "overview": "英伟达总裁黄仁勋卷入丑闻后在白宫干预下闪电复职，引发政商争议与国会质询。与此同时，美国收紧对华及东南亚先进芯片出口管制，引发马来西亚等国数据中心涉嫌违规转运的调查，导致全球人工智能板块与股市经历过山车式抛售与反弹。",
+   "short": "美收紧芯片管制与英伟达动荡",
+   "key": "黄仁勋复职受查，美收紧对华芯片管制。",
+   "overview": "黄仁勋在特朗普介入下复职并赴国会听证，美国收紧先进芯片出口并审查东南亚转运，引发全球科技股剧烈震荡。",
    "minorText": [
-    "美联邦通讯委员会批准SpaceX将人工智能数据中心部署在太空"
+    "美国联邦通讯委员会批准太空探索技术公司将人工智能数据中心部署在太空。",
+    "沙里尔批评美国分析员低估马来西亚的芯片管制能力。",
+    "前巫统领袖抨击美国分析员贬低大马的芯片管制努力。"
    ],
    "links": [
     {
-     "from": "3700168d-3",
-     "to": "3700168d-12",
-     "t": "英伟达调查与合规问题引发了美国国会听证会及对东南亚的出口限制"
-    },
-    {
-     "from": "3700168d-7",
-     "to": "3700168d-13",
-     "t": "特朗普干预促成黄仁勋复职引发了广泛政治争议及市场震荡"
-    },
-    {
      "from": "3700168d-1",
      "to": "3700168d-2",
-     "t": "Anthropic首次公开招股未能阻止人工智能板块的高估值抛售潮"
+     "t": "提到Anthropic首次公开招股未能阻止人工智能板块抛售潮"
+    },
+    {
+     "from": "3700168d-18",
+     "to": "3700168d-21",
+     "t": "提到英伟达总裁黄仁勋恢复职务并面临参议院质询"
     }
    ],
    "img": {
@@ -4410,11 +4520,15 @@
    },
    "heat": {
     "score": 5,
-    "sources": 50,
-    "stories": 152,
+    "sources": 51,
+    "stories": 156,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-04T23:51:20.446Z"
+    "wiki": {
+     "title": "Nvidia",
+     "views": 38123,
+     "ratio": 2.3
+    },
+    "at": "2026-12-05T07:36:34.297Z"
    }
   },
   {
@@ -5153,6 +5267,393 @@
       "credit": "Free Malaysia Today",
       "kind": "A"
      }
+    },
+    {
+     "id": "b3d30282-8",
+     "t": "SPM试卷泄题与调查",
+     "ids": [
+      "05cdcdab3bd3",
+      "5de3c7075152",
+      "8312013d676c",
+      "6ee7c35630b0"
+     ],
+     "w": {
+      "short": "SPM试卷泄题风波",
+      "key": "教育部强调绝不姑息大马教育文凭泄题案，三名嫌犯延扣至12月8日协助调查。",
+      "title": "大马教育文凭试卷泄题案：三名嫌犯延扣助查，教育部强调绝不姑息",
+      "summary": "大马教育文凭考试发生试卷泄题事件，涉及五张试卷需重新报考及多张试卷延期。警方已延长扣留三名涉案嫌犯至12月8日，并将调查报告提呈总检察署。教育部长誓言为考生讨回公道，绝不姑息涉案者。",
+      "common": [
+       {
+        "t": "三名涉案男子被延长扣留至12月8日以协助调查。",
+        "src": [
+         "Free Malaysia Today",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "霹雳州总警长表示调查纸已提呈总检察署，警方已向23人录取口供。",
+        "src": [
+         "Free Malaysia Today",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "教育部长表示教育部将全力配合警方进行全面调查，绝不让涉案者逃脱法律制裁。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "大马教育文凭试卷泄题事件引发社会关注，影响考生未来及考试制度的公正性。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Fadhlina Sidek"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "5de3c7075152",
+        "t": "大马教育文凭试卷泄露：教育部长周一将国会说明",
+        "says": "教育部长周一将在国会进行说明。",
+        "same": [
+         "试卷泄露"
+        ],
+        "view": null
+       },
+       {
+        "id": "05cdcdab3bd3",
+        "t": "教育部绝不姑息大马教育文凭泄题 要为考生讨公道",
+        "says": "教育部强调绝不姑息泄题案，并全力配合警方调查，三名嫌犯延扣三天至12月8日。",
+        "same": [
+         "延扣助查",
+         "为考生讨公道"
+        ],
+        "view": null
+       },
+       {
+        "id": "8312013d676c",
+        "t": "大马警方延长扣留3名涉嫌大马教育文凭考试试卷泄露案嫌犯",
+        "says": "涉案的三名男子被批准延扣三天至12月8日，警方已向23人录口供并提呈总检察署。",
+        "same": [
+         "延扣助查",
+         "提呈总检察署"
+        ],
+        "view": null
+       },
+       {
+        "id": "6ee7c35630b0",
+        "t": "安华要求加快大马教育文凭重考安排",
+        "says": "首相安华要求加快重考安排。",
+        "same": [
+         "重考安排"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "148bdbf5",
+     "v": 2,
+     "at": "2026-12-05T07:31:23.299Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/0d19bde7-e109-41c6-9adc-9e91c030e87e-fadhlina-sidek-fb-051226.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-9",
+     "t": "吉兰丹大臣遇袭事件",
+     "ids": [
+      "a24cefd7cbab",
+      "f368ec519f58",
+      "52d4d9dd887c"
+     ],
+     "w": {
+      "short": "吉兰丹大臣遇袭",
+      "key": "吉兰丹大臣遭男子踢伤，伊党将加强领袖安保",
+      "title": "吉兰丹州务大臣莫哈末纳苏鲁丁遇袭受轻伤，伊党宣布加强领袖安保防范",
+      "summary": "吉兰丹州务大臣莫哈末纳苏鲁丁在清真寺遭一名吸毒男子踢伤，仅受轻伤并已送院治疗。事发后，伊党宣布指示加强高层领袖的安保防范，同时强调不会影响领袖与民众的互动。",
+      "common": [
+       {
+        "t": "吉兰丹州务大臣莫哈末纳苏鲁丁遭遇袭击并受轻伤。",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "警方逮捕了一名20多岁、尿检呈阳性的涉案男子，并将援引刑事法典第506条文和第323条文展开调查。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "伊党总秘书达基尤丁表示，将指示加强党高层领袖的安保，并计划通过合理的平衡方式与合作来应对安全挑战。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "吉兰丹州务大臣遇袭事件引起社会关注，并促使政党重新评估领袖的安全防范措施。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Mohd Nassuruddin Daud",
+       "Takiyuddin Hassan"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "52d4d9dd887c",
+        "t": "吉兰丹州务大臣遭男子踢伤受轻伤",
+        "says": "吉兰丹州务大臣遭男子踢伤受轻伤。",
+        "same": [
+         "大臣遇袭",
+         "受轻伤"
+        ],
+        "view": null
+       },
+       {
+        "id": "a24cefd7cbab",
+        "t": "吉兰丹大臣遇袭后 伊党加强领袖安保防范",
+        "says": "吉兰丹州务大臣莫哈末纳苏鲁丁在祈祷后遭男子踢伤送院；伊党宣布加强领袖安保，嫌犯尿检呈阳性被捕。",
+        "same": [
+         "大臣遇袭",
+         "伊党加强安保"
+        ],
+        "view": null
+       },
+       {
+        "id": "f368ec519f58",
+        "t": "吉兰丹州务大臣遇袭后，伊党宣布将为高层领袖加强保安",
+        "says": "吉兰丹州务大臣遇袭后，伊党宣布将为高层领袖加强保安。",
+        "same": [
+         "大臣遇袭",
+         "伊党加强安保"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "bb4ea113",
+     "v": 2,
+     "at": "2026-12-05T07:31:36.847Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mohd_Nassuruddin_Daud_%2819th_Menteri_Besar_Kelantan%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Poyie Gasi · Wikimedia Commons · CC0",
+        "kind": "B",
+        "person": "Mohd Nassuruddin Daud"
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/TakiyuddinHassan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Anne4321 · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Takiyuddin Hassan"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b3d30282-10",
+     "t": "马新海界与捷运安检",
+     "ids": [
+      "499a64a538fe",
+      "d6477821e369",
+      "0d58582e0a11"
+     ],
+     "w": {
+      "short": "马新推进海界谈判与捷运安检",
+      "key": "马新海界协商有进展且捷运将严检",
+      "title": "马新领导人磋商海界划定取得进展 柔新捷运亦将落实严格安检",
+      "summary": "在第13届马新领导人非正式峰会上，首相安华与新加坡总理黄循财就海界划分展开建设性磋商，安华强调大马在捍卫国家利益的同时，双方在大士海界等议题上取得重大进展。另一方面，柔新捷运系统未来将实施严格安检，乘客及随身行李皆须接受设备扫描与安全检查。",
+      "common": [
+       {
+        "t": "柔新捷运系统将落实严格的安全检查措施。",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "搭乘柔新捷运的乘客在进站通关时必须接受安全检查与扫描。",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "柔新捷运乘客所携带的所有行李都必须接受安检。",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "首相安华表示大马在马新海界谈判中坚定捍卫国家利益，双方在大士海界争议的磋商取得了重大进展。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "新加坡总理黄循财指出海界划定属于复杂的技术工作，双方已将已议定边界坐标更新至现代测绘系统。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "马新两国领导人在霹雳怡保举行的峰会上，同意给予双方充足时间和空间继续磋商未解决的海界问题。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "大士及白礁岛周边等尚未划定的海界最终协议方案与具体划界细节仍有待双方后续协商确定。",
+      "impact": {
+       "my": "海界谈判取得进展有助于维护国家主权利益，而捷运严格安检则关乎马新跨境通勤的安全与通关秩序。",
+       "sea": "马新两国通过双边协商和平化解海界争议，有助于维持东盟区域邻国间的睦邻与地缘政治稳定。",
+       "world": null
+      },
+      "people": [
+       "Anwar Ibrahim",
+       "Lawrence Wong"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "d6477821e369",
+        "t": "柔新捷运站将实施严格安检",
+        "says": "柔新捷运站将实施严格的安全检查措施以确保跨境交通安全。",
+        "same": [
+         "柔新捷运",
+         "严格安全检查"
+        ],
+        "view": null
+       },
+       {
+        "id": "499a64a538fe",
+        "t": "安华：马新海界谈判 马来西亚坚定捍卫国家利益",
+        "says": "安华强调大马在与新方的海界谈判中坚定捍卫国家利益，双方在大士等争议海界的讨论上取得了重大进展并缩小了分歧。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "0d58582e0a11",
+        "t": "柔新捷运乘客须经武吉查加身体扫描仪，所有行李皆须安检",
+        "says": "柔新捷运乘客在武吉查加站须经过人体扫描仪，并且随身携带的全部行李均须接受安全检查。",
+        "same": [
+         "柔新捷运",
+         "严格安全检查"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "94947f03",
+     "v": 2,
+     "at": "2026-12-05T07:33:16.115Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/33272a29-f7ff-4f69-8bdf-62f6bfc536dc-anwar-lawrence-wong-051226.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "b3d30282-11",
+     "t": "马航与新航票价合作",
+     "ids": [
+      "a2ecb0321d66",
+      "149894f0912f"
+     ],
+     "w": {
+      "short": "马航新航推票价合作",
+      "key": "马航与新航将推出升级版票价合作，方便乘客改签航班。",
+      "title": "马航与新加坡航空将推出升级版票价与航班改签规则",
+      "summary": "马来西亚航空与新加坡航空计划在明年初推出升级版的票价合作安排，允许符合资格的乘客在行程改变时，改搭两家航空公司的较早航班。新加坡总理黄循吉在出席马新领导人年度非正式会议后公布了这项消息，旨在提升两国之间的跨境交通便利。",
+      "common": [
+       {
+        "t": "马航与新航将推升级版票价合作",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "新票价安排预计明年初实施",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "乘客可换乘两家公司较早航班",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "柔新捷运系统客运服务预计在2027年2月启动。",
+        "src": "The Edge Malaysia"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "提升马新两国的跨境交通便利与航空连接。",
+       "sea": "加强东南亚区域内的交通互联互通。",
+       "world": null
+      },
+      "people": [
+       "Lawrence Wong",
+       "Anwar Ibrahim"
+      ],
+      "photo": "airplane in flight",
+      "per": [
+       {
+        "id": "a2ecb0321d66",
+        "t": "黄循吉：马航与新航将推出强化版票价合作安排",
+        "says": "马航与新航正开发强化版票价合作，预计明年初实施，让乘客能改搭两家航空公司的较早航班。",
+        "same": [
+         "票价合作",
+         "明年初实施",
+         "改较早航班"
+        ],
+        "view": null
+       },
+       {
+        "id": "149894f0912f",
+        "t": "马航与新加坡航空将推出升级版票价与航班改签规则",
+        "says": "两家国航正制定升级版票价规则，方便往返吉隆坡与新加坡的旅客灵活更换航班。",
+        "same": [
+         "票价合作",
+         "明年初实施",
+         "改较早航班"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "043015a0",
+     "v": 2,
+     "at": "2026-12-05T07:33:28.243Z",
+     "img": {
+      "src": "https://assets.theedgemarkets.com/20260204_TRA_AIRCRAFT_MALAYSIA_AIRLINE_KLIA_AIRPORT_DSC_4831_LYY_20260313123446_theedgemalaysia_2.jpg",
+      "credit": "The Edge Malaysia",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -5165,7 +5666,11 @@
     "6462b768464c",
     "3473715eed34",
     "41b42386b2fb",
-    "9b846ac40e8c"
+    "9b846ac40e8c",
+    "87bc3faf1a84",
+    "6f4da9f00b82",
+    "0a29d2146deb",
+    "fa78f3bfc81a"
    ],
    "stories": {
     "81fcc05204e4": {
@@ -5574,30 +6079,207 @@
      "source": "bernama",
      "cat": "malaysia",
      "published": "2026-12-02T06:58:17.000Z"
+    },
+    "05cdcdab3bd3": {
+     "id": "05cdcdab3bd3",
+     "title": "Bocor soalan SPM, Fadhlina mahu keadilan buat pelajar",
+     "zh": "教育部绝不姑息大马教育文凭泄题 要为考生讨公道",
+     "short": "教育部彻查SPM泄题",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/05/bocor-soalan-spm-fadhlina-mahu-keadilan-buat-pelajar",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-05T05:26:00.000Z"
+    },
+    "5de3c7075152": {
+     "id": "5de3c7075152",
+     "title": "SPM Paper Leak: Education Minister To Provide Explanation In Dewan Rakyat On Monday",
+     "zh": "大马教育文凭试卷泄露：教育部长周一将国会说明",
+     "short": "教长周一国会回应泄题",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80c19aZTBscktlaEttZ0NLZ3hBNVVQam45VDRSQXJDWXFZS2ZkS1g2NXdMZjZQeXhsR0dhbUEzMkszdjBNaUxla2E0WXcwd2gteGVFR2hKbmU0QTJ3Y2xV?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-04T05:54:00.000Z"
+    },
+    "8312013d676c": {
+     "id": "8312013d676c",
+     "title": "Malaysian police extend remand of 3 suspects arrested over national exam paper leak",
+     "zh": "大马警方延长扣留3名涉嫌大马教育文凭考试试卷泄露案嫌犯",
+     "short": "SPM试卷泄露案续押3嫌犯",
+     "url": "https://www.straitstimes.com/asia/se-asia/malaysian-police-extend-remand-of-3-suspects-arrested-over-national-exam-paper-leak",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2026-12-05T06:55:00.000Z"
+    },
+    "6ee7c35630b0": {
+     "id": "6ee7c35630b0",
+     "title": "Anwar wants SPM resit papers expedited",
+     "zh": "安华要求加快大马教育文凭重考安排",
+     "short": "安华促加快大马教育文凭重考",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/anwar-wants-spm-resit-papers-expedited",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-04T07:17:00.000Z"
+    },
+    "a24cefd7cbab": {
+     "id": "a24cefd7cbab",
+     "title": "PAS tingkat kawalan keselamatan pemimpin selepas MB Kelantan ditendang",
+     "zh": "吉兰丹大臣遇袭后 伊党加强领袖安保防范",
+     "short": "伊党加紧领袖安保",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/05/pas-tingkat-kawalan-keselamatan-pemimpin-selepas-mb-kelantan-ditendang",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-05T05:50:26.000Z"
+    },
+    "f368ec519f58": {
+     "id": "f368ec519f58",
+     "title": "PAS to beef up security for leaders after Kelantan MB attacked",
+     "zh": "吉兰丹州务大臣遇袭后，伊党宣布将为高层领袖加强保安",
+     "short": "伊党将为高层加强保安",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/pas-to-beef-up-security-for-leaders-after-kelantan-mb-attacked",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-05T05:51:25.000Z"
+    },
+    "52d4d9dd887c": {
+     "id": "52d4d9dd887c",
+     "title": "Kelantan MB Suffers Minor Injuries After Being Kicked By Man",
+     "zh": "吉兰丹州务大臣遭男子踢伤受轻伤",
+     "short": "丹州大臣遭男子踢伤",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85MWgtNUpQREU3cERodXh3Nm1GeU9KbTVoM2l4NmZuQXFNUlJPd0NzOXdiWlNQN01kSjJMZ3IxNVhaT3VteGRQTThuRkJBR2s0d0dTODNZQmYzQ1FXRm9LbWFiZUc0Zw?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-04T05:25:00.000Z"
+    },
+    "87bc3faf1a84": {
+     "id": "87bc3faf1a84",
+     "title": "Umno claims Zahid victim of coordinated online smear campaign",
+     "zh": "巫统称阿末扎希正遭受有组织的网络抹黑攻击",
+     "short": "巫统称扎希遭网络抹黑攻击",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/umno-claims-zahid-victim-of-coordinated-online-smear-campaign",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-04T07:00:00.000Z"
+    },
+    "6f4da9f00b82": {
+     "id": "6f4da9f00b82",
+     "title": "Umno dakwa wujud kempen terancang burukkan Zahid di media sosial",
+     "zh": "巫统称存在抹黑扎希的有组织网军",
+     "short": "巫统指网军抹黑扎希",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/umno-dakwa-wujud-kempen-terancang-burukkan-zahid-di-media-sosial",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-04T06:36:00.000Z"
+    },
+    "499a64a538fe": {
+     "id": "499a64a538fe",
+     "title": "Malaysia firm on national interests in maritime boundary talks with S’pore",
+     "zh": "安华：马新海界谈判 马来西亚坚定捍卫国家利益",
+     "short": "马新海界谈判定利益",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/malaysia-firm-on-national-interests-in-maritime-boundary-talks-with-s-pore",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-05T05:40:32.000Z",
+     "sum": "首相安华表示，马来西亚在与新加坡的海界划定谈判中，始终坚定捍卫国家利益，同时对具建设性的协商保持开放态度。他指出，目前有关海界争议的讨论取得了非常令人鼓舞的进展。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/33272a29-f7ff-4f69-8bdf-62f6bfc536dc-anwar-lawrence-wong-051226.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "d6477821e369": {
+     "id": "d6477821e369",
+     "title": "AKPS To Enforce Stringent Security Checks At RTS Link Station",
+     "zh": "柔新捷运站将实施严格安检",
+     "short": "柔新捷运将设严格安检",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qbmJkVDFCTllHMW1KX0YtMWtwYktGV0NQc3J3TUd2dTZrMHVwcE5talcxVTNlSUZMLWJOeVFickJ3a3hsX3lteDBVTjNfRGtoUGZLN3NnQTBXSEk5Rl9Z?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-04T06:01:09.000Z"
+    },
+    "0d58582e0a11": {
+     "id": "0d58582e0a11",
+     "title": "Every RTS Link passenger to go through body scanner at Bukit Chagar, all baggage screened",
+     "zh": "柔新捷运乘客须经武吉查加身体扫描仪，所有行李皆须安检",
+     "short": "柔新捷运将设安检",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUhDVDNpZmJiMXVZVzVjb3YwTWEycFRSLUU1bzBYYjNlYVVpRFU5a3dYMVF0Y2ZzOVREZHBzT1FBeGlwRk5sRV9hRElkNHVJMFJHUk4yYmhqOE91VEdNZVJvQnVMbnFnQXdjNjM3UzFVeHBIeFpUcUJZSjY2bENGSFB3OWdYbEpLdFZTc1JsNUprWFQ0SnN4LTF6STZRY1VCdEpUNnRPNElST2FDSkFzem9xZkFtSGgweS16TkswNUNjWUJHYVNUMGJxeVE0VmFZSEtxMkxWbDVJVG92Rzcw0gHkAUFVX3lxTE81VnBRbWdBZ0drUHNUeENhS2lrcC01TzFvNVVPQ21sUmVfaFJUNE4zZTFaeFFIVV9iZl9qQUVlMVF4VnM2bmRhYk5COHotRWs2aVdLNVNvZFhzLXpkMWhwNzVXTklZMFF3R1FzYnBfT1JQck55dHgwREhGQzI2N0txUnRxTTViWG1NaWlEd0lZZVVIbHZublVvZVl3VGV6Mkg4b3JPeUp1UFQtdVBJbXB1cGJJNFEwNkdrS3ZoLVNSemI3cWNVRDdxTWkzYkVBTnNmN2g5eHkwLWpHOE5iU0RBVkdZRQ?oc=5",
+     "source": "Malay Mail",
+     "cat": "sea",
+     "published": "2026-12-04T05:38:56.000Z"
+    },
+    "a2ecb0321d66": {
+     "id": "a2ecb0321d66",
+     "title": "Malaysia, Singapore Airlines to introduce enhanced fare arrangement — Lawrence Wong",
+     "zh": "黄循吉：马航与新航将推出强化版票价合作安排",
+     "short": "马航新航将推票价新机制",
+     "url": "https://theedgemalaysia.com/node/828585",
+     "source": "The Edge Malaysia",
+     "cat": "sea",
+     "published": "2026-12-05T04:27:21.000Z",
+     "sum": "新加坡总理黄循财宣布，马来西亚航空与新加坡航空将推出强化版的票价安排。此举旨在深化两家国家航空公司的合作，协调航线票价策略。"
+    },
+    "149894f0912f": {
+     "id": "149894f0912f",
+     "title": "Singapura, Malaysia Airlines akan perkenal aturan tambang dipertingkat",
+     "zh": "马航与新加坡航空将推出升级版票价与航班改签规则",
+     "short": "马航新航将推改签新规",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/05/singapura-malaysia-airlines-akan-perkenal-aturan-tambang-dipertingkat",
+     "source": "Free Malaysia Today",
+     "cat": "sea",
+     "published": "2026-12-05T06:19:20.000Z"
+    },
+    "0a29d2146deb": {
+     "id": "0a29d2146deb",
+     "title": "Titah Agong buka ruang DAP elak dilema berkait jawatan Loke, kata penganalisis",
+     "zh": "分析：国家元首谕令为行动党陆兆福化解职位争议提供空间",
+     "short": "元首谕令助陆兆福化解争议",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/titah-agong-buka-ruang-dap-elak-dilema-berkait-jawatan-loke-kata-penganalisis",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-04T06:56:00.000Z"
+    },
+    "fa78f3bfc81a": {
+     "id": "fa78f3bfc81a",
+     "title": "Agong’s call allows DAP to avoid political dilemma over Loke’s resignation, analysts say",
+     "zh": "分析：王室表态助行动党化解陆兆福辞职风波",
+     "short": "王室助行动党化解危机",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/agong-s-call-allows-dap-to-avoid-political-dilemma-over-loke-s-resignation-analysts-say",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-04T06:30:23.000Z"
     }
    },
-   "name": "马来西亚政治与政策",
-   "en": "Malaysia politics government policy",
+   "name": "大马政治与社会动态",
+   "en": "Malaysia politics Anwar Ibrahim education",
    "wiki": "Politics of Malaysia",
    "cat": "malaysia",
-   "last": "2026-12-03T11:18:32.470Z",
+   "last": "2026-12-05T07:31:03.223Z",
    "hidden": false,
-   "short": "大马政局与政策焦点",
-   "key": "安华严查军机毒品案与遣返难民",
-   "overview": "安华指示彻查军机运毒并宣布12月遣返缅甸难民；砂拉越州选在即西马政党战略退让；潘俭伟就特赦记录录供；森州完成行政议会重组。",
+   "short": "大马政治与社会动态",
+   "key": "政坛风波、内阁变动与多起社会焦点事件",
+   "overview": "马来西亚近期政坛与社会动态频传，涵盖安华谈难民政策、砂拉越州选战略退让、潘俭伟涉特赦记录录供、空军人员涉毒案、森美兰行政议会重组及元首下令陆兆福回归内阁等多项重要进展。",
    "minorText": [
     "陆兆福指选民疲态及经济隐忧为希盟挑战",
-    "陆兆福：中央合作却在州属竞争并不可持续",
-    "陆兆福：团结政府中央合作、州选对抗不可持续",
+    "陆兆福称中央合作却在州属竞争并不可持续",
+    "陆兆福重申团结政府中央合作、州选对抗不可持续",
     "指谷歌处理缓慢，安华力挺政府采取法律行动",
     "安华辩护政府对谷歌诉讼，指科技巨头行动迟缓",
     "纳吉获得90天延长期限以提交一马公司案上诉陈词",
     "大马反贪会开档调查空军毒品黑帮集团",
     "国阵国会议员敦促安华揭露是谁施压关闭空军毒品案",
-    "反贪会主席：如有必要将传召阿末扎希协助调查",
-    "大马反贪会完成隆雪中华大会堂地租调查，归档结案"
+    "反贪会主席表示如有必要将传召阿末扎希协助调查",
+    "大马反贪会完成隆雪中华大会堂地租调查，归档结案",
+    "巫统称阿末扎希正遭受有组织的网络抹黑攻击",
+    "巫统指存在抹黑扎希的有组织网军",
+    "分析认为国家元首谕令为行动党陆兆福化解职位争议提供空间",
+    "分析指出王室表态助行动党化解陆兆福辞职风波"
    ],
-   "links": [],
+   "links": [
+    {
+     "from": "b3d30282-3",
+     "to": "b3d30282-6",
+     "t": "潘俭伟因抗议纳吉特赦记录而录供，相关事件此前也导致陆兆福辞职后获元首下令回归内阁。"
+    }
+   ],
    "img": {
     "src": "https://s.malaysiakini.com/i/NeX1cdzGvbqFoxt4FgbCpZ1D_PU=/1200x0/filters:strip_exif()/file/1333/94c1365c168bcccf0fd2a977c2f22af7.jpeg",
     "credit": "Malaysiakini",
@@ -5605,15 +6287,1129 @@
    },
    "heat": {
     "score": 3,
-    "sources": 8,
-    "stories": 38,
+    "sources": 10,
+    "stories": 54,
     "gdelt": null,
     "wiki": {
      "title": "Politics of Malaysia",
-     "views": 64,
-     "ratio": 1
+     "views": 50,
+     "ratio": 0.8
     },
-    "at": "2026-12-04T23:51:36.947Z"
+    "at": "2026-12-05T07:36:54.579Z"
+   }
+  },
+  {
+   "id": "aa5dd4e3",
+   "first": "2026-11-29T08:38:38.376Z",
+   "lines": [
+    {
+     "id": "aa5dd4e3-1",
+     "t": "亚太与欧美股市反弹",
+     "ids": [
+      "6b07f0030e67",
+      "6abe63511d9c",
+      "4e084fa75c12",
+      "3c13c9223d94"
+     ],
+     "w": {
+      "short": "全球股市强劲反弹",
+      "key": "全球金融市场与股市迎来反弹，科技股与人工智能股领涨。",
+      "title": "全球金融市场与股市反弹：亚太与欧美股市全面回升",
+      "summary": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，亚太、欧洲和美股市场均显著回升。科技股和人工智能相关股份成为本轮反弹的主要领涨动力。与此同时，投资者对美联储未来利率政策及通胀的担忧依然存在。",
+      "common": [
+       {
+        "t": "全球股市与亚太地区迎来反弹",
+        "src": [
+         "VT Markets",
+         "France 24",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "科技股表现领先并带动市场回升",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       },
+       {
+        "t": "市场正面临美联储潜在加息及通胀的关注",
+        "src": [
+         "VT Markets",
+         "Kitco",
+         "TradingView"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "现货黄金价格突破3650美元，白银也大幅飙升。",
+        "src": "Kitco"
+       },
+       {
+        "t": "华尔街三大股指开盘大幅走高，纳斯达克指数开盘上涨1.5%。",
+        "src": "TradingView"
+       },
+       {
+        "t": "投资者正密切等待即将发布的美国就业数据。",
+        "src": "VT Markets"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "TradingView"
+        ],
+        "t": "股市的复苏似乎是技术性的，此前引发市场恐慌的根本问题仍然没有得到解答。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "TradingView"
+        ],
+        "t": "投资者认为此前进入上周五的抛售过度了，接下来可能会是一个稳步推升的过程。"
+       }
+      ],
+      "unknown": "目前尚不清楚周五的涨幅能否持续以及人工智能交易的热情是否真正回归。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与股市迎来反弹，带动周线有望收高。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Kathleen Brooks",
+       "David Morrison"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "6b07f0030e67",
+        "t": "亚太股市反弹 科技股领涨",
+        "says": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。",
+        "same": [
+         "亚太股市反弹",
+         "科技股领涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "6abe63511d9c",
+        "t": "美股强势反弹之际黄金突破3650美元白银飙升",
+        "says": "在科技股领涨的股市反弹带动下，现货黄金和白银价格在美股盘后大幅走高，延续了从近期低点的复苏。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": null
+       },
+       {
+        "id": "4e084fa75c12",
+        "t": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+        "says": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹，华尔街强劲表现带动周线有望收高。",
+        "same": [
+         "亚太股市反弹"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c13c9223d94",
+        "t": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+        "says": "美股在感恩节假期后强势高开，科技与人工智能股份领涨，同时亚洲及欧洲市场也呈现买盘兴趣。",
+        "same": [
+         "科技股领涨",
+         "美联储加息"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "67d6f2e4",
+     "v": 2,
+     "at": "2026-11-29T08:40:32.499Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Jensen Huang"
+       }
+      ]
+     }
+    },
+    {
+     "id": "aa5dd4e3-2",
+     "t": "黄金白银价格走势与美元预期",
+     "ids": [
+      "05adcce61433",
+      "bed5f9fa90f9",
+      "1c96fe76828e",
+      "740d66451ce3"
+     ],
+     "w": {
+      "short": "黄金白银价格波动与美联储信号",
+      "key": "黄金白银价格在关键美国经济数据与美联储信号下料将维持波动",
+      "title": "全球金融市场反弹与贵金属走势：美国数据与美联储政策成焦点",
+      "summary": "多家媒体报道指出，在经历近期复苏后，黄金与白银价格走势将面临美国经济数据与美联储货币政策信号的严峻考验。同时，美元预期与通胀数据也对贵金属及大宗商品市场产生重要影响。市场分析认为，贵金属在波动中展现出谨慎的复苏倾向。",
+      "common": [
+       {
+        "t": "黄金白银面临美国数据与美联储信号考验",
+        "src": [
+         "Kitco",
+         "Mathrubhumi English"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "通胀数据超预期后黄金价格在3500美元附近坚挺",
+        "src": "StoneX"
+       },
+       {
+        "t": "美联储降息预期升温美元有望周线收涨",
+        "src": "Forbes Middle East"
+       },
+       {
+        "t": "美联储决议后黄金或迎反弹但言论恐压低价格",
+        "src": "Kitco"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定美元、美国国债收益率以及美联储的最终信号是否能让贵金属的反弹持续，或最终演变为暂时的喘息反弹。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与大宗商品价格因美国经济数据与美联储政策信号而出现波动与复苏。"
+      },
+      "people": [
+       "Gaurav Garg",
+       "Jateen Trivedi"
+      ],
+      "photo": "gold and silver bullion",
+      "per": [
+       {
+        "id": "05adcce61433",
+        "t": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
+        "says": "在通胀数据超出预期之后，黄金价格在3500美元附近保持坚挺。",
+        "same": [
+         "黄金价格坚挺"
+        ],
+        "view": null
+       },
+       {
+        "id": "bed5f9fa90f9",
+        "t": "美联储降息预期升温，美元有望实现周线收涨",
+        "says": "美联储降息预期升温，推动美元有望实现周线收涨。",
+        "same": [
+         "美联储预期"
+        ],
+        "view": null
+       },
+       {
+        "id": "1c96fe76828e",
+        "t": "美联储决议后黄金或迎反弹，但言论恐压低价格",
+        "says": "美联储决议之后黄金可能迎来反弹，但相关言论恐对价格造成压低效果。",
+        "same": [
+         "美联储决议"
+        ],
+        "view": null
+       },
+       {
+        "id": "740d66451ce3",
+        "t": "黄金与白银价格展望：美国就业数据与美联储信号将考验市场复苏",
+        "says": "黄金与白银价格近期复苏将面临美国经济数据与美联储货币政策信号的关键考验，且市场表现出高波动性。",
+        "same": [
+         "黄金白银复苏",
+         "美联储信号"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "70071677",
+     "v": 2,
+     "at": "2026-11-30T00:00:44.621Z",
+     "img": {
+      "src": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vfu7nmehsgrrd9mpq7/0/gold-silver-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+      "credit": "Mathrubhumi English",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "aa5dd4e3-3",
+     "t": "美股震荡与科技板块反弹",
+     "ids": [
+      "d7e4ebb09122",
+      "57c224bace69",
+      "16967bcf845f"
+     ],
+     "w": {
+      "short": "美股震荡后反弹",
+      "key": "科技股与人工智能板块反弹推动美股在震荡中收高。",
+      "title": "全球金融市场与股市反弹：美股震荡与科技板块表现",
+      "summary": "由于投资者在感恩节假期后进行逢低买盘，加上受人工智能板块反弹提振，美股主要指数在经历剧烈震荡后实现周线收高。不过，市场对人工智能相关股票的高昂成本、借贷以及投资回报率仍存疑虑。同时，投资者也正密切关注美联储的政策走向及即将公布的美国就业数据。",
+      "common": [
+       {
+        "t": "美股本周经历剧烈震荡后实现反弹收高。",
+        "src": [
+         "The Times of India",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "人工智能相关股票和科技板块成为市场波动的主要焦点。",
+        "src": [
+         "The Times of India",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "投资者对人工智能领域的成本、借贷及投资回报率保持担忧。",
+        "src": [
+         "The Times of India",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "英伟达总裁黄仁勋恢复职务及其面临的国会听证会和评级观察引发关注。",
+        "src": "The Times of India"
+       },
+       {
+        "t": "美股三大指数在周五感恩节后缩短的交易日中全面上涨，标迎来了自2025年4月以来最大单周涨幅。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "The Times of India"
+        ],
+        "t": "虽然黄仁勋复职解决了长远问题，但未能改变投资者对人工智能投资的可持续性与循环融资日益怀疑的心态。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场此前超卖严重，因此出现强劲反弹是不可避免的。"
+       }
+      ],
+      "unknown": "目前尚不清楚未来的人工智能基础设施建设投资能否产生足够的回报，以及美联储在十二月会议上的具体降息决策。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球投资者正密切关注美国经济数据及科技板块走势，以评估金融市场的后续方向。"
+      },
+      "people": [
+       "Jensen Huang"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "d7e4ebb09122",
+        "t": "人工智能股票动荡与美联储降息担忧：华尔街投资者下周聚焦何方",
+        "says": "华尔街因人工智能支出担忧遭受重挫，市场在迎接美国就业数据和美联储政策信号前保持高度震荡。",
+        "same": [
+         "人工智能股票动荡",
+         "美联储政策担忧"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "57c224bace69",
+        "t": "美股震荡收高，受人工智能板块反弹提振",
+        "says": "美股在经历剧烈波动的一周后收高，投资者在感恩节后涌入遭到打击的人工智能相关股票。",
+        "same": [
+         "美股震荡后反弹",
+         "人工智能板块反弹"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "16967bcf845f",
+        "t": "法国兴业银行：股市3月前难迎持续反弹，建议两项稳健交易",
+        "says": "法国兴业银行分析指出股市在3月前难迎持续反弹并给出交易建议。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "086163f3",
+     "v": 2,
+     "at": "2026-12-02T08:51:27.652Z",
+     "img": {
+      "src": "https://static.toiimg.com/thumb/msid-136269605,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "credit": "The Times of India",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "aa5dd4e3-4",
+     "t": "全球股市反弹与美元走势",
+     "ids": [
+      "3825a2043a6c",
+      "e320bc17291e",
+      "ef778649207d",
+      "9f9a0acd4f12",
+      "076fa06790bd",
+      "0963862e0f1d"
+     ],
+     "w": {
+      "short": "全球股市与科技股反弹",
+      "key": "全球股市在12月开局走高，科技股与芯片股走强带动市场回升。",
+      "title": "全球金融市场与股市反弹：科技股领涨与美元走势聚焦",
+      "summary": "在全球市场普遍回升的背景下，全球股市在12月迎来上涨，科技股和芯片股的强劲表现成为主要动力。同时，美元汇率走软，市场情绪受到美联储政策走向及即将公布的经济数据影响。多方消息也关注新兴市场的长期经济重心转移趋势。",
+      "common": [
+       {
+        "t": "全球股市与市场迎来反弹回升。",
+        "src": [
+         "صحيفة مال",
+         "London South East",
+         "Anadolu Ajansı",
+         "재경일보"
+        ]
+       },
+       {
+        "t": "科技股与芯片股走强带动市场交投情绪。",
+        "src": [
+         "London South East",
+         "Anadolu Ajansı"
+        ]
+       },
+       {
+        "t": "市场密切关注美联储政策走向与相关经济数据。",
+        "src": [
+         "London South East",
+         "재경일보"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新兴市场经济体规模有望在2034年之前超越发达经济体。",
+        "src": "Reuters"
+       },
+       {
+        "t": "投资者正等待美国劳工部的就业报告及英伟达总裁黄仁勋的国会听证会。",
+        "src": "재경일보"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "재경일보"
+        ],
+        "t": "强劲的经济增长为美联储加息提供了合理依据。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "재경일보"
+        ],
+        "t": "经济指标放缓可能会缓解美联储的鹰派立场。"
+       }
+      ],
+      "unknown": "目前尚不确定美联储在接下来的会议上究竟会选择加息25个基点、50个基点还是调整加息步伐。",
+      "impact": {
+       "my": "全球金融市场与科技股的反弹情绪可能间接影响马股及本地科技板块的投资氛围。",
+       "sea": "亚洲股市受到科技股反弹的带动走高，区域市场交投情绪有所改善。",
+       "world": "全球股市在12月首个交易日走高，美元走软及科技股走强提振了整体市场信心。"
+      },
+      "people": [
+       "Jensen Huang"
+      ],
+      "photo": "global stock market",
+      "per": [
+       {
+        "id": "3825a2043a6c",
+        "t": "报告称新兴市场经济体将在2034年前超越发达经济体",
+        "says": "最新报告预测新兴市场经济体整体规模将在2034年前超越发达经济体，预示全球经济重心长期转移。",
+        "same": [
+         "新兴市场"
+        ],
+        "view": null
+       },
+       {
+        "id": "e320bc17291e",
+        "t": "海湾股市多数收高，受全球市场与黄金涨势提振",
+        "says": "海湾股市在多数收高的情况下受到全球市场与黄金涨势的提振。",
+        "same": [
+         "全球市场"
+        ],
+        "view": null
+       },
+       {
+        "id": "ef778649207d",
+        "t": "全球股市12月开局走高，美元走软，美联储与人工智能成焦点",
+        "says": "随着美元汇率回落，全球股市在12月首个交易日上涨，美联储政策与人工智能表现成为焦点。",
+        "same": [
+         "全球股市",
+         "美联储"
+        ],
+        "view": null
+       },
+       {
+        "id": "9f9a0acd4f12",
+        "t": "芯片股走强带动科技股反弹，全球市场普遍回升",
+        "says": "受芯片股走强带动，全球科技股反弹并推动全球市场普遍回升，投资者信心恢复。",
+        "same": [
+         "科技股反弹",
+         "全球市场"
+        ],
+        "view": null
+       },
+       {
+        "id": "076fa06790bd",
+        "t": "纽约股市反弹，等待就业数据与黄仁勋听证会",
+        "says": "纽约股市迎来反弹，投资者等待就业数据与英伟达总裁黄仁勋听证会，市场对美联储加息路径存在不同分析。",
+        "same": [
+         "纽约股市反弹",
+         "美联储"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "0963862e0f1d",
+        "t": "科技股反弹带动亚洲股市走高",
+        "says": "科技股反弹带动亚洲股市走高。",
+        "same": [
+         "科技股反弹",
+         "亚洲股市"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "e41738cf",
+     "v": 2,
+     "at": "2026-12-01T10:43:52.319Z",
+     "img": {
+      "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
+      "credit": "Anadolu Ajansı",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "aa5dd4e3-5",
+     "t": "全球股市与科技股反弹",
+     "ids": [
+      "57db7ef4fd3f"
+     ],
+     "w": {
+      "short": "全球金融市场与股市下跌",
+      "key": "三大因素导致全球金融市场遭遇集体下跌",
+      "title": "三大因素拖累全球市场集体下跌与股市动荡",
+      "summary": "全球股市与金融市场近日遭遇下跌，投资者正探究市场动荡的原因。分析指出三大关键因素，包括利率预期的转变、国会选举结果以及企业对人工智能投资的资金来源疑虑。美联储的货币政策动向也持续影响着全球股票、债券和美元市场。",
+      "common": [],
+      "single": [
+       {
+        "t": "民主党在美国中期选举中横扫国会，对特朗普政府的亲商放松监管立场构成了挑战。",
+        "src": "The Telegraph"
+       },
+       {
+        "t": "英伟达总裁黄仁勋回归掌舵，或能缓解部分市场对选举与人工智能投资的担忧。",
+        "src": "The Telegraph"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与多国股市受到利率预期转变、政治变数及人工智能投资疑虑的拖累而出现集体下跌。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Kevin Warsh"
+      ],
+      "photo": "stock market crash",
+      "per": [
+       {
+        "id": "57db7ef4fd3f",
+        "t": "三大因素拖累全球市场集体下跌",
+        "says": "分析了十一月份全球市场动荡的背景，并指出利率上升、国会选举及人工智能投资资金来源是三大拖累主因。",
+        "same": [
+         "全球股市下跌",
+         "利率预期转变",
+         "人工智能疑虑"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "496bb750",
+     "v": 2,
+     "at": "2026-12-04T07:50:46.233Z",
+     "img": {
+      "src": "https://www.telegraph.co.uk/content/dam/money/2026/11/27/TELEMMGLPICT000510151412_17957830159770_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwSX5rhseiWKOo9p9OQ-ymek.jpeg?impolicy=OG-Standard",
+      "credit": "The Telegraph",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "aa5dd4e3-6",
+     "t": "华尔街与美联储降息担忧",
+     "ids": [
+      "d4bfc1dc6581",
+      "d8c7b1d1d838"
+     ],
+     "w": {
+      "short": "美股与科技股反弹",
+      "key": "科技股反弹面临美联储降息担忧与避险需求",
+      "title": "全球金融市场反弹：华尔街科技股复苏与美联储政策隐忧",
+      "summary": "美国股市与相关科技股近期出现反弹，但华尔街正面临对美联储利率政策的担忧。与此同时，投资者因集中投资风险而寻求通过缓冲型交易所交易基金进行避险。",
+      "common": [
+       {
+        "t": "华尔街与美国市场近期受到科技股波动及相关风险的影响。",
+        "src": [
+         "CNA Business",
+         "Bloomberg.com"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "缓冲型交易所交易基金资产在10月创下790亿美元的纪录，因投资者寻求限制损失。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "美国国债下跌，因美国股市的涨幅持续对美联储加息构成压力。",
+        "src": "Bloomberg.com"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "由于大型科技公司的主导地位及近期波动，投资者正快速转向缓冲型交易所交易基金以对冲风险。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Bloomberg.com"
+        ],
+        "t": "美国国债收益率因股市上涨及优于预期的商业活动数据而上升，交易员正等待就业数据与美联储会议。"
+       }
+      ],
+      "unknown": "目前尚不清楚美联储在接下来的会议上是否会调整利率，以及具体的调整幅度。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场与美股的波动及美联储政策预期将牵动全球投资者的资金流向与市场情绪。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Donald Trump"
+      ],
+      "photo": "US Treasury Department building",
+      "per": [
+       {
+        "id": "d4bfc1dc6581",
+        "t": "分析：美国投资者在科技风险倍增之际寻求市场避险",
+        "says": "由于对主导科技股的担忧加剧，投资者纷纷涌入缓冲型交易所交易基金以对冲下行风险，同时人工智能相关股票在英伟达恢复黄仁勋职务后有所反弹。",
+        "same": [
+         "科技股波动",
+         "投资者避险"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "d8c7b1d1d838",
+        "t": "美国国债下跌，交易员静待就业数据与美联储会议",
+        "says": "美股上涨令美联储面临加息压力，导致美国国债下跌，收益率升至一周高点。",
+        "same": [
+         "美联储政策",
+         "市场压力"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "e7958215",
+     "v": 2,
+     "at": "2026-12-03T11:18:57.251Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--K9Gp2QAD--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T182632Z_4_LYNXMPEMB02TL_RTROPTP_3_GLOBAL-MARKETS-RISKS.JPG?itok=xnK1jQFn",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "aa5dd4e3-7",
+     "t": "人工智能与加密担忧致比特币下跌",
+     "ids": [
+      "a7b2a9636e75",
+      "e53a48aed5de"
+     ],
+     "w": {
+      "short": "人工智能担忧致比特币跌",
+      "key": "人工智能技术发展与加密安全担忧引发比特币市场抛售并跌至低位。",
+      "title": "人工智能与加密担忧致比特币下跌",
+      "summary": "受人工智能对在线安全系统潜在影响的担忧影响，比特币价格出现下跌，引发市场对数字资产安全的讨论。多家主要科技公司呼吁组织尽快更新加密系统，以应对人工智能和量子计算可能带来的破解风险。这一局势导致全球加密货币市场价值与走势受到显著波及。",
+      "common": [
+       {
+        "t": "人工智能与加密安全担忧导致比特币下跌",
+        "src": [
+         "The Edge Malaysia",
+         "BBC Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "超过20亿美元的看涨加密头寸在过去一小时内被清算",
+        "src": "The Edge Malaysia"
+       },
+       {
+        "t": "OpenAI、Anthropic、微软和谷歌等八家大公司呼吁建立更强Encryption标准",
+        "src": "BBC Business"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "The Edge Malaysia"
+        ],
+        "t": "比特币短期内能否稳定取决于真正的现货买入是否回归，而不仅仅依赖被动订单薄支撑。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC Business"
+        ],
+        "t": "加密货币下跌源于对人工智能潜在影响在线安全系统以及科技巨头敦促更新加密系统的担忧。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球加密货币市场受到人工智能安全担忧波及，比特币价格大跌并跌破关键心理关口。"
+      },
+      "people": [],
+      "photo": "bitcoin cryptocurrency",
+      "per": [
+       {
+        "id": "a7b2a9636e75",
+        "t": "市场担忧人工智能破解加密算法 比特币跌破42000美元",
+        "says": "比特币跌破42000美元，市场因人工智能和量子计算担忧面临抛售压力。美国就业报告疲软及中国相关黑客传闻进一步加剧市场焦虑。",
+        "same": [
+         "人工智能担忧",
+         "比特币下跌"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "e53a48aed5de",
+        "t": "受人工智能加密安全担忧影响，比特币跌至两年低点",
+        "says": "比特币触及两年低点，各大科技公司呼吁更新加密系统以应对人工智能威胁。白宫与科技公司达成人工智能自愿标准协议。",
+        "same": [
+         "人工智能担忧",
+         "比特币下跌"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "c18dbc5a",
+     "v": 2,
+     "at": "2026-12-05T07:33:39.780Z",
+     "img": {
+      "src": "https://assets.theedgemarkets.com/Crypto%20bitcoin_Bloomberg%20(confirmed)_2.jpg",
+      "credit": "The Edge Malaysia",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "b95a94fc1c19",
+    "4f856dec4740",
+    "7df09ad32da4",
+    "1767231b433e",
+    "2b16aabfefb7"
+   ],
+   "stories": {
+    "6b07f0030e67": {
+     "id": "6b07f0030e67",
+     "title": "Asia-Pac shares rally, tech leads as yields rise, oil gains and investors await US jobs data",
+     "zh": "亚太股市反弹 科技股领涨",
+     "short": "亚太股市反弹科技领涨",
+     "url": "https://www.vtmarkets.com/en-eu/live-updates/asia-pac-shares-rally-tech-leads-as-yields-rise-oil-gains-and-investors-await-us-jobs-data/",
+     "source": "VT Markets",
+     "cat": "finance",
+     "published": "2026-11-28T17:31:55.000Z",
+     "sum": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。目前投资者正密切等待即将发布的美国就业数据。市场整体情绪偏向谨慎乐观。"
+    },
+    "6abe63511d9c": {
+     "id": "6abe63511d9c",
+     "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
+     "zh": "美股强势反弹之际黄金突破3650美元白银飙升",
+     "short": "金价突破3650美元",
+     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:32:39.000Z",
+     "sum": "随着华尔街股市强劲反弹，国际黄金价格突破每盎司3650美元，白银价格也出现显著飙升。贵金属在市场波动中再度受到投资者的青睐。"
+    },
+    "4e084fa75c12": {
+     "id": "4e084fa75c12",
+     "title": "Asia and Europe stocks rally after volatile week",
+     "zh": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
+     "short": "亚欧股市经历震荡反弹",
+     "url": "https://www.france24.com/en/video/20261127-asia-and-europe-stocks-rally-after-volatile-week",
+     "source": "France 24",
+     "cat": "finance",
+     "published": "2026-11-27T16:43:55.000Z",
+     "sum": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹。华尔街股市的强劲表现带动全球市场周线有望收高。分析师指出，市场情绪在震荡中正逐步企稳。"
+    },
+    "3c13c9223d94": {
+     "id": "3c13c9223d94",
+     "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility",
+     "zh": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
+     "short": "纳斯达克开盘上涨1.5%",
+     "url": "https://www.tradingview.com/news/invezz:9d4501ecc094b:0-nasdaq-opens-1-5-higher-as-us-equities-head-for-weekly-gains-despite-volatility/",
+     "source": "TradingView",
+     "cat": "finance",
+     "published": "2026-11-27T14:44:49.000Z",
+     "sum": "随着市场波动持续，美国股市有望在本周录得涨幅。纳斯达克指数在开盘时上涨1.5%。"
+    },
+    "05adcce61433": {
+     "id": "05adcce61433",
+     "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
+     "zh": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
+     "short": "通胀后黄金守住高位",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
+     "source": "StoneX",
+     "cat": "finance",
+     "published": "2026-11-29T05:49:25.000Z"
+    },
+    "bed5f9fa90f9": {
+     "id": "bed5f9fa90f9",
+     "title": "US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations",
+     "zh": "美联储降息预期升温，美元有望实现周线收涨",
+     "short": "美元有望实现周线收涨",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFc5LVN5MjJ0LXlHdU9ScjVqYmdDSEZmUkJBcUc0X2RQdVpuU3ZXclFuN01UYWd5Rl84WW53NmIxbVdiQmxobjB6UHNMSEkxMVNoYjRUeTY4QTRJM1hyOVRxZjJzRmhkbDBVRG9JM0dvbnE3MWwweE1PemtJMEpZNExqbUpHTFBoODlPd2Via3NiQ1ZjSnZVQXN6WWR5RVNaeXNQZTd0bEVZalhiX0hEWUVXVGlHckhFcVotVFBTdEtnQWFTcGc?oc=5",
+     "source": "Forbes Middle East",
+     "cat": "finance",
+     "published": "2026-11-28T07:32:01.000Z"
+    },
+    "1c96fe76828e": {
+     "id": "1c96fe76828e",
+     "title": "Gold may get a relief rally following the Fed, but Warsh’s tone could still hammer prices lower – BubbleBubble Report’s Colombo",
+     "zh": "美联储决议后黄金或迎反弹，但言论恐压低价格",
+     "short": "美联储决议牵动金价",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJNeDA1dXJNNGlXVlNfbEg5aXBWZVlhNTRDVnFBSjllblA3c1NWY1JIMUxfY202RC1nMDhEdjRXa25xNGttVVVKWElVYXpKWXc1ZXVNaTVGYWFqZnBQZEpTR2V1T3VHRW1rN2NSTVZES3J3YndCbTFTYlY5N0g0MWc2MVZ2LURRbTM2Um5aOFpDak9taHVFWDJMNUJPb3g3TmJxWEJMalpwSjRpQ1hMUFJSNnBFMUE?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-11-27T22:03:48.000Z"
+    },
+    "d7e4ebb09122": {
+     "id": "d7e4ebb09122",
+     "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+     "zh": "人工智能股票动荡与美联储降息担忧：华尔街投资者下周聚焦何方",
+     "short": "华尔街聚焦AI与利率",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
+     "source": "The Times of India",
+     "cat": "finance",
+     "published": "2026-11-29T14:43:00.000Z",
+     "sum": "华尔街投资者正密切关注人工智能板块的动荡局面，以及美联储未来利率政策走向带来的潜在风险。市场情绪受到通胀预期和科技股估值的双重考验，波动性可能加剧。",
+     "img": {
+      "src": "https://static.toiimg.com/thumb/msid-136269605,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "credit": "The Times of India",
+      "kind": "A"
+     }
+    },
+    "57c224bace69": {
+     "id": "57c224bace69",
+     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+     "zh": "美股震荡收高，受人工智能板块反弹提振",
+     "short": "美股震荡收高",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-11-27T22:07:00.000Z",
+     "sum": "经历了一周的剧烈波动后，美国股市最终收高。人工智能相关股票在震荡中回升，缓解了此前市场对科技股估值的担忧。",
+     "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/03/3dc2ba0f-wall-street.jpg"
+    },
+    "16967bcf845f": {
+     "id": "16967bcf845f",
+     "title": "SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime",
+     "zh": "法国兴业银行：股市3月前难迎持续反弹，建议两项稳健交易",
+     "short": "法兴称股市3月前难涨",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBGNy1JT1VxU09pQ1NVR1JsNHBDcElLTFRKa3lfbEw2Ml95bXM4a0p2NFo3ZHVNSDhTOURzRmZWVzM2QUUyNnhGcjY5ajdfWllVR2FOZTgwVXp3UU10SkdmMmhYNWpKdkZOUzBKQXluYm9ESDNacktSaXhOOEhUcVk2VUt3LUd0STB2ckY5S3hfVld0dzVKQW9nY2U2a24yUFdWZzJGdw?oc=5",
+     "source": "Business Insider",
+     "cat": "finance",
+     "published": "2026-11-29T15:10:00.000Z"
+    },
+    "740d66451ce3": {
+     "id": "740d66451ce3",
+     "title": "Gold, silver prices outlook: US jobs data, Fed signals to test recovery next week",
+     "zh": "黄金与白银价格展望：美国就业数据与美联储信号将考验市场复苏",
+     "short": "金银价格面临考验",
+     "url": "https://english.mathrubhumi.com/news/money/gold-silver-price-outlook-us-jobs-data-bullion-recovery-pti6l2l9z1i",
+     "source": "Mathrubhumi English",
+     "cat": "finance",
+     "published": "2026-11-29T14:31:12.000Z",
+     "sum": "贵金属市场正等待美国最新就业数据以及美联储的政策暗示，这些因素将直接测试近期金银价格的复苏动能。宏观经济数据的表现将决定贵金属的短期走向。",
+     "img": {
+      "src": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vfu7nmehsgrrd9mpq7/0/gold-silver-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+      "credit": "Mathrubhumi English",
+      "kind": "A"
+     }
+    },
+    "3825a2043a6c": {
+     "id": "3825a2043a6c",
+     "title": "Emerging markets will overtake developed economies by 2034, report says",
+     "zh": "报告称新兴市场经济体将在2034年前超越发达经济体",
+     "short": "新兴市场将超发达国",
+     "url": "https://www.reuters.com/world/china/emerging-markets-will-overtake-developed-economies-by-2034-report-says-2026-11-29/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-11-29T15:04:12.000Z",
+     "sum": "最新报告预测，新兴市场经济体的整体规模有望在2034年之前超越发达经济体。这一趋势预示着全球经济重心的长期转移。未来十年内，发展中国家在全球贸易和投资中的角色将更加关键。"
+    },
+    "e320bc17291e": {
+     "id": "e320bc17291e",
+     "title": "Most Gulf stock markets close higher, buoyed by gains in global markets and gold",
+     "zh": "海湾股市多数收高，受全球市场与黄金涨势提振",
+     "short": "海湾股市随全球涨",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBbTY2eW5uQ0w5ZENXZFNSdTk4TVdHRHpjYmtKMUhlaDRMUURoMHJTbWpfTEV0Z0I1ZDJrZFZDcFNGVGd4LUdQWHVlNjBZeGNzdWhmZjZIcTFJMDY0X2hYdlZaUkNIOHF5WElKOWQtdw?oc=5",
+     "source": "صحيفة مال",
+     "cat": "finance",
+     "published": "2026-11-29T15:12:15.000Z"
+    },
+    "9f9a0acd4f12": {
+     "id": "9f9a0acd4f12",
+     "title": "Global markets rally on tech rebound amid chip stock gains",
+     "zh": "芯片股走强带动科技股反弹，全球市场普遍回升",
+     "short": "科技股反弹全球股市涨",
+     "url": "https://www.aa.com.tr/en/economy/global-markets-rally-on-tech-rebound-amid-chip-stock-gains/4142529",
+     "source": "Anadolu Ajansı",
+     "cat": "finance",
+     "published": "2026-11-30T07:33:39.000Z",
+     "sum": "受芯片股走强带动，全球科技股迎来反弹，推动全球市场普遍回升。投资者对科技板块信心有所恢复，提振了整体市场情绪。市场正密切关注后续经济数据对板块走势的持续影响。",
+     "img": {
+      "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
+      "credit": "Anadolu Ajansı",
+      "kind": "A"
+     }
+    },
+    "57db7ef4fd3f": {
+     "id": "57db7ef4fd3f",
+     "title": "Three forces dragging global markets into the red",
+     "zh": "三大因素拖累全球市场集体下跌",
+     "short": "三因素致全球市场走跌",
+     "url": "https://www.telegraph.co.uk/money/investing/stocks-shares/three-forces-dragging-global-markets-into-the-red/",
+     "source": "The Telegraph",
+     "cat": "finance",
+     "published": "2026-11-30T06:00:00.000Z",
+     "sum": "多重宏观经济压力共同施压，导致全球金融市场近期全线走跌。投资者对经济前景的担忧以及政策不确定性加剧了市场抛售情绪。分析指出市场正面临多空交织的严峻考验。"
+    },
+    "ef778649207d": {
+     "id": "ef778649207d",
+     "title": "GLOBAL MARKETS-Stocks start December higher as dollar eases, Fed and AI in focus",
+     "zh": "全球股市12月开局走高，美元走软，美联储与人工智能成焦点",
+     "short": "全球股市12月开局走高",
+     "url": "https://www.lse.co.uk/news/global-markets-stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-18snwe1skkytx0w.html",
+     "source": "London South East",
+     "cat": "finance",
+     "published": "2026-12-01T09:24:00.000Z",
+     "sum": "随着美元汇率回落，全球股市在12月首个交易日迎来上涨。市场交投情绪受到美联储政策走向及人工智能板块表现的主导。"
+    },
+    "076fa06790bd": {
+     "id": "076fa06790bd",
+     "title": "New York Stock Market Bounces Back... Awaiting Employment Data and Jensen Huang Hearing",
+     "zh": "纽约股市反弹，等待就业数据与黄仁勋听证会",
+     "short": "美股反弹待就业数据",
+     "url": "https://news.jkn.co.kr/editions/english/post/1133803",
+     "source": "재경일보",
+     "cat": "finance",
+     "published": "2026-11-30T06:15:14.000Z",
+     "sum": "纽约股市迎来反弹，投资者正密切等待即将公布的就业数据，以及英伟达总裁黄仁勋的相关听证会。市场情绪在经济数据与科技板块动态之间摆动。宏观数据将直接指引美联储未来的货币政策方向。"
+    },
+    "0963862e0f1d": {
+     "id": "0963862e0f1d",
+     "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap",
+     "zh": "科技股反弹带动亚洲股市走高",
+     "short": "科技股反弹亚股走高",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
+     "source": "Bloomberg.com",
+     "cat": "finance",
+     "published": "2026-12-01T09:45:15.000Z"
+    },
+    "d4bfc1dc6581": {
+     "id": "d4bfc1dc6581",
+     "title": "Analysis:US investors seek protection from market falls as tech risks multiply​",
+     "zh": "分析：美国投资者在科技风险倍增之际寻求市场避险",
+     "short": "美资寻求市场避险",
+     "url": "https://www.channelnewsasia.com/business/analysisus-investors-seek-protection-market-falls-tech-risks-multiply-6595751",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-01T10:03:42.000Z",
+     "sum": "由于科技股相关风险不断增加，美国投资者正积极寻求应对市场下挫的保护措施。分析指出市场情绪趋于谨慎，对潜在回调保持警惕。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--o9_LkHPc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T100342Z_3_LYNXMPEMB02TL_RTROPTP_3_GLOBAL-MARKETS-RISKS.JPG?itok=g4vvwYu6",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "d8c7b1d1d838": {
+     "id": "d8c7b1d1d838",
+     "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
+     "zh": "美国国债下跌，交易员静待就业数据与美联储会议",
+     "short": "美债下跌，市场观望美联储",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
+     "source": "Bloomberg.com",
+     "cat": "finance",
+     "published": "2026-11-30T16:48:08.000Z",
+     "sum": "美国国债价格在关键就业数据发布和美联储会议召开前夕出现下跌。交易员们正密切评估宏观经济指标，以寻找未来货币政策走向的线索。市场的谨慎情绪导致债市走势承压。"
+    },
+    "a7b2a9636e75": {
+     "id": "a7b2a9636e75",
+     "title": "Bitcoin tumbles below US$42,000 on AI-driven encryption fears",
+     "zh": "市场担忧人工智能破解加密算法 比特币跌破42000美元",
+     "short": "比特币跌破4.2万美元",
+     "url": "https://theedgemalaysia.com/node/828583",
+     "source": "The Edge Malaysia",
+     "cat": "finance",
+     "published": "2026-12-05T03:09:55.000Z",
+     "sum": "因市场担忧人工智能技术的突破可能导致现有加密算法出现安全漏洞，数字货币市场遭遇抛售狂潮。比特币价格迅速跌破42000美元大关，投资者避险情绪加剧。"
+    },
+    "e53a48aed5de": {
+     "id": "e53a48aed5de",
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "zh": "受人工智能加密安全担忧影响，比特币跌至两年低点",
+     "short": "加密货币跌至两低",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "tech",
+     "published": "2026-12-04T05:45:05.000Z",
+     "sum": "由于市场对人工智能带来的加密安全隐患感到担忧，比特币价格跌至两年来的最低水平。全球多家主要科技公司已敦促相关机构更新加密系统。这突显出新兴技术对数字资产市场的潜在冲击。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "b95a94fc1c19": {
+     "id": "b95a94fc1c19",
+     "title": "Why Are Global Markets Falling?",
+     "zh": "全球市场为何全线应声下跌？",
+     "short": "全球金融市场大跌",
+     "url": "https://moderndiplomacy.eu/2026/12/04/why-are-global-markets-falling/",
+     "source": "Modern Diplomacy",
+     "cat": "finance",
+     "published": "2026-12-04T06:13:51.000Z",
+     "sum": "全球金融市场近期出现全线回落的抛售潮，引发投资者的广泛关注与担忧。市场分析认为这可能与宏观经济走势、货币政策预期及地缘政治等多重不确定性有关。资本流向的变化导致资产价格普遍承压。"
+    },
+    "4f856dec4740": {
+     "id": "4f856dec4740",
+     "title": "Nifty tops 25,500 to hit 9-month high; banking stocks lead the rally",
+     "zh": "印度股市突破25500点创9个月新高 银行股领涨大盘",
+     "short": "印度股市创9个月新高",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNczZROVhBNUdrSUFLYlVwWWdSdi1Ya1BiVjA2cUNRMUlMNkktZHBaZGExVXRsbmd4V09OVmhIcjVRN0JoWVhnclFncVpmY1RwRHNzNVo5Nk45NE01VzZHbVlaaGFkTXRyWDJ4enpMcGE2WEh5SXFTbzBJSTdqWFdZYWl4dXA5X1dyNjNnUXZXRTVzOFhGYVlNOUlBNjVsNGNubGNPVFR6aDV3WkQtLXRqYzlmMVNfNmZGN0lBZkhhY9IBzAFBVV95cUxNMkRKNjc0N2hsZ0hQR2l5RHh3UGQ0OEV2UzU5VGg0UWFjRXBOeEZDYU4yUHlJSzlaNkhXTTNHZGlOSFRWRlJTejJ0V0lRcC1JdnIzai13LXpyWDlVazB6a05CUGk4bnJxMmdQajVzRjM2d2xhWm1VMkVSSWJKeDVnNHUyQmlPWnRNWEFZdDZpcUNKODVWNHg0cnBBbGRkVXFZMHB2a2EtUkowVXFSdHFPZlgyQkZGbXJSelYteDVwUTIyUV8wdGVrSUkxZEM?oc=5",
+     "source": "The New Indian Express",
+     "cat": "finance",
+     "published": "2026-12-05T03:20:25.000Z"
+    },
+    "7df09ad32da4": {
+     "id": "7df09ad32da4",
+     "title": "Euro stocks find support",
+     "zh": "欧洲股市获得支撑维持企稳",
+     "short": "欧洲股市企稳获支撑",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2hQOURoNXlIc2xPXzkxWDhQWWxuQXBRWVo5V3VxUGpPYmVWU0c5ZGFYa1JEeDZFMWRkVHlrUmQxQnZySzJTejZ1Wi03RG1mMmhNMlV4OUpzQjlhbVk3akl1YWZLLTMwRmZpX0Q0YTVPeXEzNkVpeDJEbFlSUnRPbVRldC0yTjVkaEpnOHBn?oc=5",
+     "source": "The Star",
+     "cat": "finance",
+     "published": "2026-12-04T23:19:49.000Z"
+    },
+    "1767231b433e": {
+     "id": "1767231b433e",
+     "title": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
+     "zh": "金价逼近3800美元华尔街转多 美联储决议前市场情绪高涨",
+     "short": "金价逼近3800美元看多",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmdqeFBnakEzbHhFLVdodjhMdWlvbVl2OUJOQmQxYUt6NzFDa3dSOGF5OTU2TklkWThyYWE5SVg1cmQ5MkN6TVh5NjVOR0lJVlQ0WFVoYmlBaGFfd2o5b3R2aU5abzhVSlliRzlOMEpkT3I2ZVFDZlNSeVJzdk5kSjMxYmM5MVlPakxyRzV3MWlDRzdldnVCcE4tWXlFZW5oVVhmSXRORUE0b3lHVTFLaGN3MHo?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-04T22:51:53.000Z"
+    },
+    "2b16aabfefb7": {
+     "id": "2b16aabfefb7",
+     "title": "5 world market themes for the week ahead",
+     "zh": "未来一周全球金融市场五大焦点议题展望",
+     "short": "全球市场本周五大看点",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1RkQm1ocXVsdjZ5d3I3S3U5aTh4b2piTjhmLVdsUHVvWFFZSzdwUFFRcGFvWXJsV3BDejhnOU13cHZsTWtYbnU2bGVISzRvMDIxUUtnbDNGQ2E4QmZzYUtKSEx1M25jWDB3ZU85MHdqZ3h6RG92TTF5bnVDMXBEQXR2MGZKMmxmUC1la1oxbUoxVWlzaFB6Q3JzR3FITmlsZVZlcDBvQTNDcDJmcmJDeDBXbTlqZGVPRTFCQzRON2J5OVky0gG-AUFVX3lxTE9pVF9ZWGVJbnlEZThkRHZIMnVBWXZ3MjA0MDNCeWFLa2JSNURXSjlmVHZRZEFDN2FRRlZYY3c2SVhCNzJHUjB5T3ZsaXF4YTZuMTBXTTlILUFTVURnUWRpUGdYVXU4bGRjMkFhSFhVRWRsUkRUZUdBbUpwRTNTZ0JlS21qcmVYeTBrdVVOZzNjMUpNTW95SC02bk51Z0paTmhKV1dXc2c1aFNkTHdaMUM3TFVGTkZKZk5aVmlTckE?oc=5",
+     "source": "The Economic Times",
+     "cat": "finance",
+     "published": "2026-12-05T03:53:00.000Z"
+    }
+   },
+   "name": "全球金融市场与加密货币",
+   "en": "global financial market crypto bitcoin drop",
+   "wiki": "Stock market",
+   "cat": "finance",
+   "last": "2026-12-05T07:31:03.223Z",
+   "hidden": false,
+   "short": "全球股市反弹与加密震荡",
+   "key": "全球股市集体反弹，科技股与人工智能引领涨势",
+   "overview": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，科技股和人工智能相关股份成为主要领涨动力。与此同时，黄金白银价格走势受美联储政策预期影响，而比特币则因人工智能带来的加密安全担忧出现下跌。",
+   "minorText": [
+    "全球市场为何全线应声下跌？",
+    "印度股市突破25500点创9个月新高 银行股领涨大盘",
+    "欧洲股市获得支撑维持企稳",
+    "金价逼近3800美元华尔街转多 美联储决议前市场情绪高涨",
+    "未来一周全球金融市场五大焦点议题展望"
+   ],
+   "links": [
+    {
+     "from": "aa5dd4e3-1",
+     "to": "aa5dd4e3-3",
+     "t": "亚太与欧美股市反弹提及美股在感恩节假期后强势高开，科技与人工智能股份领涨。"
+    },
+    {
+     "from": "aa5dd4e3-4",
+     "to": "aa5dd4e3-1",
+     "t": "全球股市反弹与美元走势提及受芯片股走强带动，全球科技股反弹并推动全球市场普遍回升。"
+    },
+    {
+     "from": "aa5dd4e3-6",
+     "to": "aa5dd4e3-3",
+     "t": "华尔街与美联储降息担忧提及人工智能相关股票在英伟达相关动态后有所反弹。"
+    }
+   ],
+   "img": {
+    "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
+    "credit": "Anadolu Ajansı",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 5,
+    "sources": 24,
+    "stories": 27,
+    "gdelt": null,
+    "wiki": {
+     "title": "Stock market",
+     "views": 483,
+     "ratio": 1.1
+    },
+    "at": "2026-12-05T07:37:13.471Z"
    }
   },
   {
@@ -6745,937 +8541,6 @@
      "ratio": 0.6
     },
     "at": "2026-12-04T07:54:10.738Z"
-   }
-  },
-  {
-   "id": "aa5dd4e3",
-   "first": "2026-11-29T08:38:38.376Z",
-   "lines": [
-    {
-     "id": "aa5dd4e3-1",
-     "t": "亚太与欧美股市反弹",
-     "ids": [
-      "6b07f0030e67",
-      "6abe63511d9c",
-      "4e084fa75c12",
-      "3c13c9223d94"
-     ],
-     "w": {
-      "short": "全球股市强劲反弹",
-      "key": "全球金融市场与股市迎来反弹，科技股与人工智能股领涨。",
-      "title": "全球金融市场与股市反弹：亚太与欧美股市全面回升",
-      "summary": "经历近期震荡与抛售后，全球股市在周五迎来集体反弹，亚太、欧洲和美股市场均显著回升。科技股和人工智能相关股份成为本轮反弹的主要领涨动力。与此同时，投资者对美联储未来利率政策及通胀的担忧依然存在。",
-      "common": [
-       {
-        "t": "全球股市与亚太地区迎来反弹",
-        "src": [
-         "VT Markets",
-         "France 24",
-         "TradingView"
-        ]
-       },
-       {
-        "t": "科技股表现领先并带动市场回升",
-        "src": [
-         "VT Markets",
-         "Kitco",
-         "TradingView"
-        ]
-       },
-       {
-        "t": "市场正面临美联储潜在加息及通胀的关注",
-        "src": [
-         "VT Markets",
-         "Kitco",
-         "TradingView"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "现货黄金价格突破3650美元，白银也大幅飙升。",
-        "src": "Kitco"
-       },
-       {
-        "t": "华尔街三大股指开盘大幅走高，纳斯达克指数开盘上涨1.5%。",
-        "src": "TradingView"
-       },
-       {
-        "t": "投资者正密切等待即将发布的美国就业数据。",
-        "src": "VT Markets"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "TradingView"
-        ],
-        "t": "股市的复苏似乎是技术性的，此前引发市场恐慌的根本问题仍然没有得到解答。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "TradingView"
-        ],
-        "t": "投资者认为此前进入上周五的抛售过度了，接下来可能会是一个稳步推升的过程。"
-       }
-      ],
-      "unknown": "目前尚不清楚周五的涨幅能否持续以及人工智能交易的热情是否真正回归。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场与股市迎来反弹，带动周线有望收高。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Kathleen Brooks",
-       "David Morrison"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "6b07f0030e67",
-        "t": "亚太股市反弹 科技股领涨",
-        "says": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。",
-        "same": [
-         "亚太股市反弹",
-         "科技股领涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "6abe63511d9c",
-        "t": "美股强势反弹之际黄金突破3650美元白银飙升",
-        "says": "在科技股领涨的股市反弹带动下，现货黄金和白银价格在美股盘后大幅走高，延续了从近期低点的复苏。",
-        "same": [
-         "科技股领涨",
-         "美联储加息"
-        ],
-        "view": null
-       },
-       {
-        "id": "4e084fa75c12",
-        "t": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
-        "says": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹，华尔街强劲表现带动周线有望收高。",
-        "same": [
-         "亚太股市反弹"
-        ],
-        "view": null
-       },
-       {
-        "id": "3c13c9223d94",
-        "t": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
-        "says": "美股在感恩节假期后强势高开，科技与人工智能股份领涨，同时亚洲及欧洲市场也呈现买盘兴趣。",
-        "same": [
-         "科技股领涨",
-         "美联储加息"
-        ],
-        "view": "看法 A"
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "67d6f2e4",
-     "v": 2,
-     "at": "2026-11-29T08:40:32.499Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
-        "kind": "B",
-        "person": "Jensen Huang"
-       }
-      ]
-     }
-    },
-    {
-     "id": "aa5dd4e3-2",
-     "t": "黄金白银价格走势与美元预期",
-     "ids": [
-      "05adcce61433",
-      "bed5f9fa90f9",
-      "1c96fe76828e",
-      "740d66451ce3"
-     ],
-     "w": {
-      "short": "黄金白银价格波动与美联储信号",
-      "key": "黄金白银价格在关键美国经济数据与美联储信号下料将维持波动",
-      "title": "全球金融市场反弹与贵金属走势：美国数据与美联储政策成焦点",
-      "summary": "多家媒体报道指出，在经历近期复苏后，黄金与白银价格走势将面临美国经济数据与美联储货币政策信号的严峻考验。同时，美元预期与通胀数据也对贵金属及大宗商品市场产生重要影响。市场分析认为，贵金属在波动中展现出谨慎的复苏倾向。",
-      "common": [
-       {
-        "t": "黄金白银面临美国数据与美联储信号考验",
-        "src": [
-         "Kitco",
-         "Mathrubhumi English"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "通胀数据超预期后黄金价格在3500美元附近坚挺",
-        "src": "StoneX"
-       },
-       {
-        "t": "美联储降息预期升温美元有望周线收涨",
-        "src": "Forbes Middle East"
-       },
-       {
-        "t": "美联储决议后黄金或迎反弹但言论恐压低价格",
-        "src": "Kitco"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不确定美元、美国国债收益率以及美联储的最终信号是否能让贵金属的反弹持续，或最终演变为暂时的喘息反弹。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场与大宗商品价格因美国经济数据与美联储政策信号而出现波动与复苏。"
-      },
-      "people": [
-       "Gaurav Garg",
-       "Jateen Trivedi"
-      ],
-      "photo": "gold and silver bullion",
-      "per": [
-       {
-        "id": "05adcce61433",
-        "t": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
-        "says": "在通胀数据超出预期之后，黄金价格在3500美元附近保持坚挺。",
-        "same": [
-         "黄金价格坚挺"
-        ],
-        "view": null
-       },
-       {
-        "id": "bed5f9fa90f9",
-        "t": "美联储降息预期升温，美元有望实现周线收涨",
-        "says": "美联储降息预期升温，推动美元有望实现周线收涨。",
-        "same": [
-         "美联储预期"
-        ],
-        "view": null
-       },
-       {
-        "id": "1c96fe76828e",
-        "t": "美联储决议后黄金或迎反弹，但言论恐压低价格",
-        "says": "美联储决议之后黄金可能迎来反弹，但相关言论恐对价格造成压低效果。",
-        "same": [
-         "美联储决议"
-        ],
-        "view": null
-       },
-       {
-        "id": "740d66451ce3",
-        "t": "黄金与白银价格展望：美国就业数据与美联储信号将考验市场复苏",
-        "says": "黄金与白银价格近期复苏将面临美国经济数据与美联储货币政策信号的关键考验，且市场表现出高波动性。",
-        "same": [
-         "黄金白银复苏",
-         "美联储信号"
-        ],
-        "view": "看法 A"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "70071677",
-     "v": 2,
-     "at": "2026-11-30T00:00:44.621Z",
-     "img": {
-      "src": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vfu7nmehsgrrd9mpq7/0/gold-silver-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
-      "credit": "Mathrubhumi English",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "aa5dd4e3-3",
-     "t": "美股震荡与科技板块反弹",
-     "ids": [
-      "d7e4ebb09122",
-      "57c224bace69",
-      "16967bcf845f"
-     ],
-     "w": {
-      "short": "美股震荡后反弹",
-      "key": "科技股与人工智能板块反弹推动美股在震荡中收高。",
-      "title": "全球金融市场与股市反弹：美股震荡与科技板块表现",
-      "summary": "由于投资者在感恩节假期后进行逢低买盘，加上受人工智能板块反弹提振，美股主要指数在经历剧烈震荡后实现周线收高。不过，市场对人工智能相关股票的高昂成本、借贷以及投资回报率仍存疑虑。同时，投资者也正密切关注美联储的政策走向及即将公布的美国就业数据。",
-      "common": [
-       {
-        "t": "美股本周经历剧烈震荡后实现反弹收高。",
-        "src": [
-         "The Times of India",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "人工智能相关股票和科技板块成为市场波动的主要焦点。",
-        "src": [
-         "The Times of India",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "投资者对人工智能领域的成本、借贷及投资回报率保持担忧。",
-        "src": [
-         "The Times of India",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "英伟达总裁黄仁勋恢复职务及其面临的国会听证会和评级观察引发关注。",
-        "src": "The Times of India"
-       },
-       {
-        "t": "美股三大指数在周五感恩节后缩短的交易日中全面上涨，标迎来了自2025年4月以来最大单周涨幅。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "The Times of India"
-        ],
-        "t": "虽然黄仁勋复职解决了长远问题，但未能改变投资者对人工智能投资的可持续性与循环融资日益怀疑的心态。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "市场此前超卖严重，因此出现强劲反弹是不可避免的。"
-       }
-      ],
-      "unknown": "目前尚不清楚未来的人工智能基础设施建设投资能否产生足够的回报，以及美联储在十二月会议上的具体降息决策。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球投资者正密切关注美国经济数据及科技板块走势，以评估金融市场的后续方向。"
-      },
-      "people": [
-       "Jensen Huang"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "d7e4ebb09122",
-        "t": "人工智能股票动荡与美联储降息担忧：华尔街投资者下周聚焦何方",
-        "says": "华尔街因人工智能支出担忧遭受重挫，市场在迎接美国就业数据和美联储政策信号前保持高度震荡。",
-        "same": [
-         "人工智能股票动荡",
-         "美联储政策担忧"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "57c224bace69",
-        "t": "美股震荡收高，受人工智能板块反弹提振",
-        "says": "美股在经历剧烈波动的一周后收高，投资者在感恩节后涌入遭到打击的人工智能相关股票。",
-        "same": [
-         "美股震荡后反弹",
-         "人工智能板块反弹"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "16967bcf845f",
-        "t": "法国兴业银行：股市3月前难迎持续反弹，建议两项稳健交易",
-        "says": "法国兴业银行分析指出股市在3月前难迎持续反弹并给出交易建议。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "086163f3",
-     "v": 2,
-     "at": "2026-12-02T08:51:27.652Z",
-     "img": {
-      "src": "https://static.toiimg.com/thumb/msid-136269605,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "credit": "The Times of India",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "aa5dd4e3-4",
-     "t": "全球股市反弹与美元走势",
-     "ids": [
-      "3825a2043a6c",
-      "e320bc17291e",
-      "ef778649207d",
-      "9f9a0acd4f12",
-      "076fa06790bd",
-      "0963862e0f1d"
-     ],
-     "w": {
-      "short": "全球股市与科技股反弹",
-      "key": "全球股市在12月开局走高，科技股与芯片股走强带动市场回升。",
-      "title": "全球金融市场与股市反弹：科技股领涨与美元走势聚焦",
-      "summary": "在全球市场普遍回升的背景下，全球股市在12月迎来上涨，科技股和芯片股的强劲表现成为主要动力。同时，美元汇率走软，市场情绪受到美联储政策走向及即将公布的经济数据影响。多方消息也关注新兴市场的长期经济重心转移趋势。",
-      "common": [
-       {
-        "t": "全球股市与市场迎来反弹回升。",
-        "src": [
-         "صحيفة مال",
-         "London South East",
-         "Anadolu Ajansı",
-         "재경일보"
-        ]
-       },
-       {
-        "t": "科技股与芯片股走强带动市场交投情绪。",
-        "src": [
-         "London South East",
-         "Anadolu Ajansı"
-        ]
-       },
-       {
-        "t": "市场密切关注美联储政策走向与相关经济数据。",
-        "src": [
-         "London South East",
-         "재경일보"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "新兴市场经济体规模有望在2034年之前超越发达经济体。",
-        "src": "Reuters"
-       },
-       {
-        "t": "投资者正等待美国劳工部的就业报告及英伟达总裁黄仁勋的国会听证会。",
-        "src": "재경일보"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "재경일보"
-        ],
-        "t": "强劲的经济增长为美联储加息提供了合理依据。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "재경일보"
-        ],
-        "t": "经济指标放缓可能会缓解美联储的鹰派立场。"
-       }
-      ],
-      "unknown": "目前尚不确定美联储在接下来的会议上究竟会选择加息25个基点、50个基点还是调整加息步伐。",
-      "impact": {
-       "my": "全球金融市场与科技股的反弹情绪可能间接影响马股及本地科技板块的投资氛围。",
-       "sea": "亚洲股市受到科技股反弹的带动走高，区域市场交投情绪有所改善。",
-       "world": "全球股市在12月首个交易日走高，美元走软及科技股走强提振了整体市场信心。"
-      },
-      "people": [
-       "Jensen Huang"
-      ],
-      "photo": "global stock market",
-      "per": [
-       {
-        "id": "3825a2043a6c",
-        "t": "报告称新兴市场经济体将在2034年前超越发达经济体",
-        "says": "最新报告预测新兴市场经济体整体规模将在2034年前超越发达经济体，预示全球经济重心长期转移。",
-        "same": [
-         "新兴市场"
-        ],
-        "view": null
-       },
-       {
-        "id": "e320bc17291e",
-        "t": "海湾股市多数收高，受全球市场与黄金涨势提振",
-        "says": "海湾股市在多数收高的情况下受到全球市场与黄金涨势的提振。",
-        "same": [
-         "全球市场"
-        ],
-        "view": null
-       },
-       {
-        "id": "ef778649207d",
-        "t": "全球股市12月开局走高，美元走软，美联储与人工智能成焦点",
-        "says": "随着美元汇率回落，全球股市在12月首个交易日上涨，美联储政策与人工智能表现成为焦点。",
-        "same": [
-         "全球股市",
-         "美联储"
-        ],
-        "view": null
-       },
-       {
-        "id": "9f9a0acd4f12",
-        "t": "芯片股走强带动科技股反弹，全球市场普遍回升",
-        "says": "受芯片股走强带动，全球科技股反弹并推动全球市场普遍回升，投资者信心恢复。",
-        "same": [
-         "科技股反弹",
-         "全球市场"
-        ],
-        "view": null
-       },
-       {
-        "id": "076fa06790bd",
-        "t": "纽约股市反弹，等待就业数据与黄仁勋听证会",
-        "says": "纽约股市迎来反弹，投资者等待就业数据与英伟达总裁黄仁勋听证会，市场对美联储加息路径存在不同分析。",
-        "same": [
-         "纽约股市反弹",
-         "美联储"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "0963862e0f1d",
-        "t": "科技股反弹带动亚洲股市走高",
-        "says": "科技股反弹带动亚洲股市走高。",
-        "same": [
-         "科技股反弹",
-         "亚洲股市"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "e41738cf",
-     "v": 2,
-     "at": "2026-12-01T10:43:52.319Z",
-     "img": {
-      "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
-      "credit": "Anadolu Ajansı",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "aa5dd4e3-5",
-     "t": "全球股市与科技股反弹",
-     "ids": [
-      "57db7ef4fd3f"
-     ],
-     "w": {
-      "short": "全球金融市场与股市下跌",
-      "key": "三大因素导致全球金融市场遭遇集体下跌",
-      "title": "三大因素拖累全球市场集体下跌与股市动荡",
-      "summary": "全球股市与金融市场近日遭遇下跌，投资者正探究市场动荡的原因。分析指出三大关键因素，包括利率预期的转变、国会选举结果以及企业对人工智能投资的资金来源疑虑。美联储的货币政策动向也持续影响着全球股票、债券和美元市场。",
-      "common": [],
-      "single": [
-       {
-        "t": "民主党在美国中期选举中横扫国会，对特朗普政府的亲商放松监管立场构成了挑战。",
-        "src": "The Telegraph"
-       },
-       {
-        "t": "英伟达总裁黄仁勋回归掌舵，或能缓解部分市场对选举与人工智能投资的担忧。",
-        "src": "The Telegraph"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场与多国股市受到利率预期转变、政治变数及人工智能投资疑虑的拖累而出现集体下跌。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Kevin Warsh"
-      ],
-      "photo": "stock market crash",
-      "per": [
-       {
-        "id": "57db7ef4fd3f",
-        "t": "三大因素拖累全球市场集体下跌",
-        "says": "分析了十一月份全球市场动荡的背景，并指出利率上升、国会选举及人工智能投资资金来源是三大拖累主因。",
-        "same": [
-         "全球股市下跌",
-         "利率预期转变",
-         "人工智能疑虑"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "496bb750",
-     "v": 2,
-     "at": "2026-12-04T07:50:46.233Z",
-     "img": {
-      "src": "https://www.telegraph.co.uk/content/dam/money/2026/11/27/TELEMMGLPICT000510151412_17957830159770_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwSX5rhseiWKOo9p9OQ-ymek.jpeg?impolicy=OG-Standard",
-      "credit": "The Telegraph",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "aa5dd4e3-6",
-     "t": "华尔街与美联储降息担忧",
-     "ids": [
-      "d4bfc1dc6581",
-      "d8c7b1d1d838"
-     ],
-     "w": {
-      "short": "美股与科技股反弹",
-      "key": "科技股反弹面临美联储降息担忧与避险需求",
-      "title": "全球金融市场反弹：华尔街科技股复苏与美联储政策隐忧",
-      "summary": "美国股市与相关科技股近期出现反弹，但华尔街正面临对美联储利率政策的担忧。与此同时，投资者因集中投资风险而寻求通过缓冲型交易所交易基金进行避险。",
-      "common": [
-       {
-        "t": "华尔街与美国市场近期受到科技股波动及相关风险的影响。",
-        "src": [
-         "CNA Business",
-         "Bloomberg.com"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "缓冲型交易所交易基金资产在10月创下790亿美元的纪录，因投资者寻求限制损失。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "美国国债下跌，因美国股市的涨幅持续对美联储加息构成压力。",
-        "src": "Bloomberg.com"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "由于大型科技公司的主导地位及近期波动，投资者正快速转向缓冲型交易所交易基金以对冲风险。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Bloomberg.com"
-        ],
-        "t": "美国国债收益率因股市上涨及优于预期的商业活动数据而上升，交易员正等待就业数据与美联储会议。"
-       }
-      ],
-      "unknown": "目前尚不清楚美联储在接下来的会议上是否会调整利率，以及具体的调整幅度。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场与美股的波动及美联储政策预期将牵动全球投资者的资金流向与市场情绪。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Donald Trump"
-      ],
-      "photo": "US Treasury Department building",
-      "per": [
-       {
-        "id": "d4bfc1dc6581",
-        "t": "分析：美国投资者在科技风险倍增之际寻求市场避险",
-        "says": "由于对主导科技股的担忧加剧，投资者纷纷涌入缓冲型交易所交易基金以对冲下行风险，同时人工智能相关股票在英伟达恢复黄仁勋职务后有所反弹。",
-        "same": [
-         "科技股波动",
-         "投资者避险"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "d8c7b1d1d838",
-        "t": "美国国债下跌，交易员静待就业数据与美联储会议",
-        "says": "美股上涨令美联储面临加息压力，导致美国国债下跌，收益率升至一周高点。",
-        "same": [
-         "美联储政策",
-         "市场压力"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "e7958215",
-     "v": 2,
-     "at": "2026-12-03T11:18:57.251Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--K9Gp2QAD--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T182632Z_4_LYNXMPEMB02TL_RTROPTP_3_GLOBAL-MARKETS-RISKS.JPG?itok=xnK1jQFn",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "6b07f0030e67": {
-     "id": "6b07f0030e67",
-     "title": "Asia-Pac shares rally, tech leads as yields rise, oil gains and investors await US jobs data",
-     "zh": "亚太股市反弹 科技股领涨",
-     "short": "亚太股市反弹科技领涨",
-     "url": "https://www.vtmarkets.com/en-eu/live-updates/asia-pac-shares-rally-tech-leads-as-yields-rise-oil-gains-and-investors-await-us-jobs-data/",
-     "source": "VT Markets",
-     "cat": "finance",
-     "published": "2026-11-28T17:31:55.000Z",
-     "sum": "随着债券收益率上升和油价上涨，亚太地区股市迎来反弹，其中科技板块表现领先。目前投资者正密切等待即将发布的美国就业数据。市场整体情绪偏向谨慎乐观。"
-    },
-    "6abe63511d9c": {
-     "id": "6abe63511d9c",
-     "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-     "zh": "美股强势反弹之际黄金突破3650美元白银飙升",
-     "short": "金价突破3650美元",
-     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-11-27T22:32:39.000Z",
-     "sum": "随着华尔街股市强劲反弹，国际黄金价格突破每盎司3650美元，白银价格也出现显著飙升。贵金属在市场波动中再度受到投资者的青睐。"
-    },
-    "4e084fa75c12": {
-     "id": "4e084fa75c12",
-     "title": "Asia and Europe stocks rally after volatile week",
-     "zh": "经历震荡一周后，亚洲与欧洲股市迎来反弹",
-     "short": "亚欧股市经历震荡反弹",
-     "url": "https://www.france24.com/en/video/20261127-asia-and-europe-stocks-rally-after-volatile-week",
-     "source": "France 24",
-     "cat": "finance",
-     "published": "2026-11-27T16:43:55.000Z",
-     "sum": "经历前几天的剧烈波动与抛售后，欧美及亚洲股市在周五出现集体反弹。华尔街股市的强劲表现带动全球市场周线有望收高。分析师指出，市场情绪在震荡中正逐步企稳。"
-    },
-    "3c13c9223d94": {
-     "id": "3c13c9223d94",
-     "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility",
-     "zh": "纳斯达克开盘涨1.5%，美股有望迎来周线涨幅",
-     "short": "纳斯达克开盘上涨1.5%",
-     "url": "https://www.tradingview.com/news/invezz:9d4501ecc094b:0-nasdaq-opens-1-5-higher-as-us-equities-head-for-weekly-gains-despite-volatility/",
-     "source": "TradingView",
-     "cat": "finance",
-     "published": "2026-11-27T14:44:49.000Z",
-     "sum": "随着市场波动持续，美国股市有望在本周录得涨幅。纳斯达克指数在开盘时上涨1.5%。"
-    },
-    "05adcce61433": {
-     "id": "05adcce61433",
-     "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
-     "zh": "通胀数据超预期后，黄金价格在3500美元附近坚挺",
-     "short": "通胀后黄金守住高位",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
-     "source": "StoneX",
-     "cat": "finance",
-     "published": "2026-11-29T05:49:25.000Z"
-    },
-    "bed5f9fa90f9": {
-     "id": "bed5f9fa90f9",
-     "title": "US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations",
-     "zh": "美联储降息预期升温，美元有望实现周线收涨",
-     "short": "美元有望实现周线收涨",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFc5LVN5MjJ0LXlHdU9ScjVqYmdDSEZmUkJBcUc0X2RQdVpuU3ZXclFuN01UYWd5Rl84WW53NmIxbVdiQmxobjB6UHNMSEkxMVNoYjRUeTY4QTRJM1hyOVRxZjJzRmhkbDBVRG9JM0dvbnE3MWwweE1PemtJMEpZNExqbUpHTFBoODlPd2Via3NiQ1ZjSnZVQXN6WWR5RVNaeXNQZTd0bEVZalhiX0hEWUVXVGlHckhFcVotVFBTdEtnQWFTcGc?oc=5",
-     "source": "Forbes Middle East",
-     "cat": "finance",
-     "published": "2026-11-28T07:32:01.000Z"
-    },
-    "1c96fe76828e": {
-     "id": "1c96fe76828e",
-     "title": "Gold may get a relief rally following the Fed, but Warsh’s tone could still hammer prices lower – BubbleBubble Report’s Colombo",
-     "zh": "美联储决议后黄金或迎反弹，但言论恐压低价格",
-     "short": "美联储决议牵动金价",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJNeDA1dXJNNGlXVlNfbEg5aXBWZVlhNTRDVnFBSjllblA3c1NWY1JIMUxfY202RC1nMDhEdjRXa25xNGttVVVKWElVYXpKWXc1ZXVNaTVGYWFqZnBQZEpTR2V1T3VHRW1rN2NSTVZES3J3YndCbTFTYlY5N0g0MWc2MVZ2LURRbTM2Um5aOFpDak9taHVFWDJMNUJPb3g3TmJxWEJMalpwSjRpQ1hMUFJSNnBFMUE?oc=5",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-11-27T22:03:48.000Z"
-    },
-    "d7e4ebb09122": {
-     "id": "d7e4ebb09122",
-     "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
-     "zh": "人工智能股票动荡与美联储降息担忧：华尔街投资者下周聚焦何方",
-     "short": "华尔街聚焦AI与利率",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
-     "source": "The Times of India",
-     "cat": "finance",
-     "published": "2026-11-29T14:43:00.000Z",
-     "sum": "华尔街投资者正密切关注人工智能板块的动荡局面，以及美联储未来利率政策走向带来的潜在风险。市场情绪受到通胀预期和科技股估值的双重考验，波动性可能加剧。",
-     "img": {
-      "src": "https://static.toiimg.com/thumb/msid-136269605,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "credit": "The Times of India",
-      "kind": "A"
-     }
-    },
-    "57c224bace69": {
-     "id": "57c224bace69",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "zh": "美股震荡收高，受人工智能板块反弹提振",
-     "short": "美股震荡收高",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-11-27T22:07:00.000Z",
-     "sum": "经历了一周的剧烈波动后，美国股市最终收高。人工智能相关股票在震荡中回升，缓解了此前市场对科技股估值的担忧。",
-     "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/03/3dc2ba0f-wall-street.jpg"
-    },
-    "16967bcf845f": {
-     "id": "16967bcf845f",
-     "title": "SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime",
-     "zh": "法国兴业银行：股市3月前难迎持续反弹，建议两项稳健交易",
-     "short": "法兴称股市3月前难涨",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBGNy1JT1VxU09pQ1NVR1JsNHBDcElLTFRKa3lfbEw2Ml95bXM4a0p2NFo3ZHVNSDhTOURzRmZWVzM2QUUyNnhGcjY5ajdfWllVR2FOZTgwVXp3UU10SkdmMmhYNWpKdkZOUzBKQXluYm9ESDNacktSaXhOOEhUcVk2VUt3LUd0STB2ckY5S3hfVld0dzVKQW9nY2U2a24yUFdWZzJGdw?oc=5",
-     "source": "Business Insider",
-     "cat": "finance",
-     "published": "2026-11-29T15:10:00.000Z"
-    },
-    "740d66451ce3": {
-     "id": "740d66451ce3",
-     "title": "Gold, silver prices outlook: US jobs data, Fed signals to test recovery next week",
-     "zh": "黄金与白银价格展望：美国就业数据与美联储信号将考验市场复苏",
-     "short": "金银价格面临考验",
-     "url": "https://english.mathrubhumi.com/news/money/gold-silver-price-outlook-us-jobs-data-bullion-recovery-pti6l2l9z1i",
-     "source": "Mathrubhumi English",
-     "cat": "finance",
-     "published": "2026-11-29T14:31:12.000Z",
-     "sum": "贵金属市场正等待美国最新就业数据以及美联储的政策暗示，这些因素将直接测试近期金银价格的复苏动能。宏观经济数据的表现将决定贵金属的短期走向。",
-     "img": {
-      "src": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vfu7nmehsgrrd9mpq7/0/gold-silver-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
-      "credit": "Mathrubhumi English",
-      "kind": "A"
-     }
-    },
-    "3825a2043a6c": {
-     "id": "3825a2043a6c",
-     "title": "Emerging markets will overtake developed economies by 2034, report says",
-     "zh": "报告称新兴市场经济体将在2034年前超越发达经济体",
-     "short": "新兴市场将超发达国",
-     "url": "https://www.reuters.com/world/china/emerging-markets-will-overtake-developed-economies-by-2034-report-says-2026-11-29/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-11-29T15:04:12.000Z",
-     "sum": "最新报告预测，新兴市场经济体的整体规模有望在2034年之前超越发达经济体。这一趋势预示着全球经济重心的长期转移。未来十年内，发展中国家在全球贸易和投资中的角色将更加关键。"
-    },
-    "e320bc17291e": {
-     "id": "e320bc17291e",
-     "title": "Most Gulf stock markets close higher, buoyed by gains in global markets and gold",
-     "zh": "海湾股市多数收高，受全球市场与黄金涨势提振",
-     "short": "海湾股市随全球涨",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBbTY2eW5uQ0w5ZENXZFNSdTk4TVdHRHpjYmtKMUhlaDRMUURoMHJTbWpfTEV0Z0I1ZDJrZFZDcFNGVGd4LUdQWHVlNjBZeGNzdWhmZjZIcTFJMDY0X2hYdlZaUkNIOHF5WElKOWQtdw?oc=5",
-     "source": "صحيفة مال",
-     "cat": "finance",
-     "published": "2026-11-29T15:12:15.000Z"
-    },
-    "9f9a0acd4f12": {
-     "id": "9f9a0acd4f12",
-     "title": "Global markets rally on tech rebound amid chip stock gains",
-     "zh": "芯片股走强带动科技股反弹，全球市场普遍回升",
-     "short": "科技股反弹全球股市涨",
-     "url": "https://www.aa.com.tr/en/economy/global-markets-rally-on-tech-rebound-amid-chip-stock-gains/4142529",
-     "source": "Anadolu Ajansı",
-     "cat": "finance",
-     "published": "2026-11-30T07:33:39.000Z",
-     "sum": "受芯片股走强带动，全球科技股迎来反弹，推动全球市场普遍回升。投资者对科技板块信心有所恢复，提振了整体市场情绪。市场正密切关注后续经济数据对板块走势的持续影响。",
-     "img": {
-      "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
-      "credit": "Anadolu Ajansı",
-      "kind": "A"
-     }
-    },
-    "57db7ef4fd3f": {
-     "id": "57db7ef4fd3f",
-     "title": "Three forces dragging global markets into the red",
-     "zh": "三大因素拖累全球市场集体下跌",
-     "short": "三因素致全球市场走跌",
-     "url": "https://www.telegraph.co.uk/money/investing/stocks-shares/three-forces-dragging-global-markets-into-the-red/",
-     "source": "The Telegraph",
-     "cat": "finance",
-     "published": "2026-11-30T06:00:00.000Z",
-     "sum": "多重宏观经济压力共同施压，导致全球金融市场近期全线走跌。投资者对经济前景的担忧以及政策不确定性加剧了市场抛售情绪。分析指出市场正面临多空交织的严峻考验。"
-    },
-    "ef778649207d": {
-     "id": "ef778649207d",
-     "title": "GLOBAL MARKETS-Stocks start December higher as dollar eases, Fed and AI in focus",
-     "zh": "全球股市12月开局走高，美元走软，美联储与人工智能成焦点",
-     "short": "全球股市12月开局走高",
-     "url": "https://www.lse.co.uk/news/global-markets-stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-18snwe1skkytx0w.html",
-     "source": "London South East",
-     "cat": "finance",
-     "published": "2026-12-01T09:24:00.000Z",
-     "sum": "随着美元汇率回落，全球股市在12月首个交易日迎来上涨。市场交投情绪受到美联储政策走向及人工智能板块表现的主导。"
-    },
-    "076fa06790bd": {
-     "id": "076fa06790bd",
-     "title": "New York Stock Market Bounces Back... Awaiting Employment Data and Jensen Huang Hearing",
-     "zh": "纽约股市反弹，等待就业数据与黄仁勋听证会",
-     "short": "美股反弹待就业数据",
-     "url": "https://news.jkn.co.kr/editions/english/post/1133803",
-     "source": "재경일보",
-     "cat": "finance",
-     "published": "2026-11-30T06:15:14.000Z",
-     "sum": "纽约股市迎来反弹，投资者正密切等待即将公布的就业数据，以及英伟达总裁黄仁勋的相关听证会。市场情绪在经济数据与科技板块动态之间摆动。宏观数据将直接指引美联储未来的货币政策方向。"
-    },
-    "0963862e0f1d": {
-     "id": "0963862e0f1d",
-     "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap",
-     "zh": "科技股反弹带动亚洲股市走高",
-     "short": "科技股反弹亚股走高",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
-     "source": "Bloomberg.com",
-     "cat": "finance",
-     "published": "2026-12-01T09:45:15.000Z"
-    },
-    "d4bfc1dc6581": {
-     "id": "d4bfc1dc6581",
-     "title": "Analysis:US investors seek protection from market falls as tech risks multiply​",
-     "zh": "分析：美国投资者在科技风险倍增之际寻求市场避险",
-     "short": "美资寻求市场避险",
-     "url": "https://www.channelnewsasia.com/business/analysisus-investors-seek-protection-market-falls-tech-risks-multiply-6595751",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-01T10:03:42.000Z",
-     "sum": "由于科技股相关风险不断增加，美国投资者正积极寻求应对市场下挫的保护措施。分析指出市场情绪趋于谨慎，对潜在回调保持警惕。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--o9_LkHPc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T100342Z_3_LYNXMPEMB02TL_RTROPTP_3_GLOBAL-MARKETS-RISKS.JPG?itok=g4vvwYu6",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "d8c7b1d1d838": {
-     "id": "d8c7b1d1d838",
-     "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
-     "zh": "美国国债下跌，交易员静待就业数据与美联储会议",
-     "short": "美债下跌，市场观望美联储",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-     "source": "Bloomberg.com",
-     "cat": "finance",
-     "published": "2026-11-30T16:48:08.000Z",
-     "sum": "美国国债价格在关键就业数据发布和美联储会议召开前夕出现下跌。交易员们正密切评估宏观经济指标，以寻找未来货币政策走向的线索。市场的谨慎情绪导致债市走势承压。"
-    }
-   },
-   "name": "全球金融市场与股市反弹",
-   "en": "global stock market rebound Federal Reserve",
-   "wiki": "Stock market",
-   "cat": "finance",
-   "last": "2026-12-01T10:41:57.186Z",
-   "hidden": false,
-   "short": "全球金融市场与股市反弹",
-   "key": "科技股领涨全球股市，美联储政策受关注",
-   "overview": "经历近期剧烈震荡后，亚太、欧洲与美股在科技股及人工智能板块带动下迎来集体反弹，同时贵金属价格走高，市场正密切关注美联储政策与美国经济数据。",
-   "minorText": [],
-   "links": [
-    {
-     "from": "aa5dd4e3-1",
-     "to": "aa5dd4e3-3",
-     "t": "亚太与欧美股市反弹提及美股在感恩节假期后强势高开，呼应了美股震荡与科技板块反弹的走势"
-    },
-    {
-     "from": "aa5dd4e3-4",
-     "to": "aa5dd4e3-1",
-     "t": "全球股市反弹与美元走势提到科技股与芯片股强劲表现推动全球市场普遍回升"
-    }
-   ],
-   "img": {
-    "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_b3df2989da517f3a9775f534c1b9c8f8.jpg",
-    "credit": "Anadolu Ajansı",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 5,
-    "sources": 18,
-    "stories": 20,
-    "gdelt": null,
-    "wiki": {
-     "title": "Stock market",
-     "views": 538,
-     "ratio": 1.2
-    },
-    "at": "2026-12-04T07:54:58.165Z"
    }
   },
   {
@@ -15623,5 +16488,5 @@
    }
   }
  ],
- "updated": "2026-12-04T23:51:36.947Z"
+ "updated": "2026-12-05T07:37:13.472Z"
 }
