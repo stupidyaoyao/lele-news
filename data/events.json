@@ -80,10 +80,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Politics of Thailand",
-     "views": 106,
-     "ratio": 1.6
+     "views": 74,
+     "ratio": 1
     },
-    "at": "2026-12-10T06:46:47.793Z"
+    "at": "2026-12-10T23:59:22.258Z"
    }
   },
   {
@@ -176,9 +176,12 @@
     "score": 2,
     "sources": 4,
     "stories": 4,
-    "gdelt": null,
+    "gdelt": {
+     "ratio": 0.6,
+     "share": 0.0201
+    },
     "wiki": null,
-    "at": "2026-12-10T06:47:25.442Z"
+    "at": "2026-12-10T23:59:58.190Z"
    }
   },
   {
@@ -4871,16 +4874,13 @@
     "score": 5,
     "sources": 52,
     "stories": 167,
-    "gdelt": {
-     "ratio": 13.5,
-     "share": 0.0164
-    },
+    "gdelt": null,
     "wiki": {
      "title": "Nvidia",
-     "views": 12124,
-     "ratio": 0.6
+     "views": 9264,
+     "ratio": 0.5
     },
-    "at": "2026-12-10T06:47:46.276Z"
+    "at": "2026-12-11T00:00:30.039Z"
    }
   },
   {
@@ -15591,7 +15591,7 @@
    "wiki": "Cyberattack",
    "cat": "tech",
    "last": "2026-11-26T23:43:54.109Z",
-   "hidden": false,
+   "hidden": true,
    "heat": {
     "score": 2,
     "sources": 5,
@@ -18522,5 +18522,5 @@
    }
   }
  ],
- "updated": "2026-12-10T06:47:46.276Z"
+ "updated": "2026-12-11T00:00:30.039Z"
 }
