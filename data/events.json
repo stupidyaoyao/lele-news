@@ -1,6 +1,699 @@
 {
  "events": [
   {
+   "id": "70789a2f",
+   "first": "2026-12-08T04:15:51.529Z",
+   "lines": [
+    {
+     "id": "70789a2f-1",
+     "t": "股市因人工智能担忧抛售",
+     "ids": [
+      "57539711d2be",
+      "3c4c81cb8d9b",
+      "edbf409bab44"
+     ],
+     "w": {
+      "short": "人工智能与科技股暴跌",
+      "key": "全球股市因人工智能担忧与美联储政策面临抛售潮",
+      "title": "股市因人工智能担忧与科技股抛售大跌",
+      "summary": "受人工智能相关股票下跌及资金寻求避险影响，全球金融市场与华尔街股市近期出现明显抛售潮。分析指出，市场担忧人工智能建设的可持续性、融资问题以及美联储的货币政策路径。同时，企业如奥多比也因人工智能竞争预测销售疲软。",
+      "common": [
+       {
+        "t": "全球股市或华尔街股市受人工智能相关股票拖累下跌",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "投资者对人工智能发展或竞争感到担忧",
+        "src": [
+         "Free Malaysia Today",
+         "The Star"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "资金纷纷涌入债市寻求避险，市场风险偏好明显降温",
+        "src": "Reuters"
+       },
+       {
+        "t": "华尔街股市挫近3%受累于美联储加息及融资担忧",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "奥多比预测全年销售疲软，股价在盘后交易中下跌",
+        "src": "The Star"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场普跌是由于美联储紧缩货币政策路径引发对增长放缓的担忧，并因人工智能建设的可持续性和资本获取恐惧而被放大。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场的下跌是由多种因素而非单一担忧驱动，且缺乏正面催化剂，同时年底为了减少税单而抛售亏损股票加剧了跌势。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Anil Chakravarthy"
+      ],
+      "photo": "stock market crash",
+      "per": [
+       {
+        "id": "57539711d2be",
+        "t": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+        "says": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。与此同时，资金纷纷涌入债市寻求避险。",
+        "same": [
+         "人工智能股票下跌",
+         "股市抛售"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c4c81cb8d9b",
+        "t": "华尔街股市因人工智能及加息担忧挫近3%",
+        "says": "由于对人工智能相关股票的融资担忧加剧，华尔街主要指数周四下跌约3%。美联储此前的加息及通胀数据也令市场保持焦虑。",
+        "same": [
+         "人工智能担忧",
+         "股市下跌"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "edbf409bab44",
+        "t": "面对人工智能竞争，奥多比预测销售疲软",
+        "says": "奥多比发布的年度销售预测低于分析师预期，表明这家创意软件制造商仍在挣扎应对新的生成式人工智能竞争者。",
+        "same": [
+         "人工智能竞争",
+         "销售疲软"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "677b6c8d",
+     "v": 2,
+     "at": "2026-12-12T07:39:15.241Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-2",
+     "t": "英伟达芯片云系统防走私",
+     "ids": [
+      "2428f0133924",
+      "7c0c07d53168"
+     ],
+     "w": {
+      "short": "英伟达防走私新策",
+      "key": "英伟达将保留云系统所有权以防止人工智能芯片走私。",
+      "title": "英伟达将保留人工智能云系统所有权以防芯片走私",
+      "summary": "由于面临芯片走私的担忧，英伟达宣布将对云服务供应商采取新的合规政策，保留电脑系统的所有权并进行物理检查。总裁黄仁勋承认此前与前高管的个人错误，并配合美国国会调查。此举旨在防止高级人工智能芯片被非法转移至中国。",
+      "common": [
+       {
+        "t": "英伟达将保留计算机系统的所有权。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋出席美国国会众议院情报委员会的听证会。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "新政策将对电脑设备进行物理检查以确保安全。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋承认与被指控为中国间谍的前员工艾丽丝·黄有染并承担责任。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新框架将赋予英伟达了解每个系统位置及使用者身份的可见性。",
+        "src": "The Verge"
+       },
+       {
+        "t": "非美国新云客户必须使用开源监控程序Fleet智能软件追踪图形处理器活动。",
+        "src": "TechCrunch"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚黄仁勋个人的电子设备是否在访问中国期间遭到泄露或入侵。",
+      "impact": {
+       "my": "马来西亚的云端服务与人工智能供应链可能需要适应更严格的跨国合规及设备所有权审查。",
+       "sea": "东南亚区域的云服务供应商如涉及新云业务，将面临更严格的美国出口管制追踪与最终用户披露要求。",
+       "world": "全球人工智能芯片供应链及科技股将受到更严格的地缘政治审查与美国出口管制的影响。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Alice Huang"
+      ],
+      "photo": "computer server rack",
+      "per": [
+       {
+        "id": "2428f0133924",
+        "t": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+        "says": "英伟达将采用新的合规政策，保留向区域云提供商供应的计算机系统所有权，以防止芯片走私。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "承认个人错误"
+        ],
+        "view": null
+       },
+       {
+        "id": "7c0c07d53168",
+        "t": "黄仁勋提出阻止英伟达芯片外流的计划",
+        "says": "英伟达在向云提供商交付人工智能基础设施时将采取端到端合规商业模式，提供完整电脑系统而非单独零件。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "物理检查"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "5ab11fd2",
+     "v": 2,
+     "at": "2026-12-12T07:40:38.729Z",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "e68d0e412745",
+    "76118400f64a",
+    "3c4a39b81519",
+    "fbada1dfd95c"
+   ],
+   "stories": {
+    "e68d0e412745": {
+     "id": "e68d0e412745",
+     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+     "short": "亚洲股市续跌",
+     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
+     "source": "The Straits Times",
+     "cat": "finance",
+     "published": "2026-12-08T03:15:00.000Z",
+     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
+    },
+    "76118400f64a": {
+     "id": "76118400f64a",
+     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
+     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
+     "short": "人工智能忧虑拖累亚股",
+     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-08T01:52:33.000Z",
+     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "3c4a39b81519": {
+     "id": "3c4a39b81519",
+     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
+     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
+     "short": "亚洲股市表现波动",
+     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
+     "source": "BigGo Finance",
+     "cat": "finance",
+     "published": "2026-12-07T02:25:00.000Z",
+     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
+     "img": {
+      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
+      "credit": "BigGo Finance",
+      "kind": "A"
+     }
+    },
+    "fbada1dfd95c": {
+     "id": "fbada1dfd95c",
+     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
+     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
+     "short": "科技股抛售拖累印股",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
+     "source": "DhanamOnline",
+     "cat": "finance",
+     "published": "2026-12-08T02:20:44.000Z"
+    },
+    "57539711d2be": {
+     "id": "57539711d2be",
+     "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
+     "zh": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+     "short": "股市遭抛售债市避险",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-10T23:00:59.000Z",
+     "sum": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走弱。与此同时，资金纷纷涌入债市寻求避险。市场风险偏好明显降温。"
+    },
+    "3c4c81cb8d9b": {
+     "id": "3c4c81cb8d9b",
+     "title": "Wall Street tumbles nearly 3% on AI fears, rate hike concerns",
+     "zh": "华尔街股市因人工智能及加息担忧挫近3%",
+     "short": "美股因AI及加息担忧急挫",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-stocks-more-rate-hikes-seen",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-10T22:38:03.000Z",
+     "sum": "由于英伟达支持的数据中心项目暂停融资，加上市场对美联储利率走向的担忧，华尔街股市大跌近3%。标普500科技板块录得显著跌幅，拖累基准指数全面下挫。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "edbf409bab44": {
+     "id": "edbf409bab44",
+     "title": "Adobe forecasts weak sales amid AI competition",
+     "zh": "面对人工智能竞争，奥多比预测销售疲软",
+     "short": "奥多比销售预测疲软",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3BkcFkwZDVBbm5nM3A0Tl9SREZYSlVYQm9rRldWVTRPV3NWejhXb3VhdlFhWlVfbDNFRURrZGJmMms3NWlfRXhxcVY0YTFoeE5hMks5UnhSYUZ5TnM1bHQtTUsxd1JpV3V4VUJTd05BdTIxVmc0NVNKcHZNb1V5SWN6LUNOYVU2U25leHJVSTRYNnJsWnpUa2pyWUpUWExtM0dheEdSUzVfQms?oc=5",
+     "source": "The Star",
+     "cat": "tech",
+     "published": "2026-12-10T23:05:03.000Z"
+    },
+    "2428f0133924": {
+     "id": "2428f0133924",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "zh": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+     "short": "英伟达将保留云系统所有权",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-10T21:28:16.000Z",
+     "sum": "英伟达总裁黄仁勋表示，为应对日益严重的芯片走私隐患，公司将对向特定区域供应的计算机系统采取全新的合规政策。他透露英伟达将保留这些人工智能云系统的所有权。相关言论是在美国国会听证会闭门会议前夕发表的，显示出科技巨头在出口管制上面临更大压力。",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    "7c0c07d53168": {
+     "id": "7c0c07d53168",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "zh": "黄仁勋提出阻止英伟达芯片外流的计划",
+     "short": "英伟达拟堵芯片外流",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-10T21:20:03.000Z",
+     "sum": "英伟达总裁黄仁勋本月第三次出席美国国会听证会，就人工智能芯片违规流向特定国家的问题接受质询。他针对芯片转售和走私漏洞提出了全新的合规计划，试图缓解国家安全层面的担忧。此举反映出美国正持续收紧高科技硬件出口监管。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    }
+   },
+   "name": "人工智能与科技股暴跌",
+   "en": "artificial intelligence stock market crash",
+   "wiki": null,
+   "cat": "finance",
+   "last": "2026-12-12T07:38:48.874Z",
+   "hidden": false,
+   "short": "人工智能与科技股暴跌",
+   "key": "人工智能担忧引发股市抛售，英伟达强化合规防走私",
+   "overview": "受人工智能股票抛售潮及美联储政策影响，华尔街与全球股市走弱；同时，英伟达为防范芯片走私推出新合规政策，并配合国会调查。",
+   "minorText": [
+    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+    "人工智能板块忧虑拖累亚洲股市延续跌势",
+    "亚洲股市动荡，英伟达危机考验人工智能热潮",
+    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点"
+   ],
+   "links": [
+    {
+     "from": "70789a2f-1",
+     "to": "70789a2f-2",
+     "t": "股市因人工智能担忧抛售的同时，英伟达也正面临芯片走私的合规审查。"
+    }
+   ],
+   "img": {
+    "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "credit": "The Verge",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 9,
+    "stories": 9,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-12T07:41:45.368Z"
+   }
+  },
+  {
+   "id": "ea7deaf6",
+   "first": "2026-12-12T07:38:48.873Z",
+   "lines": [
+    {
+     "id": "ea7deaf6-1",
+     "t": "艾森科特击败内塔尼亚胡",
+     "ids": [
+      "ab3817e2c4e7",
+      "ea04a564033a",
+      "efbbeb60ae0f",
+      "b54b1bb5e773"
+     ],
+     "w": {
+      "short": "埃森科特成以色列新总理",
+      "key": "艾森科特击败内塔尼亚胡出任以色列新总理",
+      "title": "艾森科特击败内塔尼亚胡出任以色列新总理",
+      "summary": "以色列议会通过信任投票，艾森科特宣誓就任新总理，结束了内塔尼亚胡的长期统治。新政府组成了跨党派的联合内阁，并承诺修复国内分裂和改善国际形象。内塔尼亚胡则成为反对派领袖并誓言推翻新政府。",
+      "common": [
+       {
+        "t": "艾森科特通过信任投票成为以色列新总理。",
+        "src": [
+         "Reuters",
+         "联合早报",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "新政府的成立结束了内塔尼亚胡的统治。",
+        "src": [
+         "Reuters",
+         "联合早报",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "艾森科特是摩洛哥移民后裔，也是以色列首位非阿什肯纳齐犹太人总理。",
+        "src": "联合早报"
+       },
+       {
+        "t": "内塔尼亚胡此前曾执政19年。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Gadi Eisenkot",
+       "Benjamin Netanyahu"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "efbbeb60ae0f",
+        "t": "以色列埃森科特击败内塔尼亚胡组建新政府",
+        "says": "报道了埃森科特击败内塔尼亚胡并组建新政府。",
+        "same": [
+         "击败内塔尼亚胡",
+         "组建新政府"
+        ],
+        "view": null
+       },
+       {
+        "id": "ab3817e2c4e7",
+        "t": "艾森科特赢得信任投票成为以色列新总理，内塔尼亚胡下台",
+        "says": "艾森科特赢得信任投票成为新总理，内塔尼亚胡下台并成为反对派领袖。",
+        "same": [
+         "赢得信任投票",
+         "成为新总理"
+        ],
+        "view": null
+       },
+       {
+        "id": "ea04a564033a",
+        "t": "加迪·艾森科特宣誓就任以色列新首相",
+        "says": "加迪·艾森科特宣誓就任以色列新首相，取代内塔尼亚胡。",
+        "same": [
+         "宣誓就任首相"
+        ],
+        "view": null
+       },
+       {
+        "id": "b54b1bb5e773",
+        "t": "以色列经济迈向后内塔尼亚胡时代",
+        "says": "指出以色列经济正迈向后内塔尼亚胡时代。",
+        "same": [
+         "后内塔尼亚胡时代"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "841a87ca",
+     "v": 2,
+     "at": "2026-12-12T07:38:54.469Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-21.41.48-1796939017.png?resize=1200%2C675",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "ea7deaf6-2",
+     "t": "新政府政策与国际反应",
+     "ids": [
+      "42f81f969b78",
+      "4c9d8b9689fc",
+      "05923a64e718"
+     ],
+     "w": {
+      "short": "以色列新政府上台",
+      "key": "以色列新政府上台后加沙与约旦河西岸的冲突持续，国际社会呼吁改善人道状况。",
+      "title": "以色列新政府上台面临战局与国际呼吁双重考验",
+      "summary": "以色列在加沙和约旦河西岸的空袭导致多人死伤，新领导层的上台并未能缓和当地的紧张战局。德国政府呼吁新总理严厉打击约旦河西岸的定居者暴力，并改善加沙的人道主义状况。新政府的政策走向与国际社会的反应备受关注。",
+      "common": [
+       {
+        "t": "以色列新总理上台",
+        "src": [
+         "Al Jazeera",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "以色列新政府上台首日空袭导致至少10名巴勒斯坦人死亡",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "德国政府敦促以色列新总理严厉打击定居者暴力并改善加沙人道状况",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚以色列新政府未来是否会彻底调整对巴勒斯坦的整体定居点政策。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势的演变牵动国际社会的神经，德国等国对以色列新政府的人道及安全政策提出了明确要求。"
+      },
+      "people": [
+       "Gadi Eisenkot",
+       "Benjamin Netanyahu"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "42f81f969b78",
+        "t": "以色列加沙空袭致死多人 新领导层未缓和战局",
+        "says": "新政府上台首日空袭造成多人死亡，当地暴力持续，外界担忧新领导层无法改善局势。",
+        "same": [
+         "新政府上台"
+        ],
+        "view": null
+       },
+       {
+        "id": "4c9d8b9689fc",
+        "t": "艾森科特组建新政府对巴勒斯坦意味着什么？",
+        "says": "探讨新政府组建对巴勒斯坦局势的影响。",
+        "same": [
+         "新政府上台"
+        ],
+        "view": null
+       },
+       {
+        "id": "05923a64e718",
+        "t": "德国呼吁以色列新总理严厉打击定居者暴力",
+        "says": "德国政府呼吁新总理打击定居者暴力并改善加沙人道状况，期待双边关系翻开新篇章。",
+        "same": [
+         "新政府上台"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "7af5cc2c",
+     "v": 2,
+     "at": "2026-12-12T07:39:26.670Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/c6d08102-8360129.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "ab3817e2c4e7": {
+     "id": "ab3817e2c4e7",
+     "title": "Netanyahu's rule ends as Eisenkot becomes Israel's new prime minister",
+     "zh": "艾森科特赢得信任投票成为以色列新总理，内塔尼亚胡下台",
+     "short": "内塔尼亚胡下台",
+     "url": "https://www.zaobao.com.sg/en/news/world/netanyahus-rule-ends-eisenkot-becomes-israels-new-prime-minister",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-12-10T23:47:43.000Z",
+     "sum": "以色列政坛发生重大变动，前军事长官艾森科特在信任投票中胜出，正式接替长期执政的内塔尼亚胡出任总理。新总理誓言将改变该国的政治走向。此次领导层更迭可能对中东地缘政治局势产生深远影响。"
+    },
+    "ea04a564033a": {
+     "id": "ea04a564033a",
+     "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+     "zh": "加迪·艾森科特宣誓就任以色列新首相",
+     "short": "艾森科特任以新首相",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-10T21:44:43.000Z",
+     "sum": "以色列政坛迎来新变局，叶夏党领袖加迪·艾森科特于周四正式宣誓就任以色列第15任首相。他的上台标志着内塔尼亚胡长期执政时代的结束，以色列政权更迭备受国际关注。新首相面临着维持国内经济韧性及处理日益孤立的外交环境等多重挑战。"
+    },
+    "efbbeb60ae0f": {
+     "id": "efbbeb60ae0f",
+     "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+     "zh": "以色列埃森科特击败内塔尼亚胡组建新政府",
+     "short": "以色列埃森科特组新政府",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-12-10T22:48:42.000Z"
+    },
+    "b54b1bb5e773": {
+     "id": "b54b1bb5e773",
+     "title": "Israel's economy poised for post-Netanyahu era",
+     "zh": "以色列经济迈向后内塔尼亚胡时代",
+     "short": "以经济迎后内塔尼亚胡时代",
+     "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-10T21:43:57.000Z"
+    },
+    "42f81f969b78": {
+     "id": "42f81f969b78",
+     "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+     "zh": "以色列加沙空袭致死多人 新领导层未缓和战局",
+     "short": "以军持续空袭加沙",
+     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-11T13:24:53.000Z",
+     "sum": "以色列在加沙及约旦河西岸发动致命袭击，正值艾森科特上台执政之际。持续的暴力冲突加剧了外界担忧，显示以色列领导层更迭不太可能改善地面紧张局势。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bed1314c3-1796992275.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "4c9d8b9689fc": {
+     "id": "4c9d8b9689fc",
+     "title": "What could Eisenkot’s new government mean for Palestinian territories?",
+     "zh": "艾森科特组建新政府对巴勒斯坦意味着什么？",
+     "short": "以新政府对巴影响",
+     "url": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-11T14:39:54.000Z"
+    },
+    "05923a64e718": {
+     "id": "05923a64e718",
+     "title": "Germany calls on new Israeli PM to crack down on settler violence",
+     "zh": "德国呼吁以色列新总理严厉打击定居者暴力",
+     "short": "德国促以打击暴力",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/germany-calls-on-new-israeli-pm-to-crack-down-on-settler-violence",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-11T14:28:17.000Z"
+    }
+   },
+   "name": "以色列新总理上台",
+   "en": "Israel new prime minister Eisenkot",
+   "wiki": "Gadi Eisenkot",
+   "cat": "world",
+   "last": "2026-12-12T07:38:48.874Z",
+   "hidden": false,
+   "short": "以色列新总理上台",
+   "key": "艾森科特击败内塔尼亚胡出任新总理",
+   "overview": "以色列议会通过信任投票，艾森科特宣誓就任新总理并组建跨党派联合内阁，结束内塔尼亚胡的长期统治；同时加沙战局持续，新政府面临严峻的安全与国际压力。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "ea7deaf6-2",
+     "to": "ea7deaf6-1",
+     "t": "新政府政策与国际反应中提到新总理上台首日的空袭及对局势的影响。"
+    }
+   ],
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Old_City_Walls_and_Tower_of_David_in_Jerusalem_%282019%29_03.jpg/960px-Old_City_Walls_and_Tower_of_David_in_Jerusalem_%282019%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek · Wikimedia Commons · CC BY-SA 4.0",
+    "kind": "B"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 5,
+    "stories": 7,
+    "gdelt": null,
+    "wiki": {
+     "title": "Gadi Eisenkot",
+     "views": 371420,
+     "ratio": 6.2
+    },
+    "at": "2026-12-12T07:42:23.523Z"
+   }
+  },
+  {
    "id": "24ef4db7",
    "first": "2026-12-08T04:15:51.529Z",
    "lines": [],
@@ -84,104 +777,6 @@
      "ratio": 1
     },
     "at": "2026-12-10T23:59:22.258Z"
-   }
-  },
-  {
-   "id": "70789a2f",
-   "first": "2026-12-08T04:15:51.529Z",
-   "lines": [],
-   "minor": [
-    "e68d0e412745",
-    "76118400f64a",
-    "3c4a39b81519",
-    "fbada1dfd95c"
-   ],
-   "stories": {
-    "e68d0e412745": {
-     "id": "e68d0e412745",
-     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-     "short": "亚洲股市续跌",
-     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-     "source": "The Straits Times",
-     "cat": "finance",
-     "published": "2026-12-08T03:15:00.000Z",
-     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
-    },
-    "76118400f64a": {
-     "id": "76118400f64a",
-     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
-     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
-     "short": "人工智能忧虑拖累亚股",
-     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-08T01:52:33.000Z",
-     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
-     "img": {
-      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
-      "credit": "Global Banking & Finance Review",
-      "kind": "A"
-     }
-    },
-    "3c4a39b81519": {
-     "id": "3c4a39b81519",
-     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
-     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
-     "short": "亚洲股市表现波动",
-     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
-     "source": "BigGo Finance",
-     "cat": "finance",
-     "published": "2026-12-07T02:25:00.000Z",
-     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
-     "img": {
-      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
-      "credit": "BigGo Finance",
-      "kind": "A"
-     }
-    },
-    "fbada1dfd95c": {
-     "id": "fbada1dfd95c",
-     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
-     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-     "short": "科技股抛售拖累印股",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
-     "source": "DhanamOnline",
-     "cat": "finance",
-     "published": "2026-12-08T02:20:44.000Z"
-    }
-   },
-   "name": "亚洲股市与人工智能忧虑",
-   "en": "Asian stock market artificial intelligence",
-   "wiki": null,
-   "cat": "finance",
-   "last": "2026-12-08T04:15:51.529Z",
-   "hidden": false,
-   "short": "人工智能忧虑拖累亚股",
-   "key": "人工智能板块忧虑与油价拖累亚洲股市延续跌势",
-   "overview": "受人工智能板块忧虑、油价拖累及美联储政策担忧影响，亚洲股市延续跌势，市场动荡考验人工智能热潮。",
-   "minorText": [
-    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-    "人工智能板块忧虑拖累亚洲股市延续跌势",
-    "亚洲股市动荡，英伟达危机考验人工智能热潮",
-    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点"
-   ],
-   "links": [],
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Artefacts_at_Tokyo_Stock_Exchange_%2826110%29.jpg/960px-Artefacts_at_Tokyo_Stock_Exchange_%2826110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Syced · Wikimedia Commons · CC0",
-    "kind": "B"
-   },
-   "heat": {
-    "score": 2,
-    "sources": 4,
-    "stories": 4,
-    "gdelt": {
-     "ratio": 0.6,
-     "share": 0.0201
-    },
-    "wiki": null,
-    "at": "2026-12-10T23:59:58.190Z"
    }
   },
   {
@@ -18522,5 +19117,5 @@
    }
   }
  ],
- "updated": "2026-12-11T14:59:24.722Z"
+ "updated": "2026-12-12T07:42:23.523Z"
 }
