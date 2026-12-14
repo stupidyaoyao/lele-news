@@ -227,7 +227,7 @@
     },
     {
      "id": "ea7deaf6-3",
-     "t": "特拉维夫抗议与政坛动荡",
+     "t": "以色列国内抗议",
      "ids": [
       "6e2dba130390",
       "dd26502f3bc8"
@@ -309,7 +309,11 @@
      }
     }
    ],
-   "minor": [],
+   "minor": [
+    "dc6000d2d101",
+    "2ab92180adb1",
+    "13cceb38b673"
+   ],
    "stories": {
     "ab3817e2c4e7": {
      "id": "ab3817e2c4e7",
@@ -418,13 +422,49 @@
      "source": "DW",
      "cat": "world",
      "published": "2026-12-11T13:57:00.000Z"
+    },
+    "dc6000d2d101": {
+     "id": "dc6000d2d101",
+     "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+     "zh": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+     "short": "内塔尼亚胡卸任",
+     "url": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "world",
+     "published": "2026-12-14T04:28:19.000Z",
+     "sum": "随着内塔尼亚胡卸任以色列总理，以色列新政府面临的首要问题之一是如何修复美以关系。民调显示美国选民对巴勒斯坦人的同情略增，多数反对提供更多援助。新政权的上台可能为两国关系的走向带来变数。",
+     "img": {
+      "src": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-theworld-israel-netanyahu-01-bvfh-promo/14int-theworld-israel-netanyahu-01-bvfh-promo-articleLarge.jpg",
+      "credit": "纽约时报中文网",
+      "kind": "A"
+     }
+    },
+    "2ab92180adb1": {
+     "id": "2ab92180adb1",
+     "title": "Gaza civil defence says Israeli strikes kill 7, including young girl",
+     "zh": "加沙民防部门称以色列空袭导致7人死亡",
+     "short": "以军空袭加沙致7死",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/gaza-civil-defence-says-israeli-strikes-kill-7-including-young-girl",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-14T04:15:00.000Z"
+    },
+    "13cceb38b673": {
+     "id": "13cceb38b673",
+     "title": "UN humanitarian chief calls for urgent expansion of winter aid to Gaza",
+     "zh": "联合国人道主管呼吁紧急扩大对加沙的冬季援助",
+     "short": "联合国吁扩大加沙冬季援助",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/un-humanitarian-chief-calls-for-urgent-expansion-of-winter-aid-to-gaza",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-14T03:36:48.000Z"
     }
    },
    "name": "以色列新总理上台与加沙局势",
-   "en": "Israel Gaza conflict new government",
-   "wiki": "Gaza war",
+   "en": "Israel Gaza airstrike conflict",
+   "wiki": "Gaza–Israel conflict",
    "cat": "world",
-   "last": "2026-12-13T13:08:54.474Z",
+   "last": "2026-12-14T04:59:18.238Z",
    "hidden": false,
    "short": "以色列新总理上台",
    "key": "艾森科特击败内塔尼亚胡任新总理",
@@ -448,16 +488,16 @@
     "kind": "B"
    },
    "heat": {
-    "score": 2,
-    "sources": 6,
-    "stories": 10,
+    "score": 3,
+    "sources": 7,
+    "stories": 13,
     "gdelt": null,
     "wiki": {
-     "title": "Gaza war",
-     "views": 6567,
-     "ratio": 1
+     "title": "Gaza–Israel conflict",
+     "views": 283,
+     "ratio": 0.8
     },
-    "at": "2026-12-13T13:10:30.120Z"
+    "at": "2026-12-14T05:00:32.499Z"
    }
   },
   {
@@ -466,7 +506,7 @@
    "lines": [
     {
      "id": "2984bda9-1",
-     "t": "普京领土表态与记者会",
+     "t": "特朗普敦促泽连斯基与普京",
      "ids": [
       "5eee20d2fed9",
       "d9553d502d7c",
@@ -572,7 +612,9 @@
     }
    ],
    "minor": [
-    "054d4a077612"
+    "054d4a077612",
+    "89280d2a46ad",
+    "e0fb6e0e11e8"
    ],
    "stories": {
     "5eee20d2fed9": {
@@ -637,13 +679,33 @@
      "cat": "world",
      "published": "2026-12-11T13:55:20.000Z",
      "sum": "乌克兰首都基辅市中心发生一起疑似汽车炸弹爆炸事件，造成四人死亡、一人受伤。当地警方已针对此案展开重大刑事调查。由于事发敏感地点，安全局势备受国际社会关注。"
+    },
+    "89280d2a46ad": {
+     "id": "89280d2a46ad",
+     "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+     "zh": "乌克兰在战场上反击，同时承受俄军空袭重压",
+     "short": "乌军反击承受俄空袭",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-12-14T04:13:24.000Z"
+    },
+    "e0fb6e0e11e8": {
+     "id": "e0fb6e0e11e8",
+     "title": "Misleading jobs lure Southeast Asians to Russia’s front lines",
+     "zh": "东南亚民众受虚假工作诱骗前往俄乌前线",
+     "short": "东南亚人受骗赴俄乌",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+     "source": "Free Malaysia Today",
+     "cat": "sea",
+     "published": "2026-12-14T03:25:23.000Z"
     }
    },
    "name": "俄乌战争进展与普京动向",
-   "en": "Russia Ukraine war Putin Zelensky",
+   "en": "Russia Ukraine war Putin",
    "wiki": "Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2026-12-13T13:08:54.474Z",
+   "last": "2026-12-14T04:59:18.238Z",
    "hidden": false,
    "short": "俄乌战局与普京动向",
    "key": "特朗普促俄乌停火，普京谈领土进展",
@@ -658,16 +720,609 @@
     "kind": "A"
    },
    "heat": {
-    "score": 1,
-    "sources": 3,
-    "stories": 5,
+    "score": 2,
+    "sources": 4,
+    "stories": 7,
     "gdelt": null,
     "wiki": {
      "title": "Russian invasion of Ukraine",
-     "views": 973,
+     "views": 970,
      "ratio": 0.9
     },
-    "at": "2026-12-13T13:10:46.616Z"
+    "at": "2026-12-14T05:00:48.952Z"
+   }
+  },
+  {
+   "id": "70789a2f",
+   "first": "2026-12-08T04:15:51.529Z",
+   "lines": [
+    {
+     "id": "70789a2f-1",
+     "t": "股市因人工智能担忧抛售",
+     "ids": [
+      "57539711d2be",
+      "3c4c81cb8d9b",
+      "edbf409bab44"
+     ],
+     "w": {
+      "short": "人工智能与科技股暴跌",
+      "key": "全球股市因人工智能担忧与美联储政策面临抛售潮",
+      "title": "股市因人工智能担忧与科技股抛售大跌",
+      "summary": "受人工智能相关股票下跌及资金寻求避险影响，全球金融市场与华尔街股市近期出现明显抛售潮。分析指出，市场担忧人工智能建设的可持续性、融资问题以及美联储的货币政策路径。同时，企业如奥多比也因人工智能竞争预测销售疲软。",
+      "common": [
+       {
+        "t": "全球股市或华尔街股市受人工智能相关股票拖累下跌",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "投资者对人工智能发展或竞争感到担忧",
+        "src": [
+         "Free Malaysia Today",
+         "The Star"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "资金纷纷涌入债市寻求避险，市场风险偏好明显降温",
+        "src": "Reuters"
+       },
+       {
+        "t": "华尔街股市挫近3%受累于美联储加息及融资担忧",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "奥多比预测全年销售疲软，股价在盘后交易中下跌",
+        "src": "The Star"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场普跌是由于美联储紧缩货币政策路径引发对增长放缓的担忧，并因人工智能建设的可持续性和资本获取恐惧而被放大。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场的下跌是由多种因素而非单一担忧驱动，且缺乏正面催化剂，同时年底为了减少税单而抛售亏损股票加剧了跌势。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Anil Chakravarthy"
+      ],
+      "photo": "stock market crash",
+      "per": [
+       {
+        "id": "57539711d2be",
+        "t": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+        "says": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。与此同时，资金纷纷涌入债市寻求避险。",
+        "same": [
+         "人工智能股票下跌",
+         "股市抛售"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c4c81cb8d9b",
+        "t": "华尔街股市因人工智能及加息担忧挫近3%",
+        "says": "由于对人工智能相关股票的融资担忧加剧，华尔街主要指数周四下跌约3%。美联储此前的加息及通胀数据也令市场保持焦虑。",
+        "same": [
+         "人工智能担忧",
+         "股市下跌"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "edbf409bab44",
+        "t": "面对人工智能竞争，奥多比预测销售疲软",
+        "says": "奥多比发布的年度销售预测低于分析师预期，表明这家创意软件制造商仍在挣扎应对新的生成式人工智能竞争者。",
+        "same": [
+         "人工智能竞争",
+         "销售疲软"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "677b6c8d",
+     "v": 2,
+     "at": "2026-12-12T07:39:15.241Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-2",
+     "t": "英伟达芯片云系统防走私",
+     "ids": [
+      "2428f0133924",
+      "7c0c07d53168"
+     ],
+     "w": {
+      "short": "英伟达防走私新策",
+      "key": "英伟达将保留云系统所有权以防止人工智能芯片走私。",
+      "title": "英伟达将保留人工智能云系统所有权以防芯片走私",
+      "summary": "由于面临芯片走私的担忧，英伟达宣布将对云服务供应商采取新的合规政策，保留电脑系统的所有权并进行物理检查。总裁黄仁勋承认此前与前高管的个人错误，并配合美国国会调查。此举旨在防止高级人工智能芯片被非法转移至中国。",
+      "common": [
+       {
+        "t": "英伟达将保留计算机系统的所有权。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋出席美国国会众议院情报委员会的听证会。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "新政策将对电脑设备进行物理检查以确保安全。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋承认与被指控为中国间谍的前员工艾丽丝·黄有染并承担责任。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新框架将赋予英伟达了解每个系统位置及使用者身份的可见性。",
+        "src": "The Verge"
+       },
+       {
+        "t": "非美国新云客户必须使用开源监控程序Fleet智能软件追踪图形处理器活动。",
+        "src": "TechCrunch"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚黄仁勋个人的电子设备是否在访问中国期间遭到泄露或入侵。",
+      "impact": {
+       "my": "马来西亚的云端服务与人工智能供应链可能需要适应更严格的跨国合规及设备所有权审查。",
+       "sea": "东南亚区域的云服务供应商如涉及新云业务，将面临更严格的美国出口管制追踪与最终用户披露要求。",
+       "world": "全球人工智能芯片供应链及科技股将受到更严格的地缘政治审查与美国出口管制的影响。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Alice Huang"
+      ],
+      "photo": "computer server rack",
+      "per": [
+       {
+        "id": "2428f0133924",
+        "t": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+        "says": "英伟达将采用新的合规政策，保留向区域云提供商供应的计算机系统所有权，以防止芯片走私。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "承认个人错误"
+        ],
+        "view": null
+       },
+       {
+        "id": "7c0c07d53168",
+        "t": "黄仁勋提出阻止英伟达芯片外流的计划",
+        "says": "英伟达在向云提供商交付人工智能基础设施时将采取端到端合规商业模式，提供完整电脑系统而非单独零件。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "物理检查"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "5ab11fd2",
+     "v": 2,
+     "at": "2026-12-12T07:40:38.729Z",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-3",
+     "t": "AI就业威胁与经济论坛",
+     "ids": [
+      "fc380f58807a",
+      "1e2c19aa6645"
+     ],
+     "w": {
+      "short": "人工智能与科技股震荡",
+      "key": "人工智能担忧加剧及科技股估值引发市场谨慎",
+      "title": "人工智能与科技股暴跌担忧引发市场审慎，世界经济论坛报告聚焦就业冲击",
+      "summary": "由于对人工智能板块前景和科技股估值的担忧持续存在，亚洲股市走势预计受限。同时，世界经济论坛发布的报告指出人工智能将对全球就业市场带来重大重塑与威胁。马来西亚华社与投资者正密切关注科技板块波动对区域经济的潜在外溢效应。",
+      "common": [
+       {
+        "t": "人工智能对就业市场和科技板块带来重大影响与担忧。",
+        "src": [
+         "VnExpress",
+         "Bloomberg.com"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "世界经济论坛报告预计到2032年人工智能将取代1800万个岗位并创造1900万个新岗位。",
+        "src": "VnExpress"
+       },
+       {
+        "t": "由于对人工智能板块前景的担忧持续存在，亚洲股市预计将在窄幅区间内盘整。",
+        "src": "Bloomberg.com"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定人工智能在各行业具体落地的最终速度与全面经济破坏程度。",
+      "impact": {
+       "my": "马来西亚投资者正密切关注区域科技股波动对本地市场及相关供应链带来的审慎情绪。",
+       "sea": "东南亚区域股市受人工智能担忧拖动，整体走势在窄幅区间内盘整。",
+       "world": "全球范围内由于人工智能对就业市场的冲击与科技股估值调整，引发投资者广泛谨慎评估。"
+      },
+      "people": [],
+      "photo": "stock market volatility",
+      "per": [
+       {
+        "id": "fc380f58807a",
+        "t": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
+        "says": "世界经济论坛报告指出人工智能预计到2032年将取代1800万个岗位并创造1900万个新职位，重塑全球劳动力市场。",
+        "same": [
+         "人工智能影响就业"
+        ],
+        "view": null
+       },
+       {
+        "id": "1e2c19aa6645",
+        "t": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
+        "says": "由于对人工智能板块前景担忧挥之不去，投资者评估科技股估值及潜在风险时态度谨慎，亚洲股市预计在窄幅区间盘整。",
+        "same": [
+         "人工智能引发担忧"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "3bcef641",
+     "v": 2,
+     "at": "2026-12-14T04:59:22.010Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VolatilityDJIA.jpg/960px-VolatilityDJIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gaschroeder G Schroeder · Wikimedia Commons · Public domain",
+      "kind": "B"
+     }
+    },
+    {
+     "id": "70789a2f-4",
+     "t": "AI监管与应用发展",
+     "ids": [
+      "5fb00744d9ab",
+      "403c4b535bfa"
+     ],
+     "w": {
+      "short": "人工智能发展与监管引发关注",
+      "key": "各界呼吁加强人工智能监管与人机协作应对挑战",
+      "title": "人工智能应用发展与监管挑战备受关注",
+      "summary": "多国政要和领袖近期聚焦人工智能的监管与应用发展。澳大利亚总理呼吁科技企业确保人工智能发展必须有人工监督，以应对网络攻击等安全威胁。同时，东西方对人工智能的态度存在差异，亚洲倾向于利用自动化填补劳动力短缺，而西方白领则担忧工作岗位遭到取代。",
+      "common": [
+       {
+        "t": "人工智能的发展与应用正对就业及社会安全带来影响",
+        "src": [
+         "Al Jazeera",
+         "联合早报"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "澳大利亚总理会晤多家科技巨头总裁，呼吁加强人工智能网络攻击的人工监管",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "东西方对人工智能的态度存在差异，西方担忧失业与利益集中，亚洲则看重自动化填补劳动力短缺",
+        "src": "联合早报"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "马来西亚企业与劳动力市场正积极探讨在人工智能转型中平衡效率与就业保障。",
+       "sea": "东南亚国家正密切关注人工智能在推动经济增长的同时对区域就业结构带来的冲击。",
+       "world": "全球范围内对人工智能的技术监管和伦理治理成为各国政府迫切需要解决的课题。"
+      },
+      "people": [
+       "Anthony Albanese",
+       "Sam Altman"
+      ],
+      "photo": "artificial intelligence technology regulation",
+      "per": [
+       {
+        "id": "5fb00744d9ab",
+        "t": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
+        "says": "澳大利亚总理安东尼·阿尔巴尼斯敦促顶尖人工智能企业高管确保对人工智能的人工监督，并寻求科技界协助保护澳洲企业免受网络安全威胁。",
+        "same": [
+         "人工监督",
+         "网络攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "403c4b535bfa",
+        "t": "通过人机协作驾驭人工智能红利",
+        "says": "文章探讨了东西方对人工智能截然不同的态度，西方担忧人工智能引发失业潮并加剧不平等，而亚洲则因人口老龄化而积极利用自动化填补劳动力缺口。",
+        "same": [
+         "人工智能",
+         "劳动力"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "699fe6b6",
+     "v": 2,
+     "at": "2026-12-14T04:59:37.996Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Anthony Albanese"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg/960px-Sam_Altman_speaking_at_TED_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Steve Jurvetson · Wikimedia Commons · CC BY 2.0",
+        "kind": "B",
+        "person": "Sam Altman"
+       }
+      ]
+     }
+    }
+   ],
+   "minor": [
+    "e68d0e412745",
+    "76118400f64a",
+    "3c4a39b81519",
+    "fbada1dfd95c"
+   ],
+   "stories": {
+    "e68d0e412745": {
+     "id": "e68d0e412745",
+     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+     "short": "亚洲股市续跌",
+     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
+     "source": "The Straits Times",
+     "cat": "finance",
+     "published": "2026-12-08T03:15:00.000Z",
+     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
+    },
+    "76118400f64a": {
+     "id": "76118400f64a",
+     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
+     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
+     "short": "人工智能忧虑拖累亚股",
+     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-08T01:52:33.000Z",
+     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "3c4a39b81519": {
+     "id": "3c4a39b81519",
+     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
+     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
+     "short": "亚洲股市表现波动",
+     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
+     "source": "BigGo Finance",
+     "cat": "finance",
+     "published": "2026-12-07T02:25:00.000Z",
+     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
+     "img": {
+      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
+      "credit": "BigGo Finance",
+      "kind": "A"
+     }
+    },
+    "fbada1dfd95c": {
+     "id": "fbada1dfd95c",
+     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
+     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
+     "short": "科技股抛售拖累印股",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
+     "source": "DhanamOnline",
+     "cat": "finance",
+     "published": "2026-12-08T02:20:44.000Z"
+    },
+    "57539711d2be": {
+     "id": "57539711d2be",
+     "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
+     "zh": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+     "short": "股市遭抛售债市避险",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-10T23:00:59.000Z",
+     "sum": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走弱。与此同时，资金纷纷涌入债市寻求避险。市场风险偏好明显降温。"
+    },
+    "3c4c81cb8d9b": {
+     "id": "3c4c81cb8d9b",
+     "title": "Wall Street tumbles nearly 3% on AI fears, rate hike concerns",
+     "zh": "华尔街股市因人工智能及加息担忧挫近3%",
+     "short": "美股因AI及加息担忧急挫",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-stocks-more-rate-hikes-seen",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-10T22:38:03.000Z",
+     "sum": "由于英伟达支持的数据中心项目暂停融资，加上市场对美联储利率走向的担忧，华尔街股市大跌近3%。标普500科技板块录得显著跌幅，拖累基准指数全面下挫。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "edbf409bab44": {
+     "id": "edbf409bab44",
+     "title": "Adobe forecasts weak sales amid AI competition",
+     "zh": "面对人工智能竞争，奥多比预测销售疲软",
+     "short": "奥多比销售预测疲软",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3BkcFkwZDVBbm5nM3A0Tl9SREZYSlVYQm9rRldWVTRPV3NWejhXb3VhdlFhWlVfbDNFRURrZGJmMms3NWlfRXhxcVY0YTFoeE5hMks5UnhSYUZ5TnM1bHQtTUsxd1JpV3V4VUJTd05BdTIxVmc0NVNKcHZNb1V5SWN6LUNOYVU2U25leHJVSTRYNnJsWnpUa2pyWUpUWExtM0dheEdSUzVfQms?oc=5",
+     "source": "The Star",
+     "cat": "tech",
+     "published": "2026-12-10T23:05:03.000Z"
+    },
+    "2428f0133924": {
+     "id": "2428f0133924",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "zh": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+     "short": "英伟达将保留云系统所有权",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-10T21:28:16.000Z",
+     "sum": "英伟达总裁黄仁勋表示，为应对日益严重的芯片走私隐患，公司将对向特定区域供应的计算机系统采取全新的合规政策。他透露英伟达将保留这些人工智能云系统的所有权。相关言论是在美国国会听证会闭门会议前夕发表的，显示出科技巨头在出口管制上面临更大压力。",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    "7c0c07d53168": {
+     "id": "7c0c07d53168",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "zh": "黄仁勋提出阻止英伟达芯片外流的计划",
+     "short": "英伟达拟堵芯片外流",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-10T21:20:03.000Z",
+     "sum": "英伟达总裁黄仁勋本月第三次出席美国国会听证会，就人工智能芯片违规流向特定国家的问题接受质询。他针对芯片转售和走私漏洞提出了全新的合规计划，试图缓解国家安全层面的担忧。此举反映出美国正持续收紧高科技硬件出口监管。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    "fc380f58807a": {
+     "id": "fc380f58807a",
+     "title": "AI threatens 18 million jobs while agriculture, construction drive employment growth",
+     "zh": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
+     "short": "人工智能威胁1800万职缺",
+     "url": "https://e.vnexpress.net/news/news/ai-threatens-18-million-jobs-while-agriculture-construction-drive-employment-growth-5155102.html",
+     "source": "VnExpress",
+     "cat": "tech",
+     "published": "2026-12-12T23:00:00.000Z",
+     "sum": "世界经济论坛指出，随着企业加速采用新技术，预计到2032年，人工智能将取代全球1800万个工作岗位，同时也将创造1900万个新职位。传统行业的转型与新技术的普及正在重塑全球劳动力市场。"
+    },
+    "1e2c19aa6645": {
+     "id": "1e2c19aa6645",
+     "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+     "zh": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
+     "short": "亚股受AI忧虑拖累波动",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com",
+     "cat": "finance",
+     "published": "2026-12-14T04:04:00.000Z",
+     "sum": "由于对人工智能板块前景的担忧持续存在，亚洲股市走势预计将受限并在窄幅区间内盘整。投资者在评估科技股估值及潜在风险时态度趋于谨慎。整体市场表现缺乏方向性突破。"
+    },
+    "5fb00744d9ab": {
+     "id": "5fb00744d9ab",
+     "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+     "zh": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
+     "short": "澳洲呼吁监管人工智能攻击",
+     "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-14T03:41:08.000Z"
+    },
+    "403c4b535bfa": {
+     "id": "403c4b535bfa",
+     "title": "[Perspective] Harnessing the AI dividend through human-machine collaboration",
+     "zh": "通过人机协作驾驭人工智能红利",
+     "short": "人机协作驾驭人工智能红利",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3NMNWE1VDhrVFN4WXB3amN2MGdtZVlaZm5iZVNKd1ZxYlRUVHUyaWNOZVRGNmVjekl4REFVckRBWDk0OUNTU2Uyb3Qtb3EwNERaRkdnRHFia2hsZDdsUjRSbTJmOGJKR1FVMUJtcVktYjRHRi1DVmdJQUNZMkNGcVhMUGZCcTZ1U2Z1bWVsTWNybkxObEN1ckdyUlhxRGtZRzdMUWRHMzI3M2d6M0lFcw?oc=5",
+     "source": "联合早报",
+     "cat": "tech",
+     "published": "2026-12-14T03:28:41.000Z"
+    }
+   },
+   "name": "人工智能与科技股暴跌",
+   "en": "artificial intelligence stocks risk",
+   "wiki": "Artificial intelligence boom",
+   "cat": "tech",
+   "last": "2026-12-14T04:59:18.238Z",
+   "hidden": false,
+   "short": "人工智能与科技股暴跌",
+   "key": "人工智能担忧引发全球股市抛售潮",
+   "overview": "受人工智能板块盈利与融资担忧拖累，华尔街与全球股市遭遇抛售，同时英伟达收紧合规防范芯片走私，世界经济论坛警示人工智能对就业的重塑威胁。",
+   "minorText": [
+    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+    "人工智能板块忧虑拖累亚洲股市延续跌势",
+    "亚洲股市动荡，英伟达危机考验人工智能热潮",
+    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点"
+   ],
+   "links": [
+    {
+     "from": "70789a2f-1",
+     "to": "70789a2f-3",
+     "t": "股市因人工智能担忧抛售联动了亚洲股市的谨慎盘整预期。"
+    },
+    {
+     "from": "70789a2f-3",
+     "to": "70789a2f-4",
+     "t": "人工智能对就业市场的威胁与世界经济论坛的报告相呼应。"
+    }
+   ],
+   "img": {
+    "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "credit": "The Verge",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 4,
+    "sources": 13,
+    "stories": 13,
+    "gdelt": null,
+    "wiki": {
+     "title": "Artificial intelligence boom",
+     "views": 4,
+     "ratio": 1.8
+    },
+    "at": "2026-12-14T05:01:21.939Z"
    }
   },
   {
@@ -910,393 +1565,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Red_Sea_crisis",
-     "views": 317,
-     "ratio": 0.9
+     "views": 345,
+     "ratio": 1
     },
-    "at": "2026-12-13T13:10:13.677Z"
-   }
-  },
-  {
-   "id": "70789a2f",
-   "first": "2026-12-08T04:15:51.529Z",
-   "lines": [
-    {
-     "id": "70789a2f-1",
-     "t": "股市因人工智能担忧抛售",
-     "ids": [
-      "57539711d2be",
-      "3c4c81cb8d9b",
-      "edbf409bab44"
-     ],
-     "w": {
-      "short": "人工智能与科技股暴跌",
-      "key": "全球股市因人工智能担忧与美联储政策面临抛售潮",
-      "title": "股市因人工智能担忧与科技股抛售大跌",
-      "summary": "受人工智能相关股票下跌及资金寻求避险影响，全球金融市场与华尔街股市近期出现明显抛售潮。分析指出，市场担忧人工智能建设的可持续性、融资问题以及美联储的货币政策路径。同时，企业如奥多比也因人工智能竞争预测销售疲软。",
-      "common": [
-       {
-        "t": "全球股市或华尔街股市受人工智能相关股票拖累下跌",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "投资者对人工智能发展或竞争感到担忧",
-        "src": [
-         "Free Malaysia Today",
-         "The Star"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "资金纷纷涌入债市寻求避险，市场风险偏好明显降温",
-        "src": "Reuters"
-       },
-       {
-        "t": "华尔街股市挫近3%受累于美联储加息及融资担忧",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "奥多比预测全年销售疲软，股价在盘后交易中下跌",
-        "src": "The Star"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "市场普跌是由于美联储紧缩货币政策路径引发对增长放缓的担忧，并因人工智能建设的可持续性和资本获取恐惧而被放大。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "市场的下跌是由多种因素而非单一担忧驱动，且缺乏正面催化剂，同时年底为了减少税单而抛售亏损股票加剧了跌势。"
-       }
-      ],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Anil Chakravarthy"
-      ],
-      "photo": "stock market crash",
-      "per": [
-       {
-        "id": "57539711d2be",
-        "t": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
-        "says": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。与此同时，资金纷纷涌入债市寻求避险。",
-        "same": [
-         "人工智能股票下跌",
-         "股市抛售"
-        ],
-        "view": null
-       },
-       {
-        "id": "3c4c81cb8d9b",
-        "t": "华尔街股市因人工智能及加息担忧挫近3%",
-        "says": "由于对人工智能相关股票的融资担忧加剧，华尔街主要指数周四下跌约3%。美联储此前的加息及通胀数据也令市场保持焦虑。",
-        "same": [
-         "人工智能担忧",
-         "股市下跌"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "edbf409bab44",
-        "t": "面对人工智能竞争，奥多比预测销售疲软",
-        "says": "奥多比发布的年度销售预测低于分析师预期，表明这家创意软件制造商仍在挣扎应对新的生成式人工智能竞争者。",
-        "same": [
-         "人工智能竞争",
-         "销售疲软"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "677b6c8d",
-     "v": 2,
-     "at": "2026-12-12T07:39:15.241Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "70789a2f-2",
-     "t": "英伟达芯片云系统防走私",
-     "ids": [
-      "2428f0133924",
-      "7c0c07d53168"
-     ],
-     "w": {
-      "short": "英伟达防走私新策",
-      "key": "英伟达将保留云系统所有权以防止人工智能芯片走私。",
-      "title": "英伟达将保留人工智能云系统所有权以防芯片走私",
-      "summary": "由于面临芯片走私的担忧，英伟达宣布将对云服务供应商采取新的合规政策，保留电脑系统的所有权并进行物理检查。总裁黄仁勋承认此前与前高管的个人错误，并配合美国国会调查。此举旨在防止高级人工智能芯片被非法转移至中国。",
-      "common": [
-       {
-        "t": "英伟达将保留计算机系统的所有权。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "黄仁勋出席美国国会众议院情报委员会的听证会。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "新政策将对电脑设备进行物理检查以确保安全。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "黄仁勋承认与被指控为中国间谍的前员工艾丽丝·黄有染并承担责任。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "新框架将赋予英伟达了解每个系统位置及使用者身份的可见性。",
-        "src": "The Verge"
-       },
-       {
-        "t": "非美国新云客户必须使用开源监控程序Fleet智能软件追踪图形处理器活动。",
-        "src": "TechCrunch"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚黄仁勋个人的电子设备是否在访问中国期间遭到泄露或入侵。",
-      "impact": {
-       "my": "马来西亚的云端服务与人工智能供应链可能需要适应更严格的跨国合规及设备所有权审查。",
-       "sea": "东南亚区域的云服务供应商如涉及新云业务，将面临更严格的美国出口管制追踪与最终用户披露要求。",
-       "world": "全球人工智能芯片供应链及科技股将受到更严格的地缘政治审查与美国出口管制的影响。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Alice Huang"
-      ],
-      "photo": "computer server rack",
-      "per": [
-       {
-        "id": "2428f0133924",
-        "t": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
-        "says": "英伟达将采用新的合规政策，保留向区域云提供商供应的计算机系统所有权，以防止芯片走私。",
-        "same": [
-         "保留系统所有权",
-         "国会听证会",
-         "承认个人错误"
-        ],
-        "view": null
-       },
-       {
-        "id": "7c0c07d53168",
-        "t": "黄仁勋提出阻止英伟达芯片外流的计划",
-        "says": "英伟达在向云提供商交付人工智能基础设施时将采取端到端合规商业模式，提供完整电脑系统而非单独零件。",
-        "same": [
-         "保留系统所有权",
-         "国会听证会",
-         "物理检查"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "5ab11fd2",
-     "v": 2,
-     "at": "2026-12-12T07:40:38.729Z",
-     "img": {
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-      "credit": "The Verge",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "e68d0e412745",
-    "76118400f64a",
-    "3c4a39b81519",
-    "fbada1dfd95c"
-   ],
-   "stories": {
-    "e68d0e412745": {
-     "id": "e68d0e412745",
-     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-     "short": "亚洲股市续跌",
-     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-     "source": "The Straits Times",
-     "cat": "finance",
-     "published": "2026-12-08T03:15:00.000Z",
-     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
-    },
-    "76118400f64a": {
-     "id": "76118400f64a",
-     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
-     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
-     "short": "人工智能忧虑拖累亚股",
-     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-08T01:52:33.000Z",
-     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
-     "img": {
-      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
-      "credit": "Global Banking & Finance Review",
-      "kind": "A"
-     }
-    },
-    "3c4a39b81519": {
-     "id": "3c4a39b81519",
-     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
-     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
-     "short": "亚洲股市表现波动",
-     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
-     "source": "BigGo Finance",
-     "cat": "finance",
-     "published": "2026-12-07T02:25:00.000Z",
-     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
-     "img": {
-      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
-      "credit": "BigGo Finance",
-      "kind": "A"
-     }
-    },
-    "fbada1dfd95c": {
-     "id": "fbada1dfd95c",
-     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
-     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-     "short": "科技股抛售拖累印股",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
-     "source": "DhanamOnline",
-     "cat": "finance",
-     "published": "2026-12-08T02:20:44.000Z"
-    },
-    "57539711d2be": {
-     "id": "57539711d2be",
-     "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
-     "zh": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
-     "short": "股市遭抛售债市避险",
-     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-10T23:00:59.000Z",
-     "sum": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走弱。与此同时，资金纷纷涌入债市寻求避险。市场风险偏好明显降温。"
-    },
-    "3c4c81cb8d9b": {
-     "id": "3c4c81cb8d9b",
-     "title": "Wall Street tumbles nearly 3% on AI fears, rate hike concerns",
-     "zh": "华尔街股市因人工智能及加息担忧挫近3%",
-     "short": "美股因AI及加息担忧急挫",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-stocks-more-rate-hikes-seen",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-10T22:38:03.000Z",
-     "sum": "由于英伟达支持的数据中心项目暂停融资，加上市场对美联储利率走向的担忧，华尔街股市大跌近3%。标普500科技板块录得显著跌幅，拖累基准指数全面下挫。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "edbf409bab44": {
-     "id": "edbf409bab44",
-     "title": "Adobe forecasts weak sales amid AI competition",
-     "zh": "面对人工智能竞争，奥多比预测销售疲软",
-     "short": "奥多比销售预测疲软",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3BkcFkwZDVBbm5nM3A0Tl9SREZYSlVYQm9rRldWVTRPV3NWejhXb3VhdlFhWlVfbDNFRURrZGJmMms3NWlfRXhxcVY0YTFoeE5hMks5UnhSYUZ5TnM1bHQtTUsxd1JpV3V4VUJTd05BdTIxVmc0NVNKcHZNb1V5SWN6LUNOYVU2U25leHJVSTRYNnJsWnpUa2pyWUpUWExtM0dheEdSUzVfQms?oc=5",
-     "source": "The Star",
-     "cat": "tech",
-     "published": "2026-12-10T23:05:03.000Z"
-    },
-    "2428f0133924": {
-     "id": "2428f0133924",
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "zh": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
-     "short": "英伟达将保留云系统所有权",
-     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "source": "The Verge",
-     "cat": "tech",
-     "published": "2026-12-10T21:28:16.000Z",
-     "sum": "英伟达总裁黄仁勋表示，为应对日益严重的芯片走私隐患，公司将对向特定区域供应的计算机系统采取全新的合规政策。他透露英伟达将保留这些人工智能云系统的所有权。相关言论是在美国国会听证会闭门会议前夕发表的，显示出科技巨头在出口管制上面临更大压力。",
-     "img": {
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-      "credit": "The Verge",
-      "kind": "A"
-     }
-    },
-    "7c0c07d53168": {
-     "id": "7c0c07d53168",
-     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-     "zh": "黄仁勋提出阻止英伟达芯片外流的计划",
-     "short": "英伟达拟堵芯片外流",
-     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-10T21:20:03.000Z",
-     "sum": "英伟达总裁黄仁勋本月第三次出席美国国会听证会，就人工智能芯片违规流向特定国家的问题接受质询。他针对芯片转售和走私漏洞提出了全新的合规计划，试图缓解国家安全层面的担忧。此举反映出美国正持续收紧高科技硬件出口监管。",
-     "img": {
-      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-      "credit": "TechCrunch",
-      "kind": "A"
-     }
-    }
-   },
-   "name": "人工智能与科技股暴跌",
-   "en": "artificial intelligence stock market crash",
-   "wiki": null,
-   "cat": "finance",
-   "last": "2026-12-12T07:38:48.874Z",
-   "hidden": false,
-   "short": "人工智能与科技股暴跌",
-   "key": "人工智能担忧引发股市抛售，英伟达强化合规防走私",
-   "overview": "受人工智能股票抛售潮及美联储政策影响，华尔街与全球股市走弱；同时，英伟达为防范芯片走私推出新合规政策，并配合国会调查。",
-   "minorText": [
-    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-    "人工智能板块忧虑拖累亚洲股市延续跌势",
-    "亚洲股市动荡，英伟达危机考验人工智能热潮",
-    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点"
-   ],
-   "links": [
-    {
-     "from": "70789a2f-1",
-     "to": "70789a2f-2",
-     "t": "股市因人工智能担忧抛售的同时，英伟达也正面临芯片走私的合规审查。"
-    }
-   ],
-   "img": {
-    "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-    "credit": "The Verge",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 3,
-    "sources": 9,
-    "stories": 9,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-13T13:11:03.086Z"
+    "at": "2026-12-14T05:01:05.443Z"
    }
   },
   {
@@ -15075,7 +15347,7 @@
    "wiki": "Russian invasion of Ukraine",
    "cat": "world",
    "last": "2026-11-29T17:41:24.573Z",
-   "hidden": false,
+   "hidden": true,
    "short": "乌克兰遭遇空袭与战事升级",
    "key": "俄军大规模空袭基辅，乌美就安全保障与停火展开博弈",
    "overview": "俄罗斯对基辅等地发动大规模导弹与无人机空袭造成伤亡，波及欧洲多国使馆并引发波兰领空紧张；同时美欧俄围绕乌克兰安全保障及黑海粮食出口停火方案展开密集交锋。",
@@ -15369,7 +15641,7 @@
    "wiki": "2026 Taiwanese local elections",
    "cat": "china",
    "last": "2026-11-29T17:41:24.573Z",
-   "hidden": false,
+   "hidden": true,
    "short": "台湾九合一选举落幕",
    "key": "国民党蒋万安连任台北市长",
    "overview": "台湾九合一地方选举正式结束，国民党籍蒋万安顺利连任台北市长，六都市长席位蓝绿平分秋色，废除「非核家园」公投获得通过。",
@@ -15546,7 +15818,7 @@
    "wiki": "European migrant crisis",
    "cat": "world",
    "last": "2026-11-29T17:41:24.573Z",
-   "hidden": false,
+   "hidden": true,
    "short": "希腊克里特岛难民潮",
    "key": "希腊克里特岛外海涌现大量难民",
    "overview": "希腊克里特岛外海近日涌现大量难民，海岸警卫队在多次搜救行动中救起超过千人。由于临时收容中心爆满，当局正计划将他们转移至希腊本土。",
@@ -19723,5 +19995,5 @@
    }
   }
  ],
- "updated": "2026-12-13T13:11:03.087Z"
+ "updated": "2026-12-14T05:01:21.939Z"
 }
