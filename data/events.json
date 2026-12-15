@@ -1,6 +1,921 @@
 {
  "events": [
   {
+   "id": "70789a2f",
+   "first": "2026-12-08T04:15:51.529Z",
+   "lines": [
+    {
+     "id": "70789a2f-1",
+     "t": "股市因人工智能担忧抛售",
+     "ids": [
+      "57539711d2be",
+      "3c4c81cb8d9b",
+      "edbf409bab44"
+     ],
+     "w": {
+      "short": "人工智能与科技股暴跌",
+      "key": "全球股市因人工智能担忧与美联储政策面临抛售潮",
+      "title": "股市因人工智能担忧与科技股抛售大跌",
+      "summary": "受人工智能相关股票下跌及资金寻求避险影响，全球金融市场与华尔街股市近期出现明显抛售潮。分析指出，市场担忧人工智能建设的可持续性、融资问题以及美联储的货币政策路径。同时，企业如奥多比也因人工智能竞争预测销售疲软。",
+      "common": [
+       {
+        "t": "全球股市或华尔街股市受人工智能相关股票拖累下跌",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "投资者对人工智能发展或竞争感到担忧",
+        "src": [
+         "Free Malaysia Today",
+         "The Star"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "资金纷纷涌入债市寻求避险，市场风险偏好明显降温",
+        "src": "Reuters"
+       },
+       {
+        "t": "华尔街股市挫近3%受累于美联储加息及融资担忧",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "奥多比预测全年销售疲软，股价在盘后交易中下跌",
+        "src": "The Star"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场普跌是由于美联储紧缩货币政策路径引发对增长放缓的担忧，并因人工智能建设的可持续性和资本获取恐惧而被放大。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "市场的下跌是由多种因素而非单一担忧驱动，且缺乏正面催化剂，同时年底为了减少税单而抛售亏损股票加剧了跌势。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Anil Chakravarthy"
+      ],
+      "photo": "stock market crash",
+      "per": [
+       {
+        "id": "57539711d2be",
+        "t": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+        "says": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。与此同时，资金纷纷涌入债市寻求避险。",
+        "same": [
+         "人工智能股票下跌",
+         "股市抛售"
+        ],
+        "view": null
+       },
+       {
+        "id": "3c4c81cb8d9b",
+        "t": "华尔街股市因人工智能及加息担忧挫近3%",
+        "says": "由于对人工智能相关股票的融资担忧加剧，华尔街主要指数周四下跌约3%。美联储此前的加息及通胀数据也令市场保持焦虑。",
+        "same": [
+         "人工智能担忧",
+         "股市下跌"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "edbf409bab44",
+        "t": "面对人工智能竞争，奥多比预测销售疲软",
+        "says": "奥多比发布的年度销售预测低于分析师预期，表明这家创意软件制造商仍在挣扎应对新的生成式人工智能竞争者。",
+        "same": [
+         "人工智能竞争",
+         "销售疲软"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "677b6c8d",
+     "v": 2,
+     "at": "2026-12-12T07:39:15.241Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-2",
+     "t": "英伟达芯片云系统防走私",
+     "ids": [
+      "2428f0133924",
+      "7c0c07d53168"
+     ],
+     "w": {
+      "short": "英伟达防走私新策",
+      "key": "英伟达将保留云系统所有权以防止人工智能芯片走私。",
+      "title": "英伟达将保留人工智能云系统所有权以防芯片走私",
+      "summary": "由于面临芯片走私的担忧，英伟达宣布将对云服务供应商采取新的合规政策，保留电脑系统的所有权并进行物理检查。总裁黄仁勋承认此前与前高管的个人错误，并配合美国国会调查。此举旨在防止高级人工智能芯片被非法转移至中国。",
+      "common": [
+       {
+        "t": "英伟达将保留计算机系统的所有权。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋出席美国国会众议院情报委员会的听证会。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "新政策将对电脑设备进行物理检查以确保安全。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "黄仁勋承认与被指控为中国间谍的前员工艾丽丝·黄有染并承担责任。",
+        "src": [
+         "The Verge",
+         "TechCrunch"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新框架将赋予英伟达了解每个系统位置及使用者身份的可见性。",
+        "src": "The Verge"
+       },
+       {
+        "t": "非美国新云客户必须使用开源监控程序Fleet智能软件追踪图形处理器活动。",
+        "src": "TechCrunch"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚黄仁勋个人的电子设备是否在访问中国期间遭到泄露或入侵。",
+      "impact": {
+       "my": "马来西亚的云端服务与人工智能供应链可能需要适应更严格的跨国合规及设备所有权审查。",
+       "sea": "东南亚区域的云服务供应商如涉及新云业务，将面临更严格的美国出口管制追踪与最终用户披露要求。",
+       "world": "全球人工智能芯片供应链及科技股将受到更严格的地缘政治审查与美国出口管制的影响。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Alice Huang"
+      ],
+      "photo": "computer server rack",
+      "per": [
+       {
+        "id": "2428f0133924",
+        "t": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+        "says": "英伟达将采用新的合规政策，保留向区域云提供商供应的计算机系统所有权，以防止芯片走私。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "承认个人错误"
+        ],
+        "view": null
+       },
+       {
+        "id": "7c0c07d53168",
+        "t": "黄仁勋提出阻止英伟达芯片外流的计划",
+        "says": "英伟达在向云提供商交付人工智能基础设施时将采取端到端合规商业模式，提供完整电脑系统而非单独零件。",
+        "same": [
+         "保留系统所有权",
+         "国会听证会",
+         "物理检查"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "5ab11fd2",
+     "v": 2,
+     "at": "2026-12-12T07:40:38.729Z",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-3",
+     "t": "AI就业威胁与经济论坛",
+     "ids": [
+      "fc380f58807a",
+      "1e2c19aa6645"
+     ],
+     "w": {
+      "short": "人工智能与科技股震荡",
+      "key": "人工智能担忧加剧及科技股估值引发市场谨慎",
+      "title": "人工智能与科技股暴跌担忧引发市场审慎，世界经济论坛报告聚焦就业冲击",
+      "summary": "由于对人工智能板块前景和科技股估值的担忧持续存在，亚洲股市走势预计受限。同时，世界经济论坛发布的报告指出人工智能将对全球就业市场带来重大重塑与威胁。马来西亚华社与投资者正密切关注科技板块波动对区域经济的潜在外溢效应。",
+      "common": [
+       {
+        "t": "人工智能对就业市场和科技板块带来重大影响与担忧。",
+        "src": [
+         "VnExpress",
+         "Bloomberg.com"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "世界经济论坛报告预计到2032年人工智能将取代1800万个岗位并创造1900万个新岗位。",
+        "src": "VnExpress"
+       },
+       {
+        "t": "由于对人工智能板块前景的担忧持续存在，亚洲股市预计将在窄幅区间内盘整。",
+        "src": "Bloomberg.com"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定人工智能在各行业具体落地的最终速度与全面经济破坏程度。",
+      "impact": {
+       "my": "马来西亚投资者正密切关注区域科技股波动对本地市场及相关供应链带来的审慎情绪。",
+       "sea": "东南亚区域股市受人工智能担忧拖动，整体走势在窄幅区间内盘整。",
+       "world": "全球范围内由于人工智能对就业市场的冲击与科技股估值调整，引发投资者广泛谨慎评估。"
+      },
+      "people": [],
+      "photo": "stock market volatility",
+      "per": [
+       {
+        "id": "fc380f58807a",
+        "t": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
+        "says": "世界经济论坛报告指出人工智能预计到2032年将取代1800万个岗位并创造1900万个新职位，重塑全球劳动力市场。",
+        "same": [
+         "人工智能影响就业"
+        ],
+        "view": null
+       },
+       {
+        "id": "1e2c19aa6645",
+        "t": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
+        "says": "由于对人工智能板块前景担忧挥之不去，投资者评估科技股估值及潜在风险时态度谨慎，亚洲股市预计在窄幅区间盘整。",
+        "same": [
+         "人工智能引发担忧"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "3bcef641",
+     "v": 2,
+     "at": "2026-12-14T04:59:22.010Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VolatilityDJIA.jpg/960px-VolatilityDJIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gaschroeder G Schroeder · Wikimedia Commons · Public domain",
+      "kind": "B"
+     }
+    },
+    {
+     "id": "70789a2f-4",
+     "t": "AI监管与应用发展",
+     "ids": [
+      "5fb00744d9ab",
+      "403c4b535bfa"
+     ],
+     "w": {
+      "short": "人工智能发展与监管引发关注",
+      "key": "各界呼吁加强人工智能监管与人机协作应对挑战",
+      "title": "人工智能应用发展与监管挑战备受关注",
+      "summary": "多国政要和领袖近期聚焦人工智能的监管与应用发展。澳大利亚总理呼吁科技企业确保人工智能发展必须有人工监督，以应对网络攻击等安全威胁。同时，东西方对人工智能的态度存在差异，亚洲倾向于利用自动化填补劳动力短缺，而西方白领则担忧工作岗位遭到取代。",
+      "common": [
+       {
+        "t": "人工智能的发展与应用正对就业及社会安全带来影响",
+        "src": [
+         "Al Jazeera",
+         "联合早报"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "澳大利亚总理会晤多家科技巨头总裁，呼吁加强人工智能网络攻击的人工监管",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "东西方对人工智能的态度存在差异，西方担忧失业与利益集中，亚洲则看重自动化填补劳动力短缺",
+        "src": "联合早报"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "马来西亚企业与劳动力市场正积极探讨在人工智能转型中平衡效率与就业保障。",
+       "sea": "东南亚国家正密切关注人工智能在推动经济增长的同时对区域就业结构带来的冲击。",
+       "world": "全球范围内对人工智能的技术监管和伦理治理成为各国政府迫切需要解决的课题。"
+      },
+      "people": [
+       "Anthony Albanese",
+       "Sam Altman"
+      ],
+      "photo": "artificial intelligence technology regulation",
+      "per": [
+       {
+        "id": "5fb00744d9ab",
+        "t": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
+        "says": "澳大利亚总理安东尼·阿尔巴尼斯敦促顶尖人工智能企业高管确保对人工智能的人工监督，并寻求科技界协助保护澳洲企业免受网络安全威胁。",
+        "same": [
+         "人工监督",
+         "网络攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "403c4b535bfa",
+        "t": "通过人机协作驾驭人工智能红利",
+        "says": "文章探讨了东西方对人工智能截然不同的态度，西方担忧人工智能引发失业潮并加剧不平等，而亚洲则因人口老龄化而积极利用自动化填补劳动力缺口。",
+        "same": [
+         "人工智能",
+         "劳动力"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "699fe6b6",
+     "v": 2,
+     "at": "2026-12-14T04:59:37.996Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Anthony Albanese"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg/960px-Sam_Altman_speaking_at_TED_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Steve Jurvetson · Wikimedia Commons · CC BY 2.0",
+        "kind": "B",
+        "person": "Sam Altman"
+       }
+      ]
+     }
+    },
+    {
+     "id": "70789a2f-5",
+     "t": "苹果推迟部分手表AI功能",
+     "ids": [
+      "723df9b2ea55",
+      "91f91bd975c7"
+     ],
+     "w": {
+      "short": "苹果暂缓手表AI功能",
+      "key": "苹果因隐私隐患等原因暂缓推出部分智能手表人工智能功能",
+      "title": "苹果公司宣布暂缓在最新系统更新中推出部分智能手表人工智能功能",
+      "summary": "苹果公司决定在最新的系统更新中暂缓推出Siri Recap和Live Rewind两项智能手表人工智能音频功能。此举是由于隐私隐患等原因，公司计划继续完善这些功能并收集用户反馈。不过，这两项功能仍将保留在开发者和公开测试版中。",
+      "common": [
+       {
+        "t": "苹果暂缓推出部分智能手表人工智能功能",
+        "src": [
+         "CNA Business",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "涉及的功能包括Siri Recap和Live Rewind",
+        "src": [
+         "CNA Business",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "这两项功能将继续留在开发者和公开测试版中",
+        "src": [
+         "CNA Business",
+         "TechCrunch"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "苹果推迟发布是因为隐私隐患和来自各国的审查压力",
+        "src": "CNA Business"
+       },
+       {
+        "t": "测试发现用户界面有待改进，以便更好地保存所需内容",
+        "src": "TechCrunch"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "smartwatch AI",
+      "per": [
+       {
+        "id": "723df9b2ea55",
+        "t": "彭博社：苹果因隐私隐患推迟部分智能手表人工智能功能",
+        "says": "苹果因隐私隐患无限期推迟在智能手表上推出基于人工智能的聆听与对话分析功能。公司表示将继续精炼这些功能并处理反馈。",
+        "same": [
+         "暂缓人工智能功能",
+         "隐私隐患",
+         "开发者和公开测试版"
+        ],
+        "view": null
+       },
+       {
+        "id": "91f91bd975c7",
+        "t": "苹果确认两项新智能语音功能将暂缓在最新系统更新中推出",
+        "says": "最新的软件更新未包含Siri Recap和Live Rewind音频智能工具。苹果确认推迟公开发布以便继续打磨和处理各方反馈。",
+        "same": [
+         "暂缓人工智能功能",
+         "开发者和公开测试版"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "7badb5da",
+     "v": 2,
+     "at": "2026-12-14T22:23:44.202Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--rGf8nKxs--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-14T210838Z_1_LYNXNPEMBD20G_RTROPTP_3_APPLE-EVENT.JPG?itok=_7rFo6Mu",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-6",
+     "t": "OpenAI推出Skydive",
+     "ids": [
+      "dd0a1ccf9ed9",
+      "a88f38f77d6d"
+     ],
+     "w": {
+      "short": "人工智能桌面新功能",
+      "key": "开放人工智能推出全新桌面语音控制功能Skydive",
+      "title": "开放人工智能推出Skydive功能，支持用户通过语音极速控制电脑",
+      "summary": "开放人工智能推出了名为Skydive的桌面人工智能新功能，允许用户通过语音直接控制电脑完成数字任务。该功能结合了语音交互与电脑操作，运行速度大幅提升，但目前仅面向部分高级用户推出并消耗大量计算资源。",
+      "common": [
+       {
+        "t": "开放人工智能推出了名为Skydive的新功能。",
+        "src": [
+         "TechCrunch",
+         "The Verge"
+        ]
+       },
+       {
+        "t": "该功能允许用户通过语音直接控制电脑完成数字任务。",
+        "src": [
+         "TechCrunch",
+         "The Verge"
+        ]
+       },
+       {
+        "t": "该功能目前面向高级用户推出。",
+        "src": [
+         "TechCrunch",
+         "The Verge"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "工程师在现场演示中通过指令让模型玩数字游戏、写邮件并绘制图表。",
+        "src": "TechCrunch"
+       },
+       {
+        "t": "该功能未来计划扩展至视窗系统。",
+        "src": "The Verge"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "desktop computer interface",
+      "per": [
+       {
+        "id": "dd0a1ccf9ed9",
+        "t": "开放人工智能推出Skydive支持极速语音直接控制电脑",
+        "says": "开放人工智能推出了桌面人工智能新功能Skydive，支持通过语音以极高速度控制电脑并结合了新的安全机制。",
+        "same": [
+         "推出新功能",
+         "语音控制电脑",
+         "面向高级用户"
+        ],
+        "view": null
+       },
+       {
+        "id": "a88f38f77d6d",
+        "t": "开放人工智能宣称聊天机器人将借助Skydive以超越人类的速度掌控电脑",
+        "says": "开放人工智能为桌面应用推出了Skydive功能，能在短时间内通过语音和屏幕画面高效完成电脑端任务。",
+        "same": [
+         "推出新功能",
+         "语音控制电脑",
+         "面向高级用户"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "16118ec4",
+     "v": 2,
+     "at": "2026-12-15T16:44:58.968Z",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "e68d0e412745",
+    "76118400f64a",
+    "3c4a39b81519",
+    "fbada1dfd95c",
+    "9e889c9756d6",
+    "6766033d8d60",
+    "dfeb6efcc3d8",
+    "c400eb9d0032",
+    "bbd8fedb725b",
+    "84ba1eb00f30",
+    "6af685b932d8",
+    "72bca0343884"
+   ],
+   "stories": {
+    "e68d0e412745": {
+     "id": "e68d0e412745",
+     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+     "short": "亚洲股市续跌",
+     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
+     "source": "The Straits Times",
+     "cat": "finance",
+     "published": "2026-12-08T03:15:00.000Z",
+     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
+    },
+    "76118400f64a": {
+     "id": "76118400f64a",
+     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
+     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
+     "short": "人工智能忧虑拖累亚股",
+     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-08T01:52:33.000Z",
+     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "3c4a39b81519": {
+     "id": "3c4a39b81519",
+     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
+     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
+     "short": "亚洲股市表现波动",
+     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
+     "source": "BigGo Finance",
+     "cat": "finance",
+     "published": "2026-12-07T02:25:00.000Z",
+     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
+     "img": {
+      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
+      "credit": "BigGo Finance",
+      "kind": "A"
+     }
+    },
+    "fbada1dfd95c": {
+     "id": "fbada1dfd95c",
+     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
+     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
+     "short": "科技股抛售拖累印股",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
+     "source": "DhanamOnline",
+     "cat": "finance",
+     "published": "2026-12-08T02:20:44.000Z"
+    },
+    "57539711d2be": {
+     "id": "57539711d2be",
+     "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
+     "zh": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
+     "short": "股市遭抛售债市避险",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-10T23:00:59.000Z",
+     "sum": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走弱。与此同时，资金纷纷涌入债市寻求避险。市场风险偏好明显降温。"
+    },
+    "3c4c81cb8d9b": {
+     "id": "3c4c81cb8d9b",
+     "title": "Wall Street tumbles nearly 3% on AI fears, rate hike concerns",
+     "zh": "华尔街股市因人工智能及加息担忧挫近3%",
+     "short": "美股因AI及加息担忧急挫",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-stocks-more-rate-hikes-seen",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-10T22:38:03.000Z",
+     "sum": "由于英伟达支持的数据中心项目暂停融资，加上市场对美联储利率走向的担忧，华尔街股市大跌近3%。标普500科技板块录得显著跌幅，拖累基准指数全面下挫。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "edbf409bab44": {
+     "id": "edbf409bab44",
+     "title": "Adobe forecasts weak sales amid AI competition",
+     "zh": "面对人工智能竞争，奥多比预测销售疲软",
+     "short": "奥多比销售预测疲软",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3BkcFkwZDVBbm5nM3A0Tl9SREZYSlVYQm9rRldWVTRPV3NWejhXb3VhdlFhWlVfbDNFRURrZGJmMms3NWlfRXhxcVY0YTFoeE5hMks5UnhSYUZ5TnM1bHQtTUsxd1JpV3V4VUJTd05BdTIxVmc0NVNKcHZNb1V5SWN6LUNOYVU2U25leHJVSTRYNnJsWnpUa2pyWUpUWExtM0dheEdSUzVfQms?oc=5",
+     "source": "The Star",
+     "cat": "tech",
+     "published": "2026-12-10T23:05:03.000Z"
+    },
+    "2428f0133924": {
+     "id": "2428f0133924",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "zh": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
+     "short": "英伟达将保留云系统所有权",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-10T21:28:16.000Z",
+     "sum": "英伟达总裁黄仁勋表示，为应对日益严重的芯片走私隐患，公司将对向特定区域供应的计算机系统采取全新的合规政策。他透露英伟达将保留这些人工智能云系统的所有权。相关言论是在美国国会听证会闭门会议前夕发表的，显示出科技巨头在出口管制上面临更大压力。",
+     "img": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": "The Verge",
+      "kind": "A"
+     }
+    },
+    "7c0c07d53168": {
+     "id": "7c0c07d53168",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "zh": "黄仁勋提出阻止英伟达芯片外流的计划",
+     "short": "英伟达拟堵芯片外流",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-10T21:20:03.000Z",
+     "sum": "英伟达总裁黄仁勋本月第三次出席美国国会听证会，就人工智能芯片违规流向特定国家的问题接受质询。他针对芯片转售和走私漏洞提出了全新的合规计划，试图缓解国家安全层面的担忧。此举反映出美国正持续收紧高科技硬件出口监管。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    "fc380f58807a": {
+     "id": "fc380f58807a",
+     "title": "AI threatens 18 million jobs while agriculture, construction drive employment growth",
+     "zh": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
+     "short": "人工智能威胁1800万职缺",
+     "url": "https://e.vnexpress.net/news/news/ai-threatens-18-million-jobs-while-agriculture-construction-drive-employment-growth-5155102.html",
+     "source": "VnExpress",
+     "cat": "tech",
+     "published": "2026-12-12T23:00:00.000Z",
+     "sum": "世界经济论坛指出，随着企业加速采用新技术，预计到2032年，人工智能将取代全球1800万个工作岗位，同时也将创造1900万个新职位。传统行业的转型与新技术的普及正在重塑全球劳动力市场。"
+    },
+    "1e2c19aa6645": {
+     "id": "1e2c19aa6645",
+     "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+     "zh": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
+     "short": "亚股受AI忧虑拖累波动",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com",
+     "cat": "finance",
+     "published": "2026-12-14T04:04:00.000Z",
+     "sum": "由于对人工智能板块前景的担忧持续存在，亚洲股市走势预计将受限并在窄幅区间内盘整。投资者在评估科技股估值及潜在风险时态度趋于谨慎。整体市场表现缺乏方向性突破。"
+    },
+    "5fb00744d9ab": {
+     "id": "5fb00744d9ab",
+     "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+     "zh": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
+     "short": "澳洲呼吁监管人工智能攻击",
+     "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-14T03:41:08.000Z"
+    },
+    "403c4b535bfa": {
+     "id": "403c4b535bfa",
+     "title": "[Perspective] Harnessing the AI dividend through human-machine collaboration",
+     "zh": "通过人机协作驾驭人工智能红利",
+     "short": "人机协作驾驭人工智能红利",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3NMNWE1VDhrVFN4WXB3amN2MGdtZVlaZm5iZVNKd1ZxYlRUVHUyaWNOZVRGNmVjekl4REFVckRBWDk0OUNTU2Uyb3Qtb3EwNERaRkdnRHFia2hsZDdsUjRSbTJmOGJKR1FVMUJtcVktYjRHRi1DVmdJQUNZMkNGcVhMUGZCcTZ1U2Z1bWVsTWNybkxObEN1ckdyUlhxRGtZRzdMUWRHMzI3M2d6M0lFcw?oc=5",
+     "source": "联合早报",
+     "cat": "tech",
+     "published": "2026-12-14T03:28:41.000Z"
+    },
+    "723df9b2ea55": {
+     "id": "723df9b2ea55",
+     "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
+     "zh": "彭博社：苹果因隐私隐患推迟部分智能手表人工智能功能",
+     "short": "苹果推迟手表部分AI功能",
+     "url": "https://www.channelnewsasia.com/business/apple-delays-some-ai-smartwatch-features-over-privacy-concerns-bloomberg-news-reports-6716076",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-14T21:13:45.000Z"
+    },
+    "91f91bd975c7": {
+     "id": "91f91bd975c7",
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "zh": "苹果确认两项新智能语音功能将暂缓在最新系统更新中推出",
+     "short": "苹果延期推出新Siri功能",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-14T19:32:28.000Z"
+    },
+    "dd0a1ccf9ed9": {
+     "id": "dd0a1ccf9ed9",
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "zh": "开放人工智能推出Skydive支持极速语音直接控制电脑",
+     "short": "OpenAI推语音电脑控制",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-14T19:38:11.000Z",
+     "sum": "开放人工智能（OpenAI）推出名为Skydive的新功能，允许用户通过语音直接向人工智能模型发出指令，实现对计算机的高速控制与操作。这项技术进一步降低了人机交互的门槛。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    "a88f38f77d6d": {
+     "id": "a88f38f77d6d",
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "zh": "OpenAI宣称ChatGPT将借助Skydive以超越人类的速度掌控电脑",
+     "short": "OpenAI推出高速控制功能",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-14T19:00:00.000Z"
+    },
+    "9e889c9756d6": {
+     "id": "9e889c9756d6",
+     "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+     "zh": "英国竞争监管机构下令Meta允许竞争对手的人工智能代理在WhatsApp上运行",
+     "short": "英国要求Meta开放平台",
+     "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-14T18:32:16.000Z"
+    },
+    "6766033d8d60": {
+     "id": "6766033d8d60",
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "zh": "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
+     "short": "苹果发布iOS 27.3",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-14T18:32:19.000Z"
+    },
+    "dfeb6efcc3d8": {
+     "id": "dfeb6efcc3d8",
+     "title": "Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams",
+     "zh": "人工智能作弊频发 促使韩国重新设计国家考试",
+     "short": "韩国因AI重整国考",
+     "url": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
+     "source": "CNA Asia",
+     "cat": "tech",
+     "published": "2026-12-14T21:59:00.000Z"
+    },
+    "c400eb9d0032": {
+     "id": "c400eb9d0032",
+     "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
+     "zh": "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论",
+     "short": "AI假图炒作圣母院阴谋论",
+     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-14T20:39:43.000Z"
+    },
+    "bbd8fedb725b": {
+     "id": "bbd8fedb725b",
+     "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+     "zh": "美参议员敦促立即停止向中国及东南亚出口英伟达人工智能芯片",
+     "short": "美议员吁停供东南亚AI芯",
+     "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36",
+     "source": "MarketWatch",
+     "cat": "tech",
+     "published": "2026-12-14T19:37:00.000Z",
+     "sum": "美国参议员正推动全面且立即叫停英伟达向中国以及东南亚地区出口先进人工智能芯片。此举意在进一步封堵先进半导体技术经由第三方转运的可能漏洞。"
+    },
+    "84ba1eb00f30": {
+     "id": "84ba1eb00f30",
+     "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+     "zh": "人工智能初创公司Perplexity以350亿美元估值完成新融资",
+     "short": "Perplexity估值达350亿",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-14T20:41:52.000Z",
+     "sum": "人工智能搜索引擎初创公司Perplexity完成新一轮融资，估值达到350亿美元，英伟达也参与了投资。该公司向企业级人工智能转型的策略正取得显著进展。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    "6af685b932d8": {
+     "id": "6af685b932d8",
+     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+     "zh": "数据库初创公司ClickHouse获高盛投资，估值升至250亿美元",
+     "short": "ClickHouse估值涨至250亿",
+     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-14T19:20:57.000Z"
+    },
+    "72bca0343884": {
+     "id": "72bca0343884",
+     "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+     "zh": "人工智能电力需求持续上升，核能初创公司Antares Nuclear融资9.35亿美元",
+     "short": "核能初创公司大额融资",
+     "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-14T19:13:47.000Z"
+    }
+   },
+   "name": "人工智能发展与监管",
+   "en": "Artificial intelligence regulation",
+   "wiki": "Artificial_intelligence",
+   "cat": "tech",
+   "last": "2026-12-15T16:41:28.459Z",
+   "hidden": false,
+   "short": "全球聚焦人工智能发展与监管",
+   "key": "市场担忧人工智能泡沫与就业威胁",
+   "overview": "全球金融市场因人工智能股票抛售及融资担忧走弱，英伟达出台防走私政策，世界经济论坛警告就业重塑，多国推进人工智能监管与应用。",
+   "minorText": [
+    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
+    "人工智能板块忧虑拖累亚洲股市延续跌势",
+    "亚洲股市动荡，英伟达危机考验人工智能热潮",
+    "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
+    "英国竞争监管机构下令Meta允许竞争对手的人工智能代理在WhatsApp上运行",
+    "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
+    "人工智能作弊频发 促使韩国重新设计国家考试",
+    "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论"
+   ],
+   "links": [
+    {
+     "from": "70789a2f-1",
+     "to": "70789a2f-3",
+     "t": "股市抛售潮反映了投资者对人工智能板块前景和科技股估值的普遍担忧。"
+    },
+    {
+     "from": "70789a2f-3",
+     "to": "70789a2f-1",
+     "t": "亚洲股市受人工智能板块前景担忧影响走势受限。"
+    }
+   ],
+   "img": {
+    "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "credit": "The Verge",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 4,
+    "sources": 17,
+    "stories": 25,
+    "gdelt": null,
+    "wiki": {
+     "title": "Artificial_intelligence",
+     "views": 14747,
+     "ratio": 1.2
+    },
+    "at": "2026-12-15T16:50:00.080Z"
+   }
+  },
+  {
    "id": "ea7deaf6",
    "first": "2026-12-12T07:38:48.873Z",
    "lines": [
@@ -720,8 +1635,8 @@
     }
    },
    "name": "以色列新政府与中东局势",
-   "en": "Israel new government Gaza",
-   "wiki": "2024_Israelring_crisis",
+   "en": "Israel new government",
+   "wiki": "Cabinet_of_Israel",
    "cat": "world",
    "last": "2026-12-14T22:21:08.571Z",
    "hidden": false,
@@ -759,791 +1674,12 @@
     "sources": 8,
     "stories": 17,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-14T22:24:55.032Z"
-   }
-  },
-  {
-   "id": "70789a2f",
-   "first": "2026-12-08T04:15:51.529Z",
-   "lines": [
-    {
-     "id": "70789a2f-1",
-     "t": "股市因人工智能担忧抛售",
-     "ids": [
-      "57539711d2be",
-      "3c4c81cb8d9b",
-      "edbf409bab44"
-     ],
-     "w": {
-      "short": "人工智能与科技股暴跌",
-      "key": "全球股市因人工智能担忧与美联储政策面临抛售潮",
-      "title": "股市因人工智能担忧与科技股抛售大跌",
-      "summary": "受人工智能相关股票下跌及资金寻求避险影响，全球金融市场与华尔街股市近期出现明显抛售潮。分析指出，市场担忧人工智能建设的可持续性、融资问题以及美联储的货币政策路径。同时，企业如奥多比也因人工智能竞争预测销售疲软。",
-      "common": [
-       {
-        "t": "全球股市或华尔街股市受人工智能相关股票拖累下跌",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "投资者对人工智能发展或竞争感到担忧",
-        "src": [
-         "Free Malaysia Today",
-         "The Star"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "资金纷纷涌入债市寻求避险，市场风险偏好明显降温",
-        "src": "Reuters"
-       },
-       {
-        "t": "华尔街股市挫近3%受累于美联储加息及融资担忧",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "奥多比预测全年销售疲软，股价在盘后交易中下跌",
-        "src": "The Star"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "市场普跌是由于美联储紧缩货币政策路径引发对增长放缓的担忧，并因人工智能建设的可持续性和资本获取恐惧而被放大。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "市场的下跌是由多种因素而非单一担忧驱动，且缺乏正面催化剂，同时年底为了减少税单而抛售亏损股票加剧了跌势。"
-       }
-      ],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Anil Chakravarthy"
-      ],
-      "photo": "stock market crash",
-      "per": [
-       {
-        "id": "57539711d2be",
-        "t": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
-        "says": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走走弱。与此同时，资金纷纷涌入债市寻求避险。",
-        "same": [
-         "人工智能股票下跌",
-         "股市抛售"
-        ],
-        "view": null
-       },
-       {
-        "id": "3c4c81cb8d9b",
-        "t": "华尔街股市因人工智能及加息担忧挫近3%",
-        "says": "由于对人工智能相关股票的融资担忧加剧，华尔街主要指数周四下跌约3%。美联储此前的加息及通胀数据也令市场保持焦虑。",
-        "same": [
-         "人工智能担忧",
-         "股市下跌"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "edbf409bab44",
-        "t": "面对人工智能竞争，奥多比预测销售疲软",
-        "says": "奥多比发布的年度销售预测低于分析师预期，表明这家创意软件制造商仍在挣扎应对新的生成式人工智能竞争者。",
-        "same": [
-         "人工智能竞争",
-         "销售疲软"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "677b6c8d",
-     "v": 2,
-     "at": "2026-12-12T07:39:15.241Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "70789a2f-2",
-     "t": "英伟达芯片云系统防走私",
-     "ids": [
-      "2428f0133924",
-      "7c0c07d53168"
-     ],
-     "w": {
-      "short": "英伟达防走私新策",
-      "key": "英伟达将保留云系统所有权以防止人工智能芯片走私。",
-      "title": "英伟达将保留人工智能云系统所有权以防芯片走私",
-      "summary": "由于面临芯片走私的担忧，英伟达宣布将对云服务供应商采取新的合规政策，保留电脑系统的所有权并进行物理检查。总裁黄仁勋承认此前与前高管的个人错误，并配合美国国会调查。此举旨在防止高级人工智能芯片被非法转移至中国。",
-      "common": [
-       {
-        "t": "英伟达将保留计算机系统的所有权。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "黄仁勋出席美国国会众议院情报委员会的听证会。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "新政策将对电脑设备进行物理检查以确保安全。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "黄仁勋承认与被指控为中国间谍的前员工艾丽丝·黄有染并承担责任。",
-        "src": [
-         "The Verge",
-         "TechCrunch"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "新框架将赋予英伟达了解每个系统位置及使用者身份的可见性。",
-        "src": "The Verge"
-       },
-       {
-        "t": "非美国新云客户必须使用开源监控程序Fleet智能软件追踪图形处理器活动。",
-        "src": "TechCrunch"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚黄仁勋个人的电子设备是否在访问中国期间遭到泄露或入侵。",
-      "impact": {
-       "my": "马来西亚的云端服务与人工智能供应链可能需要适应更严格的跨国合规及设备所有权审查。",
-       "sea": "东南亚区域的云服务供应商如涉及新云业务，将面临更严格的美国出口管制追踪与最终用户披露要求。",
-       "world": "全球人工智能芯片供应链及科技股将受到更严格的地缘政治审查与美国出口管制的影响。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Alice Huang"
-      ],
-      "photo": "computer server rack",
-      "per": [
-       {
-        "id": "2428f0133924",
-        "t": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
-        "says": "英伟达将采用新的合规政策，保留向区域云提供商供应的计算机系统所有权，以防止芯片走私。",
-        "same": [
-         "保留系统所有权",
-         "国会听证会",
-         "承认个人错误"
-        ],
-        "view": null
-       },
-       {
-        "id": "7c0c07d53168",
-        "t": "黄仁勋提出阻止英伟达芯片外流的计划",
-        "says": "英伟达在向云提供商交付人工智能基础设施时将采取端到端合规商业模式，提供完整电脑系统而非单独零件。",
-        "same": [
-         "保留系统所有权",
-         "国会听证会",
-         "物理检查"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "5ab11fd2",
-     "v": 2,
-     "at": "2026-12-12T07:40:38.729Z",
-     "img": {
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-      "credit": "The Verge",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "70789a2f-3",
-     "t": "AI就业威胁与经济论坛",
-     "ids": [
-      "fc380f58807a",
-      "1e2c19aa6645"
-     ],
-     "w": {
-      "short": "人工智能与科技股震荡",
-      "key": "人工智能担忧加剧及科技股估值引发市场谨慎",
-      "title": "人工智能与科技股暴跌担忧引发市场审慎，世界经济论坛报告聚焦就业冲击",
-      "summary": "由于对人工智能板块前景和科技股估值的担忧持续存在，亚洲股市走势预计受限。同时，世界经济论坛发布的报告指出人工智能将对全球就业市场带来重大重塑与威胁。马来西亚华社与投资者正密切关注科技板块波动对区域经济的潜在外溢效应。",
-      "common": [
-       {
-        "t": "人工智能对就业市场和科技板块带来重大影响与担忧。",
-        "src": [
-         "VnExpress",
-         "Bloomberg.com"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "世界经济论坛报告预计到2032年人工智能将取代1800万个岗位并创造1900万个新岗位。",
-        "src": "VnExpress"
-       },
-       {
-        "t": "由于对人工智能板块前景的担忧持续存在，亚洲股市预计将在窄幅区间内盘整。",
-        "src": "Bloomberg.com"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不确定人工智能在各行业具体落地的最终速度与全面经济破坏程度。",
-      "impact": {
-       "my": "马来西亚投资者正密切关注区域科技股波动对本地市场及相关供应链带来的审慎情绪。",
-       "sea": "东南亚区域股市受人工智能担忧拖动，整体走势在窄幅区间内盘整。",
-       "world": "全球范围内由于人工智能对就业市场的冲击与科技股估值调整，引发投资者广泛谨慎评估。"
-      },
-      "people": [],
-      "photo": "stock market volatility",
-      "per": [
-       {
-        "id": "fc380f58807a",
-        "t": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
-        "says": "世界经济论坛报告指出人工智能预计到2032年将取代1800万个岗位并创造1900万个新职位，重塑全球劳动力市场。",
-        "same": [
-         "人工智能影响就业"
-        ],
-        "view": null
-       },
-       {
-        "id": "1e2c19aa6645",
-        "t": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
-        "says": "由于对人工智能板块前景担忧挥之不去，投资者评估科技股估值及潜在风险时态度谨慎，亚洲股市预计在窄幅区间盘整。",
-        "same": [
-         "人工智能引发担忧"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "3bcef641",
-     "v": 2,
-     "at": "2026-12-14T04:59:22.010Z",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VolatilityDJIA.jpg/960px-VolatilityDJIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gaschroeder G Schroeder · Wikimedia Commons · Public domain",
-      "kind": "B"
-     }
-    },
-    {
-     "id": "70789a2f-4",
-     "t": "AI监管与应用发展",
-     "ids": [
-      "5fb00744d9ab",
-      "403c4b535bfa"
-     ],
-     "w": {
-      "short": "人工智能发展与监管引发关注",
-      "key": "各界呼吁加强人工智能监管与人机协作应对挑战",
-      "title": "人工智能应用发展与监管挑战备受关注",
-      "summary": "多国政要和领袖近期聚焦人工智能的监管与应用发展。澳大利亚总理呼吁科技企业确保人工智能发展必须有人工监督，以应对网络攻击等安全威胁。同时，东西方对人工智能的态度存在差异，亚洲倾向于利用自动化填补劳动力短缺，而西方白领则担忧工作岗位遭到取代。",
-      "common": [
-       {
-        "t": "人工智能的发展与应用正对就业及社会安全带来影响",
-        "src": [
-         "Al Jazeera",
-         "联合早报"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "澳大利亚总理会晤多家科技巨头总裁，呼吁加强人工智能网络攻击的人工监管",
-        "src": "Al Jazeera"
-       },
-       {
-        "t": "东西方对人工智能的态度存在差异，西方担忧失业与利益集中，亚洲则看重自动化填补劳动力短缺",
-        "src": "联合早报"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "马来西亚企业与劳动力市场正积极探讨在人工智能转型中平衡效率与就业保障。",
-       "sea": "东南亚国家正密切关注人工智能在推动经济增长的同时对区域就业结构带来的冲击。",
-       "world": "全球范围内对人工智能的技术监管和伦理治理成为各国政府迫切需要解决的课题。"
-      },
-      "people": [
-       "Anthony Albanese",
-       "Sam Altman"
-      ],
-      "photo": "artificial intelligence technology regulation",
-      "per": [
-       {
-        "id": "5fb00744d9ab",
-        "t": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
-        "says": "澳大利亚总理安东尼·阿尔巴尼斯敦促顶尖人工智能企业高管确保对人工智能的人工监督，并寻求科技界协助保护澳洲企业免受网络安全威胁。",
-        "same": [
-         "人工监督",
-         "网络攻击"
-        ],
-        "view": null
-       },
-       {
-        "id": "403c4b535bfa",
-        "t": "通过人机协作驾驭人工智能红利",
-        "says": "文章探讨了东西方对人工智能截然不同的态度，西方担忧人工智能引发失业潮并加剧不平等，而亚洲则因人口老龄化而积极利用自动化填补劳动力缺口。",
-        "same": [
-         "人工智能",
-         "劳动力"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "699fe6b6",
-     "v": 2,
-     "at": "2026-12-14T04:59:37.996Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
-        "kind": "B",
-        "person": "Anthony Albanese"
-       },
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg/960px-Sam_Altman_speaking_at_TED_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Steve Jurvetson · Wikimedia Commons · CC BY 2.0",
-        "kind": "B",
-        "person": "Sam Altman"
-       }
-      ]
-     }
-    },
-    {
-     "id": "70789a2f-5",
-     "t": "苹果暂缓部分手表AI功能",
-     "ids": [
-      "723df9b2ea55",
-      "91f91bd975c7"
-     ],
-     "w": {
-      "short": "苹果暂缓手表AI功能",
-      "key": "苹果因隐私隐患等原因暂缓推出部分智能手表人工智能功能",
-      "title": "苹果公司宣布暂缓在最新系统更新中推出部分智能手表人工智能功能",
-      "summary": "苹果公司决定在最新的系统更新中暂缓推出Siri Recap和Live Rewind两项智能手表人工智能音频功能。此举是由于隐私隐患等原因，公司计划继续完善这些功能并收集用户反馈。不过，这两项功能仍将保留在开发者和公开测试版中。",
-      "common": [
-       {
-        "t": "苹果暂缓推出部分智能手表人工智能功能",
-        "src": [
-         "CNA Business",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "涉及的功能包括Siri Recap和Live Rewind",
-        "src": [
-         "CNA Business",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "这两项功能将继续留在开发者和公开测试版中",
-        "src": [
-         "CNA Business",
-         "TechCrunch"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "苹果推迟发布是因为隐私隐患和来自各国的审查压力",
-        "src": "CNA Business"
-       },
-       {
-        "t": "测试发现用户界面有待改进，以便更好地保存所需内容",
-        "src": "TechCrunch"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": null
-      },
-      "people": [],
-      "photo": "smartwatch AI",
-      "per": [
-       {
-        "id": "723df9b2ea55",
-        "t": "彭博社：苹果因隐私隐患推迟部分智能手表人工智能功能",
-        "says": "苹果因隐私隐患无限期推迟在智能手表上推出基于人工智能的聆听与对话分析功能。公司表示将继续精炼这些功能并处理反馈。",
-        "same": [
-         "暂缓人工智能功能",
-         "隐私隐患",
-         "开发者和公开测试版"
-        ],
-        "view": null
-       },
-       {
-        "id": "91f91bd975c7",
-        "t": "苹果确认两项新智能语音功能将暂缓在最新系统更新中推出",
-        "says": "最新的软件更新未包含Siri Recap和Live Rewind音频智能工具。苹果确认推迟公开发布以便继续打磨和处理各方反馈。",
-        "same": [
-         "暂缓人工智能功能",
-         "开发者和公开测试版"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "7badb5da",
-     "v": 2,
-     "at": "2026-12-14T22:23:44.202Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--rGf8nKxs--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-14T210838Z_1_LYNXNPEMBD20G_RTROPTP_3_APPLE-EVENT.JPG?itok=_7rFo6Mu",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "70789a2f-6",
-     "t": "OpenAI推出Skydive语音控制",
-     "ids": [
-      "dd0a1ccf9ed9",
-      "a88f38f77d6d"
-     ]
-    }
-   ],
-   "minor": [
-    "e68d0e412745",
-    "76118400f64a",
-    "3c4a39b81519",
-    "fbada1dfd95c",
-    "9e889c9756d6",
-    "6766033d8d60",
-    "dfeb6efcc3d8",
-    "c400eb9d0032"
-   ],
-   "stories": {
-    "e68d0e412745": {
-     "id": "e68d0e412745",
-     "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-     "zh": "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-     "short": "亚洲股市续跌",
-     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-     "source": "The Straits Times",
-     "cat": "finance",
-     "published": "2026-12-08T03:15:00.000Z",
-     "sum": "亚洲股市进一步下挫，主要受到长期的微芯片与人工智能盈利疑虑打击。同时，国际油价和澳元等商品货币也出现下滑，市场整体避险情绪升温。"
-    },
-    "76118400f64a": {
-     "id": "76118400f64a",
-     "title": "Asian Shares Extend Slump as AI Sector Worries Weigh | Market Update",
-     "zh": "人工智能板块忧虑拖累亚洲股市延续跌势",
-     "short": "人工智能忧虑拖累亚股",
-     "url": "https://www.globalbankingandfinance.com/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-08T01:52:33.000Z",
-     "sum": "受人工智能板块相关担忧影响，亚洲股市全面走低，延续了近期的跌势。市场对科技行业估值及前景的谨慎情绪打击了区域投资信心。",
-     "img": {
-      "src": "https://www.globalbankingandfinance.com/i/cloud-904e1bf7-babd-4957-8c38-b350c443464d/width=1200,height=630,quality=80,format=auto,fit=cover/",
-      "credit": "Global Banking & Finance Review",
-      "kind": "A"
-     }
-    },
-    "3c4a39b81519": {
-     "id": "3c4a39b81519",
-     "title": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
-     "zh": "亚洲股市动荡，英伟达危机考验人工智能热潮",
-     "short": "亚洲股市表现波动",
-     "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
-     "source": "BigGo Finance",
-     "cat": "finance",
-     "published": "2026-12-07T02:25:00.000Z",
-     "sum": "由于市场静待美联储最新利率决议，加上半导体巨头英伟达相关忧虑打击市场信心，亚洲股市近期走势疲软。投资者正密切审视人工智能概念股的高估值能否持续。宏观经济不确定性令避险情绪升温。",
-     "img": {
-      "src": "https://img.biggo.com/DT4mrLQSkD4ZmOHhBJKKX1QAouX2EWGhgQLSlGmdWCs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YwM2ZhNzg3LWY5NjEtNDVlOC1iMjAyLTkyMDEwYjY1YWM0Yl8xNzk2NjEwNTE0X2RlZmF1bHQuanBn.jpg",
-      "credit": "BigGo Finance",
-      "kind": "A"
-     }
-    },
-    "fbada1dfd95c": {
-     "id": "fbada1dfd95c",
-     "title": "Nifty eyes 26,000 amid Nvidia rout, Fed jitters and global tech sell-off",
-     "zh": "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-     "short": "科技股抛售拖累印股",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnRuMjVjcnRhaF83RjFvWWxBcmlEU0tFMUVyemQ3UU05ZEd3bXJ1QlFkdWtyTXJmd1hEWGxrdlNaclZEYzZuby1NLW5VRkVPd2R0cGJLZGNwWHBibkcyNlVzblc5bXduN05KUjJkREs3UDUxNWlaWUhEbk9ETk5CSkxQUFBuSV9nTFk5X0paYUlQYi1VOFhZLUIxRzJ0QUJXT3JNbHE5TDVxWGxfcWF2M1QwaGJjaEdaMkYw0gHIAUFVX3lxTFBJRVhGMmZ0Y0M0LXg4R3VnbVV3TGExNTB3OFhqT2VKY2NhNDdJRnMzRk9kRlFhWU55V05hUndIcnd6Nm5tdDRWT0ZhMHc2bFJfc0JvdW5tVDBaZG1Xb0ZPNTVzejZud3ZPVDVvRUEtX3dsRXAtUFFnS1p2SUNwUGlqQi1PSnI1cEFzcHE4M1JxdGxGTlF5dUt6MnJnVXhobDRBQzZjTmRwV2lsal9OX05mRmNBWDE5M2FVVkdfQ2FnMlg4c2ZhSW1L?oc=5",
-     "source": "DhanamOnline",
-     "cat": "finance",
-     "published": "2026-12-08T02:20:44.000Z"
-    },
-    "57539711d2be": {
-     "id": "57539711d2be",
-     "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
-     "zh": "股市随人工智能股票遭到抛售，债券获得避险资金青睐",
-     "short": "股市遭抛售债市避险",
-     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-10T23:00:59.000Z",
-     "sum": "全球金融市场出现抛售潮，受人工智能相关股票下跌拖累，股市整体走弱。与此同时，资金纷纷涌入债市寻求避险。市场风险偏好明显降温。"
-    },
-    "3c4c81cb8d9b": {
-     "id": "3c4c81cb8d9b",
-     "title": "Wall Street tumbles nearly 3% on AI fears, rate hike concerns",
-     "zh": "华尔街股市因人工智能及加息担忧挫近3%",
-     "short": "美股因AI及加息担忧急挫",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-stocks-more-rate-hikes-seen",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-10T22:38:03.000Z",
-     "sum": "由于英伟达支持的数据中心项目暂停融资，加上市场对美联储利率走向的担忧，华尔街股市大跌近3%。标普500科技板块录得显著跌幅，拖累基准指数全面下挫。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "edbf409bab44": {
-     "id": "edbf409bab44",
-     "title": "Adobe forecasts weak sales amid AI competition",
-     "zh": "面对人工智能竞争，奥多比预测销售疲软",
-     "short": "奥多比销售预测疲软",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3BkcFkwZDVBbm5nM3A0Tl9SREZYSlVYQm9rRldWVTRPV3NWejhXb3VhdlFhWlVfbDNFRURrZGJmMms3NWlfRXhxcVY0YTFoeE5hMks5UnhSYUZ5TnM1bHQtTUsxd1JpV3V4VUJTd05BdTIxVmc0NVNKcHZNb1V5SWN6LUNOYVU2U25leHJVSTRYNnJsWnpUa2pyWUpUWExtM0dheEdSUzVfQms?oc=5",
-     "source": "The Star",
-     "cat": "tech",
-     "published": "2026-12-10T23:05:03.000Z"
-    },
-    "2428f0133924": {
-     "id": "2428f0133924",
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "zh": "黄仁勋称英伟达将保留人工智能云系统所有权以防芯片走私",
-     "short": "英伟达将保留云系统所有权",
-     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "source": "The Verge",
-     "cat": "tech",
-     "published": "2026-12-10T21:28:16.000Z",
-     "sum": "英伟达总裁黄仁勋表示，为应对日益严重的芯片走私隐患，公司将对向特定区域供应的计算机系统采取全新的合规政策。他透露英伟达将保留这些人工智能云系统的所有权。相关言论是在美国国会听证会闭门会议前夕发表的，显示出科技巨头在出口管制上面临更大压力。",
-     "img": {
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-      "credit": "The Verge",
-      "kind": "A"
-     }
-    },
-    "7c0c07d53168": {
-     "id": "7c0c07d53168",
-     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-     "zh": "黄仁勋提出阻止英伟达芯片外流的计划",
-     "short": "英伟达拟堵芯片外流",
-     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-10T21:20:03.000Z",
-     "sum": "英伟达总裁黄仁勋本月第三次出席美国国会听证会，就人工智能芯片违规流向特定国家的问题接受质询。他针对芯片转售和走私漏洞提出了全新的合规计划，试图缓解国家安全层面的担忧。此举反映出美国正持续收紧高科技硬件出口监管。",
-     "img": {
-      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-      "credit": "TechCrunch",
-      "kind": "A"
-     }
-    },
-    "fc380f58807a": {
-     "id": "fc380f58807a",
-     "title": "AI threatens 18 million jobs while agriculture, construction drive employment growth",
-     "zh": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
-     "short": "人工智能威胁1800万职缺",
-     "url": "https://e.vnexpress.net/news/news/ai-threatens-18-million-jobs-while-agriculture-construction-drive-employment-growth-5155102.html",
-     "source": "VnExpress",
-     "cat": "tech",
-     "published": "2026-12-12T23:00:00.000Z",
-     "sum": "世界经济论坛指出，随着企业加速采用新技术，预计到2032年，人工智能将取代全球1800万个工作岗位，同时也将创造1900万个新职位。传统行业的转型与新技术的普及正在重塑全球劳动力市场。"
-    },
-    "1e2c19aa6645": {
-     "id": "1e2c19aa6645",
-     "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
-     "zh": "由于人工智能担忧挥之不去，亚洲股市预计将在窄幅区间内波动",
-     "short": "亚股受AI忧虑拖累波动",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg.com",
-     "cat": "finance",
-     "published": "2026-12-14T04:04:00.000Z",
-     "sum": "由于对人工智能板块前景的担忧持续存在，亚洲股市走势预计将受限并在窄幅区间内盘整。投资者在评估科技股估值及潜在风险时态度趋于谨慎。整体市场表现缺乏方向性突破。"
-    },
-    "5fb00744d9ab": {
-     "id": "5fb00744d9ab",
-     "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-     "zh": "澳洲总理呼吁加强人工智能网络攻击的人工监管",
-     "short": "澳洲呼吁监管人工智能攻击",
-     "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "tech",
-     "published": "2026-12-14T03:41:08.000Z"
-    },
-    "403c4b535bfa": {
-     "id": "403c4b535bfa",
-     "title": "[Perspective] Harnessing the AI dividend through human-machine collaboration",
-     "zh": "通过人机协作驾驭人工智能红利",
-     "short": "人机协作驾驭人工智能红利",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3NMNWE1VDhrVFN4WXB3amN2MGdtZVlaZm5iZVNKd1ZxYlRUVHUyaWNOZVRGNmVjekl4REFVckRBWDk0OUNTU2Uyb3Qtb3EwNERaRkdnRHFia2hsZDdsUjRSbTJmOGJKR1FVMUJtcVktYjRHRi1DVmdJQUNZMkNGcVhMUGZCcTZ1U2Z1bWVsTWNybkxObEN1ckdyUlhxRGtZRzdMUWRHMzI3M2d6M0lFcw?oc=5",
-     "source": "联合早报",
-     "cat": "tech",
-     "published": "2026-12-14T03:28:41.000Z"
-    },
-    "723df9b2ea55": {
-     "id": "723df9b2ea55",
-     "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-     "zh": "彭博社：苹果因隐私隐患推迟部分智能手表人工智能功能",
-     "short": "苹果推迟手表部分AI功能",
-     "url": "https://www.channelnewsasia.com/business/apple-delays-some-ai-smartwatch-features-over-privacy-concerns-bloomberg-news-reports-6716076",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-14T21:13:45.000Z"
-    },
-    "91f91bd975c7": {
-     "id": "91f91bd975c7",
-     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-     "zh": "苹果确认两项新智能语音功能将暂缓在最新系统更新中推出",
-     "short": "苹果延期推出新Siri功能",
-     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-14T19:32:28.000Z"
-    },
-    "dd0a1ccf9ed9": {
-     "id": "dd0a1ccf9ed9",
-     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-     "zh": "开放人工智能推出Skydive支持极速语音直接控制电脑",
-     "short": "OpenAI推语音电脑控制",
-     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-14T19:38:11.000Z",
-     "sum": "开放人工智能（OpenAI）推出名为Skydive的新功能，允许用户通过语音直接向人工智能模型发出指令，实现对计算机的高速控制与操作。这项技术进一步降低了人机交互的门槛。",
-     "img": {
-      "src": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-      "credit": "TechCrunch",
-      "kind": "A"
-     }
-    },
-    "a88f38f77d6d": {
-     "id": "a88f38f77d6d",
-     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-     "zh": "OpenAI宣称ChatGPT将借助Skydive以超越人类的速度掌控电脑",
-     "short": "OpenAI推出高速控制功能",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "source": "The Verge",
-     "cat": "tech",
-     "published": "2026-12-14T19:00:00.000Z"
-    },
-    "9e889c9756d6": {
-     "id": "9e889c9756d6",
-     "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-     "zh": "英国竞争监管机构下令Meta允许竞争对手的人工智能代理在WhatsApp上运行",
-     "short": "英国要求Meta开放平台",
-     "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-14T18:32:16.000Z"
-    },
-    "6766033d8d60": {
-     "id": "6766033d8d60",
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "zh": "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
-     "short": "苹果发布iOS 27.3",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-     "source": "The Verge",
-     "cat": "tech",
-     "published": "2026-12-14T18:32:19.000Z"
-    },
-    "dfeb6efcc3d8": {
-     "id": "dfeb6efcc3d8",
-     "title": "Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams",
-     "zh": "人工智能作弊频发 促使韩国重新设计国家考试",
-     "short": "韩国因AI重整国考",
-     "url": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
-     "source": "CNA Asia",
-     "cat": "tech",
-     "published": "2026-12-14T21:59:00.000Z"
-    },
-    "c400eb9d0032": {
-     "id": "c400eb9d0032",
-     "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
-     "zh": "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论",
-     "short": "AI假图炒作圣母院阴谋论",
-     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-14T20:39:43.000Z"
-    }
-   },
-   "name": "人工智能发展与监管",
-   "en": "Artificial intelligence regulation chip",
-   "wiki": "Artificial_intelligence_regulation",
-   "cat": "tech",
-   "last": "2026-12-14T22:21:08.571Z",
-   "hidden": false,
-   "short": "全球聚焦人工智能发展与监管",
-   "key": "市场担忧人工智能泡沫与就业威胁",
-   "overview": "全球金融市场因人工智能股票抛售及融资担忧走弱，英伟达出台防走私政策，世界经济论坛警告就业重塑，多国推进人工智能监管与应用。",
-   "minorText": [
-    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-    "人工智能板块忧虑拖累亚洲股市延续跌势",
-    "亚洲股市动荡，英伟达危机考验人工智能热潮",
-    "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-    "英国竞争监管机构下令Meta允许竞争对手的人工智能代理在WhatsApp上运行",
-    "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
-    "人工智能作弊频发 促使韩国重新设计国家考试",
-    "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论"
-   ],
-   "links": [
-    {
-     "from": "70789a2f-1",
-     "to": "70789a2f-3",
-     "t": "股市抛售潮反映了投资者对人工智能板块前景和科技股估值的普遍担忧。"
-    },
-    {
-     "from": "70789a2f-3",
-     "to": "70789a2f-1",
-     "t": "亚洲股市受人工智能板块前景担忧影响走势受限。"
-    }
-   ],
-   "img": {
-    "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-    "credit": "The Verge",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 4,
-    "sources": 16,
-    "stories": 21,
-    "gdelt": null,
     "wiki": {
-     "title": "Artificial_intelligence_regulation",
-     "views": 1,
+     "title": "Cabinet_of_Israel",
+     "views": 1082,
      "ratio": 0.9
     },
-    "at": "2026-12-14T22:26:09.496Z"
+    "at": "2026-12-15T16:49:10.729Z"
    }
   },
   {
@@ -1552,7 +1688,7 @@
    "lines": [
     {
      "id": "e8cf97a8-1",
-     "t": "峰会开幕与各方分歧",
+     "t": "西方领袖就乌克兰问题谴责普京",
      "ids": [
       "edce9e3ebdcf",
       "9c5d6a45e325",
@@ -1560,7 +1696,9 @@
       "702d2868e612",
       "1f1a41fa244c",
       "7569970bfbe8",
-      "8be185daf329"
+      "8be185daf329",
+      "6e9c8a02e61f",
+      "f92648ff812b"
      ],
      "w": {
       "short": "G20迈阿密峰会开幕",
@@ -1685,16 +1823,62 @@
      "id": "e8cf97a8-2",
      "t": "乌克兰问题与谴责俄罗斯",
      "ids": [
-      "f92648ff812b",
       "922f0a0765ed"
-     ]
+     ],
+     "w": {
+      "short": "G20迈阿密峰会",
+      "key": "俄罗斯外长拉夫罗夫缺席G20峰会全家福合影",
+      "title": "G20迈阿密峰会：俄罗斯外长拉夫罗夫缺席全家福合影",
+      "summary": "在G20迈阿密峰会期间，俄罗斯外长缺席了全家福合影。相关乌克兰问题与谴责俄罗斯的讨论备受关注。",
+      "common": [],
+      "single": [
+       {
+        "t": "俄罗斯外长拉夫罗夫缺席了二十国集团峰会的全家福合影。",
+        "src": "France 24"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "俄罗斯外长缺席G20峰会合影凸显了当前国际社会在乌克兰问题上的持续外交对立。"
+      },
+      "people": [
+       "Sergey Lavrov"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "922f0a0765ed",
+        "t": "二十国集团峰会：俄罗斯外长拉夫罗夫缺席全家福合影",
+        "says": "俄罗斯外长拉夫罗夫缺席了二十国集团峰会的全家福合影。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "8d33b14d",
+     "v": 2,
+     "at": "2026-12-15T16:48:07.250Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2829-05-2025%29_%28cropped%29.jpg/960px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2829-05-2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Пресс-служба Совета Федерации РФ · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Sergey Lavrov"
+       }
+      ]
+     }
     },
     {
      "id": "e8cf97a8-3",
      "t": "中美欧经贸与双边会晤",
      "ids": [
       "bbd8fedb725b",
-      "6e9c8a02e61f",
       "25ddbba0839f"
      ],
      "w": {
@@ -2079,25 +2263,30 @@
     }
    },
    "name": "G20迈阿密峰会",
-   "en": "G20 Miami summit leaders",
-   "wiki": "2026_G20_Miami_summit",
+   "en": "G20 Miami summit",
+   "wiki": "G20",
    "cat": "world",
    "last": "2026-12-14T22:21:08.570Z",
    "hidden": false,
    "short": "G20迈阿密峰会闭幕",
-   "key": "G20迈阿密峰会聚焦地缘政治与人工智能治理",
-   "overview": "二十国集团迈阿密峰会围绕俄乌冲突、中美欧经贸关系及人工智能治理展开激烈讨论，美印达成贸易协议。",
+   "key": "乌克兰危机与人工智能成G20焦点",
+   "overview": "G20迈阿密峰会聚焦俄乌局势、中美欧经贸及人工智能治理，西方领袖谴责俄罗斯，美印达成重大贸易协议。",
    "minorText": [],
    "links": [
     {
      "from": "e8cf97a8-1",
+     "to": "e8cf97a8-2",
+     "t": "峰会期间俄乌冲突成为焦点，俄外长缺席全家福合影。"
+    },
+    {
+     "from": "e8cf97a8-1",
      "to": "e8cf97a8-3",
-     "t": "峰会期间各方就经贸关系与供应链稳定展开讨论"
+     "t": "峰会期间展开了中美贸易谈判及双边会晤。"
     },
     {
      "from": "e8cf97a8-1",
      "to": "e8cf97a8-4",
-     "t": "人工智能治理成为峰会期间的核心议题之一"
+     "t": "峰会期间各国就人工智能全球治理等关键立场展开讨论。"
     }
    ],
    "img": {
@@ -2111,11 +2300,11 @@
     "stories": 15,
     "gdelt": null,
     "wiki": {
-     "title": "2026_G20_Miami_summit",
-     "views": 17723,
-     "ratio": 3.3
+     "title": "G20",
+     "views": 107176,
+     "ratio": 13.7
     },
-    "at": "2026-12-14T22:27:17.096Z"
+    "at": "2026-12-15T16:50:51.330Z"
    }
   },
   {
@@ -2344,10 +2533,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Russian invasion of Ukraine",
-     "views": 970,
-     "ratio": 0.9
+     "views": 1071,
+     "ratio": 1
     },
-    "at": "2026-12-14T22:25:43.440Z"
+    "at": "2026-12-15T16:51:40.945Z"
    }
   },
   {
@@ -2590,10 +2779,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Red_Sea_crisis",
-     "views": 345,
+     "views": 350,
      "ratio": 1
     },
-    "at": "2026-12-14T22:26:55.638Z"
+    "at": "2026-12-15T16:52:30.495Z"
    }
   },
   {
@@ -12194,7 +12383,7 @@
    "wiki": "International Criminal Court investigation in the Philippines",
    "cat": "world",
    "last": "2026-12-01T10:41:57.186Z",
-   "hidden": false,
+   "hidden": true,
    "short": "杜特尔特国际刑事法院案",
    "key": "杜特尔特海牙出庭不认罪",
    "overview": "前菲律宾总统杜特尔特在海牙国际刑事法院出庭受审，面对反人类罪等三项指控明确表示不认罪，其律师团队对法院管辖权提出挑战。",
@@ -12629,7 +12818,7 @@
    "wiki": "Internal conflict in Myanmar",
    "cat": "world",
    "last": "2026-12-01T10:41:57.186Z",
-   "hidden": false,
+   "hidden": true,
    "short": "缅甸空袭与冲突灾难",
    "key": "军方空袭平民频发，中部大巴坠谷重创。",
    "overview": "缅甸军方在多地密集空袭造成重大平民伤亡，联合国表示关切；同时中部发生大客车坠谷事故致24人死亡，多重灾难交织。",
@@ -13051,7 +13240,7 @@
    "wiki": "1977 Spanish general election",
    "cat": "world",
    "last": "2026-12-01T10:41:57.186Z",
-   "hidden": false,
+   "hidden": true,
    "short": "西班牙大选与政局右转",
    "key": "西班牙提前大选迎政坛右转压力",
    "overview": "西班牙迎来提前大选，现任首相桑切斯面临中右翼与极右翼的严峻挑战，住房危机与生活成本成焦点，高投票率下极右翼有望首次进入政府。",
@@ -13254,7 +13443,7 @@
    "wiki": "Kim Jong-un",
    "cat": "china",
    "last": "2026-12-01T10:41:57.186Z",
-   "hidden": false,
+   "hidden": true,
    "short": "金正恩访问中国",
    "key": "朝鲜最高领导人金正恩乘专列抵达北京",
    "overview": "朝鲜最高领导人金正恩乘专列抵达北京对中国进行国事访问，中国国家主席习近平在人民大会堂为其举行欢迎仪式并举行会谈。",
@@ -21020,5 +21209,5 @@
    }
   }
  ],
- "updated": "2026-12-14T22:27:17.097Z"
+ "updated": "2026-12-15T16:52:30.495Z"
 }
