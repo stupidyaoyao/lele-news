@@ -377,89 +377,131 @@
     },
     {
      "id": "70789a2f-5",
-     "t": "大模型与新功能延迟",
+     "t": "科技巨头AI功能与产品更新",
      "ids": [
       "723df9b2ea55",
       "91f91bd975c7",
       "dd0a1ccf9ed9",
       "a88f38f77d6d",
-      "6766033d8d60"
+      "6766033d8d60",
+      "ea7daf6e72e1"
      ],
      "w": {
-      "short": "苹果暂缓手表AI功能",
-      "key": "苹果因隐私隐患等原因暂缓推出部分智能手表人工智能功能",
-      "title": "苹果公司宣布暂缓在最新系统更新中推出部分智能手表人工智能功能",
-      "summary": "苹果公司决定在最新的系统更新中暂缓推出Siri Recap和Live Rewind两项智能手表人工智能音频功能。此举是由于隐私隐患等原因，公司计划继续完善这些功能并收集用户反馈。不过，这两项功能仍将保留在开发者和公开测试版中。",
+      "short": "苹果暂缓部分智能手表人工智能功能",
+      "key": "苹果推迟推出手表人工智能音频工具，开放人工智能推出电脑语音控制功能Skydive",
+      "title": "苹果暂缓部分智能手表人工智能功能，开放人工智能推出极速语音控制电脑工具",
+      "summary": "苹果公司因隐私隐患等原因，决定在最新系统更新中暂缓推出两项智能手表人工智能音频智能工具。与此同时，开放人工智能推出了名为Skydive的桌面端新功能，允许高级订阅用户通过语音直接高速控制计算机。",
       "common": [
        {
-        "t": "苹果暂缓推出部分智能手表人工智能功能",
+        "t": "苹果暂缓推出智能手表人工智能音频功能",
         "src": [
          "CNA Business",
          "TechCrunch"
         ]
        },
        {
-        "t": "涉及的功能包括Siri Recap和Live Rewind",
+        "t": "开放人工智能推出Skydive语音控制电脑功能",
         "src": [
-         "CNA Business",
-         "TechCrunch"
-        ]
-       },
-       {
-        "t": "这两项功能将继续留在开发者和公开测试版中",
-        "src": [
-         "CNA Business",
-         "TechCrunch"
+         "TechCrunch",
+         "The Verge"
         ]
        }
       ],
       "single": [
        {
-        "t": "苹果推迟发布是因为隐私隐患和来自各国的审查压力",
-        "src": "CNA Business"
+        "t": "苹果27.3系统更新为多款设备增加了新的语言支持以及应用内人工智能交互功能",
+        "src": "TechCrunch"
        },
        {
-        "t": "测试发现用户界面有待改进，以便更好地保存所需内容",
+        "t": "开放人工智能的Skydive功能采用全新的两阶段实时安全监测系统和实时视频流处理",
         "src": "TechCrunch"
+       },
+       {
+        "t": "开放人工智能指出Skydive运行速度比以往快17倍且不储存捕获的图像和视频",
+        "src": "The Verge"
        }
       ],
-      "views": [],
-      "unknown": null,
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "苹果推迟发布功能是为了完善技术并应对隐私隐患与社区反馈。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "TechCrunch"
+        ],
+        "t": "苹果暂缓推出是因为该功能需要更多打磨以达到全球发布的标准。"
+       }
+      ],
+      "unknown": "目前尚不清楚苹果何时会正式向公众发布被推迟的两项人工智能音频智能工具。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": null
+       "world": "科技巨头在人工智能领域的隐私合规挑战与桌面控制自动化竞争加剧。"
       },
       "people": [],
-      "photo": "smartwatch AI",
+      "photo": "smartwatch and computer",
       "per": [
        {
         "id": "723df9b2ea55",
         "t": "彭博社：苹果因隐私隐患推迟部分智能手表人工智能功能",
-        "says": "苹果因隐私隐患无限期推迟在智能手表上推出基于人工智能的聆听与对话分析功能。公司表示将继续精炼这些功能并处理反馈。",
+        "says": "苹果因隐私隐患无限期推迟智能手表的语音倾听和对话分析功能，将保留在开发者和公开测试版中。",
         "same": [
-         "暂缓人工智能功能",
-         "隐私隐患",
-         "开发者和公开测试版"
+         "暂缓智能手表人工智能音频"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "91f91bd975c7",
         "t": "苹果确认两项新智能语音功能将暂缓在最新系统更新中推出",
-        "says": "最新的软件更新未包含Siri Recap和Live Rewind音频智能工具。苹果确认推迟公开发布以便继续打磨和处理各方反馈。",
+        "says": "最新系统更新未包含两项音频智能工具，苹果表示需要继续打磨以满足全球发布标准。",
         "same": [
-         "暂缓人工智能功能",
-         "开发者和公开测试版"
+         "暂缓智能手表人工智能音频"
         ],
+        "view": "看法 B"
+       },
+       {
+        "id": "dd0a1ccf9ed9",
+        "t": "开放人工智能推出Skydive支持极速语音直接控制电脑",
+        "says": "开放人工智能推出Skydive桌面功能，允许用户通过语音高速控制电脑执行数字任务，并配有安全监测系统。",
+        "same": [
+         "推出Skydive语音控制电脑"
+        ],
+        "view": null
+       },
+       {
+        "id": "a88f38f77d6d",
+        "t": "OpenAI宣称ChatGPT将借助Skydive以超越人类的速度掌控电脑",
+        "says": "OpenAI推出借助新模型的Skydive功能，速度比以往快17倍，可在Mac上直接通过语音和实时视频处理控制电脑。",
+        "same": [
+         "推出Skydive语音控制电脑"
+        ],
+        "view": null
+       },
+       {
+        "id": "6766033d8d60",
+        "t": "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
+        "says": "苹果发布iOS 27.3更新扩展相关人工智能功能。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "ea7daf6e72e1",
+        "t": "现在你可以在Meta人工智能智能眼镜上与Muse对话",
+        "says": "用户现在可以在Meta智能眼镜上与Muse对话。",
+        "same": [],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "7badb5da",
+     "loose": true,
+     "sig": "9c8390b3",
      "v": 2,
-     "at": "2026-12-14T22:23:44.202Z",
+     "at": "2026-12-16T18:54:37.863Z",
      "img": {
       "src": "https://dam.mediacorp.sg/image/upload/s--rGf8nKxs--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-14T210838Z_1_LYNXNPEMBD20G_RTROPTP_3_APPLE-EVENT.JPG?itok=_7rFo6Mu",
       "credit": "CNA Business",
@@ -569,7 +611,7 @@
     },
     {
      "id": "70789a2f-8",
-     "t": "AI投资与电力基础设施",
+     "t": "AI泡沫与能源安全担忧",
      "ids": [
       "84ba1eb00f30",
       "b5e228857821",
@@ -677,6 +719,101 @@
         "credit": "author: Ian Buswell/copyright holder: Me · Wikimedia Commons · CC BY-SA 4.0",
         "kind": "B",
         "person": "Michael Hudson"
+       }
+      ]
+     }
+    },
+    {
+     "id": "70789a2f-8",
+     "t": "美国各州与官员监管举措",
+     "ids": [
+      "0e8340677db5",
+      "db43181a3d67",
+      "afd8648b42c1"
+     ],
+     "w": {
+      "short": "美国多州及官员推进人工智能监管",
+      "key": "美国各州与官员采取法律诉讼及监管举措以应对人工智能发展带来的风险。",
+      "title": "美国各州与官员采取重大法律及监管举措应对人工智能风险",
+      "summary": "美国多个州及政界官员近期针对人工智能发展采取了严格的监管与法律行动。美国四个州对多家大型人工智能企业提起诉讼以阻止高风险人工智能研发，谷歌与联邦贸易委员会达成和解并将允许学校关闭搜索中的人工智能，而众议院民主党领袖也支持强制性人工智能安全测试。",
+      "common": [
+       {
+        "t": "美国各州与官员近期针对人工智能发展采取了严格的监管与法律行动。",
+        "src": [
+         "BBC Business",
+         "TechCrunch",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "肯塔基州、新罕布什尔州、新墨西哥州和罗德岛州的总检察长联合起诉多家美国及中国的人工智能公司，要求法院阻止开发高风险人工智能。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "谷歌与美国联邦贸易委员会达成10亿美元和解，并将允许学校和家长选择关闭搜索中的人工智能功能。",
+        "src": "TechCrunch"
+       },
+       {
+        "t": "下任众议院议长杰弗里斯支持强制性独立人工智能安全测试及禁止人工智能监控定价。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国各州与联邦层面的严格监管举措与诉讼，将对全球人工智能企业的技术研发与合规标准产生深远影响。"
+      },
+      "people": [
+       "Peter Neronha",
+       "Hakeem Jeffries"
+      ],
+      "photo": "artificial intelligence safety testing",
+      "per": [
+       {
+        "id": "0e8340677db5",
+        "t": "美国各州起诉OpenAI、Anthropic和谷歌以阻止高风险人工智能",
+        "says": "四州总检察长联合起诉多家国内外人工智能公司，要求法院强制实施安全措施并阻止高风险人工智能发展。",
+        "same": [
+         "起诉人工智能"
+        ],
+        "view": null
+       },
+       {
+        "id": "db43181a3d67",
+        "t": "谷歌与美联邦贸易委员会达成10亿美元和解后将允许学校关闭搜索中的人工智能",
+        "says": "谷歌与美联邦贸易委员会达成和解，并将允许学校与家长在搜索中关闭人工智能功能。",
+        "same": [
+         "谷歌人工智能"
+        ],
+        "view": null
+       },
+       {
+        "id": "afd8648b42c1",
+        "t": "下任众议院议长杰弗里斯支持强制性人工智能安全测试",
+        "says": "即将上任的民主党众议院议长杰弗里斯支持对先进人工智能模型进行强制性独立安全测试。",
+        "same": [
+         "安全测试"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "a78a9717",
+     "v": 2,
+     "at": "2026-12-16T18:54:59.072Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Office of Representative Hakeem Jeffries · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Hakeem Jeffries"
        }
       ]
      }
@@ -1018,37 +1155,81 @@
      "cat": "finance",
      "published": "2026-12-14T21:40:44.000Z",
      "sum": "相关分析指出，人工智能行业潜在的资产泡沫与能源供应紧缺正在对全球经济稳定构成双重威胁。高能耗的人工智能基建扩张正加剧电力与能源系统负担。"
+    },
+    "0e8340677db5": {
+     "id": "0e8340677db5",
+     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "zh": "美国各州起诉OpenAI、Anthropic和谷歌以阻止高风险人工智能",
+     "short": "美多州起诉人工智能巨头",
+     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "tech",
+     "published": "2026-12-16T18:25:15.000Z",
+     "sum": "美国多个州对OpenAI、Anthropic和谷歌提起诉讼，旨在遏制高风险人工智能技术的发展。起诉方要求强制实施一系列安全措施，并让相关企业为其模型的危害承担法律责任。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "db43181a3d67": {
+     "id": "db43181a3d67",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "zh": "谷歌与美联邦贸易委员会达成10亿美元和解后将允许学校关闭搜索中的人工智能",
+     "short": "谷歌达成10亿美元和解",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-16T17:39:53.000Z"
+    },
+    "afd8648b42c1": {
+     "id": "afd8648b42c1",
+     "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+     "zh": "下任众议院议长杰弗里斯支持强制性人工智能安全测试",
+     "short": "美政要支持AI安全测试",
+     "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-16T18:01:14.000Z"
+    },
+    "ea7daf6e72e1": {
+     "id": "ea7daf6e72e1",
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "zh": "现在你可以在Meta人工智能智能眼镜上与Muse对话",
+     "short": "Meta眼镜推Muse",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "source": "The Verge",
+     "cat": "tech",
+     "published": "2026-12-16T18:30:00.000Z"
     }
    },
    "name": "人工智能发展与监管",
-   "en": "artificial intelligence regulation technology",
+   "en": "artificial intelligence regulation",
    "wiki": "Artificial intelligence",
    "cat": "tech",
-   "last": "2026-12-16T08:03:25.208Z",
+   "last": "2026-12-16T18:52:19.847Z",
    "hidden": false,
-   "short": "全球聚焦人工智能发展与监管",
-   "key": "市场担忧人工智能泡沫与就业威胁",
-   "overview": "全球金融市场因人工智能股票抛售及融资担忧走弱，英伟达出台防走私政策，世界经济论坛警告就业重塑，多国推进人工智能监管与应用。",
+   "short": "人工智能发展与监管",
+   "key": "全球股市受人工智能担忧拖累，各国加强监管与安全防范",
+   "overview": "受人工智能板块融资担忧及美联储政策影响，全球股市近期出现抛售潮；同时，英伟达采取新规防范芯片走私，多国政要与监管机构则加码人工智能安全、监管及强制性测试。",
    "minorText": [
     "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
     "人工智能板块忧虑拖累亚洲股市延续跌势",
     "亚洲股市动荡，英伟达危机考验人工智能热潮",
-    "受辉达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-    "英国竞争监管机构下令Meta允许竞争对手的人工智能代理在WhatsApp上运行",
-    "苹果发布iOS 27.3更新，进一步扩展Siri人工智能功能",
-    "人工智能作弊频发 促使韩国重新设计国家考试",
+    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
+    "人工智能作弊频发促使韩国重新设计国家考试",
     "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论"
    ],
    "links": [
     {
      "from": "70789a2f-1",
      "to": "70789a2f-3",
-     "t": "股市抛售潮反映了投资者对人工智能板块前景和科技股估值的普遍担忧。"
+     "t": "股市抛售与亚洲股市受限均源于对人工智能板块前景和融资的担忧"
     },
     {
-     "from": "70789a2f-3",
+     "from": "70789a2f-7",
      "to": "70789a2f-1",
-     "t": "亚洲股市受人工智能板块前景担忧影响走势受限。"
+     "t": "人工智能高耗能及能源供应紧张引发了经济学家对全球经济与股市的警告"
     }
    ],
    "img": {
@@ -1058,15 +1239,15 @@
    },
    "heat": {
     "score": 5,
-    "sources": 18,
-    "stories": 28,
+    "sources": 19,
+    "stories": 32,
     "gdelt": null,
     "wiki": {
      "title": "Artificial intelligence",
      "views": 15683,
      "ratio": 1.2
     },
-    "at": "2026-12-16T08:10:00.568Z"
+    "at": "2026-12-16T18:57:11.509Z"
    }
   },
   {
@@ -1075,7 +1256,7 @@
    "lines": [
     {
      "id": "e8cf97a8-1",
-     "t": "乌克兰问题与领袖合影分歧",
+     "t": "峰会开幕与多重分歧",
      "ids": [
       "edce9e3ebdcf",
       "9c5d6a45e325",
@@ -1088,56 +1269,93 @@
       "f92648ff812b",
       "f2e44612e17c",
       "922f0a0765ed",
-      "b1003c409228"
+      "b1003c409228",
+      "9108d3e9c69a"
      ],
      "w": {
-      "short": "G20迈阿密峰会聚焦乌克兰",
-      "key": "G20迈阿密峰会开幕，乌克兰问题成焦点并引发各国分歧。",
-      "title": "G20迈阿密峰会开幕：乌克兰问题成焦点与分歧所在",
-      "summary": "二十国集团迈阿密峰会正式开幕，乌克兰战争议题主导了会议的激烈讨论。西方领袖在会上就乌克兰问题强烈谴责俄罗斯，而俄方则通过视像连线与会并进行辩解，峰会暴露出各国在地缘政治立场上的深刻分歧。",
+      "short": "G20迈阿密峰会开幕",
+      "key": "G20迈阿密峰会现分歧",
+      "title": "二十国集团迈阿密峰会开幕 乌克兰战事与贸易议题引发多重分歧",
+      "summary": "二十国集团（G20）峰会在美国迈阿密登场，各国领导人就俄乌战争、多边贸易及人工智能治理等议题展开激烈讨论并显现明显分歧。西方领导人与普京在乌克兰议题上针锋相对，普京则通过视频连线为俄方行动辩护。峰会期间，美印两国宣布达成贸易协议，习近平与特朗普亦迎来今年第四度会面。",
       "common": [
        {
-        "t": "二十国集团峰会开幕并聚焦乌克兰问题。",
+        "t": "二十国集团峰会在美国佛罗里达州迈阿密拉开帷幕，各国就乌克兰战事等议题出现明显分歧。",
         "src": [
          "AP News",
          "Reuters",
          "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "西方国家领袖在峰会上就俄乌战争问题谴责俄罗斯总统普京。",
+        "src": [
+         "Reuters",
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "普京通过视频连线出席峰会，并为其在乌克兰的军事行动进行辩护。",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "贸易谈判及多边贸易规则是本次二十国集团峰会的核心讨论议题之一。",
+        "src": [
+         "AP News",
          "Al Jazeera",
          "CNA Asia"
         ]
        },
        {
-        "t": "西方国家领袖在会上就乌克兰战争谴责俄罗斯。",
+        "t": "人工智能的治理与相关威胁成为峰会领导人聚焦讨论的关键议题。",
         "src": [
-         "Reuters",
-         "BBC 中文",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "俄罗斯总统通过视像连线与会并辩解。",
-        "src": [
-         "BBC 中文",
-         "Al Jazeera"
+         "AP News",
+         "CNA Asia"
         ]
        }
       ],
       "single": [
        {
-        "t": "美国总统特朗普在开场白中谈及美方参与斡旋两国在圣誕节等期间的短暂停火，同时批评俄乌嫌隙深难达成协议。",
+        "t": "美印两国在峰会期间宣布签署贸易协议，印度将在未来采购价值数百亿美元的美国商品。",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "中国国家主席习近平与美国总统特朗普实现今年第四度碰面，习近平呼吁避免将经济问题政治化和泛安全化。",
         "src": "BBC 中文"
        },
        {
-        "t": "英国首相贝安德首次亮相G20并在发言中促请普京结束战争，称只有他能终结战事。",
+        "t": "英国首相贝安德首次在二十国集团峰会亮相，并呼吁普京尽早结束战争。",
         "src": "BBC 中文"
        }
       ],
-      "views": [],
-      "unknown": null,
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC 中文",
+         "Al Jazeera"
+        ],
+        "t": "普京宣称俄方行动不是入侵，而是为了保障相关群体行使自决权利。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Reuters",
+         "BBC 中文",
+         "Al Jazeera"
+        ],
+        "t": "西方领导人谴责俄罗斯入侵乌克兰，强调普京必须终结战争。"
+       }
+      ],
+      "unknown": "美印贸易协议具体采购额落实的可行性，以及美国未来涉俄制裁法案对印度的影响仍充满不确定性。",
       "impact": {
-       "my": null,
-       "sea": null,
-       "world": "G20峰会上各国对乌克兰问题的分歧影响全球地缘政治走向。"
+       "my": "若全球贸易因大国博弈或双边协议而加速重组，高度依赖外贸的马来西亚制造业及出口导向产业或面临供应链调整压力。",
+       "sea": "区域各经济体需在主要大国于贸易规则及地缘战略上的拉锯中保持平衡，防范全球供应链分化风险。",
+       "world": "大国在乌克兰局势及贸易规则上的深刻分歧，恐加剧全球地缘政治紧张并拖慢多边经济合作进程。"
       },
       "people": [
        "Donald Trump",
@@ -1148,80 +1366,93 @@
        {
         "id": "9c5d6a45e325",
         "t": "二十国集团峰会开幕 各国在人工智能、贸易与乌克兰问题现分歧",
-        "says": "二十国集团峰会正式拉开帷幕，各国领导人在多项核心议题上展现明显分歧，在乌克兰危机等关键立场上各持己见。",
+        "says": "二十国集团峰会正式开幕，各国领导人在人工智能全球治理、多边贸易规则及乌克兰危机等关键立场上展现明显分歧。",
         "same": [
-         "乌克兰问题分歧"
+         "乌克兰分歧",
+         "贸易议题",
+         "人工智能"
         ],
         "view": null
        },
        {
         "id": "7569970bfbe8",
         "t": "世界领导人陆续抵达佛罗里达出席二十国集团峰会",
-        "says": "世界领导人陆续抵达佛罗里达出席二十国集团峰会。",
+        "says": "各国领导人陆续抵达美国佛罗里达州，准备出席二十国集团峰会。",
         "same": [
-         "峰会开幕"
+         "佛州开幕"
         ],
         "view": null
        },
        {
         "id": "f92648ff812b",
         "t": "西方领袖在二十国集团峰会上就乌克兰问题谴责普京",
-        "says": "在特朗普主持的二十国集团峰会上，西方国家领袖就乌克兰战争议题强烈谴责俄罗斯总统普京，暴露出地缘政治立场的分歧。",
+        "says": "在特朗普主持的二十国集团峰会上，西方国家领袖就乌克兰战争强烈谴责俄罗斯总统普京，暴露出深刻的地缘政治分歧。",
         "same": [
-         "乌克兰问题分歧"
+         "谴责普京",
+         "乌克兰分歧"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "edce9e3ebdcf",
         "t": "二十国集团迈阿密峰会登场，习近平与特朗普今年第四度碰面，英国首相贝安德首次亮相",
-        "says": "特朗普在开场白中谈论俄乌战争并提及短暂停火，普京以视像连线与会宣称战事是保障自决权，英国首相贝安德首次亮相促请普京结束战争。",
+        "says": "特朗普与习近平实现今年第四度碰面，贝安德首度亮相G20促请停战；普京则通过视频连线坚称战事非入侵。",
         "same": [
-         "乌克兰问题"
+         "普京视频",
+         "乌克兰分歧",
+         "谴责普京"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "09766f7137aa",
         "t": "俄乌战争议题主导迈阿密二十国集团峰会激烈讨论",
-        "says": "俄乌战争主导了迈阿密G20峰会的激烈讨论，欧洲领导人谴责莫斯科入侵，普京则通过视像连线辩解。",
+        "says": "俄乌战争主导了迈阿密峰会的激烈交锋，欧洲领袖谴责莫斯科的入侵行径，普京则在视频连线中为俄方辩护。",
         "same": [
-         "乌克兰战争讨论"
+         "乌克兰分歧",
+         "谴责普京",
+         "普京视频"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "702d2868e612",
         "t": "美国与印度在二十国集团峰会上宣布达成贸易协议",
-        "says": "美国与印度在G20峰会期间正式宣布达成贸易协议。",
-        "same": [],
+        "says": "美印两国在峰会期间达成重大贸易协议，印度承诺采购美国商品，但分析师对协议细节及落实可行性存疑。",
+        "same": [
+         "贸易议题"
+        ],
         "view": null
        },
        {
         "id": "1f1a41fa244c",
         "t": "本周二十国集团峰会有何看点？",
-        "says": "本周二十国集团峰会聚焦乌克兰外交局势等议题。",
+        "says": "本届峰会重点聚焦中美贸易谈判、乌克兰外交局势、潜在关税协议以及人工智能带来的威胁。",
         "same": [
-         "乌克兰局势"
+         "贸易议题",
+         "人工智能",
+         "乌克兰分歧"
         ],
         "view": null
        },
        {
         "id": "8be185daf329",
         "t": "特朗普如何将迈阿密变成全球政治中心",
-        "says": "探讨特朗普如何将迈阿密打造成全球政治中心。",
-        "same": [],
+        "says": "该报道关注特朗普如何借峰会契机将迈阿密塑造为全球政治关注焦点。",
+        "same": [
+         "佛州开幕"
+        ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "cc83fd50",
+     "sig": "afa7f23a",
      "v": 2,
-     "at": "2026-12-16T08:03:33.480Z",
+     "at": "2026-12-16T18:54:22.957Z",
      "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797282270.jpg?resize=1620%2C1080&quality=80",
-      "credit": "Al Jazeera",
+      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c23b/live/87c15b80-f7ea-11f1-a177-cdd300155b36.jpg",
+      "credit": "BBC 中文",
       "kind": "A"
      }
     },
@@ -1306,54 +1537,49 @@
      "t": "人工智能议题与警告",
      "ids": [
       "fc380f58807a",
-      "b5e228857821",
-      "9108d3e9c69a"
+      "b5e228857821"
      ],
      "w": {
-      "short": "G20峰会聚焦人工智能",
-      "key": "多方在G20迈阿密峰会上对人工智能的发展、就业冲击及能源风险发出警告。",
-      "title": "G20迈阿密峰会聚焦人工智能：面临灾难警告、就业洗牌与能源隐忧",
-      "summary": "在G20迈阿密峰会上，人工智能议题成为焦点，芬兰总统警告未来半年可能面临人工智能灾难。同时，世界经济论坛报告指出人工智能将重塑全球劳动力市场，带来岗位增减。此外，经济学家也对人工智能泡沫以及能源供应紧张对经济构成的潜在威胁表示担忧。",
+      "short": "人工智能与经济风险",
+      "key": "人工智能发展面临能源与就业的双重挑战",
+      "title": "G20迈阿密峰会聚焦人工智能：探讨就业冲击与能源危机警告",
+      "summary": "世界经济论坛发布的报告指出人工智能将重塑全球劳动力市场，在淘汰数百万岗位的同时创造新职位。与此同时，有经济学家警告人工智能泡沫、能源供应紧张及地缘政治冲突可能对全球经济构成严重威胁。",
       "common": [
        {
-        "t": "多方在G20迈阿密峰会及相关讨论中对人工智能的发展与风险提出了警告。",
+        "t": "人工智能的发展对全球就业市场和经济活动产生了深远影响。",
         "src": [
-         "www.tokenpost.com",
-         "Al Jazeera"
+         "VnExpress",
+         "www.tokenpost.com"
         ]
        }
       ],
       "single": [
        {
-        "t": "世界经济论坛报告预计人工智能到2032年将淘汰1800万个岗位并创造1900万个新岗位。",
+        "t": "世界经济论坛报告预计人工智能到2032年将取代1800万个岗位并创造1900万个新职位。",
         "src": "VnExpress"
        },
        {
-        "t": "经济学家指出人工智能耗能巨大，能源供应紧张和人工智能泡沫可能威胁全球经济。",
+        "t": "经济学家警告人工智能泡沫与能源供应紧张及波斯湾冲突可能波及全球股市。",
         "src": "www.tokenpost.com"
-       },
-       {
-        "t": "芬兰总统在G20峰会上警告未来六个月内可能面临人工智能灾难。",
-        "src": "Al Jazeera"
        }
       ],
       "views": [],
-      "unknown": null,
+      "unknown": "目前尚不清楚缺乏盈利的人工智能公司能否产生足够收入来覆盖其长期研发的融资成本。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "人工智能对全球劳动力市场、能源供应及经济稳定带来深远影响与潜在风险。"
+       "world": "人工智能技术的发展与能源供应紧张正对全球劳动力市场及经济稳定性带来复杂影响。"
       },
       "people": [
-       "Alexander Stubb",
+       "Donald Trump",
        "Michael Hudson"
       ],
-      "photo": "G20 summit",
+      "photo": "artificial intelligence data center",
       "per": [
        {
         "id": "fc380f58807a",
         "t": "世界经济论坛：人工智能威胁1800万岗位，农业建筑推动就业",
-        "says": "世界经济论坛报告称人工智能将在2032年前淘汰1800万个岗位并创造1900万个新岗位，成为就业变动最大驱动力。",
+        "says": "世界经济论坛报告称人工智能到2032年将取代1800万个工作岗位，并创造1900万个新职位，雇主预计将在79%的岗位中部署人工智能。",
         "same": [
          "人工智能"
         ],
@@ -1362,16 +1588,7 @@
        {
         "id": "b5e228857821",
         "t": "哈德逊警告：人工智能泡沫与能源供应紧张威胁全球经济",
-        "says": "经济学家迈克尔·哈德逊警告称，人工智能耗能巨大，能源供应中断与人工智能泡沫可能对全球股市和经济构成风险。",
-        "same": [
-         "人工智能"
-        ],
-        "view": null
-       },
-       {
-        "id": "9108d3e9c69a",
-        "t": "芬兰总统在二十国集团峰会上警告或面临人工智能灾难",
-        "says": "芬兰总统亚历山大·斯图布在G20迈阿密峰会上发言，警告未来六个月内可能面临人工智能灾难。",
+        "says": "经济学家迈克尔·哈德逊警告称，人工智能耗电巨大，加上能源供应中断与人工智能泡沫，可能对全球股票市场和更广泛的经济构成风险。",
         "same": [
          "人工智能"
         ],
@@ -1380,17 +1597,17 @@
       ]
      },
      "loose": true,
-     "sig": "bbfcf4b3",
+     "sig": "07a25b65",
      "v": 2,
-     "at": "2026-12-14T22:22:03.682Z",
+     "at": "2026-12-16T18:55:51.661Z",
      "img": {
       "kind": "B",
       "people": [
        {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tasavallan_presidentin_virkaanastujaiset_1.3.2024_-_43_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "FinnishGovernment · Wikimedia Commons · CC BY 2.0",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
         "kind": "B",
-        "person": "Alexander Stubb"
+        "person": "Donald Trump"
        },
        {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/MHudson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1597,20 +1814,20 @@
     }
    },
    "name": "G20迈阿密峰会",
-   "en": "G20 summit Miami leaders",
+   "en": "G20 Miami summit leaders",
    "wiki": "G20",
    "cat": "world",
    "last": "2026-12-16T08:03:25.208Z",
    "hidden": false,
    "short": "G20迈阿密峰会开幕",
-   "key": "乌克兰危机与AI风险主导G20峰会",
-   "overview": "G20迈阿密峰会正式开幕，乌克兰战争分歧及人工智能风险成为核心议题，中美欧经贸与双边会晤也备受关注。",
+   "key": "大国领导人交锋，美印达贸易协议",
+   "overview": "G20迈阿密峰会正式开幕，各国围绕俄乌战争、贸易及人工智能治理分歧严重；中美欧密集会晤，美印达成贸易协议。",
    "minorText": [],
    "links": [
     {
      "from": "e8cf97a8-1",
      "to": "e8cf97a8-3",
-     "t": "乌克兰问题与领袖合影分歧的报道中提及了中美欧经贸与双边会晤相关的峰会背景。"
+     "t": "峰会前夕的领导人会晤涉及中欧贸易及乌克兰局势等议题。"
     }
    ],
    "img": {
@@ -1622,13 +1839,16 @@
     "score": 4,
     "sources": 11,
     "stories": 17,
-    "gdelt": null,
+    "gdelt": {
+     "ratio": 1.3,
+     "share": 0.6977
+    },
     "wiki": {
      "title": "G20",
      "views": 114516,
      "ratio": 5.5
     },
-    "at": "2026-12-16T08:10:33.484Z"
+    "at": "2026-12-16T18:57:47.649Z"
    }
   },
   {
@@ -2389,13 +2609,16 @@
     "score": 3,
     "sources": 8,
     "stories": 17,
-    "gdelt": null,
+    "gdelt": {
+     "ratio": 0.4,
+     "share": 0.3849
+    },
     "wiki": {
      "title": "Cabinet_of_Israel",
      "views": 551,
      "ratio": 0.4
     },
-    "at": "2026-12-16T08:10:16.982Z"
+    "at": "2026-12-16T18:58:22.695Z"
    }
   },
   {
@@ -2627,7 +2850,7 @@
      "views": 974,
      "ratio": 0.9
     },
-    "at": "2026-12-16T08:10:49.977Z"
+    "at": "2026-12-16T18:59:08.971Z"
    }
   },
   {
@@ -21300,5 +21523,5 @@
    }
   }
  ],
- "updated": "2026-12-16T08:10:49.978Z"
+ "updated": "2026-12-16T18:59:08.972Z"
 }
