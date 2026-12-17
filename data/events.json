@@ -725,11 +725,12 @@
     },
     {
      "id": "70789a2f-8",
-     "t": "美国各州与官员监管举措",
+     "t": "美各州与议员推进AI安全测试",
      "ids": [
       "0e8340677db5",
       "db43181a3d67",
-      "afd8648b42c1"
+      "afd8648b42c1",
+      "dd27c6d3c803"
      ],
      "w": {
       "short": "美国多州及官员推进人工智能监管",
@@ -817,6 +818,174 @@
        }
       ]
      }
+    },
+    {
+     "id": "70789a2f-9",
+     "t": "谷歌与美达成10亿美元隐私和解",
+     "ids": [
+      "35e9d62c5a83",
+      "3fa9c8893d30"
+     ],
+     "w": {
+      "short": "谷歌10亿美元和解隐私",
+      "key": "谷歌同意支付10亿美元并允许学校关闭人工智能功能以达成隐私诉讼和解",
+      "title": "谷歌与美国达成10亿美元隐私和解：允许学校关闭人工智能功能",
+      "summary": "谷歌同意支付10亿美元并允许学校关闭搜索功能中的人工智能，以解决美国联邦贸易委员会关于侵犯儿童隐私的指控。全球学校和家长将在未来几个月内能够自由选择儿童使用的搜索版本。",
+      "common": [
+       {
+        "t": "谷歌同意支付10亿美元就隐私指控达成和解",
+        "src": [
+         "Free Malaysia Today",
+         "France 24"
+        ]
+       },
+       {
+        "t": "允许学校关闭搜索功能中的人工智能",
+        "src": [
+         "Free Malaysia Today",
+         "France 24"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美国联邦贸易委员会官员表示家长应决定孩子如何接触新技术",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球学校和家长未来几个月将可选择适合儿童的搜索版本。"
+      },
+      "people": [],
+      "photo": "google search office",
+      "per": [
+       {
+        "id": "35e9d62c5a83",
+        "t": "谷歌支付10亿美元就侵犯儿童隐私和解 允许学校关闭AI功能",
+        "says": "谷歌同意支付10亿美元并让学校移除人工智能功能以解决美国联邦贸易委员会指控，全球学校和家长未来几个月可自主选择搜索版本。",
+        "same": [
+         "支付10亿美元",
+         "关闭人工智能"
+        ],
+        "view": null
+       },
+       {
+        "id": "3fa9c8893d30",
+        "t": "谷歌同意支付10亿美元就人工智能搜索儿童隐私诉讼达成和解",
+        "says": "谷歌同意支付10亿美元并允许学校禁用人工智能搜索功能，以解决美国联邦贸易委员会关于侵犯儿童隐私的指控。",
+        "same": [
+         "支付10亿美元",
+         "关闭人工智能"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "691dcf8c",
+     "v": 2,
+     "at": "2026-12-17T00:54:02.256Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/ce3e1837-google.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "70789a2f-10",
+     "t": "英伟达黄仁勋国会听证会闭门作证",
+     "ids": [
+      "bbe16debff5c",
+      "29996264de06"
+     ],
+     "w": {
+      "short": "黄仁勋国会听证",
+      "key": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性接触。",
+      "title": "英伟达总裁黄仁勋在国会闭门听证会上承认涉及更多外国公民的私事",
+      "summary": "英伟达总裁黄仁勋近期出席国会闭门听证会，承认曾与多名外国公民有性接触。此前他因卷入与涉嫌中国间谍的婚外情丑闻而备受关注，相关听证会同时也对其公司芯片流向中国的问题展开审查。",
+      "common": [
+       {
+        "t": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性接触。",
+        "src": [
+         "BBC Business",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "黄仁勋的听证会涉及与其关系及公司芯片流向中国相关的审查。",
+        "src": [
+         "BBC Business",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "英伟达坚称黄仁勋关于2023年后没有与其他外国公民有婚外情的国会证词是准确的。",
+        "src": [
+         "BBC Business",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "国会议员伊莉丝·斯特凡尼克在闭门听证会上提问黄仁勋曾与多少个国家的女性发生过性关系。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "知情人士透露黄仁勋承认与一名台湾女性及至少另一名外国女性有性关系。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚黄仁勋与这些外国公民发生性接触的具体时间框架。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "引发外界对人工智能巨头领导层及其国家安全合规问题的更广泛审视。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Alice Huang"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "bbe16debff5c",
+        "t": "英伟达老板黄仁勋向美国国会议员承认与外国人有更多性接触",
+        "says": "英伟达老板黄仁勋在国会闭门听证会上承认，与外国公民的性接触比之前承认的要多。其发言人坚称他在其他委员会关于2023年后没有与其他外国公民有婚外情的证词是准确的。",
+        "same": [
+         "承认更多性接触",
+         "闭门听证会",
+         "2023年后无染"
+        ],
+        "view": null
+       },
+       {
+        "id": "29996264de06",
+        "t": "英伟达总裁黄仁勋在闭门听证会上承认更多私事",
+        "says": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性关系。此前他因涉谍丑闻及限制级微芯片泄漏给中国而成为调查中心。",
+        "same": [
+         "承认更多性接触",
+         "闭门听证会",
+         "芯片泄漏中国"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "58cd47cd",
+     "v": 2,
+     "at": "2026-12-17T00:54:14.425Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -825,7 +994,8 @@
     "3c4a39b81519",
     "fbada1dfd95c",
     "dfeb6efcc3d8",
-    "c400eb9d0032"
+    "c400eb9d0032",
+    "5d5f694a8826"
    ],
    "stories": {
     "e68d0e412745": {
@@ -1201,13 +1371,75 @@
      "source": "The Verge",
      "cat": "tech",
      "published": "2026-12-16T18:30:00.000Z"
+    },
+    "35e9d62c5a83": {
+     "id": "35e9d62c5a83",
+     "title": "Google to pay US$1bil penalty, let schools turn off AI search features",
+     "zh": "谷歌支付10亿美元就侵犯儿童隐私和解 允许学校关闭AI功能",
+     "short": "谷歌付10亿和解儿童隐私案",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/google-to-pay-us-1bil-penalty-let-schools-turn-off-ai-search-features",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-16T23:28:56.000Z",
+     "sum": "因涉嫌违反儿童在线隐私保护法规，谷歌同意支付创纪录的10亿美元罚款与美国联邦贸易委员会达成和解。根据协议，谷歌将允许学校关闭人工智能搜索功能以保护学生隐私。"
+    },
+    "3fa9c8893d30": {
+     "id": "3fa9c8893d30",
+     "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+     "zh": "谷歌同意支付10亿美元就人工智能搜索儿童隐私诉讼达成和解",
+     "short": "谷歌赔10亿了结隐私诉讼",
+     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+     "source": "France 24",
+     "cat": "tech",
+     "published": "2026-12-16T22:37:13.000Z",
+     "sum": "谷歌同意支付10亿美元，并允许学校禁用其搜索功能中的人工智能，以解决美国联邦贸易委员会关于其侵犯儿童隐私的指控。谷歌表示全球学校和家长将可自由选择相关搜索功能。"
+    },
+    "dd27c6d3c803": {
+     "id": "dd27c6d3c803",
+     "title": "Incoming US House speaker Jeffries backs mandatory AI safety tests",
+     "zh": "美国众议院候任议长杰弗里斯支持强制性人工智能安全测试",
+     "short": "美众院议长撑AI测试",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/incoming-us-house-speaker-jeffries-backs-mandatory-ai-safety-tests",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-17T00:03:59.000Z"
+    },
+    "5d5f694a8826": {
+     "id": "5d5f694a8826",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "zh": "前研究员指控OpenAI和Anthropic为保持竞争力放松安全标准",
+     "short": "AI巨头被指忽视安全",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-17T00:21:58.000Z"
+    },
+    "bbe16debff5c": {
+     "id": "bbe16debff5c",
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "zh": "英伟达老板黄仁勋向美国国会议员承认与外国人有更多性接触",
+     "short": "英伟达CEO受质询",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "tech",
+     "published": "2026-12-17T00:18:13.000Z"
+    },
+    "29996264de06": {
+     "id": "29996264de06",
+     "title": "Nvidia CEO Huang acknowledges more affairs",
+     "zh": "英伟达总裁黄仁勋在闭门听证会上承认更多私事",
+     "short": "黄仁勋承认更多私事",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/nvidia-ceo-huang-acknowledges-more-affairs",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-16T07:19:19.000Z"
     }
    },
    "name": "人工智能发展与监管",
-   "en": "artificial intelligence regulation",
-   "wiki": "Artificial intelligence",
+   "en": "artificial intelligence regulation safety",
+   "wiki": "Regulation of artificial intelligence",
    "cat": "tech",
-   "last": "2026-12-16T18:52:19.847Z",
+   "last": "2026-12-17T00:53:47.261Z",
    "hidden": false,
    "short": "人工智能发展与监管",
    "key": "全球股市受人工智能担忧拖累，各国加强监管与安全防范",
@@ -1240,14 +1472,14 @@
    "heat": {
     "score": 5,
     "sources": 19,
-    "stories": 32,
+    "stories": 38,
     "gdelt": null,
     "wiki": {
-     "title": "Artificial intelligence",
-     "views": 15683,
-     "ratio": 1.2
+     "title": "Regulation of artificial intelligence",
+     "views": 248,
+     "ratio": 1.3
     },
-    "at": "2026-12-16T18:57:11.509Z"
+    "at": "2026-12-17T00:55:06.058Z"
    }
   },
   {
@@ -1839,16 +2071,13 @@
     "score": 4,
     "sources": 11,
     "stories": 17,
-    "gdelt": {
-     "ratio": 1.3,
-     "share": 0.6977
-    },
+    "gdelt": null,
     "wiki": {
      "title": "G20",
      "views": 114516,
-     "ratio": 5.5
+     "ratio": 5
     },
-    "at": "2026-12-16T18:57:47.649Z"
+    "at": "2026-12-17T00:55:22.502Z"
    }
   },
   {
@@ -2609,16 +2838,13 @@
     "score": 3,
     "sources": 8,
     "stories": 17,
-    "gdelt": {
-     "ratio": 0.4,
-     "share": 0.3849
-    },
+    "gdelt": null,
     "wiki": {
      "title": "Cabinet_of_Israel",
      "views": 551,
      "ratio": 0.4
     },
-    "at": "2026-12-16T18:58:22.695Z"
+    "at": "2026-12-17T00:56:10.367Z"
    }
   },
   {
@@ -2850,7 +3076,7 @@
      "views": 974,
      "ratio": 0.9
     },
-    "at": "2026-12-16T18:59:08.971Z"
+    "at": "2026-12-17T00:56:58.344Z"
    }
   },
   {
@@ -21523,5 +21749,5 @@
    }
   }
  ],
- "updated": "2026-12-16T18:59:08.972Z"
+ "updated": "2026-12-17T00:56:58.344Z"
 }
