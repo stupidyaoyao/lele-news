@@ -733,32 +733,34 @@
       "dd27c6d3c803"
      ],
      "w": {
-      "short": "美国多州及官员推进人工智能监管",
-      "key": "美国各州与官员采取法律诉讼及监管举措以应对人工智能发展带来的风险。",
-      "title": "美国各州与官员采取重大法律及监管举措应对人工智能风险",
-      "summary": "美国多个州及政界官员近期针对人工智能发展采取了严格的监管与法律行动。美国四个州对多家大型人工智能企业提起诉讼以阻止高风险人工智能研发，谷歌与联邦贸易委员会达成和解并将允许学校关闭搜索中的人工智能，而众议院民主党领袖也支持强制性人工智能安全测试。",
+      "short": "美各州与议员推进AI监管",
+      "key": "美国多州及民主党议员积极推进人工智能安全测试与相关法律监管。",
+      "title": "美各州起诉科技巨头并推进人工智能安全测试与监管",
+      "summary": "美国四个州联合起诉多家海内外人工智能公司以阻止高风险人工智能发展；同时，美国众议院候任议长杰弗里斯及民主党人支持对先进人工智能模型进行强制性独立安全测试，并将制定相关立法。",
       "common": [
        {
-        "t": "美国各州与官员近期针对人工智能发展采取了严格的监管与法律行动。",
+        "t": "美国民主党人准备推出人工智能相关立法",
         "src": [
-         "BBC Business",
-         "TechCrunch",
-         "CNA Business"
+         "CNA Business",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "众议院候任议长杰弗里斯支持强制性人工智能安全测试",
+        "src": [
+         "CNA Business",
+         "Free Malaysia Today"
         ]
        }
       ],
       "single": [
        {
-        "t": "肯塔基州、新罕布什尔州、新墨西哥州和罗德岛州的总检察长联合起诉多家美国及中国的人工智能公司，要求法院阻止开发高风险人工智能。",
+        "t": "四州起诉多家海内外公司以阻止高风险人工智能",
         "src": "BBC Business"
        },
        {
-        "t": "谷歌与美国联邦贸易委员会达成10亿美元和解，并将允许学校和家长选择关闭搜索中的人工智能功能。",
+        "t": "谷歌因儿童隐私问题与美联邦贸易委员会达成10亿美元和解",
         "src": "TechCrunch"
-       },
-       {
-        "t": "下任众议院议长杰弗里斯支持强制性独立人工智能安全测试及禁止人工智能监控定价。",
-        "src": "CNA Business"
        }
       ],
       "views": [],
@@ -766,37 +768,49 @@
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美国各州与联邦层面的严格监管举措与诉讼，将对全球人工智能企业的技术研发与合规标准产生深远影响。"
+       "world": null
       },
       "people": [
-       "Peter Neronha",
-       "Hakeem Jeffries"
+       "Hakeem Jeffries",
+       "Donald Trump"
       ],
       "photo": "artificial intelligence safety testing",
       "per": [
        {
         "id": "0e8340677db5",
         "t": "美国各州起诉OpenAI、Anthropic和谷歌以阻止高风险人工智能",
-        "says": "四州总检察长联合起诉多家国内外人工智能公司，要求法院强制实施安全措施并阻止高风险人工智能发展。",
+        "says": "美四州起诉多家人工智能企业，要求法院强制实施安全措施并追究模型危害责任。",
         "same": [
-         "起诉人工智能"
+         "起诉",
+         "高风险人工智能"
         ],
         "view": null
        },
        {
         "id": "db43181a3d67",
         "t": "谷歌与美联邦贸易委员会达成10亿美元和解后将允许学校关闭搜索中的人工智能",
-        "says": "谷歌与美联邦贸易委员会达成和解，并将允许学校与家长在搜索中关闭人工智能功能。",
+        "says": "谷歌同意支付10亿美元和解金，并将允许学校和家长在搜索中关闭人工智能功能。",
         "same": [
-         "谷歌人工智能"
+         "谷歌"
         ],
         "view": null
        },
        {
         "id": "afd8648b42c1",
         "t": "下任众议院议长杰弗里斯支持强制性人工智能安全测试",
-        "says": "即将上任的民主党众议院议长杰弗里斯支持对先进人工智能模型进行强制性独立安全测试。",
+        "says": "美众议院候任议长杰弗里斯支持对先进人工智能模型进行强制性独立安全测试。",
         "same": [
+         "众议院议长杰弗里斯",
+         "安全测试"
+        ],
+        "view": null
+       },
+       {
+        "id": "dd27c6d3c803",
+        "t": "美国众议院候任议长杰弗里斯支持强制性人工智能安全测试",
+        "says": "民主党人计划在1月控制国会后推进人工智能立法，杰弗里斯对此表示支持。",
+        "same": [
+         "众议院议长杰弗里斯",
          "安全测试"
         ],
         "view": null
@@ -804,19 +818,13 @@
       ]
      },
      "loose": true,
-     "sig": "a78a9717",
+     "sig": "d748a41b",
      "v": 2,
-     "at": "2026-12-16T18:54:59.072Z",
+     "at": "2026-12-17T07:10:51.973Z",
      "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Office of Representative Hakeem Jeffries · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Hakeem Jeffries"
-       }
-      ]
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
      }
     },
     {
@@ -1476,10 +1484,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Regulation of artificial intelligence",
-     "views": 248,
-     "ratio": 1.3
+     "views": 274,
+     "ratio": 1.4
     },
-    "at": "2026-12-17T00:55:06.058Z"
+    "at": "2026-12-17T07:11:26.227Z"
    }
   },
   {
@@ -2074,10 +2082,10 @@
     "gdelt": null,
     "wiki": {
      "title": "G20",
-     "views": 114516,
-     "ratio": 5
+     "views": 56430,
+     "ratio": 1.6
     },
-    "at": "2026-12-17T00:55:22.502Z"
+    "at": "2026-12-17T07:12:02.286Z"
    }
   },
   {
@@ -2841,10 +2849,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Cabinet_of_Israel",
-     "views": 551,
-     "ratio": 0.4
+     "views": 388,
+     "ratio": 0.3
     },
-    "at": "2026-12-17T00:56:10.367Z"
+    "at": "2026-12-17T07:12:18.782Z"
    }
   },
   {
@@ -21749,5 +21757,5 @@
    }
   }
  ],
- "updated": "2026-12-17T00:56:58.344Z"
+ "updated": "2026-12-17T07:12:18.783Z"
 }
