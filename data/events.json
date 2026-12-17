@@ -1,6 +1,192 @@
 {
  "events": [
   {
+   "id": "28b7eb87",
+   "first": "2026-12-17T23:31:37.492Z",
+   "lines": [
+    {
+     "id": "28b7eb87-1",
+     "t": "联合国人员遭袭身亡",
+     "ids": [
+      "8e92771ec266",
+      "c8e9e707128a",
+      "42ff0b187c3a",
+      "c21e82b35801"
+     ],
+     "w": {
+      "short": "联合国维和人员在叙遭袭",
+      "key": "以色列炮击叙利亚南部联合国设施致尼泊尔维和人员死伤",
+      "title": "叙利亚联合国维和人员遭袭身亡，多方谴责并要求彻查",
+      "summary": "以色列在叙利亚南部的炮击误击了联合国设施，导致数名尼泊尔维和人员身亡及受伤。以色列政府对此表达深切遗憾并宣布展开调查，事件引发尼泊尔及国际社会的强烈谴责与关注。联合国安理会也将就相关任务授权进行投票。",
+      "common": [
+       {
+        "t": "以色列炮击叙利亚导致联合国设施受损",
+        "src": [
+         "BBC World",
+         "The Straits Times",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "多名来自尼泊尔的联合国维和人员死伤",
+        "src": [
+         "BBC World",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "以色列军方对误击表示遗憾并承诺调查",
+        "src": [
+         "BBC World",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "尼泊尔总理称袭击不可接受并严厉谴责",
+        "src": "BBC World"
+       },
+       {
+        "t": "联合国安理会将投票决定任务授权延长",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "目前关于事件的具体细节以及伤亡人员的全面善后工作仍在收集中。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "突发维和人员伤亡事件引发国际社会对叙利亚局势及联合国维和任务安全的高度关注。"
+      },
+      "people": [
+       "António Guterres",
+       "Gadi Eisenkot"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "8e92771ec266",
+        "t": "古特雷斯称两名联合国维和人员在叙利亚南部遭以色列炮击身亡",
+        "says": "以色列炮击叙利亚南部导致尼泊尔维和人员死伤，以色列承认是无意并致歉。",
+        "same": [
+         "维和人员死伤",
+         "以色列道歉"
+        ],
+        "view": null
+       },
+       {
+        "id": "c8e9e707128a",
+        "t": "尼泊尔呼吁对叙利亚联合国维和人员遭致命空袭展开调查",
+        "says": "尼泊尔强烈谴责袭击并要求对事件展开彻底调查，伤者正在接受治疗。",
+        "same": [
+         "维和人员死伤",
+         "以色列道歉"
+        ],
+        "view": null
+       },
+       {
+        "id": "42ff0b187c3a",
+        "t": "叙利亚联合国维和人员遭袭身亡，以色列表示遗憾",
+        "says": "以色列误击叙利亚联合国哨所造成尼泊尔维和人员伤亡，引发多方关注。",
+        "same": [
+         "维和人员死伤",
+         "以色列道歉"
+        ],
+        "view": null
+       },
+       {
+        "id": "c21e82b35801",
+        "t": "以色列袭击联合国维和人员引发对叙利亚任务的质疑",
+        "says": "袭击引发对维和任务未来的质疑，联合国安理会将投票决定延长授权。",
+        "same": [
+         "维和人员死伤"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "0aca9eb5",
+     "v": 2,
+     "at": "2026-12-17T23:31:54.466Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "8e92771ec266": {
+     "id": "8e92771ec266",
+     "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+     "zh": "古特雷斯称两名联合国维和人员在叙利亚南部遭以色列炮击身亡",
+     "short": "叙利亚联合国人员遇难",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-16T18:08:21.000Z",
+     "sum": "联合国秘书长古特雷斯表示，两名联合国维和人员在叙利亚南部因遭以色列炮击而不幸身亡。以色列军方称，此次炮击是由于“无意中”击中了联合国设施导致的。"
+    },
+    "c8e9e707128a": {
+     "id": "c8e9e707128a",
+     "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
+     "zh": "尼泊尔呼吁对叙利亚联合国维和人员遭致命空袭展开调查",
+     "short": "尼泊尔促查维和人员遇袭",
+     "url": "https://www.straitstimes.com/asia/south-asia/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-17T05:49:00.000Z"
+    },
+    "42ff0b187c3a": {
+     "id": "42ff0b187c3a",
+     "title": "Israel voices regret after forces kill 4 UN peacekeepers in Syria",
+     "zh": "叙利亚联合国维和人员遭袭身亡，以色列表示遗憾",
+     "short": "叙维和人员遭袭身亡",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/israel-voices-regret-after-forces-kill-4-un-peacekeepers-in-syria",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T05:33:00.000Z"
+    },
+    "c21e82b35801": {
+     "id": "c21e82b35801",
+     "title": "Israeli attack on UN troops raises questions over Syria mission",
+     "zh": "以色列袭击联合国维和人员引发对叙利亚任务的质疑",
+     "short": "以军袭击联合国人员",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-17T00:24:27.000Z"
+    }
+   },
+   "name": "叙利亚维和人员遇袭",
+   "en": "UN peacekeepers Syria attack",
+   "wiki": null,
+   "cat": "world",
+   "last": "2026-12-17T23:31:37.492Z",
+   "hidden": false,
+   "short": "叙利亚维和人员遇袭",
+   "key": "以军炮击致联合国维和人员死伤",
+   "overview": "以色列炮击叙利亚南部误击联合国设施，导致尼泊尔维和人员死伤。以方对此致歉并展开调查，事件引发国际强烈谴责，安理会将审议任务授权。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+    "credit": "BBC World",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 2,
+    "sources": 4,
+    "stories": 4,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-17T23:33:29.917Z"
+   }
+  },
+  {
    "id": "70789a2f",
    "first": "2026-12-08T04:15:51.529Z",
    "lines": [
@@ -829,36 +1015,39 @@
     },
     {
      "id": "70789a2f-9",
-     "t": "谷歌与美达成10亿美元隐私和解",
+     "t": "谷歌支付10亿美元和解",
      "ids": [
       "35e9d62c5a83",
-      "3fa9c8893d30"
+      "3fa9c8893d30",
+      "b8f9b4760594"
      ],
      "w": {
-      "short": "谷歌10亿美元和解隐私",
-      "key": "谷歌同意支付10亿美元并允许学校关闭人工智能功能以达成隐私诉讼和解",
-      "title": "谷歌与美国达成10亿美元隐私和解：允许学校关闭人工智能功能",
-      "summary": "谷歌同意支付10亿美元并允许学校关闭搜索功能中的人工智能，以解决美国联邦贸易委员会关于侵犯儿童隐私的指控。全球学校和家长将在未来几个月内能够自由选择儿童使用的搜索版本。",
+      "short": "谷歌付10亿和解隐私案",
+      "key": "谷歌支付10亿美元与美国联邦贸易委员会达成隐私和解",
+      "title": "谷歌支付破纪录10亿美元与美国联邦贸易委员会达成儿童隐私和解",
+      "summary": "谷歌同意支付破纪录的10亿美元，就美国联邦贸易委员会指控其强推人工智能工具侵犯儿童隐私一案达成和解。根据协议，谷歌将允许全球学校和家长在未来数月内关闭学生搜索中的人工智能功能。此案创下了违反《儿童网上私隐保护法》的最高罚款纪录。",
       "common": [
        {
-        "t": "谷歌同意支付10亿美元就隐私指控达成和解",
+        "t": "谷歌支付10亿美元",
         "src": [
          "Free Malaysia Today",
-         "France 24"
+         "France 24",
+         "BBC 中文"
         ]
        },
        {
-        "t": "允许学校关闭搜索功能中的人工智能",
+        "t": "达成隐私和解",
         "src": [
          "Free Malaysia Today",
-         "France 24"
+         "France 24",
+         "BBC 中文"
         ]
        }
       ],
       "single": [
        {
-        "t": "美国联邦贸易委员会官员表示家长应决定孩子如何接触新技术",
-        "src": "Free Malaysia Today"
+        "t": "这是联邦贸易委员会根据《儿童网上私隐保护法》开出的历来最高罚款。",
+        "src": "BBC 中文"
        }
       ],
       "views": [],
@@ -866,37 +1055,50 @@
       "impact": {
        "my": null,
        "sea": null,
-       "world": "全球学校和家长未来几个月将可选择适合儿童的搜索版本。"
+       "world": null
       },
-      "people": [],
-      "photo": "google search office",
+      "people": [
+       "Christopher Mufarrige",
+       "Chris Phillips"
+      ],
+      "photo": "search engine",
       "per": [
        {
         "id": "35e9d62c5a83",
         "t": "谷歌支付10亿美元就侵犯儿童隐私和解 允许学校关闭AI功能",
-        "says": "谷歌同意支付10亿美元并让学校移除人工智能功能以解决美国联邦贸易委员会指控，全球学校和家长未来几个月可自主选择搜索版本。",
+        "says": "谷歌同意支付10亿美元及让学校移除搜索中的人工智能功能，以解决美国联邦贸易委员会关于侵犯儿童隐私的指控。公司表示家长和学校将在未来数月内自由选择搜索版本。",
         "same": [
-         "支付10亿美元",
-         "关闭人工智能"
+         "谷歌支付10亿美元",
+         "达成隐私和解"
         ],
         "view": null
        },
        {
         "id": "3fa9c8893d30",
         "t": "谷歌同意支付10亿美元就人工智能搜索儿童隐私诉讼达成和解",
-        "says": "谷歌同意支付10亿美元并允许学校禁用人工智能搜索功能，以解决美国联邦贸易委员会关于侵犯儿童隐私的指控。",
+        "says": "谷歌同意支付10亿美元，并允许学校禁用其搜索功能中的人工智能，以解决美国联邦贸易委员会关于其侵犯儿童隐私的指控。",
         "same": [
-         "支付10亿美元",
-         "关闭人工智能"
+         "谷歌支付10亿美元",
+         "达成隐私和解"
+        ],
+        "view": null
+       },
+       {
+        "id": "b8f9b4760594",
+        "t": "谷歌被指强推人工智能工具 斥资创纪录10亿美元达和解",
+        "says": "Google将向美国联邦贸易委员会支付破纪录的10亿美元，以就强迫儿童使用其人工智能工具的案件达成和解，创下该法案最高罚款纪录。",
+        "same": [
+         "谷歌支付10亿美元",
+         "达成隐私和解"
         ],
         "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "691dcf8c",
+     "sig": "e4d46d76",
      "v": 2,
-     "at": "2026-12-17T00:54:02.256Z",
+     "at": "2026-12-17T23:32:05.555Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/ce3e1837-google.jpg",
       "credit": "Free Malaysia Today",
@@ -905,55 +1107,53 @@
     },
     {
      "id": "70789a2f-10",
-     "t": "英伟达黄仁勋国会听证会闭门作证",
+     "t": "黄仁勋承认私事与走私",
      "ids": [
       "bbe16debff5c",
-      "29996264de06"
+      "29996264de06",
+      "444fb4d4b81d",
+      "20d7738e2d90",
+      "147fc0f59a71"
      ],
      "w": {
-      "short": "黄仁勋国会听证",
-      "key": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性接触。",
-      "title": "英伟达总裁黄仁勋在国会闭门听证会上承认涉及更多外国公民的私事",
-      "summary": "英伟达总裁黄仁勋近期出席国会闭门听证会，承认曾与多名外国公民有性接触。此前他因卷入与涉嫌中国间谍的婚外情丑闻而备受关注，相关听证会同时也对其公司芯片流向中国的问题展开审查。",
+      "short": "黄仁勋听证会承认私事",
+      "key": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外籍人士有性关系。",
+      "title": "英伟达总裁黄仁勋国会听证会承认更多私事与芯片走私风波",
+      "summary": "英伟达总裁黄仁勋在一场闭门国会听证会上，承认自己与更多外籍人士有性关系，其中包括一名台湾女性。此事件与此前涉及疑似中国间谍爱丽丝·黄及芯片非法流入中国的指控交织，引发美国政坛与监管机构的密集审查。",
       "common": [
        {
-        "t": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性接触。",
+        "t": "黄仁勋承认与更多外籍人士有性关系",
         "src": [
          "BBC Business",
-         "Free Malaysia Today"
+         "Free Malaysia Today",
+         "BBC 中文"
         ]
        },
        {
-        "t": "黄仁勋的听证会涉及与其关系及公司芯片流向中国相关的审查。",
+        "t": "涉嫌将先进芯片走私至中国",
         "src": [
-         "BBC Business",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "英伟达坚称黄仁勋关于2023年后没有与其他外国公民有婚外情的国会证词是准确的。",
-        "src": [
-         "BBC Business",
-         "Free Malaysia Today"
+         "Free Malaysia Today",
+         "TechCrunch",
+         "BBC 中文"
         ]
        }
       ],
       "single": [
        {
-        "t": "国会议员伊莉丝·斯特凡尼克在闭门听证会上提问黄仁勋曾与多少个国家的女性发生过性关系。",
+        "t": "美国商务部长在听证会上否认走私芯片并反击",
         "src": "BBC Business"
        },
        {
-        "t": "知情人士透露黄仁勋承认与一名台湾女性及至少另一名外国女性有性关系。",
-        "src": "Free Malaysia Today"
+        "t": "参议院委员会要求英伟达董事长等高层明年出席公开听证会",
+        "src": "TechCrunch"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚黄仁勋与这些外国公民发生性接触的具体时间框架。",
+      "unknown": "这些额外性关系发生的具体时间点尚不清楚。",
       "impact": {
        "my": null,
-       "sea": null,
-       "world": "引发外界对人工智能巨头领导层及其国家安全合规问题的更广泛审视。"
+       "sea": "新加坡公司Megaspeed因涉嫌将英伟达先进芯片走私至中国而正受到美国与新加坡当局调查。",
+       "world": "英伟达高管的私生活丑闻与芯片出口管控争议引发美国政坛震动，并面临多方监管机构与国会的持续调查。"
       },
       "people": [
        "Jensen Huang",
@@ -964,33 +1164,58 @@
        {
         "id": "bbe16debff5c",
         "t": "英伟达老板黄仁勋向美国国会议员承认与外国人有更多性接触",
-        "says": "英伟达老板黄仁勋在国会闭门听证会上承认，与外国公民的性接触比之前承认的要多。其发言人坚称他在其他委员会关于2023年后没有与其他外国公民有婚外情的证词是准确的。",
+        "says": "英伟达老板黄仁勋在闭门听证会上承认有更多外遇，引发外界对他的进一步审视。",
         "same": [
-         "承认更多性接触",
-         "闭门听证会",
-         "2023年后无染"
+         "承认外籍性关系"
         ],
         "view": null
        },
        {
         "id": "29996264de06",
         "t": "英伟达总裁黄仁勋在闭门听证会上承认更多私事",
-        "says": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外国公民有性关系。此前他因涉谍丑闻及限制级微芯片泄漏给中国而成为调查中心。",
+        "says": "黄仁勋在听证会上承认曾与一名台湾女性及其他外籍女性发生性关系，面临国会关于前后证词是否矛盾的审查。",
         "same": [
-         "承认更多性接触",
-         "闭门听证会",
-         "芯片泄漏中国"
+         "承认外籍性关系",
+         "芯片走私中国"
+        ],
+        "view": null
+       },
+       {
+        "id": "444fb4d4b81d",
+        "t": "美国商务部长在激烈听证会上否认走私芯片",
+        "says": "美国商务部长在听证会上否认对芯片走私负有责任，并要求对英伟达总裁展开调查。",
+        "same": [
+         "芯片走私中国"
+        ],
+        "view": null
+       },
+       {
+        "id": "20d7738e2d90",
+        "t": "英伟达董事会被要求明年就芯片走私问题出席公开听证会",
+        "says": "参议院委员会要求英伟达董事长及相关委员会成员出席明年1月的公开听证会，以解答芯片走私相关问题。",
+        "same": [
+         "芯片走私中国"
+        ],
+        "view": null
+       },
+       {
+        "id": "147fc0f59a71",
+        "t": "英伟达总裁黄仁勋国会承认涉多起婚外关系 芯片出口再受关注",
+        "says": "黄仁勋在机密听证会中承认与多位外籍人士有性关系，丑闻导致公司陷入动荡并引发出口监管质疑。",
+        "same": [
+         "承认外籍性关系",
+         "芯片走私中国"
         ],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "58cd47cd",
+     "loose": true,
+     "sig": "f9ada094",
      "v": 2,
-     "at": "2026-12-17T00:54:14.425Z",
+     "at": "2026-12-17T23:31:42.136Z",
      "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
       "credit": "BBC Business",
       "kind": "A"
      }
@@ -1441,13 +1666,61 @@
      "source": "Free Malaysia Today",
      "cat": "tech",
      "published": "2026-12-16T07:19:19.000Z"
+    },
+    "b8f9b4760594": {
+     "id": "b8f9b4760594",
+     "title": "Google被指向兒童及學校「強推」人工智能工具 將付破紀錄10億美元和解",
+     "zh": "谷歌被指强推人工智能工具 斥资创纪录10亿美元达和解",
+     "short": "谷歌付10亿美元就AI工具和解",
+     "url": "https://www.bbc.com/zhongwen/articles/c6y977q330z3o/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "tech",
+     "published": "2026-12-17T06:38:46.000Z",
+     "sum": "谷歌被指控向儿童及学校强行推广人工智能工具，最终同意支付创纪录的10亿美元达成和解。同时谷歌做出重大政策转变，允许禁止使用其人工智能的学校继续正常使用谷歌搜索引擎。"
+    },
+    "444fb4d4b81d": {
+     "id": "444fb4d4b81d",
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "zh": "美国商务部长在激烈听证会上否认走私芯片",
+     "short": "美商务部长否认芯片走私",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "tech",
+     "published": "2026-12-17T23:22:33.000Z",
+     "sum": "美国商务部长在国会听证会上否认有关英伟达芯片流向中国的指责，并称议员引用假新闻。此事件反映出美国政坛对尖端科技出口管控的持续争论。"
+    },
+    "20d7738e2d90": {
+     "id": "20d7738e2d90",
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "zh": "英伟达董事会被要求明年就芯片走私问题出席公开听证会",
+     "short": "英伟达将出席听证会",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-17T17:42:57.000Z",
+     "sum": "美国国会议员对人工智能芯片可能被走私至中国感到不满，要求英伟达董事会明年就此作证。议员们希望获得更多关于该公司在其中所扮演角色的透明度。",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    "147fc0f59a71": {
+     "id": "147fc0f59a71",
+     "title": "Nvidia黃仁勳國會承認與更多外籍人士有過性關係，包含一名台灣女性",
+     "zh": "英伟达总裁黄仁勋国会承认涉多起婚外关系 芯片出口再受关注",
+     "short": "黄仁勋国会坦承多起婚外情",
+     "url": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "tech",
+     "published": "2026-12-17T06:51:36.000Z"
     }
    },
-   "name": "人工智能发展与监管",
-   "en": "artificial intelligence regulation safety",
-   "wiki": "Regulation of artificial intelligence",
+   "name": "英伟达CEO国会听证",
+   "en": "Jensen Huang Congress hearing",
+   "wiki": "Google_privacy",
    "cat": "tech",
-   "last": "2026-12-17T00:53:47.261Z",
+   "last": "2026-12-17T23:31:37.491Z",
    "hidden": false,
    "short": "人工智能发展与监管",
    "key": "全球股市受人工智能担忧拖累，各国加强监管与安全防范",
@@ -1479,15 +1752,15 @@
    },
    "heat": {
     "score": 5,
-    "sources": 19,
-    "stories": 38,
+    "sources": 20,
+    "stories": 42,
     "gdelt": null,
     "wiki": {
-     "title": "Regulation of artificial intelligence",
-     "views": 274,
-     "ratio": 1.4
+     "title": "Google_privacy",
+     "views": 1,
+     "ratio": 4
     },
-    "at": "2026-12-17T19:41:58.781Z"
+    "at": "2026-12-17T23:32:37.541Z"
    }
   },
   {
@@ -2085,7 +2358,7 @@
      "views": 56430,
      "ratio": 1.6
     },
-    "at": "2026-12-17T19:42:15.222Z"
+    "at": "2026-12-17T23:33:13.554Z"
    }
   },
   {
@@ -21760,5 +22033,5 @@
    }
   }
  ],
- "updated": "2026-12-17T19:42:37.359Z"
+ "updated": "2026-12-17T23:33:29.917Z"
 }
