@@ -1,12 +1,1016 @@
 {
  "events": [
   {
+   "id": "a2dfb43c",
+   "first": "2026-12-18T11:11:36.838Z",
+   "lines": [
+    {
+     "id": "a2dfb43c-1",
+     "t": "美国国会压倒性推翻否决",
+     "ids": [
+      "4d633025f791",
+      "ad9c012844f5",
+      "0e52df884ffc",
+      "fbdfa433ac55",
+      "4e8fcfb5ffa8",
+      "6e8000ca879a"
+     ],
+     "w": {
+      "short": "美国国会推翻否决",
+      "key": "国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
+      "title": "美国国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
+      "summary": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决。特朗普此前以隐私和法律风险等理由进行否决，而议员和公众则主张公开更多档案。这次罕见的国会行动引发政坛震动，后续可能面临法律挑战。",
+      "common": [
+       {
+        "t": "参众两院以压倒性多数跨党派推翻否决",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "法案旨在公开爱泼斯坦案剩余档案",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "特朗普此前以隐私和法律风险等理由进行否决",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "民主党众议员亚历山大·奥卡西奥-科尔特斯指控特朗普因自己被列入调查材料而试图逃避审查",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "司法部长托德·布兰奇暗示可能会提出法律挑战以阻止法案实施",
+        "src": "BBC 中文"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "特朗普否决法案是因为害怕档案里藏着对自己不利的内容，且站在了公众意见的对立面。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today",
+         "BBC 中文"
+        ],
+        "t": "特朗普主张该立法侵犯了受害者、联邦官員和证人的宪法权利，并认为这是浪费政府资源。"
+       }
+      ],
+      "unknown": "目前尚不确定司法部长后续发起的法律战将如何发展及能否成功阻止法案实施。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国国会罕见跨党派推翻总统否决，凸显华盛顿权力平衡的转变及对美政坛后续走向的影响。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jeffrey Epstein"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "4d633025f791",
+        "t": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+        "says": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": null
+       },
+       {
+        "id": "ad9c012844f5",
+        "t": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+        "says": "美国总统特朗普在截止日期前否决了旨在公开更多爱泼斯坦文件的法案，随后国会以压倒性票数推翻了该否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "0e52df884ffc",
+        "t": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+        "says": "美国参众两院罕见跨党派联手，以压倒性多数推翻了特朗普对爱泼斯坦案档案公开法案的否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "fbdfa433ac55",
+        "t": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+        "says": "美国国会压倒性推翻了特朗普关于爱泼斯坦案的否决。",
+        "same": [
+         "国会推翻否决"
+        ],
+        "view": null
+       },
+       {
+        "id": "4e8fcfb5ffa8",
+        "t": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+        "says": "民主党议员谴责特朗普对爱泼斯坦案法案的否决，并誓言且成功以跨党派支持推翻了该否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d8274588",
+     "v": 2,
+     "at": "2026-12-18T11:14:23.516Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+      "credit": "BBC 中文",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "4d633025f791": {
+     "id": "4d633025f791",
+     "title": "US Congress override veto of Epstein bill",
+     "zh": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+     "short": "美国国会推翻特朗普否决",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-17T21:59:01.000Z",
+     "sum": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。这是由本党控制的国会罕见地对特朗普投下的反对票，引发政坛震动。该法案旨在公开案件的剩余文件，尽管特朗普此前以隐私和法律风险为由进行否决。"
+    },
+    "ad9c012844f5": {
+     "id": "ad9c012844f5",
+     "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
+     "zh": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+     "short": "特朗普否决涉案文件法案",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T05:49:43.000Z",
+     "sum": "美国总统特朗普在最后关头动用总统否决权，否决了一项要求公开已故性犯罪者爱泼斯坦相关档案的透明度法案。此前该法案在众议院和参议院分别以压倒性多数和全票通过。此举引发了白宫与国会 lawmakers 之间的潜在对立。"
+    },
+    "0e52df884ffc": {
+     "id": "0e52df884ffc",
+     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+     "zh": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+     "short": "美两党推翻案情否决",
+     "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-18T03:35:12.000Z"
+    },
+    "fbdfa433ac55": {
+     "id": "fbdfa433ac55",
+     "title": "US Congress overrides Trump’s Epstein veto in humiliating rebuke",
+     "zh": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+     "short": "国会推翻特朗普否决",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T21:28:00.000Z"
+    },
+    "4e8fcfb5ffa8": {
+     "id": "4e8fcfb5ffa8",
+     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+     "zh": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+     "short": "美民主党誓推翻否决",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-17T16:27:32.000Z"
+    },
+    "6e8000ca879a": {
+     "id": "6e8000ca879a",
+     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+     "zh": "美国会推翻否决权公开爱泼斯坦案文件 特朗普称问心无愧",
+     "short": "国会推翻否决将公开涉案档案",
+     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-18T15:42:49.000Z",
+     "sum": "美国国会强行推翻了总统特朗普的否决权，通过法案强制公开已故性犯罪者爱泼斯坦的相关档案文件。特朗普对此回应称，自己问心无愧，没有任何需要隐瞒的事情。"
+    }
+   },
+   "name": "美国国会推翻爱泼斯坦案否决",
+   "en": "US Congress override Epstein veto",
+   "wiki": "Jeffrey Epstein",
+   "cat": "world",
+   "last": "2026-12-18T17:50:36.699Z",
+   "hidden": false,
+   "short": "国会推翻爱泼斯坦案否决",
+   "key": "国会跨党派压倒性推翻特朗普否决",
+   "overview": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决，引发政坛震动并可能面临后续法律挑战。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+    "credit": "BBC 中文",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 4,
+    "stories": 6,
+    "gdelt": null,
+    "wiki": {
+     "title": "Jeffrey Epstein",
+     "views": 34146,
+     "ratio": 3.7
+    },
+    "at": "2026-12-18T18:00:45.269Z"
+   }
+  },
+  {
+   "id": "3ebeb542",
+   "first": "2026-12-18T11:11:36.838Z",
+   "lines": [
+    {
+     "id": "3ebeb542-1",
+     "t": "日本央行加息至31年新高",
+     "ids": [
+      "dcd6a6f306e6",
+      "2647a256ab55",
+      "1429ef076b3b",
+      "70eb8d6dd62e"
+     ],
+     "w": {
+      "short": "日本央行加息至1.5%",
+      "key": "日央行升息至31年新高",
+      "title": "日本央行加息25基点至1.5% 创下31年来新高水平",
+      "summary": "日本央行以7票赞成、2票反对的结果，决定将政策利率上调25个基点至1.5%，创下31年来的最高水平。此举符合市场广泛预期，旨在遏制能源成本上涨及核心通胀超预期的风险。央行同时释放出未来可能进一步收紧货币政策的信号，推动超宽松政策持续迈向正常化。",
+      "common": [
+       {
+        "t": "日本央行以7比2的投票结果，将基准政策利率上调25个基点至1.50%，创31年新高。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "此次加息决定符合市场普遍预期，旨在防范通胀持续高企并推动政策正常化。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "日本央行指出，中东局势发展与人工智能需求推动了通胀上行风险，若经济符合预期将适度进一步紧缩。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "央行审议委员浅田统一郎与佐藤绫野投下反对票，主张维持利率不变。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "日本11月核心通胀率升至2.6%，能源价格同比大涨7.7%成为主要推手，日元汇率徘徊在161水平。",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "日本央行利率仍远低于美联储4.00%至4.25%的水平，日元汇率仍面临抛售压力。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "日本央行加息叠加美元走强，导致现货黄金价格跌破每盎司3650美元，白银重挫逾2.5%。",
+        "src": "Kitco"
+       }
+      ],
+      "views": [],
+      "unknown": "日本央行下一次加息的具体时间节点仍未确定。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "日本利率升至数十年高位收紧了全球流动性，并引发黄金等贵金属价格显著承压下跌。"
+      },
+      "people": [
+       "Kazuo Ueda"
+      ],
+      "photo": "Bank of Japan",
+      "per": [
+       {
+        "id": "dcd6a6f306e6",
+        "t": "日本央行加息至31年来新高，核心通胀率持续攀升",
+        "says": "日本央行将利率上调25个基点至1.5%，以应对攀升至2.6%的核心通胀及能源价格飙升。日经指数随后上涨，分析师预计央行可能在2027年继续逐步加息至中性水平。",
+        "same": [
+         "加息至1.5%",
+         "投票7比2",
+         "应对通胀风险",
+         "31年新高"
+        ],
+        "view": null
+       },
+       {
+        "id": "2647a256ab55",
+        "t": "日本央行加息至31年来最高水平",
+        "says": "日本央行在周五的会议上以7比2的投票结果加息25个基点至1.5%，防止通胀超出2%的目标，两名委员投下反对票。",
+        "same": [
+         "加息至1.5%",
+         "投票7比2",
+         "31年新高"
+        ],
+        "view": null
+       },
+       {
+        "id": "1429ef076b3b",
+        "t": "日本央行将加息至31年高位并暗示未来将进一步加息",
+        "says": "日本央行升息至31年新高并释放未来加息信号，以应对中东局势及人工智能需求带来的通胀。因利率仍远低于美联储水平，日元依然承受贬值压力。",
+        "same": [
+         "加息至1.5%",
+         "31年新高",
+         "AI通胀风险"
+        ],
+        "view": null
+       },
+       {
+        "id": "70eb8d6dd62e",
+        "t": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
+        "says": "日本央行如期以7比2的投票将利率提至1.50%，标志着年内第三次加息。受日本加息及美联储紧缩预期影响，现货黄金白银价格大幅下挫。",
+        "same": [
+         "加息至1.5%",
+         "投票7比2",
+         "暗示未来加息"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "44e8f7f2",
+     "v": 2,
+     "at": "2026-12-18T17:55:00.674Z",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "3ebeb542-2",
+     "t": "加息后日经指数上涨与日元坚挺",
+     "ids": [
+      "c4095078cece",
+      "88a3096ae59c"
+     ],
+     "w": {
+      "short": "日本央行加息",
+      "key": "日本央行加息至1.5%创31年新高，日股上涨而令吉微幅收低。",
+      "title": "日本央行加息至31年新高，日股上涨与令吉表现备受关注",
+      "summary": "日本央行宣布将政策利率上调25个基点至1.5%的31年高位，消息公布后日经指数上涨，日元保持坚挺。另一方面，令吉在区域货币中微幅收低，但大马经济基本面表现良好。市场同时关注美联储动向及未来利率走势。",
+      "common": [
+       {
+        "t": "日本央行宣布加息",
+        "src": [
+         "CNA Business",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "日经指数收盘上涨1.2%至60,482.35点",
+        "src": "CNA Business"
+       },
+       {
+        "t": "令吉对美元及主要货币微幅收低",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "日本央行行长植田和男语气审慎，未释放更强烈的鹰派信号，导致部分市场人士感到失望。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "日本银行保持鹰派货币政策立场，对美元形成压力。"
+       }
+      ],
+      "unknown": "目前尚不确定日本央行未来是否会继续以每季度一次的步伐持续加息，或是跟随美联储的动向调整政策。",
+      "impact": {
+       "my": "令吉对日元及美元等主要货币微幅收低，但我国经济表现良好且通胀率维持稳定。",
+       "sea": "令吉对多数东盟邻国货币如印尼盾和新加坡元走弱，但对泰铢则有所上升。",
+       "world": "日本央行加息至31年新高，影响全球主要货币走势及股市表现。"
+      },
+      "people": [
+       "Kazuo Ueda",
+       "Afzanizam Rashid"
+      ],
+      "photo": "stock market chart",
+      "per": [
+       {
+        "id": "c4095078cece",
+        "t": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+        "says": "日本央行将政策利率上调25个基点至1.5%，日经指数收盘上涨1.2%，日元保持坚挺。",
+        "same": [
+         "日本央行加息"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "88a3096ae59c",
+        "t": "尽管日本银行态度鹰派，令吉微幅收低",
+        "says": "尽管日本银行采取鹰派立场，令吉今日对美元及部分主要货币仍微幅收低，但大马经济表现良好。",
+        "same": [
+         "日本央行加息"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "89026551",
+     "v": 2,
+     "at": "2026-12-18T11:18:44.173Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "dcd6a6f306e6": {
+     "id": "dcd6a6f306e6",
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "zh": "日本央行加息至31年来新高，核心通胀率持续攀升",
+     "short": "日本央行加息至新高",
+     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T03:58:03.000Z",
+     "sum": "日本央行宣布将基准利率上调至1.5%，创下31年来的最高水平。由于核心通胀率与整体物价上涨，加上日元疲软及劳动力短缺，促使央行今年第三次加息。市场普遍预期未来可能还会进一步加息。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "2647a256ab55": {
+     "id": "2647a256ab55",
+     "title": "BOJ raises interest rates to 31-year high",
+     "zh": "日本央行加息至31年来最高水平",
+     "short": "日本央行加息创31年新高",
+     "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:03:46.000Z",
+     "sum": "日本央行宣布上调基准利率，利率水平攀升至31年来的最高点，标志着其超宽松货币政策的进一步逆转。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--daDBswtv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T030346Z_1_LYNXNPEMBH07T_RTROPTP_3_JAPAN-BOJ.JPG?itok=5keG2PR3",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "1429ef076b3b": {
+     "id": "1429ef076b3b",
+     "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+     "zh": "日本央行将加息至31年高位并暗示未来将进一步加息",
+     "short": "日本央行拟将利率升至新高",
+     "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-17T21:47:05.000Z",
+     "sum": "日本央行预计将政策利率上调至31年来的最高水平，并释放出未来继续加息的信号。不过，其政策利率与美联储的利率相比仍存在较大差距，这导致日元汇率依然面临被抛售的压力。此举标志着日本长期以来的超宽松货币政策持续走向正常化。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--_Cv-NTOZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T210202Z_2_LYNXNPEMBG279_RTROPTP_3_JAPAN-BOJ.JPG?itok=I11FRxG-",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "c4095078cece": {
+     "id": "c4095078cece",
+     "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+     "zh": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+     "short": "日经涨日元企稳",
+     "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:18:51.000Z",
+     "sum": "在日本央行宣布加息之后，日元汇率保持坚挺，东京股市日经指数进一步扩大涨幅。市场对央行货币政策正常化做出了积极反应，投资情绪受到提振。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "88a3096ae59c": {
+     "id": "88a3096ae59c",
+     "title": "Ringgit ends marginally lower despite BOJ’s hawkish stance",
+     "zh": "尽管日本银行态度鹰派，令吉微幅收低",
+     "short": "日银鹰派令吉微跌",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/ringgit-ends-marginally-lower-despite-boj-s-hawkish-stance",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-18T10:39:00.000Z"
+    },
+    "70eb8d6dd62e": {
+     "id": "70eb8d6dd62e",
+     "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
+     "zh": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
+     "short": "日央行加息金银齐挫",
+     "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-18T13:57:35.000Z",
+     "sum": "在日本央行宣布加息以及美元走强的双重打压下，贵金属市场遭遇抛售。国际现货黄金价格跌破每盎司3650美元，白银价格单日下跌2.5%。"
+    }
+   },
+   "name": "日本央行加息",
+   "en": "Bank of Japan interest rate hike",
+   "wiki": "Bank of Japan",
+   "cat": "finance",
+   "last": "2026-12-18T17:50:36.699Z",
+   "hidden": false,
+   "heat": {
+    "score": 2,
+    "sources": 4,
+    "stories": 6,
+    "gdelt": null,
+    "wiki": {
+     "title": "Bank of Japan",
+     "views": 137,
+     "ratio": 0.9
+    },
+    "at": "2026-12-18T18:01:01.768Z"
+   },
+   "short": "日本央行加息至1.5%",
+   "key": "日本央行加息至31年新高",
+   "overview": "日本央行以7票赞成、2票反对将政策利率上调25个基点至1.5%，创下31年来最高水平。此举旨在遏制通胀风险，推动货币政策正常化，消息公布后日经指数上涨，日元保持坚挺。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "3ebeb542-1",
+     "to": "3ebeb542-2",
+     "t": "日本央行加息25个基点至1.5%后，日经指数上涨且日元保持坚挺。"
+    }
+   ],
+   "img": {
+    "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+    "credit": "CNBC Asia",
+    "kind": "A"
+   }
+  },
+  {
+   "id": "5bd2d6d3",
+   "first": "2026-12-12T23:58:38.008Z",
+   "lines": [
+    {
+     "id": "5bd2d6d3-1",
+     "t": "胡塞武装发动新一轮袭击",
+     "ids": [
+      "9163a7c4a278",
+      "58dbfe4159c6"
+     ],
+     "w": {
+      "short": "胡塞武装发动新袭击",
+      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
+      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
+      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
+      "common": [
+       {
+        "t": "也门胡塞武装与政府军等爆发军事冲突。",
+        "src": [
+         "France 24",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
+        "src": "France 24"
+       },
+       {
+        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
+      },
+      "people": [],
+      "photo": "military conflict",
+      "per": [
+       {
+        "id": "9163a7c4a278",
+        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
+        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
+        "same": [
+         "胡塞武装袭击"
+        ],
+        "view": null
+       },
+       {
+        "id": "58dbfe4159c6",
+        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
+        "same": [
+         "军事冲突"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "44061251",
+     "v": 2,
+     "at": "2026-12-12T23:59:59.382Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-2",
+     "t": "中东局势缓和与油价下跌",
+     "ids": [
+      "6666f9c76375",
+      "c935f6d4d6f5"
+     ],
+     "w": {
+      "short": "中东局势有望缓和",
+      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
+      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
+      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
+      "common": [],
+      "single": [
+       {
+        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
+        "src": "BBC Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
+      },
+      "people": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot"
+      ],
+      "photo": "oil refinery",
+      "per": [
+       {
+        "id": "6666f9c76375",
+        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
+        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
+        "same": [
+         "油价下跌",
+         "中东缓和"
+        ],
+        "view": null
+       },
+       {
+        "id": "c935f6d4d6f5",
+        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
+        "same": [
+         "油价下跌"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "8cbd2e5a",
+     "v": 2,
+     "at": "2026-12-13T00:00:12.741Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-3",
+     "t": "中东油轮遇袭与航运油价影响",
+     "ids": [
+      "8de84418be7a",
+      "6da25ef97ab8",
+      "e7865b407316",
+      "45a01f6d7fdc"
+     ],
+     "w": {
+      "short": "中东油轮遇袭油价运费齐涨",
+      "key": "伊朗袭油轮推高国际油价运费",
+      "title": "中东多艘油轮连遭袭击推高供应风险 国际油价反弹且航运成本恐长期居高",
+      "summary": "中东地区在单日内发生至少8艘油轮遇袭事件，创下冲突爆发以来的最高纪录，导致霍尔木兹海峡及周边海域航运风险陡增。市场对原油供应中断的担忧推动国际油价强劲反弹，全周涨幅预计超过5%。分析机构与投行认为，随着袭击范围扩大与航运受阻，在冲突彻底平息前，全球油轮运费将持续居于高位。",
+      "common": [
+       {
+        "t": "伊朗在一天内袭击了中东地区至少8艘油轮，创下开战以来的单日最高纪录。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "油轮遇袭事件加剧了市场对原油供应中断的担忧，支撑国际油价大幅反弹且周涨幅超5%。",
+        "src": [
+         "Reuters",
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "针对商业油轮的袭击与干扰持续笼罩霍尔木兹海峡及周边海域，严重威胁原油海运通道安全。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "风险情报机构分析指出，12月以来逾半数袭击转移至霍尔木兹海峡之外，显示袭击范围正向外扩大。",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "高盛预计中东冲突平息前航运成本将保持高位，全球油轮运费或需到2027年船队调整后才逐步缓和。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": "在霍尔木兹海峡击中部分油轮的未知发射物具体来源与细节仍未完全查明。",
+      "impact": {
+       "my": "国际油价回升虽有助于提升马来西亚石油相关收入，但海运费上涨可能增加物价输入性通胀压力。",
+       "sea": "高度依赖中东石油进口的东南亚国家面临能源进口支出增加及供应链运费上升的双重挑战。",
+       "world": "全球关键能源海运咽喉风险激增，导致国际原油供应链受压并推高全球原油与海运综合成本。"
+      },
+      "people": [],
+      "photo": "oil tanker",
+      "per": [
+       {
+        "id": "45a01f6d7fdc",
+        "t": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+        "says": "中东油轮遇袭加剧了原油供应中断的忧虑，推动国际油价扩大涨幅。地缘政治紧张局势再度成为主导全球能源市场波动的关键因素。",
+        "same": [
+         "油轮遇袭",
+         "油价上涨",
+         "供应担忧"
+        ],
+        "view": null
+       },
+       {
+        "id": "8de84418be7a",
+        "t": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+        "says": "伊朗单日袭击至少8艘油轮创下纪录，袭击范围逐步延伸至海峡之外以施压商业航运。国际油价受到提振，布伦特原油价格稳步回升至每桶90美元附近。",
+        "same": [
+         "袭击8艘",
+         "油价上涨",
+         "海峡风险"
+        ],
+        "view": null
+       },
+       {
+        "id": "e7865b407316",
+        "t": "高盛：中东冲突结束前，航运成本将保持高位",
+        "says": "中东油轮遇袭促使油价单周劲升5%，有效油轮运力供给因冲突遭受限制。高盛预计在冲突全面解决之前，全球原油航运成本将持续高于历史平均水平。",
+        "same": [
+         "袭击8艘",
+         "周涨超5%",
+         "运费高企"
+        ],
+        "view": null
+       },
+       {
+        "id": "6da25ef97ab8",
+        "t": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+        "says": "油轮遇袭事件提振了原油市场情绪，为油价反弹提供了有力支撑，推动国际原油稳守在每桶80美元上方。",
+        "same": [
+         "油轮遇袭",
+         "油价反弹"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "7b4bed9e",
+     "v": 2,
+     "at": "2026-12-18T17:56:17.406Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "b081918192ac"
+   ],
+   "stories": {
+    "9163a7c4a278": {
+     "id": "9163a7c4a278",
+     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
+     "short": "胡塞武装袭沙特",
+     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-12T21:59:37.000Z",
+     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
+    },
+    "58dbfe4159c6": {
+     "id": "58dbfe4159c6",
+     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+     "short": "也门局势再度紧张",
+     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-11T12:58:21.000Z"
+    },
+    "6666f9c76375": {
+     "id": "6666f9c76375",
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
+     "short": "中东战局缓和油价大跌",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "finance",
+     "published": "2026-12-11T13:53:36.000Z",
+     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "c935f6d4d6f5": {
+     "id": "c935f6d4d6f5",
+     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
+     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+     "short": "纽约期油跌触76美元",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-11T13:06:02.000Z"
+    },
+    "b081918192ac": {
+     "id": "b081918192ac",
+     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
+     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
+     "short": "伊朗放假节约能源",
+     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-11T14:27:28.000Z"
+    },
+    "8de84418be7a": {
+     "id": "8de84418be7a",
+     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "zh": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+     "short": "油轮受袭油价坚挺",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T10:57:12.000Z",
+     "sum": "由于油轮袭击事件不断增加，市场对原油供应中断的担忧加剧，推动布伦特原油价格保持坚挺，并有望录得周线涨幅。袭击范围已超越霍尔木兹海峡，地缘政治风险持续对全球能源市场构成压力。投资者正密切关注中东局势对原油供应链的进一步冲击。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "6da25ef97ab8": {
+     "id": "6da25ef97ab8",
+     "title": "Above $80: Crude Oil holds firm as tanker attacks support recovery",
+     "zh": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+     "short": "油轮遇袭油价破80",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/crude-oil-holds-above-80-as-tanker-attacks-feed-a-recovery-202612181651",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-18T17:00:12.000Z",
+     "sum": "油轮遭遇袭击事件支撑了原油价格反弹，国际原油价格稳固在每桶80美元上方。"
+    },
+    "e7865b407316": {
+     "id": "e7865b407316",
+     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+     "zh": "高盛：中东冲突结束前，航运成本将保持高位",
+     "short": "航运成本料居高不下",
+     "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:37:49.000Z",
+     "sum": "高盛分析指出，在中东冲突彻底结束之前，全球航运成本预计将持续维持在高水平。地缘政治紧张局势对供应链造成的扰乱，直接推升了海运费用。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "45a01f6d7fdc": {
+     "id": "45a01f6d7fdc",
+     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+     "zh": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+     "short": "中东油轮遭袭油价涨",
+     "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-17T05:41:47.000Z",
+     "sum": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。地缘政治紧张局势再次成为影响能源市场的主导因素。"
+    }
+   },
+   "name": "中东冲突与油轮袭击",
+   "en": "Middle East tanker attacks oil prices",
+   "wiki": "Red Sea crisis",
+   "cat": "world",
+   "last": "2026-12-18T17:50:36.699Z",
+   "hidden": false,
+   "short": "中东冲突升级与油轮遭袭",
+   "key": "油轮遇袭致油价剧烈波动",
+   "overview": "也门胡塞武装与伊朗在多条战线发动新一轮袭击，单日更发生多艘油轮遇袭事件，导致霍尔木兹海峡航运风险飙升并推高国际油价，而部分政治变动则曾短暂引发局势缓和期望。",
+   "minorText": [
+    "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺"
+   ],
+   "links": [
+    {
+     "from": "5bd2d6d3-3",
+     "to": "5bd2d6d3-2",
+     "t": "油轮遇袭与供应担忧推动了国际油价的反弹，与局势缓和带来的油价下跌形成市场多空博弈"
+    }
+   ],
+   "img": {
+    "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+    "credit": "CNA Business",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 7,
+    "stories": 9,
+    "gdelt": null,
+    "wiki": {
+     "title": "Red Sea crisis",
+     "views": 501,
+     "ratio": 1.4
+    },
+    "at": "2026-12-18T18:01:34.752Z"
+   }
+  },
+  {
    "id": "28b7eb87",
    "first": "2026-12-17T23:31:37.492Z",
    "lines": [
     {
      "id": "28b7eb87-1",
-     "t": "联合国维和人员在叙利亚遭炮击身亡",
+     "t": "联合国维和人员在叙利亚遭袭身亡",
      "ids": [
       "8e92771ec266",
       "c8e9e707128a",
@@ -216,8 +1220,8 @@
      "sum": "大马武装部队总长证实，目前部署在黎巴嫩南部的马来西亚维和部队人员状况安全。面对当地局势动荡，军方已下令全体人员提高警惕以确保驻地安全。"
     }
    },
-   "name": "叙利亚维和人员遭袭身亡",
-   "en": "Syria UN peacekeepers killed attack",
+   "name": "叙利亚维和人员遭袭",
+   "en": "UN peacekeepers attacked Syria",
    "wiki": "United Nations Disengagement Observer Force",
    "cat": "world",
    "last": "2026-12-18T11:11:36.838Z",
@@ -242,7 +1246,7 @@
      "views": 614,
      "ratio": 4
     },
-    "at": "2026-12-18T11:24:05.695Z"
+    "at": "2026-12-18T17:59:52.161Z"
    }
   },
   {
@@ -1166,22 +2170,25 @@
     },
     {
      "id": "70789a2f-10",
-     "t": "黄仁勋国会听证会与芯片走私否认",
+     "t": "美国商务部听证会及芯片失窃案",
      "ids": [
       "bbe16debff5c",
       "29996264de06",
       "444fb4d4b81d",
       "20d7738e2d90",
-      "147fc0f59a71"
+      "147fc0f59a71",
+      "5bd5d55fcf61",
+      "341b19e5564a",
+      "dd0d30f8f98b"
      ],
      "w": {
-      "short": "黄仁勋听证会承认私事",
-      "key": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外籍人士有性关系。",
-      "title": "英伟达总裁黄仁勋国会听证会承认更多私事与芯片走私风波",
-      "summary": "英伟达总裁黄仁勋在一场闭门国会听证会上，承认自己与更多外籍人士有性关系，其中包括一名台湾女性。此事件与此前涉及疑似中国间谍爱丽丝·黄及芯片非法流入中国的指控交织，引发美国政坛与监管机构的密集审查。",
+      "short": "英伟达芯片走私与黄仁勋丑闻",
+      "key": "美官员与国会严查英伟达芯片外流及私情",
+      "title": "英伟达芯片涉走私中国引美政坛风暴 黄仁勋承认更多私情遭国会严审",
+      "summary": "英伟达总裁黄仁勋在国会闭门听证会上承认曾与更多外籍人士发生婚外关系，其涉嫌向中国转运芯片的客户新加坡美速公司亦正受美方调查。美国商务部长卢特尼克在听证会上警告，英伟达若未严格审查客户将面临巨额罚款，并主张司法部调查黄仁勋。美国参议院委员会已传唤英伟达董事长、总法律顾问及多名董事，全面质询其供应链监管与敏感技术出口问题。",
       "common": [
        {
-        "t": "黄仁勋承认与更多外籍人士有性关系",
+        "t": "英伟达总裁黄仁勋在国会闭门听证会上承认曾与包括一名台湾女性在内的更多外籍人士发生婚外关系。",
         "src": [
          "BBC Business",
          "Free Malaysia Today",
@@ -1189,201 +2196,151 @@
         ]
        },
        {
-        "t": "涉嫌将先进芯片走私至中国",
+        "t": "涉嫌向中国非法转运英伟达芯片的新加坡美速公司前主管黄乐与黄仁勋有染，正受到美国与新加坡当局调查。",
         "src": [
+         "BBC Business",
          "Free Malaysia Today",
          "TechCrunch",
+         "BBC 中文",
+         "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "黄仁勋及其发言人坚称其在2023年之后未再发生其他外籍外遇，且芯片外流并非源自英伟达或其直接客户。",
+        "src": [
+         "BBC Business",
+         "Free Malaysia Today",
          "BBC 中文"
+        ]
+       },
+       {
+        "t": "美国参议院扩大对芯片走私的调查，已传唤英伟达董事长、总法律顾问及多位董事会成员出席公开听证会与质询。",
+        "src": [
+         "TechCrunch",
+         "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "美国商务部长卢特尼克在听证会上警告，若英伟达未严格审查客户将面临巨额罚款，并主张司法部应调查黄仁勋。",
+        "src": [
+         "BBC Business",
+         "The Edge Malaysia"
         ]
        }
       ],
       "single": [
        {
-        "t": "美国商务部长在听证会上否认走私芯片并反击",
+        "t": "尽管面临国会严厉质询与监管调查压力，英伟达股价在听证会当天仍大幅上涨近12%。",
         "src": "BBC Business"
        },
        {
-        "t": "参议院委员会要求英伟达董事长等高层明年出席公开听证会",
-        "src": "TechCrunch"
+        "t": "英伟达此前已警告投资者，与台湾地区芯片可疑流动相关的潜在罚款可能构成重大实质性处罚。",
+        "src": "The Edge Malaysia"
        }
       ],
       "views": [],
-      "unknown": "这些额外性关系发生的具体时间点尚不清楚。",
+      "unknown": "黄仁勋与外籍人士发生婚外关系的具体时间线，以及英伟达董事会对涉及走私芯片客户的关联究竟知情多少仍有待厘清。",
       "impact": {
-       "my": null,
-       "sea": "新加坡公司Megaspeed因涉嫌将英伟达先进芯片走私至中国而正受到美国与新加坡当局调查。",
-       "world": "英伟达高管的私生活丑闻与芯片出口管控争议引发美国政坛震动，并面临多方监管机构与国会的持续调查。"
+       "my": "马来西亚作为半导体封测及数据中心重镇，若美国收紧出口审查与供应链溯源要求，或将增加本地科技企业的合规门槛与运营成本。",
+       "sea": "新加坡美速公司卷入英伟达芯片走私与间谍调查，料将促使东南亚数据中心与科技供应链面临更严苛的美国合规审查。",
+       "world": "全球人工智能半导体巨头卷入出口违规与政治风暴，或引发美国对尖端芯片走私启动更严厉的跨国司法调查与出口管制。"
       },
       "people": [
        "Jensen Huang",
-       "Alice Huang"
+       "Howard Lutnick"
       ],
       "photo": null,
       "per": [
        {
         "id": "bbe16debff5c",
         "t": "英伟达老板黄仁勋向美国国会议员承认与外国人有更多性接触",
-        "says": "英伟达老板黄仁勋在闭门听证会上承认有更多外遇，引发外界对他的进一步审视。",
+        "says": "黄仁勋在闭门听证会上承认曾与更多外籍人士有性接触，但他坚称2023年后未有外遇，且芯片外流并非源自英伟达或其直接客户。",
         "same": [
-         "承认外籍性关系"
+         "承认婚外关系",
+         "芯片流入中国",
+         "否认23年外遇"
         ],
         "view": null
        },
        {
         "id": "29996264de06",
         "t": "英伟达总裁黄仁勋在闭门听证会上承认更多私事",
-        "says": "黄仁勋在听证会上承认曾与一名台湾女性及其他外籍女性发生性关系，面临国会关于前后证词是否矛盾的审查。",
+        "says": "黄仁勋在国会承认与台湾等外籍女性有染，同时纽约州总检察长正对其私情及芯片涉嫌走私到中国一事展开深入调查。",
         "same": [
-         "承认外籍性关系",
-         "芯片走私中国"
+         "承认婚外关系",
+         "涉及台湾女性",
+         "芯片走私调查"
         ],
         "view": null
        },
        {
         "id": "444fb4d4b81d",
         "t": "美国商务部长在激烈听证会上否认走私芯片",
-        "says": "美国商务部长在听证会上否认对芯片走私负有责任，并要求对英伟达总裁展开调查。",
+        "says": "美国商务部长卢特尼克在参议院否认对芯片走私负有责任，并要求司法部调查英伟达总裁黄仁勋。",
         "same": [
-         "芯片走私中国"
+         "否认走私责任",
+         "司法调查黄仁勋",
+         "芯片流入中国"
         ],
         "view": null
        },
        {
         "id": "20d7738e2d90",
         "t": "英伟达董事会被要求明年就芯片走私问题出席公开听证会",
-        "says": "参议院委员会要求英伟达董事长及相关委员会成员出席明年1月的公开听证会，以解答芯片走私相关问题。",
+        "says": "美国参议院跨党派领导层致函传唤英伟达董事长及多位董事会成员，要求就尖端芯片走私至中国问题出席公开听证会。",
         "same": [
-         "芯片走私中国"
+         "参院传唤董事",
+         "芯片走私调查",
+         "美速涉嫌走私"
         ],
         "view": null
        },
        {
         "id": "147fc0f59a71",
         "t": "英伟达总裁黄仁勋国会承认涉多起婚外关系 芯片出口再受关注",
-        "says": "黄仁勋在机密听证会中承认与多位外籍人士有性关系，丑闻导致公司陷入动荡并引发出口监管质疑。",
+        "says": "黄仁勋在国会证实除黄乐外还曾与台湾女性有染，其私情与涉嫌走私芯片的新加坡美速公司调查交织，引发政坛对敏感技术出口的严查。",
         "same": [
-         "承认外籍性关系",
-         "芯片走私中国"
+         "承认婚外关系",
+         "涉及台湾女性",
+         "美速涉嫌走私"
         ],
         "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "f9ada094",
-     "v": 2,
-     "at": "2026-12-17T23:31:42.136Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "70789a2f-11",
-     "t": "英伟达芯片失窃案与合规调查",
-     "ids": [
-      "5bd5d55fcf61",
-      "341b19e5564a",
-      "dd0d30f8f98b"
-     ],
-     "w": {
-      "short": "英伟达面临合规调查与芯片失窃",
-      "key": "英伟达卷入合规调查与多起芯片盗窃案，面临严厉审视。",
-      "title": "英伟达陷芯片失窃案与合规调查，面临罚款风险与供应链审视",
-      "summary": "英伟达近期因芯片走私与合规问题遭到美国官员的严厉审视，若未能严格监管客户可能面临巨额罚款。同时，台湾鸿海及美国加州均爆出英伟达芯片失窃与走私事件，凸显高价值计算硬件成为犯罪团伙的目标。供应链安全与出口管制合规正为这家图形芯片巨头带来巨大压力。",
-      "common": [
-       {
-        "t": "英伟达面临合规调查",
-        "src": [
-         "The Edge Malaysia",
-         "The Straits Times"
-        ]
        },
-       {
-        "t": "芯片可能被走私到中国",
-        "src": [
-         "The Edge Malaysia",
-         "The Straits Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "美国商务部长警告若未严格审查客户英伟达将面临巨额罚款。",
-        "src": "The Edge Malaysia"
-       },
-       {
-        "t": "台湾鸿海旗下公司近百枚芯片被窃并运往港中两地，正配合警方调查。",
-        "src": "The Straits Times"
-       },
-       {
-        "t": "加州警方近期追回价值超2亿美元被盗英伟达芯片，嫌疑人被控重罪。",
-        "src": "爱范儿"
-       }
-      ],
-      "views": [],
-      "unknown": "目前警方尚未公布加州被盗芯片的具体型号及数量，且奥克兰警方仍在调查8月份失踪的硬件是否与近期案件有关联。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球人工智能芯片供应链与物流安全受到严峻考验，相关科技巨头面临更严格的出口管制合规压力。"
-      },
-      "people": [
-       "Jensen Huang",
-       "Howard Lutnick"
-      ],
-      "photo": "container truck",
-      "per": [
        {
         "id": "5bd5d55fcf61",
         "t": "美国商务部长警告：若审查不力英伟达将面临巨额罚款",
-        "says": "美国商务部长霍华德·卢特尼克表示，若英伟达未能严格审查客户，可能面临民事或刑事责任及巨额罚款。他还指出，首席执行官黄仁勋与涉嫌走私芯片公司的前高管之间的私人关系值得调查。",
+        "says": "美国商务部长警告英伟达若未对客户严格审查导致芯片外流将面临巨额罚款，参议院领导层已传唤英伟达多位高管协助调查。",
         "same": [
-         "面临合规调查",
-         "芯片流向中国"
+         "面临巨额罚款",
+         "参院传唤董事",
+         "美速涉嫌走私"
         ],
         "view": null
        },
        {
         "id": "341b19e5564a",
         "t": "鸿海配合调查英伟达芯片失窃案",
-        "says": "台湾鸿海表示正全力配合警方对旗下英伟达芯片失窃并运往中国大陆与香港事件的调查，涉案员工已被解雇。英伟达此前也披露正审查台湾地区的交付以确保合规。",
-        "same": [
-         "面临合规调查",
-         "芯片流向中国"
-        ],
+        "says": "该报道仅有标题，未提供正文内容。",
+        "same": [],
         "view": null
        },
        {
         "id": "dd0d30f8f98b",
         "t": "英伟达高端芯片一年遭窃两次 涉案金额超13亿人民币",
-        "says": "加州警方近期成功拦截并追回了一批零售价值超2亿美元的被盗英伟达芯片，逮捕了相关嫌疑人。报告显示企业级计算硬件已成为有组织犯罪团伙的重点盗窃目标。",
+        "says": "该报道仅有标题，未提供正文内容。",
         "same": [],
         "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "9a130f4a",
+     "loose": false,
+     "sig": "3e8ebbca",
      "v": 2,
-     "at": "2026-12-18T11:14:43.182Z",
+     "at": "2026-12-18T17:52:11.064Z",
      "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
-        "kind": "B",
-        "person": "Jensen Huang"
-       },
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Howard Lutnick"
-       }
-      ]
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
      }
     }
    ],
@@ -1929,33 +2886,35 @@
      "published": "2026-12-17T20:52:29.000Z"
     }
    },
-   "name": "谷歌隐私诉讼达成和解",
-   "en": "Google privacy settlement AI lawsuit",
-   "wiki": "Google",
+   "name": "英伟达芯片失窃与走私风波",
+   "en": "Nvidia chip theft smuggling hearing",
+   "wiki": "Nvidia",
    "cat": "tech",
    "last": "2026-12-18T11:11:36.838Z",
    "hidden": false,
-   "short": "人工智能发展与监管",
-   "key": "全球股市受人工智能担忧拖累，各国加强监管与安全防范",
-   "overview": "受人工智能板块融资担忧及美联储政策影响，全球股市近期出现抛售潮；同时，英伟达采取新规防范芯片走私，多国政要与监管机构则加码人工智能安全、监管及强制性测试。",
+   "short": "英伟达芯片走私与调查风波",
+   "key": "英伟达芯片涉走私引调查，收紧云端管控",
+   "overview": "英伟达尖端芯片涉嫌走私中国遭美方调查与国会听证，黄仁勋配合质询，公司收紧云系统管控，全球人工智能市场与监管亦受震荡。",
    "minorText": [
-    "亚洲股市延续跌势，受人工智能忧虑及油价拖累",
-    "人工智能板块忧虑拖累亚洲股市延续跌势",
-    "亚洲股市动荡，英伟达危机考验人工智能热潮",
-    "受英伟达暴跌与美联储忧虑拖累，Nifty指数关注26000点",
-    "人工智能作弊频发促使韩国重新设计国家考试",
-    "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论"
+    "亚洲股市受人工智能前景担忧与油价拖累延续跌势。",
+    "投资者对人工智能板块的忧虑令亚洲股市持续承压。",
+    "亚洲股市震荡，英伟达风波考验市场对人工智能的热情。",
+    "受英伟达股价下挫与美联储政策担忧拖累，印度股市关键指数承压。",
+    "人工智能作弊频发促使韩国重新设计国家考试机制。",
+    "巴黎圣母院新彩绘玻璃遭人工智能图像篡改引发阴谋论。",
+    "前研究人员指控开放人工智能与Anthropic为争夺先机放松安全标准。",
+    "卢比尔公开力挺陷入调查困境的英伟达总裁黄仁勋。"
    ],
    "links": [
     {
-     "from": "70789a2f-1",
-     "to": "70789a2f-3",
-     "t": "股市抛售与亚洲股市受限均源于对人工智能板块前景和融资的担忧"
+     "from": "70789a2f-2",
+     "to": "70789a2f-10",
+     "t": "英伟达推出防走私新规以回应国会对芯片非法转移中国的调查"
     },
     {
-     "from": "70789a2f-7",
-     "to": "70789a2f-1",
-     "t": "人工智能高耗能及能源供应紧张引发了经济学家对全球经济与股市的警告"
+     "from": "70789a2f-10",
+     "to": "70789a2f-2",
+     "t": "国会听证会与商务部针对芯片走私施压英伟达严审客户与供应链"
     }
    ],
    "img": {
@@ -1969,548 +2928,11 @@
     "stories": 46,
     "gdelt": null,
     "wiki": {
-     "title": "Google",
-     "views": 19118,
-     "ratio": 1
+     "title": "Nvidia",
+     "views": 8201,
+     "ratio": 1.1
     },
-    "at": "2026-12-18T11:24:23.211Z"
-   }
-  },
-  {
-   "id": "a2dfb43c",
-   "first": "2026-12-18T11:11:36.838Z",
-   "lines": [
-    {
-     "id": "a2dfb43c-1",
-     "t": "国会压倒性推翻特朗普法案否决",
-     "ids": [
-      "4d633025f791",
-      "ad9c012844f5",
-      "0e52df884ffc",
-      "fbdfa433ac55",
-      "4e8fcfb5ffa8"
-     ],
-     "w": {
-      "short": "美国国会推翻否决",
-      "key": "国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
-      "title": "美国国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
-      "summary": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决。特朗普此前以隐私和法律风险等理由进行否决，而议员和公众则主张公开更多档案。这次罕见的国会行动引发政坛震动，后续可能面临法律挑战。",
-      "common": [
-       {
-        "t": "参众两院以压倒性多数跨党派推翻否决",
-        "src": [
-         "France 24",
-         "Free Malaysia Today",
-         "BBC 中文",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "法案旨在公开爱泼斯坦案剩余档案",
-        "src": [
-         "France 24",
-         "Free Malaysia Today",
-         "BBC 中文",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "特朗普此前以隐私和法律风险等理由进行否决",
-        "src": [
-         "France 24",
-         "Free Malaysia Today",
-         "BBC 中文"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "民主党众议员亚历山大·奥卡西奥-科尔特斯指控特朗普因自己被列入调查材料而试图逃避审查",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "司法部长托德·布兰奇暗示可能会提出法律挑战以阻止法案实施",
-        "src": "BBC 中文"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "BBC 中文"
-        ],
-        "t": "特朗普否决法案是因为害怕档案里藏着对自己不利的内容，且站在了公众意见的对立面。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today",
-         "BBC 中文"
-        ],
-        "t": "特朗普主张该立法侵犯了受害者、联邦官員和证人的宪法权利，并认为这是浪费政府资源。"
-       }
-      ],
-      "unknown": "目前尚不确定司法部长后续发起的法律战将如何发展及能否成功阻止法案实施。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美国国会罕见跨党派推翻总统否决，凸显华盛顿权力平衡的转变及对美政坛后续走向的影响。"
-      },
-      "people": [
-       "Donald Trump",
-       "Jeffrey Epstein"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "4d633025f791",
-        "t": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
-        "says": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。",
-        "same": [
-         "国会推翻否决",
-         "公开档案"
-        ],
-        "view": null
-       },
-       {
-        "id": "ad9c012844f5",
-        "t": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
-        "says": "美国总统特朗普在截止日期前否决了旨在公开更多爱泼斯坦文件的法案，随后国会以压倒性票数推翻了该否决。",
-        "same": [
-         "国会推翻否决",
-         "公开档案"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "0e52df884ffc",
-        "t": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
-        "says": "美国参众两院罕见跨党派联手，以压倒性多数推翻了特朗普对爱泼斯坦案档案公开法案的否决。",
-        "same": [
-         "国会推翻否决",
-         "公开档案"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "fbdfa433ac55",
-        "t": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
-        "says": "美国国会压倒性推翻了特朗普关于爱泼斯坦案的否决。",
-        "same": [
-         "国会推翻否决"
-        ],
-        "view": null
-       },
-       {
-        "id": "4e8fcfb5ffa8",
-        "t": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
-        "says": "民主党议员谴责特朗普对爱泼斯坦案法案的否决，并誓言且成功以跨党派支持推翻了该否决。",
-        "same": [
-         "国会推翻否决",
-         "公开档案"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "d8274588",
-     "v": 2,
-     "at": "2026-12-18T11:14:23.516Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-      "credit": "BBC 中文",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "4d633025f791": {
-     "id": "4d633025f791",
-     "title": "US Congress override veto of Epstein bill",
-     "zh": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
-     "short": "美国国会推翻特朗普否决",
-     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-17T21:59:01.000Z",
-     "sum": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。这是由本党控制的国会罕见地对特朗普投下的反对票，引发政坛震动。该法案旨在公开案件的剩余文件，尽管特朗普此前以隐私和法律风险为由进行否决。"
-    },
-    "ad9c012844f5": {
-     "id": "ad9c012844f5",
-     "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
-     "zh": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
-     "short": "特朗普否决涉案文件法案",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-17T05:49:43.000Z",
-     "sum": "美国总统特朗普在最后关头动用总统否决权，否决了一项要求公开已故性犯罪者爱泼斯坦相关档案的透明度法案。此前该法案在众议院和参议院分别以压倒性多数和全票通过。此举引发了白宫与国会 lawmakers 之间的潜在对立。"
-    },
-    "0e52df884ffc": {
-     "id": "0e52df884ffc",
-     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-     "zh": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
-     "short": "美两党推翻案情否决",
-     "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-12-18T03:35:12.000Z"
-    },
-    "fbdfa433ac55": {
-     "id": "fbdfa433ac55",
-     "title": "US Congress overrides Trump’s Epstein veto in humiliating rebuke",
-     "zh": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
-     "short": "国会推翻特朗普否决",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-17T21:28:00.000Z"
-    },
-    "4e8fcfb5ffa8": {
-     "id": "4e8fcfb5ffa8",
-     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-     "zh": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
-     "short": "美民主党誓推翻否决",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-17T16:27:32.000Z"
-    }
-   },
-   "name": "美国国会推翻爱泼斯坦案否决",
-   "en": "Epstein veto override US Congress",
-   "wiki": "Jeffrey Epstein",
-   "cat": "world",
-   "last": "2026-12-18T11:11:36.838Z",
-   "hidden": false,
-   "short": "国会推翻爱泼斯坦案否决",
-   "key": "国会跨党派压倒性推翻特朗普否决",
-   "overview": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决，引发政坛震动并可能面临后续法律挑战。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-    "credit": "BBC 中文",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 3,
-    "sources": 4,
-    "stories": 5,
-    "gdelt": null,
-    "wiki": {
-     "title": "Jeffrey Epstein",
-     "views": 34146,
-     "ratio": 3.7
-    },
-    "at": "2026-12-18T11:26:01.304Z"
-   }
-  },
-  {
-   "id": "3ebeb542",
-   "first": "2026-12-18T11:11:36.838Z",
-   "lines": [
-    {
-     "id": "3ebeb542-1",
-     "t": "日本央行加息至31年来新高",
-     "ids": [
-      "dcd6a6f306e6",
-      "2647a256ab55",
-      "1429ef076b3b"
-     ],
-     "w": {
-      "short": "日本央行升息至31年新高",
-      "key": "日本升息至1.5%创31年新高",
-      "title": "日本央行升息25基点至1.5% 创31年来新高以遏制通胀",
-      "summary": "日本央行周五以7票赞成、2票反对的结果，决定将政策利率上调25个基点至1.5%，创下31年来的最高水平。此次加息符合市场预期，主要由于通胀持续攀升，且能源成本、弱势日元及人工智能相关需求加剧了物价上行压力。虽然日本央行持续推进货币政策正常化，但与美联储利率仍存差距，日元走势依然备受关注。",
-      "common": [
-       {
-        "t": "日本央行将政策利率上调25个基点至1.5%，达到31年来的最高水平。",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "央行政策委员会以7票对2票通过了升息决定，委员浅田统一郎与佐藤绫野投下反对票。",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "本次加息举措符合市场普遍预期，主因是通胀持续存在超越2%目标的风险。",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "中东局势以及人工智能需求带来的物价压力被列为推动通胀走高的重要因素。",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "日本11月核心通胀率升至2.6%，能源价格同比飙升7.7%成为最大通胀推手。",
-        "src": "CNBC Asia"
-       },
-       {
-        "t": "加息公布后，日经225指数上涨1.17%，日元兑美元汇率升至161.06。",
-        "src": "CNBC Asia"
-       },
-       {
-        "t": "日本利率仍大幅低于美联储4.00%至4.25%的水平，导致日元持续面临抛售贬值压力。",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [],
-      "unknown": "日本央行行长植田和男在记者会上的表态以及未来升息的具体路径与节奏仍有待观察。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "日美利差依然明显，全球资本流向与日元利差交易可能面临持续调整。"
-      },
-      "people": [
-       "Kazuo Ueda"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "dcd6a6f306e6",
-        "t": "日本央行加息至31年来新高，核心通胀率持续攀升",
-        "says": "日本央行加息25个基点至1.5%创31年新高，核心通胀升至2.6%，能源和大宗商品价格推升物价压力。加息后日经指数上涨，日元对美元在161关口波动。",
-        "same": [
-         "加息至1.5%",
-         "创31年新高",
-         "7对2通过",
-         "中东及人工智能"
-        ],
-        "view": null
-       },
-       {
-        "id": "2647a256ab55",
-        "t": "日本央行加息至31年来最高水平",
-        "says": "日本央行以7比2的投票结果升息25个基点至1.5%，浅田与佐藤两位委员反对，行长植田和男定于下午召开记者会阐述决定。",
-        "same": [
-         "加息至1.5%",
-         "创31年新高",
-         "7对2通过"
-        ],
-        "view": null
-       },
-       {
-        "id": "1429ef076b3b",
-        "t": "日本央行将加息至31年高位并暗示未来将进一步加息",
-        "says": "日本央行将利率上调至1.5%以压制通胀，但因利率仍大幅低于美联储，日元汇率依旧承受贬值压力，市场预测央行明年将继续加息。",
-        "same": [
-         "加息至1.5%",
-         "创31年新高",
-         "中东及人工智能"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "30e2574f",
-     "v": 2,
-     "at": "2026-12-18T11:15:44.423Z",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "3ebeb542-2",
-     "t": "加息后日经指数上涨与日元坚挺",
-     "ids": [
-      "c4095078cece",
-      "88a3096ae59c"
-     ],
-     "w": {
-      "short": "日本央行加息",
-      "key": "日本央行加息至1.5%创31年新高，日股上涨而令吉微幅收低。",
-      "title": "日本央行加息至31年新高，日股上涨与令吉表现备受关注",
-      "summary": "日本央行宣布将政策利率上调25个基点至1.5%的31年高位，消息公布后日经指数上涨，日元保持坚挺。另一方面，令吉在区域货币中微幅收低，但大马经济基本面表现良好。市场同时关注美联储动向及未来利率走势。",
-      "common": [
-       {
-        "t": "日本央行宣布加息",
-        "src": [
-         "CNA Business",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "日经指数收盘上涨1.2%至60,482.35点",
-        "src": "CNA Business"
-       },
-       {
-        "t": "令吉对美元及主要货币微幅收低",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "日本央行行长植田和男语气审慎，未释放更强烈的鹰派信号，导致部分市场人士感到失望。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "日本银行保持鹰派货币政策立场，对美元形成压力。"
-       }
-      ],
-      "unknown": "目前尚不确定日本央行未来是否会继续以每季度一次的步伐持续加息，或是跟随美联储的动向调整政策。",
-      "impact": {
-       "my": "令吉对日元及美元等主要货币微幅收低，但我国经济表现良好且通胀率维持稳定。",
-       "sea": "令吉对多数东盟邻国货币如印尼盾和新加坡元走弱，但对泰铢则有所上升。",
-       "world": "日本央行加息至31年新高，影响全球主要货币走势及股市表现。"
-      },
-      "people": [
-       "Kazuo Ueda",
-       "Afzanizam Rashid"
-      ],
-      "photo": "stock market chart",
-      "per": [
-       {
-        "id": "c4095078cece",
-        "t": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
-        "says": "日本央行将政策利率上调25个基点至1.5%，日经指数收盘上涨1.2%，日元保持坚挺。",
-        "same": [
-         "日本央行加息"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "88a3096ae59c",
-        "t": "尽管日本银行态度鹰派，令吉微幅收低",
-        "says": "尽管日本银行采取鹰派立场，令吉今日对美元及部分主要货币仍微幅收低，但大马经济表现良好。",
-        "same": [
-         "日本央行加息"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "89026551",
-     "v": 2,
-     "at": "2026-12-18T11:18:44.173Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "dcd6a6f306e6": {
-     "id": "dcd6a6f306e6",
-     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-     "zh": "日本央行加息至31年来新高，核心通胀率持续攀升",
-     "short": "日本央行加息至新高",
-     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-     "source": "CNBC Asia",
-     "cat": "finance",
-     "published": "2026-12-18T03:58:03.000Z",
-     "sum": "日本央行宣布将基准利率上调至1.5%，创下31年来的最高水平。由于核心通胀率与整体物价上涨，加上日元疲软及劳动力短缺，促使央行今年第三次加息。市场普遍预期未来可能还会进一步加息。",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    "2647a256ab55": {
-     "id": "2647a256ab55",
-     "title": "BOJ raises interest rates to 31-year high",
-     "zh": "日本央行加息至31年来最高水平",
-     "short": "日本央行加息创31年新高",
-     "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:03:46.000Z",
-     "sum": "日本央行宣布上调基准利率，利率水平攀升至31年来的最高点，标志着其超宽松货币政策的进一步逆转。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--daDBswtv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T030346Z_1_LYNXNPEMBH07T_RTROPTP_3_JAPAN-BOJ.JPG?itok=5keG2PR3",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "1429ef076b3b": {
-     "id": "1429ef076b3b",
-     "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-     "zh": "日本央行将加息至31年高位并暗示未来将进一步加息",
-     "short": "日本央行拟将利率升至新高",
-     "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-17T21:47:05.000Z",
-     "sum": "日本央行预计将政策利率上调至31年来的最高水平，并释放出未来继续加息的信号。不过，其政策利率与美联储的利率相比仍存在较大差距，这导致日元汇率依然面临被抛售的压力。此举标志着日本长期以来的超宽松货币政策持续走向正常化。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--_Cv-NTOZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T210202Z_2_LYNXNPEMBG279_RTROPTP_3_JAPAN-BOJ.JPG?itok=I11FRxG-",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "c4095078cece": {
-     "id": "c4095078cece",
-     "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
-     "zh": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
-     "short": "日经涨日元企稳",
-     "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:18:51.000Z",
-     "sum": "在日本央行宣布加息之后，日元汇率保持坚挺，东京股市日经指数进一步扩大涨幅。市场对央行货币政策正常化做出了积极反应，投资情绪受到提振。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "88a3096ae59c": {
-     "id": "88a3096ae59c",
-     "title": "Ringgit ends marginally lower despite BOJ’s hawkish stance",
-     "zh": "尽管日本银行态度鹰派，令吉微幅收低",
-     "short": "日银鹰派令吉微跌",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/ringgit-ends-marginally-lower-despite-boj-s-hawkish-stance",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-18T10:39:00.000Z"
-    }
-   },
-   "name": "日本央行加息至31年新高",
-   "en": "Bank of Japan rate hike record high",
-   "wiki": "Bank of Japan",
-   "cat": "finance",
-   "last": "2026-12-18T11:11:36.838Z",
-   "hidden": false,
-   "heat": {
-    "score": 1,
-    "sources": 3,
-    "stories": 5,
-    "gdelt": null,
-    "wiki": {
-     "title": "Bank of Japan",
-     "views": 137,
-     "ratio": 0.9
-    },
-    "at": "2026-12-18T11:26:49.428Z"
+    "at": "2026-12-18T18:00:28.778Z"
    }
   },
   {
@@ -3108,7 +3530,7 @@
      "views": 23218,
      "ratio": 0.6
     },
-    "at": "2026-12-18T11:25:10.998Z"
+    "at": "2026-12-18T18:01:18.264Z"
    }
   },
   {
@@ -4111,252 +4533,6 @@
      "ratio": 0.9
     },
     "at": "2026-12-17T00:56:58.344Z"
-   }
-  },
-  {
-   "id": "5bd2d6d3",
-   "first": "2026-12-12T23:58:38.008Z",
-   "lines": [
-    {
-     "id": "5bd2d6d3-1",
-     "t": "胡塞武装发动新一轮袭击",
-     "ids": [
-      "9163a7c4a278",
-      "58dbfe4159c6"
-     ],
-     "w": {
-      "short": "胡塞武装发动新袭击",
-      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
-      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
-      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
-      "common": [
-       {
-        "t": "也门胡塞武装与政府军等爆发军事冲突。",
-        "src": [
-         "France 24",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
-        "src": "France 24"
-       },
-       {
-        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
-      },
-      "people": [],
-      "photo": "military conflict",
-      "per": [
-       {
-        "id": "9163a7c4a278",
-        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
-        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
-        "same": [
-         "胡塞武装袭击"
-        ],
-        "view": null
-       },
-       {
-        "id": "58dbfe4159c6",
-        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
-        "same": [
-         "军事冲突"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "44061251",
-     "v": 2,
-     "at": "2026-12-12T23:59:59.382Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-2",
-     "t": "中东局势缓和与油价下跌",
-     "ids": [
-      "6666f9c76375",
-      "c935f6d4d6f5"
-     ],
-     "w": {
-      "short": "中东局势有望缓和",
-      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
-      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
-      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
-      "common": [],
-      "single": [
-       {
-        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
-        "src": "BBC Business"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
-      },
-      "people": [
-       "Benjamin Netanyahu",
-       "Gadi Eisenkot"
-      ],
-      "photo": "oil refinery",
-      "per": [
-       {
-        "id": "6666f9c76375",
-        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
-        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
-        "same": [
-         "油价下跌",
-         "中东缓和"
-        ],
-        "view": null
-       },
-       {
-        "id": "c935f6d4d6f5",
-        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
-        "same": [
-         "油价下跌"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "8cbd2e5a",
-     "v": 2,
-     "at": "2026-12-13T00:00:12.741Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "b081918192ac"
-   ],
-   "stories": {
-    "9163a7c4a278": {
-     "id": "9163a7c4a278",
-     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
-     "short": "胡塞武装袭沙特",
-     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-12T21:59:37.000Z",
-     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
-    },
-    "58dbfe4159c6": {
-     "id": "58dbfe4159c6",
-     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-     "short": "也门局势再度紧张",
-     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-11T12:58:21.000Z"
-    },
-    "6666f9c76375": {
-     "id": "6666f9c76375",
-     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
-     "short": "中东战局缓和油价大跌",
-     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC Business",
-     "cat": "finance",
-     "published": "2026-12-11T13:53:36.000Z",
-     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    "c935f6d4d6f5": {
-     "id": "c935f6d4d6f5",
-     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
-     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-     "short": "纽约期油跌触76美元",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
-     "source": "www.tmgm.com",
-     "cat": "finance",
-     "published": "2026-12-11T13:06:02.000Z"
-    },
-    "b081918192ac": {
-     "id": "b081918192ac",
-     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
-     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
-     "short": "伊朗放假节约能源",
-     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-11T14:27:28.000Z"
-    }
-   },
-   "name": "中东冲突与胡塞武装袭",
-   "en": "Yemen Houthi attack Middle East conflict",
-   "wiki": "Red_Sea_crisis",
-   "cat": "world",
-   "last": "2026-12-12T23:58:38.009Z",
-   "hidden": false,
-   "short": "中东冲突与胡塞武装袭",
-   "key": "胡塞武装持续袭击，中东局势影响油价",
-   "overview": "也门胡塞武装发动新一轮袭击加剧人道危机，同时美国国会与以色列政坛变动引发局势缓和预期，导致国际油价急挫至8月以来新低。",
-   "minorText": [
-    "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺"
-   ],
-   "links": [
-    {
-     "from": "5bd2d6d3-2",
-     "to": "5bd2d6d3-1",
-     "t": "美联储紧缩预期与中东降温导致纽约原油跌至76美元"
-    }
-   ],
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Protesting_against_the_ongoing_Saudi_air_strikes_in_Yemen_and_Britain%27s_complicity.jpg/960px-Protesting_against_the_ongoing_Saudi_air_strikes_in_Yemen_and_Britain%27s_complicity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Alisdare Hickson · Wikimedia Commons · CC BY-SA 4.0",
-    "kind": "B"
-   },
-   "heat": {
-    "score": 2,
-    "sources": 4,
-    "stories": 5,
-    "gdelt": null,
-    "wiki": {
-     "title": "Red_Sea_crisis",
-     "views": 350,
-     "ratio": 1
-    },
-    "at": "2026-12-15T16:52:30.495Z"
    }
   },
   {
@@ -22783,5 +22959,5 @@
    }
   }
  ],
- "updated": "2026-12-18T11:26:49.428Z"
+ "updated": "2026-12-18T18:01:34.753Z"
 }
