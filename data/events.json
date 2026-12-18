@@ -6,58 +6,84 @@
    "lines": [
     {
      "id": "28b7eb87-1",
-     "t": "联合国人员遭袭身亡",
+     "t": "联合国维和人员在叙利亚遭炮击身亡",
      "ids": [
       "8e92771ec266",
       "c8e9e707128a",
       "42ff0b187c3a",
-      "c21e82b35801"
+      "c21e82b35801",
+      "f4059208f5eb"
      ],
      "w": {
-      "short": "联合国维和人员在叙遭袭",
-      "key": "以色列炮击叙利亚南部联合国设施致尼泊尔维和人员死伤",
-      "title": "叙利亚联合国维和人员遭袭身亡，多方谴责并要求彻查",
-      "summary": "以色列在叙利亚南部的炮击误击了联合国设施，导致数名尼泊尔维和人员身亡及受伤。以色列政府对此表达深切遗憾并宣布展开调查，事件引发尼泊尔及国际社会的强烈谴责与关注。联合国安理会也将就相关任务授权进行投票。",
+      "short": "以炮击叙维和营地致4死",
+      "key": "以炮击叙维和基地4死",
+      "title": "以色列炮击叙利亚境内联合国设施 4名尼泊尔籍维和人员丧生",
+      "summary": "以色列军方炮火击中叙利亚南部戈兰高地附近的联合国维和营地，造成4名尼泊尔籍维和人员死亡，另有多人受伤。以色列政府对此表示遗憾并坚称是意外误击，已下令展开调查。尼泊尔政府则严厉谴责该袭击严重违反国际法，大马武装部队也已下令驻黎巴嫩维和部队提高戒备。",
       "common": [
        {
-        "t": "以色列炮击叙利亚导致联合国设施受损",
+        "t": "以色列炮击叙利亚境内的联合国设施，导致4名尼泊尔籍维和人员丧生。",
         "src": [
          "BBC World",
          "The Straits Times",
-         "Al Jazeera"
+         "Free Malaysia Today"
         ]
        },
        {
-        "t": "多名来自尼泊尔的联合国维和人员死伤",
+        "t": "事件造成超过10名维和人员受伤，部分伤者被送往以色列境内医院接受治疗。",
         "src": [
          "BBC World",
-         "The Straits Times"
+         "The Straits Times",
+         "Free Malaysia Today"
         ]
        },
        {
-        "t": "以色列军方对误击表示遗憾并承诺调查",
+        "t": "以色列军方声称该袭击为无意造成的误击，并宣布将对事件展开彻底调查。",
         "src": [
          "BBC World",
-         "The Straits Times"
+         "The Straits Times",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "尼泊尔政府强烈谴责该起致命袭击，指责其严重违反国际法和联合国宪章原则。",
+        "src": [
+         "BBC World",
+         "The Straits Times",
+         "Free Malaysia Today"
         ]
        }
       ],
       "single": [
        {
-        "t": "尼泊尔总理称袭击不可接受并严厉谴责",
-        "src": "BBC World"
-       },
-       {
-        "t": "联合国安理会将投票决定任务授权延长",
+        "t": "袭击事件发生在联合国安理会就维和任务续期表决的前一天，引发对该任务未来的质疑。",
         "src": "Al Jazeera"
        }
       ],
-      "views": [],
-      "unknown": "目前关于事件的具体细节以及伤亡人员的全面善后工作仍在收集中。",
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC World",
+         "The Straits Times",
+         "Free Malaysia Today"
+        ],
+        "t": "以色列军方和政府认为这是一次意外的无意误击，对造成的人员伤亡表示深切遗憾。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World",
+         "The Straits Times",
+         "Free Malaysia Today"
+        ],
+        "t": "尼泊尔及叙利亚方面认为袭击不可接受且属于针对性攻击，是严重违反国际法的恶劣行为。"
+       }
+      ],
+      "unknown": "以色列炮击导致维和设施受创的具体原因及详细调查结果目前尚未公布。",
       "impact": {
-       "my": null,
+       "my": "在黎巴嫩南部执行任务的马来西亚维和部队（Malbatt）全员平安，但已接获指令提高戒备级别以防突发变数。",
        "sea": null,
-       "world": "突发维和人员伤亡事件引发国际社会对叙利亚局势及联合国维和任务安全的高度关注。"
+       "world": "联合国维和人员安全保障机制受到严重挑战，并可能影响安理会关于叙利亚缓冲区维和任务的授权决议。"
       },
       "people": [
        "António Guterres",
@@ -68,48 +94,66 @@
        {
         "id": "8e92771ec266",
         "t": "古特雷斯称两名联合国维和人员在叙利亚南部遭以色列炮击身亡",
-        "says": "以色列炮击叙利亚南部导致尼泊尔维和人员死伤，以色列承认是无意并致歉。",
+        "says": "联合国官员证实4名尼泊尔维和人员在戈兰高地遭以军炮火击中身亡，另有12人受伤。以军称属于意外打击并表示遗憾，联合国与叙利亚政府对此表达谴责。",
         "same": [
-         "维和人员死伤",
-         "以色列道歉"
+         "4名维和身亡",
+         "多人受伤",
+         "以称是误击",
+         "尼叙强烈谴责"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "c8e9e707128a",
         "t": "尼泊尔呼吁对叙利亚联合国维和人员遭致命空袭展开调查",
-        "says": "尼泊尔强烈谴责袭击并要求对事件展开彻底调查，伤者正在接受治疗。",
+        "says": "尼泊尔政府严词谴责以军炮击联合国营地致4死11伤，呼吁联合国与以色列迅速开展调查，并强调袭击维和人员决不能免受惩罚。",
         "same": [
-         "维和人员死伤",
-         "以色列道歉"
+         "4名维和身亡",
+         "多人受伤",
+         "以称是误击",
+         "尼促展开调查"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "42ff0b187c3a",
         "t": "叙利亚联合国维和人员遭袭身亡，以色列表示遗憾",
-        "says": "以色列误击叙利亚联合国哨所造成尼泊尔维和人员伤亡，引发多方关注。",
+        "says": "以色列新任总理埃森科特对致命误击表示遗憾并下令调查，重申保障维和人员安全承诺；尼泊尔总理谴责袭击不可接受。",
         "same": [
-         "维和人员死伤",
-         "以色列道歉"
+         "4名维和身亡",
+         "以称是误击",
+         "以总理令调查",
+         "尼总理谴责"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "c21e82b35801",
         "t": "以色列袭击联合国维和人员引发对叙利亚任务的质疑",
-        "says": "袭击引发对维和任务未来的质疑，联合国安理会将投票决定延长授权。",
+        "says": "以军对叙利亚南部联合国维和人员的致命打击发生在安理会表决该任务延期前夕，引发对维和行动未来的质疑。",
         "same": [
-         "维和人员死伤"
+         "以袭击维和"
+        ],
+        "view": null
+       },
+       {
+        "id": "f4059208f5eb",
+        "t": "戈兰高地炮击：大马维和部队平安，奉命提高警惕",
+        "says": "大马武装部队证实驻黎巴嫩官兵安全，但鉴于叙利亚戈兰高地维和营地遭以军炮击致4死12伤，大马部队已提高警戒防范变数。",
+        "same": [
+         "4名维和身亡",
+         "12人受伤",
+         "以称是误击",
+         "大马驻军戒备"
         ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "0aca9eb5",
+     "sig": "2fc62efa",
      "v": 2,
-     "at": "2026-12-17T23:31:54.466Z",
+     "at": "2026-12-18T11:14:03.707Z",
      "img": {
       "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "credit": "BBC World",
@@ -159,17 +203,28 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-12-17T00:24:27.000Z"
+    },
+    "f4059208f5eb": {
+     "id": "f4059208f5eb",
+     "title": "Bedilan Bukit Golan: Pasukan Malbatt selamat, diarah tingkat kewaspadaan",
+     "zh": "戈兰高地炮击：大马维和部队平安，奉命提高警惕",
+     "short": "大马维和部队平安",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/17/bedilan-bukit-golan-pasukan-malbatt-selamat-diarah-tingkat-kewaspadaan",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-17T15:42:58.000Z",
+     "sum": "大马武装部队总长证实，目前部署在黎巴嫩南部的马来西亚维和部队人员状况安全。面对当地局势动荡，军方已下令全体人员提高警惕以确保驻地安全。"
     }
    },
-   "name": "叙利亚维和人员遇袭",
-   "en": "UN peacekeepers Syria attack",
-   "wiki": null,
+   "name": "叙利亚维和人员遭袭身亡",
+   "en": "Syria UN peacekeepers killed attack",
+   "wiki": "United Nations Disengagement Observer Force",
    "cat": "world",
-   "last": "2026-12-17T23:31:37.492Z",
+   "last": "2026-12-18T11:11:36.838Z",
    "hidden": false,
-   "short": "叙利亚维和人员遇袭",
-   "key": "以军炮击致联合国维和人员死伤",
-   "overview": "以色列炮击叙利亚南部误击联合国设施，导致尼泊尔维和人员死伤。以方对此致歉并展开调查，事件引发国际强烈谴责，安理会将审议任务授权。",
+   "short": "叙利亚维和营地遭袭",
+   "key": "以军炮击致4名维和人员死亡",
+   "overview": "以色列军方炮击叙利亚戈兰高地联合国维和营地，导致4名尼泊尔籍维和人员死亡、多人受伤。以方称系意外并展开调查，尼泊尔及联合国强烈谴责，多国维和部队提高戒备。",
    "minorText": [],
    "links": [],
    "img": {
@@ -178,12 +233,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 2,
+    "score": 3,
     "sources": 4,
-    "stories": 4,
+    "stories": 5,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-18T05:08:23.014Z"
+    "wiki": {
+     "title": "United Nations Disengagement Observer Force",
+     "views": 614,
+     "ratio": 4
+    },
+    "at": "2026-12-18T11:24:05.695Z"
    }
   },
   {
@@ -1015,7 +1074,7 @@
     },
     {
      "id": "70789a2f-9",
-     "t": "谷歌支付10亿美元和解",
+     "t": "谷歌支付10亿美元达成儿童隐私和解",
      "ids": [
       "35e9d62c5a83",
       "3fa9c8893d30",
@@ -1107,7 +1166,7 @@
     },
     {
      "id": "70789a2f-10",
-     "t": "黄仁勋承认私事与走私",
+     "t": "黄仁勋国会听证会与芯片走私否认",
      "ids": [
       "bbe16debff5c",
       "29996264de06",
@@ -1219,6 +1278,113 @@
       "credit": "BBC Business",
       "kind": "A"
      }
+    },
+    {
+     "id": "70789a2f-11",
+     "t": "英伟达芯片失窃案与合规调查",
+     "ids": [
+      "5bd5d55fcf61",
+      "341b19e5564a",
+      "dd0d30f8f98b"
+     ],
+     "w": {
+      "short": "英伟达面临合规调查与芯片失窃",
+      "key": "英伟达卷入合规调查与多起芯片盗窃案，面临严厉审视。",
+      "title": "英伟达陷芯片失窃案与合规调查，面临罚款风险与供应链审视",
+      "summary": "英伟达近期因芯片走私与合规问题遭到美国官员的严厉审视，若未能严格监管客户可能面临巨额罚款。同时，台湾鸿海及美国加州均爆出英伟达芯片失窃与走私事件，凸显高价值计算硬件成为犯罪团伙的目标。供应链安全与出口管制合规正为这家图形芯片巨头带来巨大压力。",
+      "common": [
+       {
+        "t": "英伟达面临合规调查",
+        "src": [
+         "The Edge Malaysia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "芯片可能被走私到中国",
+        "src": [
+         "The Edge Malaysia",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美国商务部长警告若未严格审查客户英伟达将面临巨额罚款。",
+        "src": "The Edge Malaysia"
+       },
+       {
+        "t": "台湾鸿海旗下公司近百枚芯片被窃并运往港中两地，正配合警方调查。",
+        "src": "The Straits Times"
+       },
+       {
+        "t": "加州警方近期追回价值超2亿美元被盗英伟达芯片，嫌疑人被控重罪。",
+        "src": "爱范儿"
+       }
+      ],
+      "views": [],
+      "unknown": "目前警方尚未公布加州被盗芯片的具体型号及数量，且奥克兰警方仍在调查8月份失踪的硬件是否与近期案件有关联。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球人工智能芯片供应链与物流安全受到严峻考验，相关科技巨头面临更严格的出口管制合规压力。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Howard Lutnick"
+      ],
+      "photo": "container truck",
+      "per": [
+       {
+        "id": "5bd5d55fcf61",
+        "t": "美国商务部长警告：若审查不力英伟达将面临巨额罚款",
+        "says": "美国商务部长霍华德·卢特尼克表示，若英伟达未能严格审查客户，可能面临民事或刑事责任及巨额罚款。他还指出，首席执行官黄仁勋与涉嫌走私芯片公司的前高管之间的私人关系值得调查。",
+        "same": [
+         "面临合规调查",
+         "芯片流向中国"
+        ],
+        "view": null
+       },
+       {
+        "id": "341b19e5564a",
+        "t": "鸿海配合调查英伟达芯片失窃案",
+        "says": "台湾鸿海表示正全力配合警方对旗下英伟达芯片失窃并运往中国大陆与香港事件的调查，涉案员工已被解雇。英伟达此前也披露正审查台湾地区的交付以确保合规。",
+        "same": [
+         "面临合规调查",
+         "芯片流向中国"
+        ],
+        "view": null
+       },
+       {
+        "id": "dd0d30f8f98b",
+        "t": "英伟达高端芯片一年遭窃两次 涉案金额超13亿人民币",
+        "says": "加州警方近期成功拦截并追回了一批零售价值超2亿美元的被盗英伟达芯片，逮捕了相关嫌疑人。报告显示企业级计算硬件已成为有组织犯罪团伙的重点盗窃目标。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "9a130f4a",
+     "v": 2,
+     "at": "2026-12-18T11:14:43.182Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Jensen Huang"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Howard Lutnick"
+       }
+      ]
+     }
     }
    ],
    "minor": [
@@ -1228,7 +1394,8 @@
     "fbada1dfd95c",
     "dfeb6efcc3d8",
     "c400eb9d0032",
-    "5d5f694a8826"
+    "5d5f694a8826",
+    "1671aa9739a9"
    ],
    "stories": {
     "e68d0e412745": {
@@ -1714,13 +1881,59 @@
      "source": "BBC 中文",
      "cat": "tech",
      "published": "2026-12-17T06:51:36.000Z"
+    },
+    "5bd5d55fcf61": {
+     "id": "5bd5d55fcf61",
+     "title": "US commerce secretary says Nvidia faces big fines if vetting fell short",
+     "zh": "美国商务部长警告：若审查不力英伟达将面临巨额罚款",
+     "short": "美商务部警告英伟达违规重罚",
+     "url": "https://theedgemalaysia.com/node/830268",
+     "source": "The Edge Malaysia",
+     "cat": "tech",
+     "published": "2026-12-18T02:30:34.000Z",
+     "sum": "美国商务部长表示，如果半导体巨头英伟达未能履行严格的出口审查职责导致芯片违规外流，将面临巨额罚款处罚。",
+     "img": {
+      "src": "https://assets.theedgemarkets.com/LUtnick_Bloomberg_(confirmed)_20261218102539_Bloomberg.jpg",
+      "credit": "The Edge Malaysia",
+      "kind": "A"
+     }
+    },
+    "341b19e5564a": {
+     "id": "341b19e5564a",
+     "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+     "zh": "鸿海配合调查英伟达芯片失窃案",
+     "short": "鸿海芯片失窃",
+     "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+     "source": "The Straits Times",
+     "cat": "tech",
+     "published": "2026-12-18T04:55:00.000Z"
+    },
+    "dd0d30f8f98b": {
+     "id": "dd0d30f8f98b",
+     "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+     "zh": "英伟达高端芯片一年遭窃两次 涉案金额超13亿人民币",
+     "short": "英伟达芯片遭劫13亿两度失窃",
+     "url": "https://www.ifanr.com/1702191?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+     "source": "爱范儿",
+     "cat": "tech",
+     "published": "2026-12-17T06:16:15.000Z"
+    },
+    "1671aa9739a9": {
+     "id": "1671aa9739a9",
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "zh": "卢比尔力挺陷入困境的英伟达总裁黄仁勋",
+     "short": "美官员力挺黄仁勋",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-17T20:52:29.000Z"
     }
    },
-   "name": "英伟达CEO国会听证",
-   "en": "Jensen Huang Congress hearing",
-   "wiki": "Google_privacy",
+   "name": "谷歌隐私诉讼达成和解",
+   "en": "Google privacy settlement AI lawsuit",
+   "wiki": "Google",
    "cat": "tech",
-   "last": "2026-12-17T23:31:37.491Z",
+   "last": "2026-12-18T11:11:36.838Z",
    "hidden": false,
    "short": "人工智能发展与监管",
    "key": "全球股市受人工智能担忧拖累，各国加强监管与安全防范",
@@ -1752,15 +1965,552 @@
    },
    "heat": {
     "score": 5,
-    "sources": 20,
-    "stories": 42,
+    "sources": 22,
+    "stories": 46,
     "gdelt": null,
     "wiki": {
-     "title": "Google_privacy",
-     "views": 0,
-     "ratio": 0
+     "title": "Google",
+     "views": 19118,
+     "ratio": 1
     },
-    "at": "2026-12-18T05:09:05.611Z"
+    "at": "2026-12-18T11:24:23.211Z"
+   }
+  },
+  {
+   "id": "a2dfb43c",
+   "first": "2026-12-18T11:11:36.838Z",
+   "lines": [
+    {
+     "id": "a2dfb43c-1",
+     "t": "国会压倒性推翻特朗普法案否决",
+     "ids": [
+      "4d633025f791",
+      "ad9c012844f5",
+      "0e52df884ffc",
+      "fbdfa433ac55",
+      "4e8fcfb5ffa8"
+     ],
+     "w": {
+      "short": "美国国会推翻否决",
+      "key": "国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
+      "title": "美国国会跨党派压倒性推翻特朗普对爱泼斯坦案法案的否决",
+      "summary": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决。特朗普此前以隐私和法律风险等理由进行否决，而议员和公众则主张公开更多档案。这次罕见的国会行动引发政坛震动，后续可能面临法律挑战。",
+      "common": [
+       {
+        "t": "参众两院以压倒性多数跨党派推翻否决",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "法案旨在公开爱泼斯坦案剩余档案",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "特朗普此前以隐私和法律风险等理由进行否决",
+        "src": [
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "民主党众议员亚历山大·奥卡西奥-科尔特斯指控特朗普因自己被列入调查材料而试图逃避审查",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "司法部长托德·布兰奇暗示可能会提出法律挑战以阻止法案实施",
+        "src": "BBC 中文"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC 中文"
+        ],
+        "t": "特朗普否决法案是因为害怕档案里藏着对自己不利的内容，且站在了公众意见的对立面。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today",
+         "BBC 中文"
+        ],
+        "t": "特朗普主张该立法侵犯了受害者、联邦官員和证人的宪法权利，并认为这是浪费政府资源。"
+       }
+      ],
+      "unknown": "目前尚不确定司法部长后续发起的法律战将如何发展及能否成功阻止法案实施。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国国会罕见跨党派推翻总统否决，凸显华盛顿权力平衡的转变及对美政坛后续走向的影响。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jeffrey Epstein"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "4d633025f791",
+        "t": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+        "says": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": null
+       },
+       {
+        "id": "ad9c012844f5",
+        "t": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+        "says": "美国总统特朗普在截止日期前否决了旨在公开更多爱泼斯坦文件的法案，随后国会以压倒性票数推翻了该否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "0e52df884ffc",
+        "t": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+        "says": "美国参众两院罕见跨党派联手，以压倒性多数推翻了特朗普对爱泼斯坦案档案公开法案的否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "fbdfa433ac55",
+        "t": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+        "says": "美国国会压倒性推翻了特朗普关于爱泼斯坦案的否决。",
+        "same": [
+         "国会推翻否决"
+        ],
+        "view": null
+       },
+       {
+        "id": "4e8fcfb5ffa8",
+        "t": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+        "says": "民主党议员谴责特朗普对爱泼斯坦案法案的否决，并誓言且成功以跨党派支持推翻了该否决。",
+        "same": [
+         "国会推翻否决",
+         "公开档案"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d8274588",
+     "v": 2,
+     "at": "2026-12-18T11:14:23.516Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+      "credit": "BBC 中文",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "4d633025f791": {
+     "id": "4d633025f791",
+     "title": "US Congress override veto of Epstein bill",
+     "zh": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+     "short": "美国国会推翻特朗普否决",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-17T21:59:01.000Z",
+     "sum": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。这是由本党控制的国会罕见地对特朗普投下的反对票，引发政坛震动。该法案旨在公开案件的剩余文件，尽管特朗普此前以隐私和法律风险为由进行否决。"
+    },
+    "ad9c012844f5": {
+     "id": "ad9c012844f5",
+     "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
+     "zh": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+     "short": "特朗普否决涉案文件法案",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T05:49:43.000Z",
+     "sum": "美国总统特朗普在最后关头动用总统否决权，否决了一项要求公开已故性犯罪者爱泼斯坦相关档案的透明度法案。此前该法案在众议院和参议院分别以压倒性多数和全票通过。此举引发了白宫与国会 lawmakers 之间的潜在对立。"
+    },
+    "0e52df884ffc": {
+     "id": "0e52df884ffc",
+     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+     "zh": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+     "short": "美两党推翻案情否决",
+     "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-18T03:35:12.000Z"
+    },
+    "fbdfa433ac55": {
+     "id": "fbdfa433ac55",
+     "title": "US Congress overrides Trump’s Epstein veto in humiliating rebuke",
+     "zh": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+     "short": "国会推翻特朗普否决",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T21:28:00.000Z"
+    },
+    "4e8fcfb5ffa8": {
+     "id": "4e8fcfb5ffa8",
+     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+     "zh": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+     "short": "美民主党誓推翻否决",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-17T16:27:32.000Z"
+    }
+   },
+   "name": "美国国会推翻爱泼斯坦案否决",
+   "en": "Epstein veto override US Congress",
+   "wiki": "Jeffrey Epstein",
+   "cat": "world",
+   "last": "2026-12-18T11:11:36.838Z",
+   "hidden": false,
+   "short": "国会推翻爱泼斯坦案否决",
+   "key": "国会跨党派压倒性推翻特朗普否决",
+   "overview": "美国国会参众两院以跨党派压倒性多数票，成功推翻了总统特朗普对爱泼斯坦案相关透明度法案的否决，引发政坛震动并可能面临后续法律挑战。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+    "credit": "BBC 中文",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 4,
+    "stories": 5,
+    "gdelt": null,
+    "wiki": {
+     "title": "Jeffrey Epstein",
+     "views": 34146,
+     "ratio": 3.7
+    },
+    "at": "2026-12-18T11:26:01.304Z"
+   }
+  },
+  {
+   "id": "3ebeb542",
+   "first": "2026-12-18T11:11:36.838Z",
+   "lines": [
+    {
+     "id": "3ebeb542-1",
+     "t": "日本央行加息至31年来新高",
+     "ids": [
+      "dcd6a6f306e6",
+      "2647a256ab55",
+      "1429ef076b3b"
+     ],
+     "w": {
+      "short": "日本央行升息至31年新高",
+      "key": "日本升息至1.5%创31年新高",
+      "title": "日本央行升息25基点至1.5% 创31年来新高以遏制通胀",
+      "summary": "日本央行周五以7票赞成、2票反对的结果，决定将政策利率上调25个基点至1.5%，创下31年来的最高水平。此次加息符合市场预期，主要由于通胀持续攀升，且能源成本、弱势日元及人工智能相关需求加剧了物价上行压力。虽然日本央行持续推进货币政策正常化，但与美联储利率仍存差距，日元走势依然备受关注。",
+      "common": [
+       {
+        "t": "日本央行将政策利率上调25个基点至1.5%，达到31年来的最高水平。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "央行政策委员会以7票对2票通过了升息决定，委员浅田统一郎与佐藤绫野投下反对票。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "本次加息举措符合市场普遍预期，主因是通胀持续存在超越2%目标的风险。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "中东局势以及人工智能需求带来的物价压力被列为推动通胀走高的重要因素。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "日本11月核心通胀率升至2.6%，能源价格同比飙升7.7%成为最大通胀推手。",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "加息公布后，日经225指数上涨1.17%，日元兑美元汇率升至161.06。",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "日本利率仍大幅低于美联储4.00%至4.25%的水平，导致日元持续面临抛售贬值压力。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": "日本央行行长植田和男在记者会上的表态以及未来升息的具体路径与节奏仍有待观察。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "日美利差依然明显，全球资本流向与日元利差交易可能面临持续调整。"
+      },
+      "people": [
+       "Kazuo Ueda"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "dcd6a6f306e6",
+        "t": "日本央行加息至31年来新高，核心通胀率持续攀升",
+        "says": "日本央行加息25个基点至1.5%创31年新高，核心通胀升至2.6%，能源和大宗商品价格推升物价压力。加息后日经指数上涨，日元对美元在161关口波动。",
+        "same": [
+         "加息至1.5%",
+         "创31年新高",
+         "7对2通过",
+         "中东及人工智能"
+        ],
+        "view": null
+       },
+       {
+        "id": "2647a256ab55",
+        "t": "日本央行加息至31年来最高水平",
+        "says": "日本央行以7比2的投票结果升息25个基点至1.5%，浅田与佐藤两位委员反对，行长植田和男定于下午召开记者会阐述决定。",
+        "same": [
+         "加息至1.5%",
+         "创31年新高",
+         "7对2通过"
+        ],
+        "view": null
+       },
+       {
+        "id": "1429ef076b3b",
+        "t": "日本央行将加息至31年高位并暗示未来将进一步加息",
+        "says": "日本央行将利率上调至1.5%以压制通胀，但因利率仍大幅低于美联储，日元汇率依旧承受贬值压力，市场预测央行明年将继续加息。",
+        "same": [
+         "加息至1.5%",
+         "创31年新高",
+         "中东及人工智能"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "30e2574f",
+     "v": 2,
+     "at": "2026-12-18T11:15:44.423Z",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "3ebeb542-2",
+     "t": "加息后日经指数上涨与日元坚挺",
+     "ids": [
+      "c4095078cece",
+      "88a3096ae59c"
+     ],
+     "w": {
+      "short": "日本央行加息",
+      "key": "日本央行加息至1.5%创31年新高，日股上涨而令吉微幅收低。",
+      "title": "日本央行加息至31年新高，日股上涨与令吉表现备受关注",
+      "summary": "日本央行宣布将政策利率上调25个基点至1.5%的31年高位，消息公布后日经指数上涨，日元保持坚挺。另一方面，令吉在区域货币中微幅收低，但大马经济基本面表现良好。市场同时关注美联储动向及未来利率走势。",
+      "common": [
+       {
+        "t": "日本央行宣布加息",
+        "src": [
+         "CNA Business",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "日经指数收盘上涨1.2%至60,482.35点",
+        "src": "CNA Business"
+       },
+       {
+        "t": "令吉对美元及主要货币微幅收低",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "日本央行行长植田和男语气审慎，未释放更强烈的鹰派信号，导致部分市场人士感到失望。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "日本银行保持鹰派货币政策立场，对美元形成压力。"
+       }
+      ],
+      "unknown": "目前尚不确定日本央行未来是否会继续以每季度一次的步伐持续加息，或是跟随美联储的动向调整政策。",
+      "impact": {
+       "my": "令吉对日元及美元等主要货币微幅收低，但我国经济表现良好且通胀率维持稳定。",
+       "sea": "令吉对多数东盟邻国货币如印尼盾和新加坡元走弱，但对泰铢则有所上升。",
+       "world": "日本央行加息至31年新高，影响全球主要货币走势及股市表现。"
+      },
+      "people": [
+       "Kazuo Ueda",
+       "Afzanizam Rashid"
+      ],
+      "photo": "stock market chart",
+      "per": [
+       {
+        "id": "c4095078cece",
+        "t": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+        "says": "日本央行将政策利率上调25个基点至1.5%，日经指数收盘上涨1.2%，日元保持坚挺。",
+        "same": [
+         "日本央行加息"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "88a3096ae59c",
+        "t": "尽管日本银行态度鹰派，令吉微幅收低",
+        "says": "尽管日本银行采取鹰派立场，令吉今日对美元及部分主要货币仍微幅收低，但大马经济表现良好。",
+        "same": [
+         "日本央行加息"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "89026551",
+     "v": 2,
+     "at": "2026-12-18T11:18:44.173Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "dcd6a6f306e6": {
+     "id": "dcd6a6f306e6",
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "zh": "日本央行加息至31年来新高，核心通胀率持续攀升",
+     "short": "日本央行加息至新高",
+     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T03:58:03.000Z",
+     "sum": "日本央行宣布将基准利率上调至1.5%，创下31年来的最高水平。由于核心通胀率与整体物价上涨，加上日元疲软及劳动力短缺，促使央行今年第三次加息。市场普遍预期未来可能还会进一步加息。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "2647a256ab55": {
+     "id": "2647a256ab55",
+     "title": "BOJ raises interest rates to 31-year high",
+     "zh": "日本央行加息至31年来最高水平",
+     "short": "日本央行加息创31年新高",
+     "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:03:46.000Z",
+     "sum": "日本央行宣布上调基准利率，利率水平攀升至31年来的最高点，标志着其超宽松货币政策的进一步逆转。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--daDBswtv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T030346Z_1_LYNXNPEMBH07T_RTROPTP_3_JAPAN-BOJ.JPG?itok=5keG2PR3",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "1429ef076b3b": {
+     "id": "1429ef076b3b",
+     "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+     "zh": "日本央行将加息至31年高位并暗示未来将进一步加息",
+     "short": "日本央行拟将利率升至新高",
+     "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-17T21:47:05.000Z",
+     "sum": "日本央行预计将政策利率上调至31年来的最高水平，并释放出未来继续加息的信号。不过，其政策利率与美联储的利率相比仍存在较大差距，这导致日元汇率依然面临被抛售的压力。此举标志着日本长期以来的超宽松货币政策持续走向正常化。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--_Cv-NTOZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T210202Z_2_LYNXNPEMBG279_RTROPTP_3_JAPAN-BOJ.JPG?itok=I11FRxG-",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "c4095078cece": {
+     "id": "c4095078cece",
+     "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+     "zh": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+     "short": "日经涨日元企稳",
+     "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:18:51.000Z",
+     "sum": "在日本央行宣布加息之后，日元汇率保持坚挺，东京股市日经指数进一步扩大涨幅。市场对央行货币政策正常化做出了积极反应，投资情绪受到提振。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "88a3096ae59c": {
+     "id": "88a3096ae59c",
+     "title": "Ringgit ends marginally lower despite BOJ’s hawkish stance",
+     "zh": "尽管日本银行态度鹰派，令吉微幅收低",
+     "short": "日银鹰派令吉微跌",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/ringgit-ends-marginally-lower-despite-boj-s-hawkish-stance",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-18T10:39:00.000Z"
+    }
+   },
+   "name": "日本央行加息至31年新高",
+   "en": "Bank of Japan rate hike record high",
+   "wiki": "Bank of Japan",
+   "cat": "finance",
+   "last": "2026-12-18T11:11:36.838Z",
+   "hidden": false,
+   "heat": {
+    "score": 1,
+    "sources": 3,
+    "stories": 5,
+    "gdelt": null,
+    "wiki": {
+     "title": "Bank of Japan",
+     "views": 137,
+     "ratio": 0.9
+    },
+    "at": "2026-12-18T11:26:49.428Z"
    }
   },
   {
@@ -2358,7 +3108,7 @@
      "views": 23218,
      "ratio": 0.6
     },
-    "at": "2026-12-18T05:09:51.836Z"
+    "at": "2026-12-18T11:25:10.998Z"
    }
   },
   {
@@ -22033,5 +22783,5 @@
    }
   }
  ],
- "updated": "2026-12-18T05:09:51.836Z"
+ "updated": "2026-12-18T11:26:49.428Z"
 }
