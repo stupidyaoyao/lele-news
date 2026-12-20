@@ -1,801 +1,6 @@
 {
  "events": [
   {
-   "id": "5bd2d6d3",
-   "first": "2026-12-12T23:58:38.008Z",
-   "lines": [
-    {
-     "id": "5bd2d6d3-1",
-     "t": "胡塞武装发动新一轮袭击",
-     "ids": [
-      "9163a7c4a278",
-      "58dbfe4159c6"
-     ],
-     "w": {
-      "short": "胡塞武装发动新袭击",
-      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
-      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
-      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
-      "common": [
-       {
-        "t": "也门胡塞武装与政府军等爆发军事冲突。",
-        "src": [
-         "France 24",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
-        "src": "France 24"
-       },
-       {
-        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
-      },
-      "people": [],
-      "photo": "military conflict",
-      "per": [
-       {
-        "id": "9163a7c4a278",
-        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
-        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
-        "same": [
-         "胡塞武装袭击"
-        ],
-        "view": null
-       },
-       {
-        "id": "58dbfe4159c6",
-        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
-        "same": [
-         "军事冲突"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "44061251",
-     "v": 2,
-     "at": "2026-12-12T23:59:59.382Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-2",
-     "t": "中东局势缓和与油价下跌",
-     "ids": [
-      "6666f9c76375",
-      "c935f6d4d6f5"
-     ],
-     "w": {
-      "short": "中东局势有望缓和",
-      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
-      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
-      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
-      "common": [],
-      "single": [
-       {
-        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
-        "src": "BBC Business"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
-      },
-      "people": [
-       "Benjamin Netanyahu",
-       "Gadi Eisenkot"
-      ],
-      "photo": "oil refinery",
-      "per": [
-       {
-        "id": "6666f9c76375",
-        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
-        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
-        "same": [
-         "油价下跌",
-         "中东缓和"
-        ],
-        "view": null
-       },
-       {
-        "id": "c935f6d4d6f5",
-        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
-        "same": [
-         "油价下跌"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "8cbd2e5a",
-     "v": 2,
-     "at": "2026-12-13T00:00:12.741Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-3",
-     "t": "油轮遇袭支撑国际油价",
-     "ids": [
-      "8de84418be7a",
-      "6da25ef97ab8",
-      "e7865b407316",
-      "45a01f6d7fdc",
-      "65f77f0d97d3",
-      "57d90c683e1c",
-      "18572cb425c5",
-      "44d7f2abc7dd",
-      "b23484d0e72b",
-      "1b7f723e9dbc",
-      "6f60e5742801",
-      "58c32d1bb870",
-      "7e749a2a1e59",
-      "ebb9e00d7bdc"
-     ],
-     "w": {
-      "short": "中东油轮遇袭支撑油价",
-      "key": "中东油轮频遭袭击加剧供应担忧，支撑国际油价录得单周上涨。",
-      "title": "中东油轮遇袭引发供应忧虑，国际油价持续受支撑上涨",
-      "summary": "由于中东地区发生多起油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价上涨并有望录得单周涨幅。袭击范围已从霍尔木兹海峡扩大至其他区域，引发外界对全球能源供应链安全的广泛关注。",
-      "common": [
-       {
-        "t": "中东油轮遇袭引发供应担忧并推升油价",
-        "src": [
-         "Reuters",
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "霍尔木兹海峡是重要的能源运输咽喉",
-        "src": [
-         "CNBC Asia",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "伊朗在一天内袭击了至少八艘油轮，创下战争爆发以来的单日最高纪录",
-        "src": "CNBC Asia"
-       },
-       {
-        "t": "自战事爆发以来，霍尔木兹海峡已有至少200艘船只遭到袭击，导致多人死伤",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "高盛表示在中东冲突结束前，航运成本将保持高位",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [],
-      "unknown": "目前实际受袭船只的具体总数是否因船东顾虑而被低估尚未完全确定。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东油轮遇袭导致国际油价上涨并威胁全球能源与液化天然气供应链安全。"
-      },
-      "people": [
-       "Hamish Kinnear"
-      ],
-      "photo": "oil tanker in the sea",
-      "per": [
-       {
-        "id": "45a01f6d7fdc",
-        "t": "中东油轮遭袭引发供应忧虑，油价持续上涨",
-        "says": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。",
-        "same": [
-         "油轮遇袭",
-         "供应担忧",
-         "油价上涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "57d90c683e1c",
-        "t": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
-        "says": "由于中东地区发生油轮遇袭事件，引发市场对原油供应中断的担忧。国际油价受到地缘局势推动，有望录得全周涨幅。",
-        "same": [
-         "油轮遇袭",
-         "供应担忧",
-         "油价上涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "ebb9e00d7bdc",
-        "t": "伊朗经济遭受重压但抵抗崩溃",
-        "says": "",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "8de84418be7a",
-        "t": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
-        "says": "多起油轮袭击更新了对波斯湾供应中断的担忧，布伦特原油期货收高。",
-        "same": [
-         "油轮遇袭",
-         "供应担忧",
-         "霍尔木兹海峡"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "6da25ef97ab8",
-        "t": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
-        "says": "提供交易平台与市场分析服务。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "e7865b407316",
-        "t": "高盛：中东冲突结束前，航运成本将保持高位",
-        "says": "高盛表示由于船对船转运和海峡风险，高昂的航运成本将持续到中东冲突解决。",
-        "same": [
-         "油轮遇袭",
-         "供应担忧",
-         "油价上涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "65f77f0d97d3",
-        "t": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
-        "says": "作为全球重要的能源运输咽喉，霍尔木兹海峡自美伊战争爆发以来已有至少200艘船只遭到袭击。",
-        "same": [
-         "霍尔木兹海峡",
-         "能源供应链"
-        ],
-        "view": null
-       },
-       {
-        "id": "18572cb425c5",
-        "t": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
-        "says": "",
-        "same": [
-         "霍尔木兹海峡"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "0c6d9229",
-     "v": 2,
-     "at": "2026-12-20T11:58:47.530Z",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-4",
-     "t": "伊朗战事动态与对美指控",
-     "ids": [
-      "40461f6e91f9",
-      "d14ee1d2d08d"
-     ],
-     "w": {
-      "short": "中东冲突与油轮袭击",
-      "key": "油轮遭袭凸显霍尔木兹海峡航运安全脆弱性",
-      "title": "中东冲突升级：伊朗反击封锁与油轮袭击引发全球供应链担忧",
-      "summary": "中东冲突持续升级，霍尔木兹海峡的油轮遭遇袭击事件激增，引发外界对美国在该海域坚持能力的质疑。伊朗宣布采取阶段性措施打破海上封锁，并声称单日袭击多艘油轮。同时，黑海罗马尼亚附近也发生无人机袭击商船事件，引发国际社会的强烈关注与谴责。",
-      "common": [],
-      "single": [
-       {
-        "t": "罗马尼亚指责俄罗斯发射无人机袭击黑海三艘商船并导致一人失踪",
-        "src": "Al Jazeera"
-       },
-       {
-        "t": "伊朗伊斯兰革命卫队声称本周在海峡内单日袭击了8艘油轮",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "美国总统特朗普坚称该封锁是历史上最有效的封锁之一，并表示目前不再寻求达成结束战争的协议。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "军事分析人士认为，尽管伊朗未击沉所有油轮，但通过少数成功的袭击成功动摇了船东和保险商对美国安全保障的信心。"
-       }
-      ],
-      "unknown": "目前尚不清楚罗马尼亚附近的无人机具体来自何处，以及部分遭袭船只船员的具体状况。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东与黑海地区的冲突及航运遭袭对全球原油供应链与海上贸易安全构成了潜在威胁。"
-      },
-      "people": [
-       "Donald Trump",
-       "Nicusor Dan"
-      ],
-      "photo": "oil tanker",
-      "per": [
-       {
-        "id": "40461f6e91f9",
-        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-        "says": "罗马尼亚指责俄罗斯无人机袭击三艘黑海商船，造成船只起火及船长失踪，欧盟对此表示谴责。",
-        "same": [
-         "黑海商船遭袭击"
-        ],
-        "view": null
-       },
-       {
-        "id": "d14ee1d2d08d",
-        "t": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
-        "says": "伊朗采取阶段性措施打破海上封锁并袭击多艘油轮，引发外界对美国坚持能力的质疑及对原油供应链的担忧。",
-        "same": [
-         "油轮遭袭击",
-         "引发供应链担忧"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "7aed9103",
-     "v": 2,
-     "at": "2026-12-20T11:58:58.450Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-6",
-     "t": "沙特发电站及设施遭袭",
-     "ids": [
-      "3946919c35a4",
-      "82eec8b8e662"
-     ],
-     "w": {
-      "short": "胡塞袭击沙特电厂",
-      "key": "胡塞武装声称袭击沙特发电站并促请港口撤离",
-      "title": "胡塞武装声称袭击沙特发电站，促请红海港口撤离",
-      "summary": "也门胡塞武装声称袭击了沙特阿拉伯西南部吉赞地区的发电站，并呼吁红海沿岸的所有沙特港口撤离。与此同时，沙特领导的军事联盟在也门附近采取了针对走私船只的行动。双方冲突持续升级，导致多地出现人员伤亡和设施受损。",
-      "common": [],
-      "single": [
-       {
-        "t": "沙特领导的军事联盟对三艘涉嫌走私物资进入也门港口的船只采取了行动。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东局势持续紧张，可能对全球能源供应与航运安全造成进一步影响。"
-      },
-      "people": [],
-      "photo": "power station",
-      "per": [
-       {
-        "id": "3946919c35a4",
-        "t": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
-        "says": "也门胡塞武装声称袭击了沙特西南部的三座发电站，并敦促红海沿岸的沙特港口撤离。",
-        "same": [
-         "袭击沙特发电站",
-         "萨那遭空袭"
-        ],
-        "view": null
-       },
-       {
-        "id": "82eec8b8e662",
-        "t": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
-        "says": "报道了沙特领导联军空袭也门萨那以及胡塞武装袭击沙特发电厂的消息。",
-        "same": [
-         "袭击沙特发电站",
-         "萨那遭空袭"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "dbeb7076",
-     "v": 2,
-     "at": "2026-12-20T00:45:16.531Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "b081918192ac",
-    "0a44da014c10"
-   ],
-   "stories": {
-    "9163a7c4a278": {
-     "id": "9163a7c4a278",
-     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
-     "short": "胡塞武装袭沙特",
-     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-12T21:59:37.000Z",
-     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
-    },
-    "58dbfe4159c6": {
-     "id": "58dbfe4159c6",
-     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-     "short": "也门局势再度紧张",
-     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-11T12:58:21.000Z"
-    },
-    "6666f9c76375": {
-     "id": "6666f9c76375",
-     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
-     "short": "中东战局缓和油价大跌",
-     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC Business",
-     "cat": "finance",
-     "published": "2026-12-11T13:53:36.000Z",
-     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    "c935f6d4d6f5": {
-     "id": "c935f6d4d6f5",
-     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
-     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-     "short": "纽约期油跌触76美元",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
-     "source": "www.tmgm.com",
-     "cat": "finance",
-     "published": "2026-12-11T13:06:02.000Z"
-    },
-    "b081918192ac": {
-     "id": "b081918192ac",
-     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
-     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
-     "short": "伊朗放假节约能源",
-     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-11T14:27:28.000Z"
-    },
-    "8de84418be7a": {
-     "id": "8de84418be7a",
-     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-     "zh": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
-     "short": "油轮受袭油价坚挺",
-     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-     "source": "CNBC Asia",
-     "cat": "finance",
-     "published": "2026-12-18T10:57:12.000Z",
-     "sum": "由于油轮袭击事件不断增加，市场对原油供应中断的担忧加剧，推动布伦特原油价格保持坚挺，并有望录得周线涨幅。袭击范围已超越霍尔木兹海峡，地缘政治风险持续对全球能源市场构成压力。投资者正密切关注中东局势对原油供应链的进一步冲击。",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    "6da25ef97ab8": {
-     "id": "6da25ef97ab8",
-     "title": "Above $80: Crude Oil holds firm as tanker attacks support recovery",
-     "zh": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
-     "short": "油轮遇袭油价破80",
-     "url": "https://www.tmgm.com/eng/analysis/market-news/article/crude-oil-holds-above-80-as-tanker-attacks-feed-a-recovery-202612181651",
-     "source": "www.tmgm.com",
-     "cat": "finance",
-     "published": "2026-12-18T17:00:12.000Z",
-     "sum": "油轮遭遇袭击事件支撑了原油价格反弹，国际原油价格稳固在每桶80美元上方。"
-    },
-    "e7865b407316": {
-     "id": "e7865b407316",
-     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-     "zh": "高盛：中东冲突结束前，航运成本将保持高位",
-     "short": "航运成本料居高不下",
-     "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:37:49.000Z",
-     "sum": "高盛分析指出，在中东冲突彻底结束之前，全球航运成本预计将持续维持在高水平。地缘政治紧张局势对供应链造成的扰乱，直接推升了海运费用。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "45a01f6d7fdc": {
-     "id": "45a01f6d7fdc",
-     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-     "zh": "中东油轮遭袭引发供应忧虑，油价持续上涨",
-     "short": "中东油轮遭袭油价涨",
-     "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-17T05:41:47.000Z",
-     "sum": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。地缘政治紧张局势再次成为影响能源市场的主导因素。"
-    },
-    "40461f6e91f9": {
-     "id": "40461f6e91f9",
-     "title": "Drones hit three ships off Romania, leaving one captain missing",
-     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-     "short": "罗附近船只遭袭失踪",
-     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-18T23:24:58.000Z",
-     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "57d90c683e1c": {
-     "id": "57d90c683e1c",
-     "title": "Oil set for weekly gain on Middle East tanker attacks",
-     "zh": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
-     "short": "中东油轮遇袭国际油价走高",
-     "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-18T14:13:32.000Z",
-     "sum": "由于中东地区发生油轮遇袭事件，引发市场对原油供应中断的担忧。国际油价受到地缘局势推动，有望录得全周涨幅。"
-    },
-    "d14ee1d2d08d": {
-     "id": "d14ee1d2d08d",
-     "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-     "zh": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
-     "short": "美伊霍尔木兹对峙",
-     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-18T10:35:35.000Z",
-     "sum": "随着油轮遭袭事件激增以及美国航空母舰持续留守海上，外界开始质疑美国在面对伊朗反击封锁时能够坚持多久。这一对峙局势凸显了霍尔木兹海峡航运安全的脆弱性，并对全球原油供应链构成潜在威胁。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "44d7f2abc7dd": {
-     "id": "44d7f2abc7dd",
-     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-     "zh": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
-     "short": "伊朗调整海峡战略",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-17T15:43:36.000Z"
-    },
-    "65f77f0d97d3": {
-     "id": "65f77f0d97d3",
-     "title": "At least 200 ships attacked in Hormuz since start of war",
-     "zh": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
-     "short": "霍尔木兹海峡200船受袭",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-19T04:21:55.000Z",
-     "sum": "作为全球重要的能源运输咽喉，霍尔木兹海峡自美伊战争爆发以来，已有至少200艘船只遭到袭击。该航道已成为冲突的核心区域之一。能源供应链安全面临严峻考验。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/2ee12eaf-hormuz.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "18572cb425c5": {
-     "id": "18572cb425c5",
-     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-     "zh": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
-     "short": "伊朗盯紧船运转让",
-     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T13:29:43.000Z"
-    },
-    "58c32d1bb870": {
-     "id": "58c32d1bb870",
-     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-     "zh": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
-     "short": "伊朗指控美武装异见",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T00:00:00.000Z",
-     "sum": "伊朗指控美国持续武装异见人士，并在过去一个月内查获了近500件走私武器。这加剧了地区紧张局势，引发外界对地缘政治冲突升级的担忧。"
-    },
-    "ebb9e00d7bdc": {
-     "id": "ebb9e00d7bdc",
-     "title": "Iran's economy is under siege, but resisting collapse",
-     "zh": "伊朗经济遭受重压但抵抗崩溃",
-     "short": "伊朗经济承压未崩溃",
-     "url": "https://www.reuters.com/world/middle-east/irans-economy-is-under-siege-resisting-collapse-2026-12-18/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-18T18:22:31.000Z"
-    },
-    "b23484d0e72b": {
-     "id": "b23484d0e72b",
-     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-     "zh": "德国在乌克兰与伊朗战争中呼吁保障海上航行安全",
-     "short": "德呼吁保障海上航行",
-     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-18T17:33:00.000Z"
-    },
-    "1b7f723e9dbc": {
-     "id": "1b7f723e9dbc",
-     "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
-     "zh": "胡塞武装袭击沙特地标建筑，沙特经济受战争冲击",
-     "short": "沙特地标遭袭",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-19T04:38:26.000Z",
-     "sum": "胡塞武装对沙特地标建筑发动袭击，迫使沙特优先考虑国防安全。这一局势影响了其原本旨在实现经济多元化的宏伟规划。区域内的安全风险正进一步加剧。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/09/d3217bdb-9896-4389-9698-ad71cc47255b-AFP---Saudi-Arabia---Riyadh---Middle-East---19092026.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "3946919c35a4": {
-     "id": "3946919c35a4",
-     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-     "zh": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
-     "short": "胡塞武装称袭击沙特",
-     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T20:02:06.000Z",
-     "sum": "也门胡塞武装宣称对沙特阿拉伯的发电站发动了袭击，并敦促相关港口进行人员撤离。随着也门战事进一步加剧，该地区的紧张局势急剧升温。袭击事件引发外界对中东能源基础设施安全的担忧。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "82eec8b8e662": {
-     "id": "82eec8b8e662",
-     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-     "zh": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
-     "short": "沙特联军空袭萨那",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T17:19:35.000Z"
-    },
-    "6f60e5742801": {
-     "id": "6f60e5742801",
-     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-     "zh": "伊朗警告美国：若战事重启将面临更大风险",
-     "short": "伊朗警告美方战事风险",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-20T00:00:26.000Z",
-     "sum": "伊朗向美国发出严厉警告，称若战事再次爆发，美方将面临更大的地缘政治与安全风险。此前，叙利亚和尼泊尔等地要求追究以色列空袭导致联合国维和人员丧生的责任。中东紧张局势持续升级。"
-    },
-    "0a44da014c10": {
-     "id": "0a44da014c10",
-     "title": "Iran claims the US is arming dissidents. Is it true?",
-     "zh": "伊朗称美国正武装异见人士",
-     "short": "伊朗指控美武装异见者",
-     "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T23:44:32.000Z"
-    },
-    "7e749a2a1e59": {
-     "id": "7e749a2a1e59",
-     "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027",
-     "zh": "国际油价周涨6%，但能源署预测2027年均价回落",
-     "short": "油价周涨6%料回落",
-     "url": "https://cryptorank.io/news/feed/29ecc-oil-price-forecast-brent-surges-6-in-a-week-but-eia-sees-77-in-2027",
-     "source": "CryptoRank",
-     "cat": "finance",
-     "published": "2026-12-20T02:58:32.000Z",
-     "sum": "国际原油价格在过去一周录得百分之6的显著涨幅，不过美国能源信息署预测长远原油价格将在未来几年回落至较低水平。供需前景的多空交织令市场对能源板块保持谨慎。"
-    }
-   },
-   "name": "中东冲突与油轮袭击",
-   "en": "Middle East tanker attacks, Red Sea shipping security",
-   "wiki": "Red Sea crisis",
-   "cat": "world",
-   "last": "2026-12-20T11:58:39.163Z",
-   "hidden": false,
-   "short": "中东冲突与油轮袭击",
-   "key": "中东油轮遇袭加剧供应担忧，国际油价宽幅震荡",
-   "overview": "胡塞武装与伊朗持续发动袭击导致多起油轮遇袭和沙特设施受损，引发能源供应中断担忧，而政局变化与美国国会动向则一度令市场对局势缓和抱有期望。",
-   "minorText": [
-    "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
-    "伊朗称美国正武装异见人士"
-   ],
-   "links": [
-    {
-     "from": "5bd2d6d3-2",
-     "to": "5bd2d6d3-3",
-     "t": "美联储紧缩预期与中东降温因素推动油价波动，与油轮遇袭引发的供应担忧相互交织"
-    },
-    {
-     "from": "5bd2d6d3-4",
-     "to": "5bd2d6d3-3",
-     "t": "霍尔木兹海峡油轮遭遇袭击事件激增，加剧了外界对原油供应链中断的担忧"
-    },
-    {
-     "from": "5bd2d6d3-1",
-     "to": "5bd2d6d3-6",
-     "t": "胡塞武装对沙特发动新一轮袭击，其中包括袭击吉赞地区的发电站"
-    }
-   ],
-   "img": {
-    "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
-    "credit": "CNA Business",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 3,
-    "sources": 10,
-    "stories": 24,
-    "gdelt": null,
-    "wiki": {
-     "title": "Red Sea crisis",
-     "views": 314,
-     "ratio": 0.8
-    },
-    "at": "2026-12-20T11:59:44.465Z"
-   }
-  },
-  {
    "id": "70789a2f",
    "first": "2026-12-08T04:15:51.529Z",
    "lines": [
@@ -1716,7 +921,7 @@
     },
     {
      "id": "70789a2f-10",
-     "t": "大马相关实体被列入黑名单",
+     "t": "大马实体遭美国黑名单制裁",
      "ids": [
       "bbe16debff5c",
       "29996264de06",
@@ -1730,57 +935,19 @@
       "5076528d6868",
       "dfcf5a03ce94",
       "3c2408326080",
-      "1671aa9739a9"
+      "1671aa9739a9",
+      "28763f14ac11"
      ],
      "w": {
-      "short": "美质询英伟达走私芯片",
-      "key": "美国会传唤英伟达董事",
-      "title": "美扩大调查英伟达芯片外流与总裁私德 国会传唤董事会并警告重罚",
-      "summary": "美国参议院银行委员会扩大对英伟达芯片涉嫌非法流入中国的调查，正式传唤英伟达董事会主席、多名董事及总法律顾问出席听证会。商务部长霍华德·卢特尼克警告，若未能严格审查客户导致芯片外流，英伟达将面临巨额民事或刑事罚款。与此同时，英伟达总裁黄仁勋在闭门听证会上承认曾与更多外籍女性发生性关系，使整起涉及国家安全与商业合规的风波持续升温。",
+      "short": "黄仁勋承认更多婚外情",
+      "key": "英伟达总裁黄仁勋在国会闭门听证会上承认与更多外籍人士有性关系。",
+      "title": "英伟达总裁黄仁勋在国会听证会承认与更多外籍人士有婚外关系",
+      "summary": "英伟达总裁黄仁勋日前在国会闭门听证会上承认，除了此前披露的涉嫌间谍案的黄乐外，他还与包括一名台湾女性在内的多名外籍人士发生过性关系。这一丑闻持续引发美国国会与司法部门对其供应链安全及芯片非法流入中国问题的深入调查。",
       "common": [
        {
-        "t": "美国参议院银行委员会就英伟达芯片涉嫌非法流入中国展开深入质询与调查。",
-        "src": [
-         "TechCrunch",
-         "BBC 中文",
-         "The Edge Malaysia"
-        ]
-       },
-       {
-        "t": "英伟达董事会成员及总法律顾问已被国会传唤出席听证会接受质询。",
-        "src": [
-         "TechCrunch",
-         "The Edge Malaysia"
-        ]
-       },
-       {
-        "t": "涉嫌向中国转运英伟达芯片的新加坡美速公司前主管爱丽丝·黄卷入调查，并被指与黄仁勋有染。",
-        "src": [
-         "Free Malaysia Today",
-         "BBC Business",
-         "BBC 中文",
-         "The Edge Malaysia"
-        ]
-       },
-       {
-        "t": "英伟达总裁黄仁勋在闭门听证会上承认曾与更多外籍人士发生婚外性关系。",
+        "t": "黄仁勋承认与多名外籍人士有性关系",
         "src": [
          "BBC Business",
-         "Free Malaysia Today",
-         "BBC 中文"
-        ]
-       },
-       {
-        "t": "英伟达发言人强调，黄仁勋此前关于2023年1月后未与其他外籍人士有外遇的证词属实且未出现矛盾。",
-        "src": [
-         "BBC Business",
-         "Free Malaysia Today",
-         "BBC 中文"
-        ]
-       },
-       {
-        "t": "纽约州总检察长莱蒂西亚·詹姆斯已向英伟达发出传票，调查董事会对相关私情与涉嫌走私客户的知情程度。",
-        "src": [
          "Free Malaysia Today",
          "BBC 中文"
         ]
@@ -1788,120 +955,106 @@
       ],
       "single": [
        {
-        "t": "美国商务部长卢特尼克警告，若英伟达未能严格审查客户以致芯片违规外流，将面临巨额民事或刑事罚款，并主张司法部应调查黄仁勋。",
-        "src": "The Edge Malaysia"
-       },
-       {
-        "t": "参议院银行委员会两党领袖致信要求英伟达董事会主席及国家安全委员会三名成员公开作证，其余董事则须接受记录访谈。",
+        "t": "参议院委员会要求英伟达董事会成员出席公开听证会",
         "src": "TechCrunch"
        },
        {
-        "t": "黄仁勋坚称流向中国的芯片并非直接来自英伟达或其直接客户。",
-        "src": "BBC Business"
+        "t": "美国商务部长警告英伟达若审查不力将面临巨额罚款",
+        "src": "The Edge Malaysia"
        }
       ],
       "views": [],
-      "unknown": "国会官员正在比对黄仁勋的多份证词，尚未确定其前后陈述是否存在可能构成伪证罪的矛盾。",
+      "unknown": "黄仁勋与这些外籍人士发生性关系的具体时间点目前尚不清楚。",
       "impact": {
        "my": null,
-       "sea": "涉案的新加坡企业美速遭到美新两地当局调查，可能促使东南亚科技转运与数据中心面临更严厉的合规监管。",
-       "world": "美国加大对人工智能芯片走私的审查与惩处力度，将直接冲击全球尖端算力供应链并加剧美中科技对抗。"
+       "sea": null,
+       "world": "美国对人工智能芯片出口管控及科技巨头供应链监管的审查进一步加剧。"
       },
       "people": [
        "Jensen Huang",
-       "Howard Lutnick"
+       "Alice Huang"
       ],
-      "photo": null,
+      "photo": "microchip",
       "per": [
        {
         "id": "bbe16debff5c",
         "t": "英伟达老板黄仁勋向美国国会议员承认与外国人有更多性接触",
-        "says": "黄仁勋在众议院情报委员会机密听证会上承认曾与更多外籍女性发生婚外性接触，其发言人坚称其证词与2023年后的声明并无矛盾。黄仁勋强调流入中国的芯片并非来自英伟达或其直接客户。",
+        "says": "黄仁勋在机密国会听证会上承认与更多外籍人士有性关系，引发对其审查。",
         "same": [
-         "承认婚外情",
-         "发言人称无矛盾",
-         "涉芯片流入中国"
+         "承认与外籍人士有性关系"
         ],
         "view": null
        },
        {
         "id": "29996264de06",
         "t": "英伟达总裁黄仁勋在闭门听证会上承认更多私事",
-        "says": "黄仁勋在国会闭门听证会承认与台湾及其他外籍女性有染，国会正调查其证词是否自相矛盾，同时纽约州总检察长也已就此发出传票展开调查。",
+        "says": "他在众议院情报委员会闭门听证会上承认与一名台湾女性及另一名外籍女性有性关系。",
         "same": [
-         "承认婚外情",
-         "纽约州发传票",
-         "涉嫌走私芯片"
+         "闭门听证会",
+         "承认性关系"
         ],
         "view": null
        },
        {
         "id": "444fb4d4b81d",
         "t": "美国商务部长在激烈听证会上否认走私芯片",
-        "says": "美国商务部长卢特尼克否认对芯片走私负有责任，并预测涉案的新加坡美速前高管爱丽丝·黄很快将在美被起诉，同时认为司法部应调查黄仁勋。",
-        "same": [
-         "涉新加坡美速",
-         "促调查黄仁勋"
-        ],
+        "says": "商务部长在听证会上否认英伟达芯片流向中国的指责。",
+        "same": [],
         "view": null
        },
        {
         "id": "20d7738e2d90",
         "t": "英伟达董事会被要求明年就芯片走私问题出席公开听证会",
-        "says": "美国参议院银行委员会两党领导层要求英伟达主席、国家安全委员会成员及总法律顾问等公开作证，否则将发出具有法律约束力的传票。",
-        "same": [
-         "国会传唤董事",
-         "总法律顾问作证",
-         "涉芯片走私"
-        ],
+        "says": "参议院委员会要求英伟达董事长及国家安全委员会成员出席公开听证会。",
+        "same": [],
         "view": null
        },
        {
         "id": "147fc0f59a71",
         "t": "英伟达总裁黄仁勋国会承认涉多起婚外关系 芯片出口再受关注",
-        "says": "黄仁勋闭门承认多段外籍婚外情加剧了外界对英伟达芯片流向中国的审视，纽约州总检察长与国会多方调查同步推进。",
+        "says": "黄仁勋在听证会上承认与多位外籍人士发生性关系，相关供应链与芯片流向中国问题持续受关注。",
         "same": [
-         "承认婚外情",
-         "发言人称无矛盾",
-         "纽约州发传票"
+         "承认与外籍人士有性关系"
         ],
         "view": null
        },
        {
         "id": "5bd5d55fcf61",
         "t": "美国商务部长警告：若审查不力英伟达将面临巨额罚款",
-        "says": "商务部长卢特尼克警告英伟达若未尽出口审查职责将面临巨额民事或刑事罚款，参议院银行委员会已传唤多名高管及董事展开进一步调查。",
-        "same": [
-         "面临巨额罚款",
-         "国会传唤高管",
-         "涉新加坡美速"
-        ],
+        "says": "美国商务部长警告若英伟达未能严格审查客户导致芯片违规外流，将面临巨额罚款。",
+        "same": [],
         "view": null
        },
        {
         "id": "341b19e5564a",
         "t": "鸿海配合调查英伟达芯片失窃案",
-        "says": "报道未提供正文详情。",
+        "says": "",
         "same": [],
         "view": null
        },
        {
         "id": "dd0d30f8f98b",
         "t": "英伟达高端芯片一年遭窃两次 涉案金额超13亿人民币",
-        "says": "报道未提供正文详情。",
+        "says": "",
         "same": [],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "350621c9",
+     "loose": true,
+     "sig": "76c54ca9",
      "v": 2,
-     "at": "2026-12-19T14:03:06.600Z",
+     "at": "2026-12-20T17:11:58.275Z",
      "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anderseidesvik · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Jensen Huang"
+       }
+      ]
      }
     }
    ],
@@ -2340,7 +1493,8 @@
      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss",
      "source": "BBC Business",
      "cat": "tech",
-     "published": "2026-12-17T00:18:13.000Z"
+     "published": "2026-12-17T00:18:13.000Z",
+     "_img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg"
     },
     "29996264de06": {
      "id": "29996264de06",
@@ -2399,7 +1553,8 @@
      "url": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&amp;at_campaign=rss",
      "source": "BBC 中文",
      "cat": "tech",
-     "published": "2026-12-17T06:51:36.000Z"
+     "published": "2026-12-17T06:51:36.000Z",
+     "_img": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg"
     },
     "5bd5d55fcf61": {
      "id": "5bd5d55fcf61",
@@ -2505,13 +1660,24 @@
       "credit": "Al Jazeera",
       "kind": "A"
      }
+    },
+    "28763f14ac11": {
+     "id": "28763f14ac11",
+     "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+     "zh": "继英伟达丑闻之后，美国参议院通过芯片出口限制令",
+     "short": "美参院通过芯片出口限制",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-20T15:52:09.000Z",
+     "sum": "在美国发生英伟达相关风波后，美国参议院正式通过了新的芯片出口限制法案。接下来该法案必须获得众议院的最终批准才能成法。此举标志着美国对高科技硬件出口的监管进一步收紧。"
     }
    },
-   "name": "英伟达芯片走私与美调查",
-   "en": "Nvidia chip smuggling US sanctions, Malaysia entities",
-   "wiki": "US export controls on semiconductors to China",
+   "name": "美国限制AI芯片出口",
+   "en": "US export controls AI chips",
+   "wiki": "US-China technology dispute",
    "cat": "tech",
-   "last": "2026-12-20T11:58:39.163Z",
+   "last": "2026-12-20T17:11:34.977Z",
    "hidden": false,
    "short": "英伟达芯片失窃与走私调查",
    "key": "英伟达卷入走私调查与芯片失窃风波",
@@ -2546,14 +1712,10 @@
    "heat": {
     "score": 5,
     "sources": 23,
-    "stories": 50,
+    "stories": 52,
     "gdelt": null,
-    "wiki": {
-     "title": "Nvidia",
-     "views": 5823,
-     "ratio": 0.8
-    },
-    "at": "2026-12-19T22:05:22.933Z"
+    "wiki": null,
+    "at": "2026-12-20T17:14:48.521Z"
    }
   },
   {
@@ -2725,9 +1887,87 @@
       "credit": "CNBC Asia",
       "kind": "A"
      }
+    },
+    {
+     "id": "3ebeb542-2",
+     "t": "北海道地震与预警",
+     "ids": [
+      "df56f67b18ab",
+      "97693e3a526f"
+     ],
+     "w": {
+      "short": "日本北海道地震预警",
+      "key": "日本北海道发生地震后发布了预警。",
+      "title": "日本北海道发生地震并发布大地震警报",
+      "summary": "日本北海道发生地震，相关媒体报道了此次地震及随后发出的大地震和超级地震预警。",
+      "common": [
+       {
+        "t": "北海道发生地震",
+        "src": [
+         "AP News",
+         "South China Morning Post"
+        ]
+       },
+       {
+        "t": "发布大地震预警",
+        "src": [
+         "AP News",
+         "South China Morning Post"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "日本北海道发生7.2级地震后发出大地震警报",
+        "src": "AP News"
+       },
+       {
+        "t": "日本北海道地震后发布一周内超级地震预警",
+        "src": "South China Morning Post"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "Hokkaido earthquake",
+      "per": [
+       {
+        "id": "97693e3a526f",
+        "t": "日本北海道发生7.2级地震后发出大地震警报",
+        "says": "日本北海道发生7.2级地震后发出大地震警报。",
+        "same": [
+         "北海道发生地震",
+         "发布大地震预警"
+        ],
+        "view": null
+       },
+       {
+        "id": "df56f67b18ab",
+        "t": "日本北海道地震后发布一周内超级地震预警",
+        "says": "日本北海道地震后发布一周内超级地震预警。",
+        "same": [
+         "北海道发生地震",
+         "发布大地震预警"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "b657fe74",
+     "v": 2,
+     "at": "2026-12-20T17:13:00.780Z",
+     "img": null
     }
    ],
-   "minor": [],
+   "minor": [
+    "fe0222e54821"
+   ],
    "stories": {
     "dcd6a6f306e6": {
      "id": "dcd6a6f306e6",
@@ -2855,30 +2095,62 @@
      "source": "Reuters",
      "cat": "finance",
      "published": "2026-12-20T03:36:39.000Z"
+    },
+    "df56f67b18ab": {
+     "id": "df56f67b18ab",
+     "title": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+     "zh": "日本北海道地震后发布一周内超级地震预警",
+     "short": "日本发超级地震预警",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDdJX2diR3VwRzJKNlNLNEtrZTNHXzNsNUJZT01QTjhMN0dSczhXMVlEbEd4NUNiajN3Z1BtdHRlUDl5dVRJRF90RzNKRUd1WEVnejNfcFA4emlvYm9PWHRPNk1hN21IN3JwOGlJTTdSNGdjQ1B3b0FWTXJxQ1ZBLWtpTEszZ1NRVDRJSk9HaE1kUkE1dW5kQVBQRlNoWURDdmlMS25pZWdYcGtvQ09xejd2T1EzSVFmX1FPWDh1QmhDUdIBwgFBVV95cUxPUUxSMXJtU0lsbGd6TlFlZHhFNjJfRFFVZTRfWkM2WmZHY21TX1VEQ09JX3o2MFZEM1JkWnVSY05jVnZTYzRKRFluVGFLNU1sS3laZ0hQMVA0UVV6NEVvaUNOc2pFSkd6X3ZVYkFfdGJZQk5fN0otaWRwdmpkN2N2TjZXMTZldU1SVmdPTWNrVzMyNDE4N2FhNl8wVV9qRlJhVGhyZUM3LXFhMW9iR1RGTGwyM3hNMTdZQWVycUJBT01PQQ?oc=5",
+     "source": "South China Morning Post",
+     "cat": "world",
+     "published": "2026-12-19T03:20:27.000Z"
+    },
+    "97693e3a526f": {
+     "id": "97693e3a526f",
+     "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+     "zh": "日本北海道发生7.2级地震后发出大地震警报",
+     "short": "北海道发生7.2级地震",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+     "source": "AP News",
+     "cat": "world",
+     "published": "2026-12-18T18:10:00.000Z"
+    },
+    "fe0222e54821": {
+     "id": "fe0222e54821",
+     "title": "Japanese govt. panel warns of another big quake | NHK WORLD-JAPAN News",
+     "zh": "日本政府专家小组警告未来恐发生大地震",
+     "short": "日本警告恐有大地震",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hajgxNnl3Vk0zVE9JT0lwMnd3R21heWpnMVEtUktCVjN2Ri1hRV9NYkJxWGpXdExFODljaUhuZ0pLbDVka3huRWpYRjJqODVXQUFvTEdTS1Y5a0gzM0JqdlhaYw?oc=5",
+     "source": "NHKニュース",
+     "cat": "world",
+     "published": "2026-12-20T04:40:29.000Z"
     }
    },
-   "name": "日本央行加息与金融市场",
-   "en": "Bank of Japan rate hike market",
+   "name": "日本央行加息与地震预警",
+   "en": "Bank of Japan interest rate earthquake",
    "wiki": "Bank of Japan",
    "cat": "finance",
-   "last": "2026-12-20T06:06:18.927Z",
+   "last": "2026-12-20T17:11:34.977Z",
    "hidden": false,
    "heat": {
     "score": 3,
-    "sources": 7,
-    "stories": 10,
+    "sources": 10,
+    "stories": 13,
     "gdelt": null,
     "wiki": {
      "title": "Bank of Japan",
      "views": 134,
      "ratio": 0.9
     },
-    "at": "2026-12-20T12:00:18.809Z"
+    "at": "2026-12-20T17:15:05.022Z"
    },
-   "short": "日本央行加息25个基点",
-   "key": "日本央行加息至1.5%创31年新高",
-   "overview": "日本央行宣布将政策利率上调25个基点至1.5%，创下31年来最高水平，旨在应对通胀压力并推动货币政策正常化。",
-   "minorText": [],
+   "short": "日本央行加息与地震预警",
+   "key": "日本央行加息至1.5%，北海道发超级地震预警",
+   "overview": "日本央行宣布将政策利率上调至1.5%以应对通胀与日元压力，创31年来新高；与此同时，北海道发生7.2级地震并发布超级地震预警。",
+   "minorText": [
+    "日本政府专家小组警告未来恐发生大地震"
+   ],
    "links": [],
    "img": {
     "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
@@ -2887,315 +2159,1281 @@
    }
   },
   {
-   "id": "a2dfb43c",
-   "first": "2026-12-18T11:11:36.838Z",
+   "id": "e4f2e1eb",
+   "first": "2026-12-19T22:00:30.694Z",
    "lines": [
     {
-     "id": "a2dfb43c-1",
-     "t": "国会推翻否决并公开档案",
+     "id": "e4f2e1eb-1",
+     "t": "黑海袭击与欧盟谴责",
      "ids": [
-      "4d633025f791",
-      "ad9c012844f5",
-      "0e52df884ffc",
-      "fbdfa433ac55",
-      "4e8fcfb5ffa8",
-      "6e8000ca879a",
-      "ffec7a2788e7",
-      "c88bd4539e61",
-      "d18c8edd92f9",
-      "0e1802c66f03"
+      "858f356960f9",
+      "40461f6e91f9",
+      "d32c72496eea",
+      "f9af39432e2a"
      ],
      "w": {
-      "short": "国会推翻爱泼斯坦案否决",
-      "key": "美国国会跨党派压倒性推翻特朗普对爱泼斯坦案文件的否决。",
-      "title": "美两党罕见联手推翻爱泼斯坦案否决，特朗普面临政治受挫",
-      "summary": "美国国会参众两院以压倒性多数跨党派联手，成功推翻了总统特朗普对爱泼斯坦文件透明度法案的否决。特朗普此前以隐私和法律风险为由进行否决，并坚称自己问心无愧、毫无隐瞒。此次国会罕见的反抗引发政坛震动，也凸显出他在华盛顿的掌控力正面临削弱。",
+      "short": "黑海商船遭无人机袭击",
+      "key": "黑海商船遭无人机袭击引发欧盟强烈谴责",
+      "title": "黑海商船遭无人机袭击引发欧盟强烈谴责",
+      "summary": "罗马尼亚海岸附近的商船近日遭到无人机袭击，造成船只受损及人员失联。罗马尼亚总统指控俄罗斯发动袭击，欧盟及多国对此表示强烈谴责，并对区域局势表达严重关切。",
       "common": [
        {
-        "t": "美国国会参众两院压倒性推翻特朗普对爱泼斯坦案法案的否决",
+        "t": "罗马尼亚海岸附近商船遭到无人机袭击",
         "src": [
          "France 24",
-         "Free Malaysia Today",
-         "BBC 中文"
+         "Al Jazeera",
+         "BBC World"
         ]
        },
        {
-        "t": "特朗普以隐私和法律风险为由否决该法案",
+        "t": "罗马尼亚总统指责俄罗斯发动袭击",
         "src": [
          "France 24",
-         "Free Malaysia Today",
-         "BBC 中文"
+         "Al Jazeera",
+         "BBC World"
         ]
        },
        {
-        "t": "特朗普坚称自己问心无愧且没有任何需要隐瞒的",
+        "t": "欧盟公开谴责针对商船的袭击",
         "src": [
-         "BBC 中文",
-         "France 24"
+         "France 24",
+         "Al Jazeera",
+         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "民主党众议员亚历山大·奥卡西奥-科尔特斯指责特朗普试图逃避审查，因为他卷入了爱泼斯坦的调查资料中。",
-        "src": "Free Malaysia Today"
+        "t": "袭击导致三艘商船受影响，其中一艘起火且船长失联",
+        "src": "Al Jazeera"
        },
        {
-        "t": "司法部长托德·布蘭奇暗示，可能会通过法律挑战来阻止该法的实施。",
-        "src": "BBC 中文"
+        "t": "罗马尼亚F-16战机在黑海领空击落了一架无人机",
+        "src": "BBC World"
        }
       ],
       "views": [
        {
         "label": "看法 A",
         "src": [
-         "BBC 中文",
-         "Free Malaysia Today"
+         "France 24",
+         "Al Jazeera",
+         "BBC World"
         ],
-        "t": "认为特朗普否决法案是因为害怕档案里藏着对自身不利的内容，试图逃避审查。"
+        "t": "罗马尼亚及欧盟认为袭击是俄罗斯对商船的蓄意侵略，加剧了地缘政治紧张。"
        },
        {
         "label": "看法 B",
         "src": [
-         "BBC 中文",
-         "France 24",
-         "Free Malaysia Today"
+         "Al Jazeera"
         ],
-        "t": "认为特朗普是基于保护受害者隐私及避免官员面临法律攻击的立场而行使否决权。"
+        "t": "俄罗斯否认将北约成员国或商船作为目标，并指责乌克兰在黑海升级紧张局势。"
        }
       ],
-      "unknown": "目前尚不清楚司法部长托德·布蘭奇最终将采取何种具体的法律诉讼来阻止该法案的实施。",
+      "unknown": "目前尚不清楚失联船长的具体状况以及袭击中无人机的确切发射来源。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美国国会罕见跨党派推翻总统否决权，进一步引发外界对美国政坛权力平衡转变及华盛顿政治走向的关注。"
+       "world": "黑海商船频遭袭击加剧了全球供应链的潜在风险与航运安全担忧。"
       },
       "people": [
-       "Donald Trump",
-       "Jeffrey Epstein"
+       "Nicusor Dan"
       ],
-      "photo": null,
+      "photo": "merchant ship drone attack",
       "per": [
        {
-        "id": "c88bd4539e61",
-        "t": "特朗普在爱泼斯坦文件风波中受挫，党内掌控力或削弱",
-        "says": "报道特朗普在文件风波中遭遇挫折，党内掌控力可能受到削弱。",
+        "id": "858f356960f9",
+        "t": "欧盟谴责俄罗斯在罗马尼亚海域对商船发动无人机袭击",
+        "says": "欧盟高级官员公开谴责俄罗斯对罗马尼亚海岸附近的商船发动无人机袭击，罗马尼亚总统指控背后有俄罗斯参与。",
         "same": [
-         "特朗普受挫"
-        ],
-        "view": null
-       },
-       {
-        "id": "4d633025f791",
-        "t": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
-        "says": "国会参众两院以跨党派多数票推翻特朗普对爱泼斯坦档案法案的否决，引发政坛震动。",
-        "same": [
-         "国会推翻否决",
-         "爱泼斯坦档案"
-        ],
-        "view": null
-       },
-       {
-        "id": "ad9c012844f5",
-        "t": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
-        "says": "特朗普在截止日期前否决了旨在公开爱泼斯坦剩余档案的法案，随后遭到国会压倒性推翻。",
-        "same": [
-         "否决透明度法案"
+         "商船遭无人机袭击",
+         "罗马尼亚指责俄罗斯",
+         "欧盟谴责袭击"
         ],
         "view": "看法 A"
        },
        {
-        "id": "0e52df884ffc",
-        "t": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
-        "says": "美国两党罕见联手推翻爱泼斯坦案否决，特朗普则坚称无须隐瞒並指法案违宪。",
+        "id": "40461f6e91f9",
+        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+        "says": "罗马尼亚海岸附近三艘船只遭到无人机袭击，导致一艘船起火且船长失联，欧盟及成员国对此表示谴责。",
         "same": [
-         "两党联手推翻",
-         "爱泼斯坦档案"
+         "商船遭无人机袭击",
+         "罗马尼亚指责俄罗斯",
+         "欧盟谴责袭击"
         ],
-        "view": "看法 B"
+        "view": "看法 A"
        },
        {
-        "id": "fbdfa433ac55",
-        "t": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
-        "says": "简要报道美国国会压倒性推翻特朗普关于爱泼斯坦案的否决。",
+        "id": "d32c72496eea",
+        "t": "罗马尼亚指责俄罗斯袭击北约国家领海内的三艘货船",
+        "says": "罗马尼亚总统指责俄罗斯对罗马尼亚海岸附近的货船发动无人机袭击，欧盟领导人强烈谴责并表达对罗马尼亚的声援。",
         "same": [
-         "国会推翻否决"
+         "商船遭无人机袭击",
+         "罗马尼亚指责俄罗斯",
+         "欧盟谴责袭击"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
-        "id": "4e8fcfb5ffa8",
-        "t": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
-        "says": "提及民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决。",
+        "id": "f9af39432e2a",
+        "t": "俄乌战争外溢：黑海商船袭击事件为何激增",
+        "says": "罗马尼亚总统指控俄罗斯在黑海对多艘商船发动无人机袭击，引发国际社会对战争外溢的严重担忧。",
         "same": [
-         "推翻否决"
+         "商船遭无人机袭击",
+         "罗马尼亚指责俄罗斯"
         ],
-        "view": null
-       },
-       {
-        "id": "6e8000ca879a",
-        "t": "美国会推翻否决权公开爱泼斯坦案文件 特朗普称问心无愧",
-        "says": "国会强行推翻否决权以公开爱泼斯坦文件，特朗普回应称自己问心无愧。",
-        "same": [
-         "公开爱泼斯坦案",
-         "特朗普问心无愧"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "ffec7a2788e7",
-        "t": "OpenAI称其研究人员常无法解释人工智能工具的决策",
-        "says": "报道OpenAI研究人员无法解释人工智能工具决策的相关内容。",
-        "same": [],
-        "view": null
+        "view": "看法 A"
        }
       ]
      },
      "loose": false,
-     "sig": "bac803d0",
+     "sig": "317248c2",
      "v": 2,
-     "at": "2026-12-19T22:01:12.291Z",
+     "at": "2026-12-20T17:12:36.804Z",
      "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/b398df5b-jeffrey-epstein.jpg",
-      "credit": "Free Malaysia Today",
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "da283c3cb857"
+   ],
+   "stories": {
+    "858f356960f9": {
+     "id": "858f356960f9",
+     "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+     "zh": "欧盟谴责俄罗斯在罗马尼亚海域对商船发动无人机袭击",
+     "short": "欧盟谴责俄袭击商船",
+     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-19T13:42:54.000Z",
+     "sum": "欧盟高级官员公开谴责俄罗斯对罗马尼亚海岸附近的商船发动无人机袭击。罗马尼亚总统指出，袭击背后毫无疑问有俄罗斯的参与。这加剧了黑海航运的安全担忧与地缘政治紧张局势。"
+    },
+    "40461f6e91f9": {
+     "id": "40461f6e91f9",
+     "title": "Drones hit three ships off Romania, leaving one captain missing",
+     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+     "short": "罗附近船只遭袭失踪",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T23:24:58.000Z",
+     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "d32c72496eea": {
+     "id": "d32c72496eea",
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "zh": "罗马尼亚指责俄罗斯袭击北约国家领海内的三艘货船",
+     "short": "罗马尼亚指责俄袭击货船",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-19T17:22:40.000Z"
+    },
+    "da283c3cb857": {
+     "id": "da283c3cb857",
+     "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+     "zh": "罗马尼亚称挫败多起与俄罗斯有关的破坏企图",
+     "short": "罗马尼亚挫败破坏",
+     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T03:39:16.000Z"
+    },
+    "f9af39432e2a": {
+     "id": "f9af39432e2a",
+     "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+     "zh": "俄乌战争外溢：黑海商船袭击事件为何激增",
+     "short": "黑海商船遇袭事件激增",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T16:46:28.000Z",
+     "sum": "俄乌冲突的外溢效应导致黑海及亚速海地区的商业航运安全面临严峻挑战。自七月以来，已报告发生超过一百七十起针对商船的袭击事件。这加剧了全球供应链的潜在风险与区域紧张局势。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   },
+   "name": "黑海商船遭无人机袭击",
+   "en": "Black Sea ship drone attack",
+   "wiki": "2024–present Russian attacks on Ukrainian ports",
+   "cat": "world",
+   "last": "2026-12-20T17:11:34.977Z",
+   "hidden": false,
+   "short": "黑海商船遭无人机袭击",
+   "key": "黑海商船遇袭，欧盟强烈谴责俄罗斯",
+   "overview": "罗马尼亚海岸附近商船遭无人机袭击致船只受损及人员失联，罗马尼亚总统指控俄罗斯发动袭击，引发欧盟及国际社会强烈谴责与严重关切。",
+   "minorText": [
+    "罗马尼亚称挫败多起与俄罗斯有关的破坏企图"
+   ],
+   "links": [],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 1,
+    "sources": 3,
+    "stories": 5,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-20T17:16:15.676Z"
+   }
+  },
+  {
+   "id": "ae01b990",
+   "first": "2026-12-20T17:11:34.977Z",
+   "lines": [
+    {
+     "id": "ae01b990-1",
+     "t": "煤矿事故搜救与伤亡",
+     "ids": [
+      "0074c8662e73",
+      "d0c641252776",
+      "4de144b01c3d",
+      "f1615080a907"
+     ],
+     "w": {
+      "short": "印度煤矿爆炸搜救",
+      "key": "印度煤矿爆炸与水灾事故搜救持续，死亡人数上升且生还希望渺茫。",
+      "title": "印度东部煤矿爆炸与水灾事故搜救困难重重 死亡人数不断上升",
+      "summary": "印度东部西孟加拉邦一处煤矿发生爆炸与水灾事故，救援人员在有毒气体和积水等恶劣环境中持续搜救。由于时间流逝且环境危险，搜救人员坦言找到生还者的希望渺茫。此事故若无人幸存，将成为印度多年来最严重的矿难之一。",
+      "common": [
+       {
+        "t": "印度东部煤矿发生爆炸事故。",
+        "src": [
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "搜救工作面临有毒气体等危险环境。",
+        "src": [
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "若无人幸存将是多年最严重矿难。",
+        "src": [
+         "CNA Asia",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "印度陆军潜水员加入最后阶段的搜救工作。",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Asia"
+        ],
+        "t": "地下环境不理想并发生了巷道坍塌，需要进行一些修复工作。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "The Straits Times"
+        ],
+        "t": "矿井最深处的积水已成为救援的最大障碍，且断电是为了防止火花引发再次爆炸。"
+       }
+      ],
+      "unknown": "目前失踪工人的具体生死状态及最终伤亡人数仍在搜救确认中。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Leena Ekka",
+       "Nandu Ekka",
+       "Chitranjan Kumar",
+       "Satish Jha"
+      ],
+      "photo": "coal mine rescue",
+      "per": [
+       {
+        "id": "d0c641252776",
+        "t": "印度矿难死亡人数上升至50人，引发悲痛与愤怒",
+        "says": "报道了印度矿难死亡人数上升至50人，并引发了外界的悲痛与愤怒。",
+        "same": [
+         "死亡人数上升"
+        ],
+        "view": null
+       },
+       {
+        "id": "0074c8662e73",
+        "t": "印度煤矿爆炸致42死 毒气弥漫使失踪者生还希望渺茫",
+        "says": "搜救人员在充满甲烷和一氧化碳等毒气的环境中推进，多具遗体因严重损毁需要通过DNA鉴别。",
+        "same": [
+         "毒气弥漫",
+         "生还希望渺茫"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "4de144b01c3d",
+        "t": "印度煤矿水灾救援受阻已致42死",
+        "says": "指出印度煤矿发生水灾救援受阻，事故已导致42人死亡。",
+        "same": [
+         "救援受阻"
+        ],
+        "view": null
+       },
+       {
+        "id": "f1615080a907",
+        "t": "印度煤矿搜救工作持续，潜水员加入搜救",
+        "says": "印度陆军潜水员加入搜救，矿井深处积水成为最大障碍，矿主正寻求暂停承包商合同。",
+        "same": [
+         "潜水员加入搜救"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "74e5082d",
+     "v": 2,
+     "at": "2026-12-20T17:12:50.342Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--11WOiH92--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T033444Z_1_LYNXNPEMBI033_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=Z0H-YNNX",
+      "credit": "CNA Asia",
       "kind": "A"
      }
     }
    ],
    "minor": [],
    "stories": {
-    "4d633025f791": {
-     "id": "4d633025f791",
-     "title": "US Congress override veto of Epstein bill",
-     "zh": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
-     "short": "美国国会推翻特朗普否决",
-     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
-     "source": "France 24",
+    "0074c8662e73": {
+     "id": "0074c8662e73",
+     "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
+     "zh": "印度煤矿爆炸致42死 毒气弥漫使失踪者生还希望渺茫",
+     "short": "印度煤矿爆炸致42人死亡",
+     "url": "https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721",
+     "source": "CNA Asia",
      "cat": "world",
-     "published": "2026-12-17T21:59:01.000Z",
-     "sum": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。这是由本党控制的国会罕见地对特朗普投下的反对票，引发政坛震动。该法案旨在公开案件的剩余文件，尽管特朗普此前以隐私和法律风险为由进行否决。"
+     "published": "2026-12-19T04:40:35.000Z",
+     "sum": "印度一座煤矿发生严重爆炸事故，已确认造成42人死亡。搜救队伍在深入矿井搜寻失联矿工时面临甲烷和一氧化碳等致命有毒气体的阻碍，受困者生还希望正逐渐破灭。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--11WOiH92--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T033444Z_1_LYNXNPEMBI033_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=Z0H-YNNX",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
     },
-    "ad9c012844f5": {
-     "id": "ad9c012844f5",
-     "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
-     "zh": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
-     "short": "特朗普否决涉案文件法案",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
-     "source": "Free Malaysia Today",
+    "d0c641252776": {
+     "id": "d0c641252776",
+     "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+     "zh": "印度矿难死亡人数上升至50人，引发悲痛与愤怒",
+     "short": "印度矿难死亡增至50人",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+     "source": "Reuters",
      "cat": "world",
-     "published": "2026-12-17T05:49:43.000Z",
-     "sum": "美国总统特朗普在最后关头动用总统否决权，否决了一项要求公开已故性犯罪者爱泼斯坦相关档案的透明度法案。此前该法案在众议院和参议院分别以压倒性多数和全票通过。此举引发了白宫与国会 lawmakers 之间的潜在对立。",
-     "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/b398df5b-jeffrey-epstein.jpg"
+     "published": "2026-12-19T18:11:42.000Z"
     },
-    "0e52df884ffc": {
-     "id": "0e52df884ffc",
-     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-     "zh": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
-     "short": "美两党推翻案情否决",
-     "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
+    "4de144b01c3d": {
+     "id": "4de144b01c3d",
+     "title": "Army divers join India coal mine rescue operations, 42 dead",
+     "zh": "印度煤矿水灾救援受阻已致42死",
+     "short": "印度煤矿积水42死",
+     "url": "https://www.channelnewsasia.com/asia/army-divers-india-coal-mine-rescue-operations-6727756",
+     "source": "CNA Asia",
      "cat": "world",
-     "published": "2026-12-18T03:35:12.000Z"
+     "published": "2026-12-20T05:32:00.000Z"
     },
-    "fbdfa433ac55": {
-     "id": "fbdfa433ac55",
-     "title": "US Congress overrides Trump’s Epstein veto in humiliating rebuke",
-     "zh": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
-     "short": "国会推翻特朗普否决",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-     "source": "Free Malaysia Today",
+    "f1615080a907": {
+     "id": "f1615080a907",
+     "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+     "zh": "印度煤矿搜救工作持续，潜水员加入搜救",
+     "short": "印度煤矿搜救持续",
+     "url": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on",
+     "source": "The Straits Times",
      "cat": "world",
-     "published": "2026-12-17T21:28:00.000Z"
-    },
-    "4e8fcfb5ffa8": {
-     "id": "4e8fcfb5ffa8",
-     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-     "zh": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
-     "short": "美民主党誓推翻否决",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-17T16:27:32.000Z"
-    },
-    "6e8000ca879a": {
-     "id": "6e8000ca879a",
-     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-     "zh": "美国会推翻否决权公开爱泼斯坦案文件 特朗普称问心无愧",
-     "short": "国会推翻否决将公开涉案档案",
-     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-18T15:42:49.000Z",
-     "sum": "美国国会强行推翻了总统特朗普的否决权，通过法案强制公开已故性犯罪者爱泼斯坦的相关档案文件。特朗普对此回应称，自己问心无愧，没有任何需要隐瞒的事情。"
-    },
-    "ffec7a2788e7": {
-     "id": "ffec7a2788e7",
-     "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-     "zh": "OpenAI称其研究人员常无法解释人工智能工具的决策",
-     "short": "OpenAI坦言难解AI决策",
-     "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-18T21:13:38.000Z"
-    },
-    "c88bd4539e61": {
-     "id": "c88bd4539e61",
-     "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
-     "zh": "特朗普在爱泼斯坦文件风波中受挫，党内掌控力或削弱",
-     "short": "特朗普党内掌控削弱",
-     "url": "https://apnews.com/article/trump-epstein-veto-embarrassment-nvidia-7648c0393a30265e0c6651bf985632c0",
-     "source": "AP News",
-     "cat": "world",
-     "published": "2026-12-18T11:51:00.000Z"
-    },
-    "d18c8edd92f9": {
-     "id": "d18c8edd92f9",
-     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-     "zh": "国会推翻总统否决后，爱泼斯坦档案将何去何从？",
-     "short": "美国会推翻否决涉档案",
-     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-18T19:17:00.000Z"
-    },
-    "0e1802c66f03": {
-     "id": "0e1802c66f03",
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-     "zh": "美国前第一夫人梅拉尼娅斥责关于爱泼斯坦档案的指控为“谎言”",
-     "short": "梅拉尼娅否认涉案指控",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-19T20:38:17.000Z"
+     "published": "2026-12-20T03:46:38.000Z"
     }
    },
-   "name": "美国公开爱泼斯坦案文件",
-   "en": "Epstein files released US Congress",
-   "wiki": "Jeffrey Epstein",
+   "name": "印度煤矿水灾事故",
+   "en": "India coal mine flood accident",
+   "wiki": "Mining accident",
    "cat": "world",
-   "last": "2026-12-19T22:00:30.694Z",
+   "last": "2026-12-20T17:11:34.977Z",
    "hidden": false,
-   "short": "爱泼斯坦文件解密",
-   "key": "国会跨党派推翻特朗普否决",
-   "overview": "美国国会参众两院以压倒性多数跨党派联手，成功推翻了总统特朗普对爱泼斯坦文件透明度法案的否决，引发政坛震动并凸显其掌控力减弱。",
+   "short": "印度煤矿爆炸水灾",
+   "key": "矿难搜救希望渺茫已致数十人死",
+   "overview": "印度东部西孟加拉邦一处煤矿发生爆炸与严重水灾，陆军潜水员加入搜救，但在毒气和积水等恶劣环境中生还希望渺茫，预计将成多年来最严重矿难。",
    "minorText": [],
    "links": [],
    "img": {
-    "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-    "credit": "BBC 中文",
+    "src": "https://dam.mediacorp.sg/image/upload/s--11WOiH92--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T033444Z_1_LYNXNPEMBI033_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=Z0H-YNNX",
+    "credit": "CNA Asia",
+    "kind": "A"
+   }
+  },
+  {
+   "id": "31b0ea69",
+   "first": "2026-12-20T17:11:34.977Z",
+   "lines": [
+    {
+     "id": "31b0ea69-1",
+     "t": "贝鲁特抗议与枪击事件",
+     "ids": [
+      "bc318a78ce3d",
+      "1f895af9b5d2"
+     ]
+    }
+   ],
+   "minor": [
+    "fb7cfb84625d",
+    "28883da16552",
+    "d4cc6854dd50",
+    "20bf529a4abd"
+   ],
+   "stories": {
+    "bc318a78ce3d": {
+     "id": "bc318a78ce3d",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "zh": "数万名真主党支持者在贝鲁特市中心举行大规模抗议",
+     "short": "真主党支持者贝鲁特抗议",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-20T15:59:49.000Z"
+    },
+    "1f895af9b5d2": {
+     "id": "1f895af9b5d2",
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "zh": "贝鲁特爆发枪击真主党支持者活动酿一死",
+     "short": "贝鲁特枪击案酿一死",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-20T15:37:00.000Z"
+    },
+    "fb7cfb84625d": {
+     "id": "fb7cfb84625d",
+     "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+     "zh": "黎巴嫩权力斗争加剧，真主党在政府总部外集会",
+     "short": "真主党在政府总部外集会",
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T11:22:57.000Z"
+    },
+    "28883da16552": {
+     "id": "28883da16552",
+     "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+     "zh": "遭削弱但未消亡？黎巴嫩艰难应对真主党的未来",
+     "short": "黎巴嫩应对真主党未来",
+     "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T11:22:43.000Z"
+    },
+    "d4cc6854dd50": {
+     "id": "d4cc6854dd50",
+     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+     "zh": "联合国安理会批准撤出近50年的黎巴嫩维和部队",
+     "short": "联合国批准撤出黎巴嫩维和",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T21:34:12.000Z",
+     "sum": "联合国安理会正式通过决议，批准撤出在黎巴嫩驻留了近五十年的维和部队。此举引发各方对当地安全局势的关注与讨论。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797629434.jpg?resize=1920%2C1080&quality=80",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "20bf529a4abd": {
+     "id": "20bf529a4abd",
+     "title": "French FM urges Israel to withdraw troops from Lebanon",
+     "zh": "法国外长敦促以色列从黎巴嫩撤军",
+     "short": "法国外长促以军撤出黎巴嫩",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/french-fm-urges-israel-to-withdraw-troops-from-lebanon",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-20T15:48:44.000Z"
+    }
+   },
+   "name": "黎巴嫩与真主党局势",
+   "en": "Lebanon Hezbollah Beirut protest",
+   "wiki": "Hezbollah",
+   "cat": "world",
+   "last": "2026-12-20T17:11:34.977Z",
+   "hidden": false
+  },
+  {
+   "id": "5bd2d6d3",
+   "first": "2026-12-12T23:58:38.008Z",
+   "lines": [
+    {
+     "id": "5bd2d6d3-1",
+     "t": "胡塞武装发动新一轮袭击",
+     "ids": [
+      "9163a7c4a278",
+      "58dbfe4159c6"
+     ],
+     "w": {
+      "short": "胡塞武装发动新袭击",
+      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
+      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
+      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
+      "common": [
+       {
+        "t": "也门胡塞武装与政府军等爆发军事冲突。",
+        "src": [
+         "France 24",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
+        "src": "France 24"
+       },
+       {
+        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
+      },
+      "people": [],
+      "photo": "military conflict",
+      "per": [
+       {
+        "id": "9163a7c4a278",
+        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
+        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
+        "same": [
+         "胡塞武装袭击"
+        ],
+        "view": null
+       },
+       {
+        "id": "58dbfe4159c6",
+        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
+        "same": [
+         "军事冲突"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "44061251",
+     "v": 2,
+     "at": "2026-12-12T23:59:59.382Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-2",
+     "t": "中东局势缓和与油价下跌",
+     "ids": [
+      "6666f9c76375",
+      "c935f6d4d6f5"
+     ],
+     "w": {
+      "short": "中东局势有望缓和",
+      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
+      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
+      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
+      "common": [],
+      "single": [
+       {
+        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
+        "src": "BBC Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
+      },
+      "people": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot"
+      ],
+      "photo": "oil refinery",
+      "per": [
+       {
+        "id": "6666f9c76375",
+        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
+        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
+        "same": [
+         "油价下跌",
+         "中东缓和"
+        ],
+        "view": null
+       },
+       {
+        "id": "c935f6d4d6f5",
+        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
+        "same": [
+         "油价下跌"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "8cbd2e5a",
+     "v": 2,
+     "at": "2026-12-13T00:00:12.741Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-3",
+     "t": "伊朗局势与美伊交锋",
+     "ids": [
+      "8de84418be7a",
+      "6da25ef97ab8",
+      "e7865b407316",
+      "45a01f6d7fdc",
+      "65f77f0d97d3",
+      "57d90c683e1c",
+      "18572cb425c5",
+      "44d7f2abc7dd",
+      "b23484d0e72b",
+      "1b7f723e9dbc",
+      "6f60e5742801",
+      "58c32d1bb870",
+      "7e749a2a1e59",
+      "ebb9e00d7bdc",
+      "3946919c35a4",
+      "82eec8b8e662",
+      "dc943bb425ef",
+      "0a44da014c10"
+     ],
+     "w": {
+      "short": "中东油轮遇袭 供应忧虑升温",
+      "key": "中东油轮频繁遭袭加剧供应中断担忧，推动国际油价录得周涨幅。",
+      "title": "中东局势紧张油轮频遭袭击，国际油价受供应忧虑推动上涨",
+      "summary": "由于中东地区发生多起油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价上涨并录得周涨幅。伊朗与美以的冲突蔓延至霍尔木兹海峡及周边海域，严重威胁全球能源运输。分析指出此举旨在向美国施压并推高对方运营成本。",
+      "common": [
+       {
+        "t": "中东油轮遇袭引发供应忧虑",
+        "src": [
+         "Reuters",
+         "CNBC Asia",
+         "CNA Business",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "国际油价录得周涨幅",
+        "src": [
+         "Reuters",
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "霍尔木兹海峡为能源咽喉",
+        "src": [
+         "CNBC Asia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "伊朗在一天内袭击了至少八艘油轮",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "战事爆发以来霍尔木兹海峡至少200艘船只遭袭",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "高盛预计中东冲突解决前航运成本将保持高位",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东油轮遇袭加剧全球能源供应担忧，并推高国际油价与航运成本。"
+      },
+      "people": [],
+      "photo": "oil tanker",
+      "per": [
+       {
+        "id": "45a01f6d7fdc",
+        "t": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+        "says": "中东油轮遇袭事件加剧供应中断担忧，推动国际油价扩大涨幅。",
+        "same": [
+         "油轮遭袭",
+         "供应忧虑",
+         "油价上涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "57d90c683e1c",
+        "t": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
+        "says": "中东油轮遇袭引发供应担忧，国际油价有望录得全周涨幅。",
+        "same": [
+         "油轮遇袭",
+         "供应忧虑",
+         "周涨幅"
+        ],
+        "view": null
+       },
+       {
+        "id": "ebb9e00d7bdc",
+        "t": "伊朗经济遭受重压但抵抗崩溃",
+        "says": "相关报道页面暂无正文内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "8de84418be7a",
+        "t": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+        "says": "伊朗在一天内袭击多艘油轮，布伦特原油持稳于90美元左右，袭击范围已扩大至海峡之外。",
+        "same": [
+         "油轮袭击",
+         "霍尔木兹海峡",
+         "油价"
+        ],
+        "view": null
+       },
+       {
+        "id": "6da25ef97ab8",
+        "t": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+        "says": "平台提供交易服务与市场分析资讯。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "e7865b407316",
+        "t": "高盛：中东冲突结束前，航运成本将保持高位",
+        "says": "高盛表示在中东冲突解决前航运成本将保持高位，因油轮供应受限及转运需求增加。",
+        "same": [
+         "中东冲突",
+         "航运成本"
+        ],
+        "view": null
+       },
+       {
+        "id": "65f77f0d97d3",
+        "t": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
+        "says": "霍尔木兹海峡作为重要能源咽喉，战事爆发以来已有至少200艘船只遭袭，石油流量大跌。",
+        "same": [
+         "霍尔木兹海峡",
+         "船只遭袭"
+        ],
+        "view": null
+       },
+       {
+        "id": "18572cb425c5",
+        "t": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
+        "says": "相关报道页面暂无正文内容。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "5eb58f1d",
+     "v": 2,
+     "at": "2026-12-20T17:11:43.497Z",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-4",
+     "t": "伊朗战事动态与对美指控",
+     "ids": [
+      "40461f6e91f9",
+      "d14ee1d2d08d"
+     ],
+     "w": {
+      "short": "中东冲突与油轮袭击",
+      "key": "油轮遭袭凸显霍尔木兹海峡航运安全脆弱性",
+      "title": "中东冲突升级：伊朗反击封锁与油轮袭击引发全球供应链担忧",
+      "summary": "中东冲突持续升级，霍尔木兹海峡的油轮遭遇袭击事件激增，引发外界对美国在该海域坚持能力的质疑。伊朗宣布采取阶段性措施打破海上封锁，并声称单日袭击多艘油轮。同时，黑海罗马尼亚附近也发生无人机袭击商船事件，引发国际社会的强烈关注与谴责。",
+      "common": [],
+      "single": [
+       {
+        "t": "罗马尼亚指责俄罗斯发射无人机袭击黑海三艘商船并导致一人失踪",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "伊朗伊斯兰革命卫队声称本周在海峡内单日袭击了8艘油轮",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "美国总统特朗普坚称该封锁是历史上最有效的封锁之一，并表示目前不再寻求达成结束战争的协议。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "军事分析人士认为，尽管伊朗未击沉所有油轮，但通过少数成功的袭击成功动摇了船东和保险商对美国安全保障的信心。"
+       }
+      ],
+      "unknown": "目前尚不清楚罗马尼亚附近的无人机具体来自何处，以及部分遭袭船只船员的具体状况。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东与黑海地区的冲突及航运遭袭对全球原油供应链与海上贸易安全构成了潜在威胁。"
+      },
+      "people": [
+       "Donald Trump",
+       "Nicusor Dan"
+      ],
+      "photo": "oil tanker",
+      "per": [
+       {
+        "id": "40461f6e91f9",
+        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+        "says": "罗马尼亚指责俄罗斯无人机袭击三艘黑海商船，造成船只起火及船长失踪，欧盟对此表示谴责。",
+        "same": [
+         "黑海商船遭袭击"
+        ],
+        "view": null
+       },
+       {
+        "id": "d14ee1d2d08d",
+        "t": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
+        "says": "伊朗采取阶段性措施打破海上封锁并袭击多艘油轮，引发外界对美国坚持能力的质疑及对原油供应链的担忧。",
+        "same": [
+         "油轮遭袭击",
+         "引发供应链担忧"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "7aed9103",
+     "v": 2,
+     "at": "2026-12-20T11:58:58.450Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "b081918192ac",
+    "234da16a24dc"
+   ],
+   "stories": {
+    "9163a7c4a278": {
+     "id": "9163a7c4a278",
+     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
+     "short": "胡塞武装袭沙特",
+     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-12T21:59:37.000Z",
+     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
+    },
+    "58dbfe4159c6": {
+     "id": "58dbfe4159c6",
+     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+     "short": "也门局势再度紧张",
+     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-11T12:58:21.000Z"
+    },
+    "6666f9c76375": {
+     "id": "6666f9c76375",
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
+     "short": "中东战局缓和油价大跌",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "finance",
+     "published": "2026-12-11T13:53:36.000Z",
+     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "c935f6d4d6f5": {
+     "id": "c935f6d4d6f5",
+     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
+     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+     "short": "纽约期油跌触76美元",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-11T13:06:02.000Z"
+    },
+    "b081918192ac": {
+     "id": "b081918192ac",
+     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
+     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
+     "short": "伊朗放假节约能源",
+     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-11T14:27:28.000Z"
+    },
+    "8de84418be7a": {
+     "id": "8de84418be7a",
+     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "zh": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+     "short": "油轮受袭油价坚挺",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T10:57:12.000Z",
+     "sum": "由于油轮袭击事件不断增加，市场对原油供应中断的担忧加剧，推动布伦特原油价格保持坚挺，并有望录得周线涨幅。袭击范围已超越霍尔木兹海峡，地缘政治风险持续对全球能源市场构成压力。投资者正密切关注中东局势对原油供应链的进一步冲击。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "6da25ef97ab8": {
+     "id": "6da25ef97ab8",
+     "title": "Above $80: Crude Oil holds firm as tanker attacks support recovery",
+     "zh": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+     "short": "油轮遇袭油价破80",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/crude-oil-holds-above-80-as-tanker-attacks-feed-a-recovery-202612181651",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-18T17:00:12.000Z",
+     "sum": "油轮遭遇袭击事件支撑了原油价格反弹，国际原油价格稳固在每桶80美元上方。"
+    },
+    "e7865b407316": {
+     "id": "e7865b407316",
+     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+     "zh": "高盛：中东冲突结束前，航运成本将保持高位",
+     "short": "航运成本料居高不下",
+     "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:37:49.000Z",
+     "sum": "高盛分析指出，在中东冲突彻底结束之前，全球航运成本预计将持续维持在高水平。地缘政治紧张局势对供应链造成的扰乱，直接推升了海运费用。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "45a01f6d7fdc": {
+     "id": "45a01f6d7fdc",
+     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+     "zh": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+     "short": "中东油轮遭袭油价涨",
+     "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-17T05:41:47.000Z",
+     "sum": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。地缘政治紧张局势再次成为影响能源市场的主导因素。"
+    },
+    "40461f6e91f9": {
+     "id": "40461f6e91f9",
+     "title": "Drones hit three ships off Romania, leaving one captain missing",
+     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+     "short": "罗附近船只遭袭失踪",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T23:24:58.000Z",
+     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "57d90c683e1c": {
+     "id": "57d90c683e1c",
+     "title": "Oil set for weekly gain on Middle East tanker attacks",
+     "zh": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
+     "short": "中东油轮遇袭国际油价走高",
+     "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-18T14:13:32.000Z",
+     "sum": "由于中东地区发生油轮遇袭事件，引发市场对原油供应中断的担忧。国际油价受到地缘局势推动，有望录得全周涨幅。"
+    },
+    "d14ee1d2d08d": {
+     "id": "d14ee1d2d08d",
+     "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "zh": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
+     "short": "美伊霍尔木兹对峙",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T10:35:35.000Z",
+     "sum": "随着油轮遭袭事件激增以及美国航空母舰持续留守海上，外界开始质疑美国在面对伊朗反击封锁时能够坚持多久。这一对峙局势凸显了霍尔木兹海峡航运安全的脆弱性，并对全球原油供应链构成潜在威胁。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "44d7f2abc7dd": {
+     "id": "44d7f2abc7dd",
+     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+     "zh": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
+     "short": "伊朗调整海峡战略",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-17T15:43:36.000Z"
+    },
+    "65f77f0d97d3": {
+     "id": "65f77f0d97d3",
+     "title": "At least 200 ships attacked in Hormuz since start of war",
+     "zh": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
+     "short": "霍尔木兹海峡200船受袭",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-19T04:21:55.000Z",
+     "sum": "作为全球重要的能源运输咽喉，霍尔木兹海峡自美伊战争爆发以来，已有至少200艘船只遭到袭击。该航道已成为冲突的核心区域之一。能源供应链安全面临严峻考验。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/2ee12eaf-hormuz.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "18572cb425c5": {
+     "id": "18572cb425c5",
+     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+     "zh": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
+     "short": "伊朗盯紧船运转让",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T13:29:43.000Z"
+    },
+    "58c32d1bb870": {
+     "id": "58c32d1bb870",
+     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "zh": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
+     "short": "伊朗指控美武装异见",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T00:00:00.000Z",
+     "sum": "伊朗指控美国持续武装异见人士，并在过去一个月内查获了近500件走私武器。这加剧了地区紧张局势，引发外界对地缘政治冲突升级的担忧。"
+    },
+    "ebb9e00d7bdc": {
+     "id": "ebb9e00d7bdc",
+     "title": "Iran's economy is under siege, but resisting collapse",
+     "zh": "伊朗经济遭受重压但抵抗崩溃",
+     "short": "伊朗经济承压未崩溃",
+     "url": "https://www.reuters.com/world/middle-east/irans-economy-is-under-siege-resisting-collapse-2026-12-18/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-18T18:22:31.000Z"
+    },
+    "b23484d0e72b": {
+     "id": "b23484d0e72b",
+     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+     "zh": "德国在乌克兰与伊朗战争中呼吁保障海上航行安全",
+     "short": "德呼吁保障海上航行",
+     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-18T17:33:00.000Z"
+    },
+    "1b7f723e9dbc": {
+     "id": "1b7f723e9dbc",
+     "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+     "zh": "胡塞武装袭击沙特地标建筑，沙特经济受战争冲击",
+     "short": "沙特地标遭袭",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-19T04:38:26.000Z",
+     "sum": "胡塞武装对沙特地标建筑发动袭击，迫使沙特优先考虑国防安全。这一局势影响了其原本旨在实现经济多元化的宏伟规划。区域内的安全风险正进一步加剧。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/09/d3217bdb-9896-4389-9698-ad71cc47255b-AFP---Saudi-Arabia---Riyadh---Middle-East---19092026.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "3946919c35a4": {
+     "id": "3946919c35a4",
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "zh": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
+     "short": "胡塞武装称袭击沙特",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T20:02:06.000Z",
+     "sum": "也门胡塞武装宣称对沙特阿拉伯的发电站发动了袭击，并敦促相关港口进行人员撤离。随着也门战事进一步加剧，该地区的紧张局势急剧升温。袭击事件引发外界对中东能源基础设施安全的担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "82eec8b8e662": {
+     "id": "82eec8b8e662",
+     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+     "zh": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
+     "short": "沙特联军空袭萨那",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T17:19:35.000Z"
+    },
+    "6f60e5742801": {
+     "id": "6f60e5742801",
+     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+     "zh": "伊朗警告美国：若战事重启将面临更大风险",
+     "short": "伊朗警告美方战事风险",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T00:00:26.000Z",
+     "sum": "伊朗向美国发出严厉警告，称若战事再次爆发，美方将面临更大的地缘政治与安全风险。此前，叙利亚和尼泊尔等地要求追究以色列空袭导致联合国维和人员丧生的责任。中东紧张局势持续升级。"
+    },
+    "0a44da014c10": {
+     "id": "0a44da014c10",
+     "title": "Iran claims the US is arming dissidents. Is it true?",
+     "zh": "伊朗称美国正武装异见人士",
+     "short": "伊朗指控美武装异见者",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T23:44:32.000Z"
+    },
+    "7e749a2a1e59": {
+     "id": "7e749a2a1e59",
+     "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027",
+     "zh": "国际油价周涨6%，但能源署预测2027年均价回落",
+     "short": "油价周涨6%料回落",
+     "url": "https://cryptorank.io/news/feed/29ecc-oil-price-forecast-brent-surges-6-in-a-week-but-eia-sees-77-in-2027",
+     "source": "CryptoRank",
+     "cat": "finance",
+     "published": "2026-12-20T02:58:32.000Z",
+     "sum": "国际原油价格在过去一周录得百分之6的显著涨幅，不过美国能源信息署预测长远原油价格将在未来几年回落至较低水平。供需前景的多空交织令市场对能源板块保持谨慎。"
+    },
+    "dc943bb425ef": {
+     "id": "dc943bb425ef",
+     "title": "Explosion near Tehran kills two in suspected assassination",
+     "zh": "德黑兰附近发生爆炸致两人死亡疑遭暗杀",
+     "short": "德黑兰爆炸致两人死",
+     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T14:58:40.000Z"
+    },
+    "234da16a24dc": {
+     "id": "234da16a24dc",
+     "title": "Iran investigates shooting that killed four at Friday prayers",
+     "zh": "伊朗阿富汗边境附近周五礼拜遭枪击致四人遇难",
+     "short": "伊朗礼拜遭枪击4死",
+     "url": "https://www.straitstimes.com/asia/iran-investigates-shooting-that-killed-four-at-friday-prayers",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-18T17:35:25.000Z"
+    }
+   },
+   "name": "中东冲突与霍尔木兹海峡",
+   "en": "Middle East conflict shipping",
+   "wiki": "Red Sea crisis",
+   "cat": "world",
+   "last": "2026-12-20T17:11:34.976Z",
+   "hidden": false,
+   "short": "中东冲突与霍尔木兹海峡",
+   "key": "中东战事升级与油轮遇袭动摇全球能源供应",
+   "overview": "也门胡塞武装与伊朗在红海及霍尔木兹海峡频频袭击船只，加剧能源运输危机，而美以局势与外交博弈也引发国际油价剧烈波动。",
+   "minorText": [
+    "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
+    "伊朗阿富汗边境附近周五礼拜遭枪击致四人遇难"
+   ],
+   "links": [
+    {
+     "from": "5bd2d6d3-3",
+     "to": "5bd2d6d3-2",
+     "t": "伊朗与周边油轮遇袭引发供应中断担忧，直接影响国际油价走势。"
+    },
+    {
+     "from": "5bd2d6d3-4",
+     "to": "5bd2d6d3-3",
+     "t": "霍尔木兹海峡油轮遭遇频繁袭击，加剧了区域海上封锁与能源危机。"
+    }
+   ],
+   "img": {
+    "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+    "credit": "CNA Business",
     "kind": "A"
    },
    "heat": {
     "score": 3,
-    "sources": 8,
-    "stories": 10,
+    "sources": 11,
+    "stories": 26,
     "gdelt": null,
     "wiki": {
-     "title": "Jeffrey Epstein",
-     "views": 20874,
-     "ratio": 1.3
+     "title": "Red Sea crisis",
+     "views": 314,
+     "ratio": 0.8
     },
-    "at": "2026-12-20T12:00:35.306Z"
+    "at": "2026-12-20T17:14:02.381Z"
    }
   },
   {
@@ -3922,7 +4160,7 @@
     },
     {
      "id": "ea7deaf6-8",
-     "t": "美国拟向以色列出售武器",
+     "t": "美国对以军售",
      "ids": [
       "897bf27cb967",
       "6941716178fd"
@@ -4017,6 +4255,124 @@
       "credit": "BBC World",
       "kind": "A"
      }
+    },
+    {
+     "id": "ea7deaf6-9",
+     "t": "以色列国内政治与抗议",
+     "ids": [
+      "d0ba81c624c0",
+      "bbe69c2f415f",
+      "12e95d07c3c9",
+      "0730e3cb5d33"
+     ],
+     "w": {
+      "short": "以色列反政府示威暴力升级",
+      "key": "特拉维夫爆发反政府抗议并演变成暴力冲突",
+      "title": "以色列政局动荡：特拉维夫反政府示威演变成暴力冲突",
+      "summary": "以色列特拉维夫爆发大规模右翼反政府示威，抗议活动演变成暴力冲突，导致数十名警察受伤及多人被捕。前总理内塔尼亚胡呼吁支持者对抗现政府，而现任总理艾森科特则表示政府不会向暴力屈服并呼吁各方冷静。",
+      "common": [
+       {
+        "t": "特拉维夫爆发了大规模的反政府抗议活动并演变成暴力冲突。",
+        "src": [
+         "Reuters",
+         "BBC World",
+         "France 24",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "前总理内塔尼亚胡公开呼吁支持者持续抗争反对现政权。",
+        "src": [
+         "Reuters",
+         "BBC World",
+         "France 24"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "警方使用水炮和催泪瓦斯驱散人群，并逮捕了45人，有34人被送医治疗。",
+        "src": "BBC World"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC World"
+        ],
+        "t": "内塔尼亚胡形容抗议是保卫家园的斗争，并批评现政府是左翼与恐怖主义支持者的政权。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World"
+        ],
+        "t": "现任总理艾森科特表示政府绝不向暴力投降，并要求反对派采取负责任的态度。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势的内部政治动荡可能加剧以色列社会的撕裂，并对区域地缘政治产生进一步影响。"
+      },
+      "people": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "12e95d07c3c9",
+        "t": "内塔尼亚胡呼吁推翻埃森科特政府，特拉维夫示威再趋暴力",
+        "says": "内塔尼亚胡呼吁推翻埃森科特政府，导致特拉维夫示威活动再次趋向暴力。",
+        "same": [
+         "示威趋于暴力",
+         "内塔尼亚胡呼吁"
+        ],
+        "view": null
+       },
+       {
+        "id": "d0ba81c624c0",
+        "t": "以色列抗议活动演变成暴力冲突，艾森科特称政府“不会投降”",
+        "says": "特拉维夫爆发反政府抗议演变成暴力冲突，造成多名警察受伤，内塔尼亚胡敦促抗议，艾森科特称政府绝不投降。",
+        "same": [
+         "暴力冲突升级",
+         "艾森科特表态"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "bbe69c2f415f",
+        "t": "内塔尼亚胡敦促特拉维夫抗议者“到处”对抗新以色列政府",
+        "says": "内塔尼亚胡公开敦促特拉维夫的抗议者在各处对抗新成立的以色列政府。",
+        "same": [
+         "内塔尼亚胡呼吁",
+         "对抗新政府"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "0730e3cb5d33",
+        "t": "以色列爆发反政府示威抗议",
+        "says": "以色列当地爆发了大规模的反政府示威抗议活动。",
+        "same": [
+         "爆发反政府示威"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "57c93f9e",
+     "v": 2,
+     "at": "2026-12-20T17:12:18.022Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-23.57.52-1797724754.png?resize=1200%2C675",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -4030,7 +4386,10 @@
     "f3cd52df5937",
     "a37bd512ee04",
     "27b77d257219",
-    "465069b8eb92"
+    "465069b8eb92",
+    "ec5eaab00a11",
+    "35e154b11af9",
+    "f1e22db7224d"
    ],
    "stories": {
     "ab3817e2c4e7": {
@@ -4398,17 +4757,87 @@
      "source": "BBC World",
      "cat": "world",
      "published": "2026-12-18T02:02:10.000Z"
+    },
+    "ec5eaab00a11": {
+     "id": "ec5eaab00a11",
+     "title": "Fourth baby dies from severe cold in Gaza",
+     "zh": "加沙第四名婴儿死于严寒",
+     "short": "加沙再有婴儿死于严寒",
+     "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T16:02:09.000Z"
+    },
+    "35e154b11af9": {
+     "id": "35e154b11af9",
+     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+     "zh": "以军袭击加沙造成四人死亡，艾森科特延续内塔尼亚胡政策",
+     "short": "以军加沙袭击致四死",
+     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T16:17:54.000Z"
+    },
+    "f1e22db7224d": {
+     "id": "f1e22db7224d",
+     "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+     "zh": "路透社揭露：以色列在加沙资助巴勒斯坦民兵以打击哈马斯",
+     "short": "传以军资助加沙反哈民兵",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T15:57:23.000Z"
+    },
+    "d0ba81c624c0": {
+     "id": "d0ba81c624c0",
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "zh": "以色列抗议活动演变成暴力冲突，艾森科特称政府“不会投降”",
+     "short": "以色列抗议演变冲突",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-20T11:14:22.000Z"
+    },
+    "bbe69c2f415f": {
+     "id": "bbe69c2f415f",
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "zh": "内塔尼亚胡敦促特拉维夫抗议者“到处”对抗新以色列政府",
+     "short": "内塔尼亚胡促抗议政府",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-19T20:17:34.000Z"
+    },
+    "12e95d07c3c9": {
+     "id": "12e95d07c3c9",
+     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+     "zh": "内塔尼亚胡呼吁推翻埃森科特政府，特拉维夫示威再趋暴力",
+     "short": "内塔尼亚胡吁推翻政府",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-12-20T04:58:53.000Z"
+    },
+    "0730e3cb5d33": {
+     "id": "0730e3cb5d33",
+     "title": "Anti-govt protests erupt in Israel",
+     "zh": "以色列爆发反政府示威抗议",
+     "short": "以色列爆发反政府示威",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T00:04:24.000Z"
     }
    },
-   "name": "以色列加沙战事",
-   "en": "Israel Gaza military operations, humanitarian crisis",
+   "name": "以色列加沙战事与政局",
+   "en": "Israel Gaza war Netanyahu",
    "wiki": "Gaza war",
    "cat": "world",
-   "last": "2026-12-19T22:00:30.694Z",
+   "last": "2026-12-20T17:11:34.976Z",
    "hidden": false,
-   "short": "以色列政坛变天与加沙战事",
-   "key": "艾森科特击败内塔尼亚胡出任总理，加沙战事与定居点计划持续引发各方关注。",
-   "overview": "艾森科特宣誓就任以色列新总理，结束了内塔尼亚胡的长期统治；然而加沙战事、约旦河西岸定居点建设及人道危机依然持续，引发国内外广泛抗议与外交调整。",
+   "short": "艾森科特出任以总理",
+   "key": "艾森科特击败内塔尼亚胡成新总理，加沙战事与抗议持续",
+   "overview": "以色列新总理艾森科特宣誓就职，结束内塔尼亚胡统治。新政府面临加沙空袭持续、国内对立抗议、美以关系重启及国际社会压力等复杂局势。",
    "minorText": [
     "加沙民防部门称以色列空袭导致7人死亡",
     "联合国人道主管呼吁紧急扩大对加沙的冬季援助",
@@ -4416,28 +4845,35 @@
     "加沙一婴儿因严寒致死，各界关注以色列物资准入限制",
     "加沙地带暴雨引发洪水淹没野战医院及病床",
     "卡塔尔提供紧急资助以缓解加沙燃料危机",
-    "以色列空袭加沙中部致母女身亡"
+    "以色列空袭加沙中部致母女身亡",
+    "以色列在约旦河西岸实施大范围交通管制，关闭超50个检查站",
+    "加沙家庭哀悼在以色列空袭中身亡的母女",
+    "耶路撒冷拉丁礼宗主教访问加沙城",
+    "和平委员会与开罗签约，将在埃及培训加沙新警察部队",
+    "加沙第四名婴儿死于严寒",
+    "以军袭击加沙造成四人死亡，艾森科特延续内塔尼亚胡政策",
+    "路透社揭露：以色列在加沙资助巴勒斯坦民兵以打击哈马斯"
    ],
    "links": [
     {
      "from": "ea7deaf6-2",
      "to": "ea7deaf6-1",
-     "t": "新总理艾森科特上台首日加沙空袭持续，民众认为新旧政府毫无区别"
+     "t": "新总理艾森科特上台首日加沙和西岸空袭不断，民众认为新旧政府无区别"
+    },
+    {
+     "from": "ea7deaf6-3",
+     "to": "ea7deaf6-1",
+     "t": "艾森科特领导新政府上台后引发特拉维夫对立抗议，内塔尼亚胡呼吁发声抗议"
     },
     {
      "from": "ea7deaf6-4",
      "to": "ea7deaf6-1",
-     "t": "摩洛哥在摩洛哥血统的埃森科特出任以色列新总理后任命首任驻以大使"
-    },
-    {
-     "from": "ea7deaf6-5",
-     "to": "ea7deaf6-1",
-     "t": "内塔尼亚胡卸任由埃森科特接任，为修复美以和欧以关系提供契机"
+     "t": "在摩洛哥血统的埃森科特出任以色列新总理后，摩洛哥任命首任驻以大使"
     },
     {
      "from": "ea7deaf6-6",
      "to": "ea7deaf6-1",
-     "t": "埃森科特表示战事目标尚未实现，以军将在加沙长期部署"
+     "t": "以色列总理埃森科特表示战事目标未达成，以军将长期驻留加沙引发内塔尼亚胡批评"
     }
    ],
    "img": {
@@ -4448,218 +4884,326 @@
    "heat": {
     "score": 3,
     "sources": 8,
-    "stories": 34,
+    "stories": 41,
     "gdelt": null,
     "wiki": {
      "title": "Gaza war",
      "views": 3196,
      "ratio": 0.6
     },
-    "at": "2026-12-20T12:00:51.792Z"
+    "at": "2026-12-20T17:15:59.198Z"
    }
   },
   {
-   "id": "e4f2e1eb",
-   "first": "2026-12-19T22:00:30.694Z",
+   "id": "a2dfb43c",
+   "first": "2026-12-18T11:11:36.838Z",
    "lines": [
     {
-     "id": "e4f2e1eb-1",
-     "t": "欧盟与北约国家谴责俄罗斯袭击商船",
+     "id": "a2dfb43c-1",
+     "t": "国会推翻否决并公开档案",
      "ids": [
-      "858f356960f9",
-      "40461f6e91f9",
-      "d32c72496eea"
+      "4d633025f791",
+      "ad9c012844f5",
+      "0e52df884ffc",
+      "fbdfa433ac55",
+      "4e8fcfb5ffa8",
+      "6e8000ca879a",
+      "ffec7a2788e7",
+      "c88bd4539e61",
+      "d18c8edd92f9",
+      "0e1802c66f03"
      ],
      "w": {
-      "short": "商船遭无人机袭击",
-      "key": "罗马尼亚海域商船遭无人机袭击引发北约与欧盟强烈谴责",
-      "title": "罗马尼亚海域商船遭无人机袭击 欧盟与北约强烈谴责俄罗斯",
-      "summary": "三艘商船在罗马尼亚海岸附近遭到无人机袭击，导致船只起火及人员失踪。事件发生后，欧盟与北约国家纷纷谴责俄罗斯的行动，加剧了黑海航运的安全担忧。罗马尼亚总统指出有科学证据和飞行轨迹证明俄罗斯参与其中。",
+      "short": "国会推翻爱泼斯坦案否决",
+      "key": "美国国会跨党派压倒性推翻特朗普对爱泼斯坦案文件的否决。",
+      "title": "美两党罕见联手推翻爱泼斯坦案否决，特朗普面临政治受挫",
+      "summary": "美国国会参众两院以压倒性多数跨党派联手，成功推翻了总统特朗普对爱泼斯坦文件透明度法案的否决。特朗普此前以隐私和法律风险为由进行否决，并坚称自己问心无愧、毫无隐瞒。此次国会罕见的反抗引发政坛震动，也凸显出他在华盛顿的掌控力正面临削弱。",
       "common": [
        {
-        "t": "罗马尼亚海岸附近的商船遭到无人机袭击。",
+        "t": "美国国会参众两院压倒性推翻特朗普对爱泼斯坦案法案的否决",
         "src": [
          "France 24",
-         "Al Jazeera",
-         "BBC World"
+         "Free Malaysia Today",
+         "BBC 中文"
         ]
        },
        {
-        "t": "欧盟及相关国家强烈谴责此次针对商船的袭击并声援罗马尼亚。",
+        "t": "特朗普以隐私和法律风险为由否决该法案",
         "src": [
-         "Al Jazeera",
-         "BBC World"
+         "France 24",
+         "Free Malaysia Today",
+         "BBC 中文"
         ]
        },
        {
-        "t": "罗马尼亚总统指责俄罗斯是袭击事件的幕后黑手。",
+        "t": "特朗普坚称自己问心无愧且没有任何需要隐瞒的",
         "src": [
-         "France 24",
-         "Al Jazeera",
-         "BBC World"
+         "BBC 中文",
+         "France 24"
         ]
        }
       ],
       "single": [
        {
-        "t": "袭击发生在苏利纳港附近，共涉及三艘船只，并造成一名船长失踪。",
-        "src": "Al Jazeera"
+        "t": "民主党众议员亚历山大·奥卡西奥-科尔特斯指责特朗普试图逃避审查，因为他卷入了爱泼斯坦的调查资料中。",
+        "src": "Free Malaysia Today"
        },
        {
-        "t": "罗马尼亚防空部门击落了一架进入该国黑海上空领空的无人机。",
-        "src": "BBC World"
+        "t": "司法部长托德·布蘭奇暗示，可能会通过法律挑战来阻止该法的实施。",
+        "src": "BBC 中文"
        }
       ],
       "views": [
        {
         "label": "看法 A",
         "src": [
-         "France 24",
-         "Al Jazeera",
-         "BBC World"
+         "BBC 中文",
+         "Free Malaysia Today"
         ],
-        "t": "罗马尼亚及西方官员认为袭击是俄罗斯所为，属于对商业船只的侵略。"
+        "t": "认为特朗普否决法案是因为害怕档案里藏着对自身不利的内容，试图逃避审查。"
        },
        {
         "label": "看法 B",
         "src": [
-         "Al Jazeera",
-         "BBC World"
+         "BBC 中文",
+         "France 24",
+         "Free Malaysia Today"
         ],
-        "t": "俄罗斯否认以北约成员国为目标，并指责乌克兰升级了黑海地区的紧张局势。"
+        "t": "认为特朗普是基于保护受害者隐私及避免官员面临法律攻击的立场而行使否决权。"
        }
       ],
-      "unknown": "目前尚不清楚涉案无人机的具体发射地点及部分船员的最新状况。",
+      "unknown": "目前尚不清楚司法部长托德·布蘭奇最终将采取何种具体的法律诉讼来阻止该法案的实施。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "黑海航运安全局势进一步恶化，加剧了全球对地缘政治冲突外溢的担忧。"
+       "world": "美国国会罕见跨党派推翻总统否决权，进一步引发外界对美国政坛权力平衡转变及华盛顿政治走向的关注。"
       },
       "people": [
-       "Nicușor Dan"
+       "Donald Trump",
+       "Jeffrey Epstein"
       ],
-      "photo": "merchant ship drone attack",
+      "photo": null,
       "per": [
        {
-        "id": "858f356960f9",
-        "t": "欧盟谴责俄罗斯在罗马尼亚海域对商船发动无人机袭击",
-        "says": "欧盟高级官员谴责俄罗斯对罗马尼亚海岸附近的商船发动无人机袭击，罗马尼亚总统指责俄罗斯参与其中。",
+        "id": "c88bd4539e61",
+        "t": "特朗普在爱泼斯坦文件风波中受挫，党内掌控力或削弱",
+        "says": "报道特朗普在文件风波中遭遇挫折，党内掌控力可能受到削弱。",
         "same": [
-         "无人机袭击",
-         "谴责俄罗斯"
+         "特朗普受挫"
+        ],
+        "view": null
+       },
+       {
+        "id": "4d633025f791",
+        "t": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+        "says": "国会参众两院以跨党派多数票推翻特朗普对爱泼斯坦档案法案的否决，引发政坛震动。",
+        "same": [
+         "国会推翻否决",
+         "爱泼斯坦档案"
+        ],
+        "view": null
+       },
+       {
+        "id": "ad9c012844f5",
+        "t": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+        "says": "特朗普在截止日期前否决了旨在公开爱泼斯坦剩余档案的法案，随后遭到国会压倒性推翻。",
+        "same": [
+         "否决透明度法案"
         ],
         "view": "看法 A"
        },
        {
-        "id": "40461f6e91f9",
-        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-        "says": "罗马尼亚附近黑海海域有三艘商船遭到两波无人机袭击，造成一艘船起火及船长失踪，欧盟表达声援。",
+        "id": "0e52df884ffc",
+        "t": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+        "says": "美国两党罕见联手推翻爱泼斯坦案否决，特朗普则坚称无须隐瞒並指法案违宪。",
         "same": [
-         "商船遭袭击",
-         "谴责袭击"
+         "两党联手推翻",
+         "爱泼斯坦档案"
         ],
-        "view": "看法 A"
+        "view": "看法 B"
        },
        {
-        "id": "d32c72496eea",
-        "t": "罗马尼亚指责俄罗斯袭击北约国家领海内的三艘货船",
-        "says": "罗马尼亚总统指责俄罗斯应对袭击负责，欧盟与多国领导人对此予以强烈谴责并声援罗马尼亚。",
+        "id": "fbdfa433ac55",
+        "t": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+        "says": "简要报道美国国会压倒性推翻特朗普关于爱泼斯坦案的否决。",
         "same": [
-         "指责俄罗斯",
-         "谴责袭击"
+         "国会推翻否决"
         ],
-        "view": "看法 A"
+        "view": null
+       },
+       {
+        "id": "4e8fcfb5ffa8",
+        "t": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+        "says": "提及民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决。",
+        "same": [
+         "推翻否决"
+        ],
+        "view": null
+       },
+       {
+        "id": "6e8000ca879a",
+        "t": "美国会推翻否决权公开爱泼斯坦案文件 特朗普称问心无愧",
+        "says": "国会强行推翻否决权以公开爱泼斯坦文件，特朗普回应称自己问心无愧。",
+        "same": [
+         "公开爱泼斯坦案",
+         "特朗普问心无愧"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "ffec7a2788e7",
+        "t": "OpenAI称其研究人员常无法解释人工智能工具的决策",
+        "says": "报道OpenAI研究人员无法解释人工智能工具决策的相关内容。",
+        "same": [],
+        "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "a592ceef",
+     "sig": "bac803d0",
      "v": 2,
-     "at": "2026-12-19T22:02:05.830Z",
+     "at": "2026-12-19T22:01:12.291Z",
      "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/b398df5b-jeffrey-epstein.jpg",
+      "credit": "Free Malaysia Today",
       "kind": "A"
      }
     }
    ],
-   "minor": [
-    "da283c3cb857"
-   ],
+   "minor": [],
    "stories": {
-    "858f356960f9": {
-     "id": "858f356960f9",
-     "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-     "zh": "欧盟谴责俄罗斯在罗马尼亚海域对商船发动无人机袭击",
-     "short": "欧盟谴责俄袭击商船",
-     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+    "4d633025f791": {
+     "id": "4d633025f791",
+     "title": "US Congress override veto of Epstein bill",
+     "zh": "美国国会压倒性推翻特朗普对爱泼斯坦法案的否决",
+     "short": "美国国会推翻特朗普否决",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
      "source": "France 24",
      "cat": "world",
-     "published": "2026-12-19T13:42:54.000Z",
-     "sum": "欧盟高级官员公开谴责俄罗斯对罗马尼亚海岸附近的商船发动无人机袭击。罗马尼亚总统指出，袭击背后毫无疑问有俄罗斯的参与。这加剧了黑海航运的安全担忧与地缘政治紧张局势。"
+     "published": "2026-12-17T21:59:01.000Z",
+     "sum": "美国国会参众两院以跨党派多数票，成功推翻了总统特朗普对一项要求公开爱泼斯坦剩余档案法案的否决。这是由本党控制的国会罕见地对特朗普投下的反对票，引发政坛震动。该法案旨在公开案件的剩余文件，尽管特朗普此前以隐私和法律风险为由进行否决。"
     },
-    "40461f6e91f9": {
-     "id": "40461f6e91f9",
-     "title": "Drones hit three ships off Romania, leaving one captain missing",
-     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-     "short": "罗附近船只遭袭失踪",
-     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+    "ad9c012844f5": {
+     "id": "ad9c012844f5",
+     "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
+     "zh": "特朗普在截止日期前否决爱泼斯坦文件透明度法案",
+     "short": "特朗普否决涉案文件法案",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T05:49:43.000Z",
+     "sum": "美国总统特朗普在最后关头动用总统否决权，否决了一项要求公开已故性犯罪者爱泼斯坦相关档案的透明度法案。此前该法案在众议院和参议院分别以压倒性多数和全票通过。此举引发了白宫与国会 lawmakers 之间的潜在对立。",
+     "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/b398df5b-jeffrey-epstein.jpg"
+    },
+    "0e52df884ffc": {
+     "id": "0e52df884ffc",
+     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+     "zh": "美两党罕见联手推翻爱泼斯坦案否决，向特朗普施压",
+     "short": "美两党推翻案情否决",
+     "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-18T03:35:12.000Z"
+    },
+    "fbdfa433ac55": {
+     "id": "fbdfa433ac55",
+     "title": "US Congress overrides Trump’s Epstein veto in humiliating rebuke",
+     "zh": "美国国会压倒性推翻特朗普关于爱泼斯坦案的否决",
+     "short": "国会推翻特朗普否决",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-17T21:28:00.000Z"
+    },
+    "4e8fcfb5ffa8": {
+     "id": "4e8fcfb5ffa8",
+     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+     "zh": "美国民主党议员誓言推翻特朗普对爱泼斯坦案法案的否决",
+     "short": "美民主党誓推翻否决",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
      "source": "Al Jazeera",
      "cat": "world",
-     "published": "2026-12-18T23:24:58.000Z",
-     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
+     "published": "2026-12-17T16:27:32.000Z"
     },
-    "d32c72496eea": {
-     "id": "d32c72496eea",
-     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-     "zh": "罗马尼亚指责俄罗斯袭击北约国家领海内的三艘货船",
-     "short": "罗马尼亚指责俄袭击货船",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+    "6e8000ca879a": {
+     "id": "6e8000ca879a",
+     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+     "zh": "美国会推翻否决权公开爱泼斯坦案文件 特朗普称问心无愧",
+     "short": "国会推翻否决将公开涉案档案",
+     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-18T15:42:49.000Z",
+     "sum": "美国国会强行推翻了总统特朗普的否决权，通过法案强制公开已故性犯罪者爱泼斯坦的相关档案文件。特朗普对此回应称，自己问心无愧，没有任何需要隐瞒的事情。"
+    },
+    "ffec7a2788e7": {
+     "id": "ffec7a2788e7",
+     "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+     "zh": "OpenAI称其研究人员常无法解释人工智能工具的决策",
+     "short": "OpenAI坦言难解AI决策",
+     "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-18T21:13:38.000Z"
+    },
+    "c88bd4539e61": {
+     "id": "c88bd4539e61",
+     "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
+     "zh": "特朗普在爱泼斯坦文件风波中受挫，党内掌控力或削弱",
+     "short": "特朗普党内掌控削弱",
+     "url": "https://apnews.com/article/trump-epstein-veto-embarrassment-nvidia-7648c0393a30265e0c6651bf985632c0",
+     "source": "AP News",
+     "cat": "world",
+     "published": "2026-12-18T11:51:00.000Z"
+    },
+    "d18c8edd92f9": {
+     "id": "d18c8edd92f9",
+     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+     "zh": "国会推翻总统否决后，爱泼斯坦档案将何去何从？",
+     "short": "美国会推翻否决涉档案",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-18T19:17:00.000Z"
+    },
+    "0e1802c66f03": {
+     "id": "0e1802c66f03",
+     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "zh": "美国前第一夫人梅拉尼娅斥责关于爱泼斯坦档案的指控为“谎言”",
+     "short": "梅拉尼娅否认涉案指控",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss",
      "source": "BBC World",
      "cat": "world",
-     "published": "2026-12-19T17:22:40.000Z"
-    },
-    "da283c3cb857": {
-     "id": "da283c3cb857",
-     "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
-     "zh": "罗马尼亚称挫败多起与俄罗斯有关的破坏企图",
-     "short": "罗马尼亚挫败破坏",
-     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-18T03:39:16.000Z"
+     "published": "2026-12-19T20:38:17.000Z"
     }
    },
-   "name": "罗马尼亚商船遭无人机袭击",
-   "en": "Romania cargo ships drone attack Russia",
-   "wiki": null,
+   "name": "美国公开爱泼斯坦案文件",
+   "en": "Epstein files released US Congress",
+   "wiki": "Jeffrey Epstein",
    "cat": "world",
    "last": "2026-12-19T22:00:30.694Z",
    "hidden": false,
-   "short": "罗马尼亚商船遭无人机袭击",
-   "key": "黑海三艘商船遭无人机袭击",
-   "overview": "罗马尼亚海岸附近黑海海域的三艘商船遭无人机袭击起火并有人员失踪，罗马尼亚总统指证俄罗斯参与，引发欧盟与北约国家强烈谴责。",
-   "minorText": [
-    "罗马尼亚称挫败多起与俄罗斯有关的破坏企图"
-   ],
+   "short": "爱泼斯坦文件解密",
+   "key": "国会跨党派推翻特朗普否决",
+   "overview": "美国国会参众两院以压倒性多数跨党派联手，成功推翻了总统特朗普对爱泼斯坦文件透明度法案的否决，引发政坛震动并凸显其掌控力减弱。",
+   "minorText": [],
    "links": [],
    "img": {
-    "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-    "credit": "Al Jazeera",
+    "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+    "credit": "BBC 中文",
     "kind": "A"
    },
    "heat": {
-    "score": 1,
-    "sources": 3,
-    "stories": 4,
+    "score": 3,
+    "sources": 8,
+    "stories": 10,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-20T12:01:08.214Z"
+    "wiki": {
+     "title": "Jeffrey Epstein",
+     "views": 20874,
+     "ratio": 1.3
+    },
+    "at": "2026-12-20T17:15:21.517Z"
    }
   },
   {
@@ -15645,7 +16189,7 @@
    "wiki": "Strait of Hormuz",
    "cat": "world",
    "last": "2026-12-06T13:17:28.833Z",
-   "hidden": false,
+   "hidden": true,
    "short": "霍尔木兹海峡冲突与美机坠毁",
    "key": "油轮起火与美军战机坠毁加剧局势",
    "overview": "霍尔木兹海峡发生多起油轮起火事件，一架美军F-16战机坠毁，飞行员获救，伊朗高级官员发出警告，引发国际社会对区域冲突升级的担忧。",
@@ -25011,5 +25555,5 @@
    }
   }
  ],
- "updated": "2026-12-20T12:01:24.715Z"
+ "updated": "2026-12-20T17:16:15.676Z"
 }
