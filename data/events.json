@@ -1,12 +1,1164 @@
 {
  "events": [
   {
+   "id": "5bd2d6d3",
+   "first": "2026-12-12T23:58:38.008Z",
+   "lines": [
+    {
+     "id": "5bd2d6d3-1",
+     "t": "胡塞武装发动新一轮袭击",
+     "ids": [
+      "9163a7c4a278",
+      "58dbfe4159c6"
+     ],
+     "w": {
+      "short": "胡塞武装发动新袭击",
+      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
+      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
+      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
+      "common": [
+       {
+        "t": "也门胡塞武装与政府军等爆发军事冲突。",
+        "src": [
+         "France 24",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
+        "src": "France 24"
+       },
+       {
+        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
+      },
+      "people": [],
+      "photo": "military conflict",
+      "per": [
+       {
+        "id": "9163a7c4a278",
+        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
+        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
+        "same": [
+         "胡塞武装袭击"
+        ],
+        "view": null
+       },
+       {
+        "id": "58dbfe4159c6",
+        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
+        "same": [
+         "军事冲突"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "44061251",
+     "v": 2,
+     "at": "2026-12-12T23:59:59.382Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-2",
+     "t": "中东局势缓和与油价下跌",
+     "ids": [
+      "6666f9c76375",
+      "c935f6d4d6f5"
+     ],
+     "w": {
+      "short": "中东局势有望缓和",
+      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
+      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
+      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
+      "common": [],
+      "single": [
+       {
+        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
+        "src": "BBC Business"
+       },
+       {
+        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
+        "src": "BBC Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
+      },
+      "people": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot"
+      ],
+      "photo": "oil refinery",
+      "per": [
+       {
+        "id": "6666f9c76375",
+        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
+        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
+        "same": [
+         "油价下跌",
+         "中东缓和"
+        ],
+        "view": null
+       },
+       {
+        "id": "c935f6d4d6f5",
+        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
+        "same": [
+         "油价下跌"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "8cbd2e5a",
+     "v": 2,
+     "at": "2026-12-13T00:00:12.741Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-3",
+     "t": "霍尔木兹海峡及油轮遇袭",
+     "ids": [
+      "8de84418be7a",
+      "6da25ef97ab8",
+      "e7865b407316",
+      "45a01f6d7fdc",
+      "65f77f0d97d3",
+      "57d90c683e1c",
+      "18572cb425c5",
+      "44d7f2abc7dd",
+      "b23484d0e72b",
+      "1b7f723e9dbc"
+     ],
+     "w": {
+      "short": "中东油轮遇袭推高油价",
+      "key": "中东油轮频遭袭击加剧供应忧虑，推升国际油价并使航运成本保持高位。",
+      "title": "中东油轮频遭袭击加剧供应担忧，国际油价上涨且航运成本高企",
+      "summary": "近期中东地区发生多起油轮遇袭事件，引发市场对原油供应中断的强烈担忧，推动国际油价上涨并录得周涨幅。同时，霍尔木兹海峡及周边海域的航运安全面临严峻考验，分析指出在中东冲突解决前，航运成本和运费将持续保持高位。",
+      "common": [
+       {
+        "t": "中东油轮遇袭加剧供应忧虑",
+        "src": [
+         "Reuters",
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "国际油价录得周涨幅",
+        "src": [
+         "Reuters",
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "霍尔木兹海峡油轮频遭袭击",
+        "src": [
+         "CNBC Asia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "高盛表示在中东冲突解决前高昂的航运成本将持续存在。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "自美伊战争爆发以来，霍尔木兹海峡已有至少200艘船只遭到袭击。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "伊朗伊斯兰革命卫队海军宣布对霍尔木兹海峡的管理进入“新阶段”。",
+        "src": "CNBC Asia"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNBC Asia"
+        ],
+        "t": "伊朗通过保持袭击强度并扩大地理范围，意图提高美国维护商船进出波斯湾角色的成本，并在外交中保留筹码。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "运费保持高位是因为中东冲突有效削减了原油油轮供应，且波斯湾以外需要更多船只进行船对船转运以恢复原油出口。"
+       }
+      ],
+      "unknown": "目前实际受袭船只的具体数字是否因船东顾虑而被低估尚不完全确定。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东油轮遇袭与航运受阻加剧了全球原油供应中断的担忧，推高了国际油价与全球航运成本。"
+      },
+      "people": [],
+      "photo": "oil tanker",
+      "per": [
+       {
+        "id": "45a01f6d7fdc",
+        "t": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+        "says": "中东油轮遇袭加剧供应担忧，推动国际油价扩大涨幅。",
+        "same": [
+         "油轮遇袭",
+         "供应忧虑",
+         "油价上涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "57d90c683e1c",
+        "t": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
+        "says": "中东油轮遇袭引发供应担忧，国际油价有望录得全周涨幅。",
+        "same": [
+         "油轮遇袭",
+         "供应忧虑",
+         "周涨幅"
+        ],
+        "view": null
+       },
+       {
+        "id": "8de84418be7a",
+        "t": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+        "says": "伊朗在多起袭击中打击多艘油轮，布伦特原油收高且周涨幅超5%。",
+        "same": [
+         "油轮袭击",
+         "霍尔木兹海峡",
+         "周涨幅"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "6da25ef97ab8",
+        "t": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+        "says": "油轮遇袭支撑油价反弹并稳守80美元上方。",
+        "same": [
+         "油轮遇袭",
+         "油价反弹"
+        ],
+        "view": null
+       },
+       {
+        "id": "e7865b407316",
+        "t": "高盛：中东冲突结束前，航运成本将保持高位",
+        "says": "高盛称中东冲突解决前高昂航运成本将持续，油价录得周涨幅。",
+        "same": [
+         "中东冲突",
+         "航运成本",
+         "周涨幅"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "65f77f0d97d3",
+        "t": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
+        "says": "霍尔木兹海峡已有至少200艘船只遭袭，能源供应链安全面临考验。",
+        "same": [
+         "霍尔木兹海峡",
+         "船只遭袭"
+        ],
+        "view": null
+       },
+       {
+        "id": "18572cb425c5",
+        "t": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
+        "says": "探讨伊朗瞄准船对船转运对海峡航运的影响。",
+        "same": [
+         "霍尔木兹海峡",
+         "航运"
+        ],
+        "view": null
+       },
+       {
+        "id": "44d7f2abc7dd",
+        "t": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
+        "says": "分析伊朗针对海峡战略调整的相关情况。",
+        "same": [
+         "霍尔木兹海峡"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "20b90840",
+     "v": 2,
+     "at": "2026-12-19T18:14:44.444Z",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-4",
+     "t": "伊朗战事动态与对美指控",
+     "ids": [
+      "40461f6e91f9",
+      "d14ee1d2d08d",
+      "58c32d1bb870",
+      "ebb9e00d7bdc"
+     ],
+     "w": {
+      "short": "霍尔木兹海峡油轮频遭袭击",
+      "key": "伊朗反击封锁引发中东油轮遇袭，美国安全保障受质疑",
+      "title": "中东局势紧张：伊朗采取反击封锁措施，油轮频遭袭击",
+      "summary": "随着霍尔木兹海峡油轮遭袭事件激增，外界开始质疑美国在面对伊朗反击封锁时的坚持能力。伊朗宣布采取阶段性措施打破海上封锁，并指控美国持续武装异见人士。同时，罗马尼亚附近也发生商船遭无人机袭击事件。",
+      "common": [],
+      "single": [
+       {
+        "t": "伊朗伊斯兰革命卫队声称本周在海峡内单日袭击了8艘油轮。",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "伊朗指控美国持续武装异见人士，并在过去一个月查获近500件走私武器。",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "罗马尼亚附近海域有三艘商船遭到无人机袭击，导致船只起火及人员失踪。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "美国总统特朗普坚称该封锁是历史上最有效的封锁之一，并表示目前不再寻求达成结束战争的协议。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "军事分析人士认为，尽管伊朗未击沉所有油轮，但通过少数成功的袭击成功动摇了船东和保险商对美国安全保障的信心。"
+       }
+      ],
+      "unknown": "目前罗马尼亚袭击事件中无人机的具体来源尚未明确查明。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东油轮遭袭对全球原油供应链构成潜在威胁，加剧了地缘政治冲突升级的担忧。"
+      },
+      "people": [
+       "Donald Trump",
+       "Nicusor Dan"
+      ],
+      "photo": "oil tanker in the sea",
+      "per": [
+       {
+        "id": "ebb9e00d7bdc",
+        "t": "伊朗经济遭受重压但抵抗崩溃",
+        "says": "伊朗经济承受重压。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "40461f6e91f9",
+        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+        "says": "罗马尼亚附近海域的三艘商船遭到无人机袭击，引发多方谴责。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "d14ee1d2d08d",
+        "t": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
+        "says": "伊朗采取措施打破封锁并袭击油轮，引发外界对美国应对能力的质疑。",
+        "same": [],
+        "view": "看法 B"
+       },
+       {
+        "id": "58c32d1bb870",
+        "t": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
+        "says": "伊朗指控美国武装异见人士并查获走私武器。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "6871c4dc",
+     "v": 2,
+     "at": "2026-12-19T22:01:57.965Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "5bd2d6d3-6",
+     "t": "胡塞武装袭击沙特设施",
+     "ids": [
+      "3946919c35a4",
+      "82eec8b8e662"
+     ],
+     "w": {
+      "short": "胡塞袭击沙特电厂",
+      "key": "胡塞武装声称袭击沙特发电站并促请港口撤离",
+      "title": "胡塞武装声称袭击沙特发电站，促请红海港口撤离",
+      "summary": "也门胡塞武装声称袭击了沙特阿拉伯西南部吉赞地区的发电站，并呼吁红海沿岸的所有沙特港口撤离。与此同时，沙特领导的军事联盟在也门附近采取了针对走私船只的行动。双方冲突持续升级，导致多地出现人员伤亡和设施受损。",
+      "common": [],
+      "single": [
+       {
+        "t": "沙特领导的军事联盟对三艘涉嫌走私物资进入也门港口的船只采取了行动。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势持续紧张，可能对全球能源供应与航运安全造成进一步影响。"
+      },
+      "people": [],
+      "photo": "power station",
+      "per": [
+       {
+        "id": "3946919c35a4",
+        "t": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
+        "says": "也门胡塞武装声称袭击了沙特西南部的三座发电站，并敦促红海沿岸的沙特港口撤离。",
+        "same": [
+         "袭击沙特发电站",
+         "萨那遭空袭"
+        ],
+        "view": null
+       },
+       {
+        "id": "82eec8b8e662",
+        "t": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
+        "says": "报道了沙特领导联军空袭也门萨那以及胡塞武装袭击沙特发电厂的消息。",
+        "same": [
+         "袭击沙特发电站",
+         "萨那遭空袭"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "dbeb7076",
+     "v": 2,
+     "at": "2026-12-20T00:45:16.531Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "b081918192ac",
+    "6f60e5742801",
+    "0a44da014c10"
+   ],
+   "stories": {
+    "9163a7c4a278": {
+     "id": "9163a7c4a278",
+     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
+     "short": "胡塞武装袭沙特",
+     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-12T21:59:37.000Z",
+     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
+    },
+    "58dbfe4159c6": {
+     "id": "58dbfe4159c6",
+     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
+     "short": "也门局势再度紧张",
+     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-11T12:58:21.000Z"
+    },
+    "6666f9c76375": {
+     "id": "6666f9c76375",
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
+     "short": "中东战局缓和油价大跌",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC Business",
+     "cat": "finance",
+     "published": "2026-12-11T13:53:36.000Z",
+     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "credit": "BBC Business",
+      "kind": "A"
+     }
+    },
+    "c935f6d4d6f5": {
+     "id": "c935f6d4d6f5",
+     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
+     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
+     "short": "纽约期油跌触76美元",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-11T13:06:02.000Z"
+    },
+    "b081918192ac": {
+     "id": "b081918192ac",
+     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
+     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
+     "short": "伊朗放假节约能源",
+     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-11T14:27:28.000Z"
+    },
+    "8de84418be7a": {
+     "id": "8de84418be7a",
+     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "zh": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
+     "short": "油轮受袭油价坚挺",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T10:57:12.000Z",
+     "sum": "由于油轮袭击事件不断增加，市场对原油供应中断的担忧加剧，推动布伦特原油价格保持坚挺，并有望录得周线涨幅。袭击范围已超越霍尔木兹海峡，地缘政治风险持续对全球能源市场构成压力。投资者正密切关注中东局势对原油供应链的进一步冲击。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "6da25ef97ab8": {
+     "id": "6da25ef97ab8",
+     "title": "Above $80: Crude Oil holds firm as tanker attacks support recovery",
+     "zh": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
+     "short": "油轮遇袭油价破80",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/crude-oil-holds-above-80-as-tanker-attacks-feed-a-recovery-202612181651",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-18T17:00:12.000Z",
+     "sum": "油轮遭遇袭击事件支撑了原油价格反弹，国际原油价格稳固在每桶80美元上方。"
+    },
+    "e7865b407316": {
+     "id": "e7865b407316",
+     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+     "zh": "高盛：中东冲突结束前，航运成本将保持高位",
+     "short": "航运成本料居高不下",
+     "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:37:49.000Z",
+     "sum": "高盛分析指出，在中东冲突彻底结束之前，全球航运成本预计将持续维持在高水平。地缘政治紧张局势对供应链造成的扰乱，直接推升了海运费用。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "45a01f6d7fdc": {
+     "id": "45a01f6d7fdc",
+     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+     "zh": "中东油轮遭袭引发供应忧虑，油价持续上涨",
+     "short": "中东油轮遭袭油价涨",
+     "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-17T05:41:47.000Z",
+     "sum": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。地缘政治紧张局势再次成为影响能源市场的主导因素。"
+    },
+    "40461f6e91f9": {
+     "id": "40461f6e91f9",
+     "title": "Drones hit three ships off Romania, leaving one captain missing",
+     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
+     "short": "罗附近船只遭袭失踪",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T23:24:58.000Z",
+     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "57d90c683e1c": {
+     "id": "57d90c683e1c",
+     "title": "Oil set for weekly gain on Middle East tanker attacks",
+     "zh": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
+     "short": "中东油轮遇袭国际油价走高",
+     "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-18T14:13:32.000Z",
+     "sum": "由于中东地区发生油轮遇袭事件，引发市场对原油供应中断的担忧。国际油价受到地缘局势推动，有望录得全周涨幅。"
+    },
+    "d14ee1d2d08d": {
+     "id": "d14ee1d2d08d",
+     "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "zh": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
+     "short": "美伊霍尔木兹对峙",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-18T10:35:35.000Z",
+     "sum": "随着油轮遭袭事件激增以及美国航空母舰持续留守海上，外界开始质疑美国在面对伊朗反击封锁时能够坚持多久。这一对峙局势凸显了霍尔木兹海峡航运安全的脆弱性，并对全球原油供应链构成潜在威胁。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "44d7f2abc7dd": {
+     "id": "44d7f2abc7dd",
+     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+     "zh": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
+     "short": "伊朗调整海峡战略",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-17T15:43:36.000Z"
+    },
+    "65f77f0d97d3": {
+     "id": "65f77f0d97d3",
+     "title": "At least 200 ships attacked in Hormuz since start of war",
+     "zh": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
+     "short": "霍尔木兹海峡200船受袭",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-19T04:21:55.000Z",
+     "sum": "作为全球重要的能源运输咽喉，霍尔木兹海峡自美伊战争爆发以来，已有至少200艘船只遭到袭击。该航道已成为冲突的核心区域之一。能源供应链安全面临严峻考验。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/2ee12eaf-hormuz.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "18572cb425c5": {
+     "id": "18572cb425c5",
+     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+     "zh": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
+     "short": "伊朗盯紧船运转让",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T13:29:43.000Z"
+    },
+    "58c32d1bb870": {
+     "id": "58c32d1bb870",
+     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "zh": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
+     "short": "伊朗指控美武装异见",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T00:00:00.000Z",
+     "sum": "伊朗指控美国持续武装异见人士，并在过去一个月内查获了近500件走私武器。这加剧了地区紧张局势，引发外界对地缘政治冲突升级的担忧。"
+    },
+    "ebb9e00d7bdc": {
+     "id": "ebb9e00d7bdc",
+     "title": "Iran's economy is under siege, but resisting collapse",
+     "zh": "伊朗经济遭受重压但抵抗崩溃",
+     "short": "伊朗经济承压未崩溃",
+     "url": "https://www.reuters.com/world/middle-east/irans-economy-is-under-siege-resisting-collapse-2026-12-18/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-18T18:22:31.000Z"
+    },
+    "b23484d0e72b": {
+     "id": "b23484d0e72b",
+     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+     "zh": "德国在乌克兰与伊朗战争中呼吁保障海上航行安全",
+     "short": "德呼吁保障海上航行",
+     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-18T17:33:00.000Z"
+    },
+    "1b7f723e9dbc": {
+     "id": "1b7f723e9dbc",
+     "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+     "zh": "胡塞武装袭击沙特地标建筑，沙特经济受战争冲击",
+     "short": "沙特地标遭袭",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-19T04:38:26.000Z",
+     "sum": "胡塞武装对沙特地标建筑发动袭击，迫使沙特优先考虑国防安全。这一局势影响了其原本旨在实现经济多元化的宏伟规划。区域内的安全风险正进一步加剧。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/09/d3217bdb-9896-4389-9698-ad71cc47255b-AFP---Saudi-Arabia---Riyadh---Middle-East---19092026.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "3946919c35a4": {
+     "id": "3946919c35a4",
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "zh": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
+     "short": "胡塞武装称袭击沙特",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T20:02:06.000Z",
+     "sum": "也门胡塞武装宣称对沙特阿拉伯的发电站发动了袭击，并敦促相关港口进行人员撤离。随着也门战事进一步加剧，该地区的紧张局势急剧升温。袭击事件引发外界对中东能源基础设施安全的担忧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "82eec8b8e662": {
+     "id": "82eec8b8e662",
+     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+     "zh": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
+     "short": "沙特联军空袭萨那",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T17:19:35.000Z"
+    },
+    "6f60e5742801": {
+     "id": "6f60e5742801",
+     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+     "zh": "伊朗警告美国：若战事重启将面临更大风险",
+     "short": "伊朗警告美方战事风险",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T00:00:26.000Z",
+     "sum": "伊朗向美国发出严厉警告，称若战事再次爆发，美方将面临更大的地缘政治与安全风险。此前，叙利亚和尼泊尔等地要求追究以色列空袭导致联合国维和人员丧生的责任。中东紧张局势持续升级。"
+    },
+    "0a44da014c10": {
+     "id": "0a44da014c10",
+     "title": "Iran claims the US is arming dissidents. Is it true?",
+     "zh": "伊朗称美国正武装异见人士",
+     "short": "伊朗指控美武装异见者",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-19T23:44:32.000Z"
+    }
+   },
+   "name": "中东冲突与油轮袭击",
+   "en": "Middle East tanker attacks Houthi",
+   "wiki": "Red Sea crisis",
+   "cat": "world",
+   "last": "2026-12-20T06:06:18.927Z",
+   "hidden": false,
+   "short": "中东冲突与油轮袭击",
+   "key": "油轮遇袭致油价剧烈波动",
+   "overview": "也门胡塞武装与伊朗在红海及霍尔木兹海峡发动多次袭击，多艘油轮与商船受损；与此同时市场对局势缓和的预期导致国际油价大幅震荡，引发全球供应链与航运成本的高度关注。",
+   "minorText": [
+    "伊朗宣布设立新公众假期以节约能源，战争导致燃料短缺加剧"
+   ],
+   "links": [
+    {
+     "from": "5bd2d6d3-3",
+     "to": "5bd2d6d3-2",
+     "t": "油轮遇袭引发供应担忧并推动国际油价上涨及波动"
+    },
+    {
+     "from": "5bd2d6d3-4",
+     "to": "5bd2d6d3-3",
+     "t": "霍尔木兹海峡油轮遭袭事件激增引发外界关注"
+    },
+    {
+     "from": "5bd2d6d3-1",
+     "to": "5bd2d6d3-6",
+     "t": "胡塞武装持续在多条战线发动袭击并针对沙特目标"
+    }
+   ],
+   "img": {
+    "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
+    "credit": "CNA Business",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 9,
+    "stories": 23,
+    "gdelt": null,
+    "wiki": {
+     "title": "Red Sea crisis",
+     "views": 314,
+     "ratio": 0.8
+    },
+    "at": "2026-12-20T06:08:38.246Z"
+   }
+  },
+  {
+   "id": "3ebeb542",
+   "first": "2026-12-18T11:11:36.838Z",
+   "lines": [
+    {
+     "id": "3ebeb542-1",
+     "t": "日本央行加息及汇市反应",
+     "ids": [
+      "dcd6a6f306e6",
+      "2647a256ab55",
+      "1429ef076b3b",
+      "70eb8d6dd62e",
+      "e3a050f65975",
+      "f11ffc353b55",
+      "c4095078cece",
+      "88a3096ae59c",
+      "77a2a55e59a4",
+      "b071c4eaa6c9"
+     ],
+     "w": {
+      "short": "日本央行加息至1.5%",
+      "key": "日本央行将政策利率上调25个基点至1.5%，创下31年来新高。",
+      "title": "日本央行加息至31年来新高，日元汇率与市场反应受关注",
+      "summary": "日本央行以7票赞成对2票反对的表决结果，宣布将政策利率上调25个基点至1.5%，达到31年来的最高水平。此次加息旨在应对通胀压力并推动货币政策正常化，消息公布后日元汇率在161附近波动，日经指数也随之走高。分析人士普遍预计，日本央行未来将继续逐步加息。",
+      "common": [
+       {
+        "t": "日本央行将利率上调25个基点至1.5%的31年来新高。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "货币政策委员会的投票结果为7票赞成、2票反对。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "浅田统一郎和佐藤绫野两位委员投下反对票主张维持利率不变。",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "加息消息公布后，日经指数上涨1.17%，10年期国债收益率升至2.707%。",
+        "src": "CNBC Asia"
+       },
+       {
+        "t": "受日本央行加息及美元走强影响，现货黄金跌破3650美元。",
+        "src": "Kitco"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "加息属于极低利率环境下的货币政策正常化，而非紧缩性冲击，反映出决策层对经济基本面有信心。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "CNBC Asia",
+         "CNA Business"
+        ],
+        "t": "由于美日利差极大，日元兑美元依然面临贬值压力，甚至存在再次跌向干预区间的风险。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Kazuo Ueda",
+       "Toichiro Asada"
+      ],
+      "photo": "bank of japan building",
+      "per": [
+       {
+        "id": "f11ffc353b55",
+        "t": "日本二战后最大规模军事扩军",
+        "says": "报道提及日本军事扩军相关内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "b071c4eaa6c9",
+        "t": "日元汇率动态更新",
+        "says": "实时更新日元汇率的相关动态。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "dcd6a6f306e6",
+        "t": "日本央行加息至31年来新高，核心通胀率持续攀升",
+        "says": "日本央行加息25个基点至1.5%，核心通胀率上升促使央行调整政策。",
+        "same": [
+         "加息至1.5%",
+         "7票赞成2票反对"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "2647a256ab55",
+        "t": "日本央行加息至31年来最高水平",
+        "says": "央行通过加息来防范通胀超出2%目标的风险。",
+        "same": [
+         "加息至1.5%",
+         "7票赞成2票反对"
+        ],
+        "view": null
+       },
+       {
+        "id": "1429ef076b3b",
+        "t": "日本央行将加息至31年高位并暗示未来将进一步加息",
+        "says": "加息旨在应对日元下滑及通胀压力，日元仍面临美联储利率差距带来的抛售压力。",
+        "same": [
+         "加息至1.5%"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "70eb8d6dd62e",
+        "t": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
+        "says": "日本央行实施今年第三次加息，贵金属价格受美元走强和央行行动影响下跌。",
+        "same": [
+         "加息至1.5%",
+         "7票赞成2票反对"
+        ],
+        "view": null
+       },
+       {
+        "id": "e3a050f65975",
+        "t": "日本政府基于强烈危机感重构防卫战略并大幅提升国防预算",
+        "says": "日本政府调整国家安全战略并提高防卫预算。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "c4095078cece",
+        "t": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+        "says": "加息被视为极低利率下的政策正常化，提振了投资情绪并推动日经指数上涨。",
+        "same": [
+         "加息至1.5%",
+         "7票赞成2票反对"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "661e264f",
+     "v": 2,
+     "at": "2026-12-20T06:06:25.682Z",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "dcd6a6f306e6": {
+     "id": "dcd6a6f306e6",
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "zh": "日本央行加息至31年来新高，核心通胀率持续攀升",
+     "short": "日本央行加息至新高",
+     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+     "source": "CNBC Asia",
+     "cat": "finance",
+     "published": "2026-12-18T03:58:03.000Z",
+     "sum": "日本央行宣布将基准利率上调至1.5%，创下31年来的最高水平。由于核心通胀率与整体物价上涨，加上日元疲软及劳动力短缺，促使央行今年第三次加息。市场普遍预期未来可能还会进一步加息。",
+     "img": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+      "credit": "CNBC Asia",
+      "kind": "A"
+     }
+    },
+    "2647a256ab55": {
+     "id": "2647a256ab55",
+     "title": "BOJ raises interest rates to 31-year high",
+     "zh": "日本央行加息至31年来最高水平",
+     "short": "日本央行加息创31年新高",
+     "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:03:46.000Z",
+     "sum": "日本央行宣布上调基准利率，利率水平攀升至31年来的最高点，标志着其超宽松货币政策的进一步逆转。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--daDBswtv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T030346Z_1_LYNXNPEMBH07T_RTROPTP_3_JAPAN-BOJ.JPG?itok=5keG2PR3",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "1429ef076b3b": {
+     "id": "1429ef076b3b",
+     "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+     "zh": "日本央行将加息至31年高位并暗示未来将进一步加息",
+     "short": "日本央行拟将利率升至新高",
+     "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-17T21:47:05.000Z",
+     "sum": "日本央行预计将政策利率上调至31年来的最高水平，并释放出未来继续加息的信号。不过，其政策利率与美联储的利率相比仍存在较大差距，这导致日元汇率依然面临被抛售的压力。此举标志着日本长期以来的超宽松货币政策持续走向正常化。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--_Cv-NTOZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T210202Z_2_LYNXNPEMBG279_RTROPTP_3_JAPAN-BOJ.JPG?itok=I11FRxG-",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "c4095078cece": {
+     "id": "c4095078cece",
+     "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+     "zh": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
+     "short": "日经涨日元企稳",
+     "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-18T03:18:51.000Z",
+     "sum": "在日本央行宣布加息之后，日元汇率保持坚挺，东京股市日经指数进一步扩大涨幅。市场对央行货币政策正常化做出了积极反应，投资情绪受到提振。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "88a3096ae59c": {
+     "id": "88a3096ae59c",
+     "title": "Ringgit ends marginally lower despite BOJ’s hawkish stance",
+     "zh": "尽管日本银行态度鹰派，令吉微幅收低",
+     "short": "日银鹰派令吉微跌",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/ringgit-ends-marginally-lower-despite-boj-s-hawkish-stance",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-18T10:39:00.000Z"
+    },
+    "70eb8d6dd62e": {
+     "id": "70eb8d6dd62e",
+     "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
+     "zh": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
+     "short": "日央行加息金银齐挫",
+     "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-18T13:57:35.000Z",
+     "sum": "在日本央行宣布加息以及美元走强的双重打压下，贵金属市场遭遇抛售。国际现货黄金价格跌破每盎司3650美元，白银价格单日下跌2.5%。"
+    },
+    "e3a050f65975": {
+     "id": "e3a050f65975",
+     "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+     "zh": "日本政府基于强烈危机感重构防卫战略并大幅提升国防预算",
+     "short": "日本改革防卫大增军费",
+     "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-18T15:55:31.000Z",
+     "sum": "日本政府宣布对国家安全战略进行全面调整，并批准大幅提高防卫预算。日本首相高市早苗表示这一决定源于强烈的危机感，并将国防建设作为其施政的首要任务。"
+    },
+    "f11ffc353b55": {
+     "id": "f11ffc353b55",
+     "title": "Japan's biggest postwar military buildup reaches factories and homes",
+     "zh": "日本二战后最大规模军事扩军",
+     "short": "日本军事扩军加速",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-12-18T15:10:51.000Z"
+    },
+    "77a2a55e59a4": {
+     "id": "77a2a55e59a4",
+     "title": "BoJ Rate Increased to 1.50% | 19 Dec 2026",
+     "zh": "日本央行基准利率上调至1.50%",
+     "short": "日本央行加息至1.50%",
+     "url": "https://www.tmgm.com/en-in/analysis/market-insight/morning-brief-2026-12-18",
+     "source": "www.tmgm.com",
+     "cat": "finance",
+     "published": "2026-12-20T03:15:32.000Z",
+     "sum": "日本央行正式宣布将基准利率上调至百分之1.50，显示其货币政策在通胀与经济数据压力下持续推进正常化。这一变动对全球外汇市场及资金流向带来显著调整压力。"
+    },
+    "b071c4eaa6c9": {
+     "id": "b071c4eaa6c9",
+     "title": "4970JPY.JPx",
+     "zh": "日元汇率动态更新",
+     "short": "日元汇率变动",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkpaLWo1RUpvSEpiZjRndFIzVFdOLXJUcHZCUG9iTU11XzVzZ2hXR1NqcUhHNkdrck9XdXZQUE45alNPS0dsUzMtcTA0T2stZ2lYSWhkcm45SXZOcnMzRmhQekNtMWdiU1V1bk5hTG56U3FYQlh5R3l5UUZBa1Y4bGh4TlZkWUlWaDhPdVFnZXNrdW1hREE?oc=5",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-20T03:36:39.000Z"
+    }
+   },
+   "name": "日本央行加息与金融市场",
+   "en": "Bank of Japan rate hike market",
+   "wiki": "Bank of Japan",
+   "cat": "finance",
+   "last": "2026-12-20T06:06:18.927Z",
+   "hidden": false,
+   "heat": {
+    "score": 2,
+    "sources": 6,
+    "stories": 8,
+    "gdelt": null,
+    "wiki": {
+     "title": "Bank of Japan",
+     "views": 226,
+     "ratio": 1.6
+    },
+    "at": "2026-12-19T22:06:12.205Z"
+   },
+   "short": "日本央行加息25个基点",
+   "key": "日本央行加息至1.5%创31年新高",
+   "overview": "日本央行宣布将政策利率上调25个基点至1.5%，创下31年来最高水平，旨在应对通胀压力并推动货币政策正常化。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
+    "credit": "CNBC Asia",
+    "kind": "A"
+   }
+  },
+  {
    "id": "a2dfb43c",
    "first": "2026-12-18T11:11:36.838Z",
    "lines": [
     {
      "id": "a2dfb43c-1",
-     "t": "特朗普受挫及相关各方反应",
+     "t": "国会推翻否决并公开档案",
      "ids": [
       "4d633025f791",
       "ad9c012844f5",
@@ -257,7 +1409,7 @@
      "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
      "zh": "特朗普在爱泼斯坦文件风波中受挫，党内掌控力或削弱",
      "short": "特朗普党内掌控削弱",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUV6YUM3ZVI0elBGQmJjU0pDaHo4VEU1a0RLaTBiUURMUkVZXzliMU9RRDhHQnFwREhCQ1BaMmphTV94VnNuMUNndEc1LVdpbm5UV01URW16MktmN3hKemFXcHVhTVJiMmZJTW9FbjlfZFkzR09MckFCUEhrSkJpRF93Z1JGS1p3amtRck5md24wbGRYZ0pMcXdFSlpmRE1E?oc=5",
+     "url": "https://apnews.com/article/trump-epstein-veto-embarrassment-nvidia-7648c0393a30265e0c6651bf985632c0",
      "source": "AP News",
      "cat": "world",
      "published": "2026-12-18T11:51:00.000Z"
@@ -283,8 +1435,8 @@
      "published": "2026-12-19T20:38:17.000Z"
     }
    },
-   "name": "爱泼斯坦案文件解密",
-   "en": "Epstein files declassification US Congress",
+   "name": "美国公开爱泼斯坦案文件",
+   "en": "Epstein files released US Congress",
    "wiki": "Jeffrey Epstein",
    "cat": "world",
    "last": "2026-12-19T22:00:30.694Z",
@@ -300,16 +1452,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 4,
+    "score": 3,
     "sources": 8,
     "stories": 10,
     "gdelt": null,
     "wiki": {
      "title": "Jeffrey Epstein",
-     "views": 36150,
-     "ratio": 2.8
+     "views": 20874,
+     "ratio": 1.3
     },
-    "at": "2026-12-20T00:46:13.958Z"
+    "at": "2026-12-20T06:07:18.725Z"
    }
   },
   {
@@ -842,7 +1994,7 @@
     },
     {
      "id": "ea7deaf6-6",
-     "t": "以军将长期驻留加沙",
+     "t": "以色列高层：暂不撤离加沙",
      "ids": [
       "6f29069bef6c",
       "d7f7008ab8ea",
@@ -1036,7 +2188,7 @@
     },
     {
      "id": "ea7deaf6-8",
-     "t": "美国拟向以色列出售武器引发争议",
+     "t": "美对以军售及政治反应",
      "ids": [
       "897bf27cb967",
       "6941716178fd"
@@ -1514,9 +2666,9 @@
      "published": "2026-12-18T02:02:10.000Z"
     }
    },
-   "name": "以色列加沙战事与人道危机",
-   "en": "Israel Gaza war humanitarian crisis",
-   "wiki": "Gaza humanitarian crisis",
+   "name": "以色列加沙战事",
+   "en": "Israel Gaza military operation escalation",
+   "wiki": "Gaza war",
    "cat": "world",
    "last": "2026-12-19T22:00:30.694Z",
    "hidden": false,
@@ -1565,11 +2717,11 @@
     "stories": 34,
     "gdelt": null,
     "wiki": {
-     "title": "Gaza humanitarian crisis",
-     "views": 157,
-     "ratio": 1.5
+     "title": "Gaza war",
+     "views": 3196,
+     "ratio": 0.6
     },
-    "at": "2026-12-20T00:46:30.437Z"
+    "at": "2026-12-20T06:07:35.194Z"
    }
   },
   {
@@ -1773,7 +2925,7 @@
     "stories": 4,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-20T00:47:05.632Z"
+    "at": "2026-12-20T06:07:59.922Z"
    }
   },
   {
@@ -2225,806 +3377,7 @@
     "stories": 10,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-20T00:47:55.185Z"
-   }
-  },
-  {
-   "id": "5bd2d6d3",
-   "first": "2026-12-12T23:58:38.008Z",
-   "lines": [
-    {
-     "id": "5bd2d6d3-1",
-     "t": "胡塞武装发动新一轮袭击",
-     "ids": [
-      "9163a7c4a278",
-      "58dbfe4159c6"
-     ],
-     "w": {
-      "short": "胡塞武装发动新袭击",
-      "key": "也门冲突升级，胡塞武装发动新一轮袭击",
-      "title": "中东紧张局势升温：也门胡塞武装发动新一轮袭击并引发冲突",
-      "summary": "也门胡塞武装与政府军在多条战线爆发激烈冲突，胡塞武装发动新一轮袭击并对多个目标展开行动。战事导致当地人员伤亡及人道危机加剧，中东紧张局势进一步升温。",
-      "common": [
-       {
-        "t": "也门胡塞武装与政府军等爆发军事冲突。",
-        "src": [
-         "France 24",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。",
-        "src": "France 24"
-       },
-       {
-        "t": "胡塞武装封锁塔伊兹交通网络并切断通信服务，引发人道危机。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东紧张局势升温，也门冲突升级加剧地区人道与安全担忧。"
-      },
-      "people": [],
-      "photo": "military conflict",
-      "per": [
-       {
-        "id": "9163a7c4a278",
-        "t": "也门胡塞武装声称对沙特发动新一轮袭击",
-        "says": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。",
-        "same": [
-         "胡塞武装袭击"
-        ],
-        "view": null
-       },
-       {
-        "id": "58dbfe4159c6",
-        "t": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-        "says": "也门胡塞武装与政府军在多条战线持续升级军事冲突，胡塞武装封锁塔伊兹交通并切断通信服务。",
-        "same": [
-         "军事冲突"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "44061251",
-     "v": 2,
-     "at": "2026-12-12T23:59:59.382Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-2",
-     "t": "中东局势缓和与油价下跌",
-     "ids": [
-      "6666f9c76375",
-      "c935f6d4d6f5"
-     ],
-     "w": {
-      "short": "中东局势有望缓和",
-      "key": "中东冲突降温预期升温，导致国际油价大幅下跌。",
-      "title": "中东局势缓和油价跌至数月新低，美股表现分化",
-      "summary": "由于美国国会投票寻求遏制中东冲突以及以色列总理换人，市场对中东局势缓和抱有期望，导致国际油价急挫至8月以来的新低。与此同时，全球股市表现各异，亚洲股市受到人工智能投资回报担忧拖累，而美国三大指数则反弹回升。国际能源署预测明年的石油需求将持续疲软。",
-      "common": [],
-      "single": [
-       {
-        "t": "布伦特原油在周五一度重挫6%，跌破每桶85美元。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "美国众议院在周四支持了一项旨在停止美以对伊朗战争的决议。",
-        "src": "BBC Business"
-       },
-       {
-        "t": "前陆军总长加迪·埃森科特推翻了本雅明·内塔尼亚胡的以色列总理职务。",
-        "src": "BBC Business"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东局势的缓和预期令全球能源供应担忧缓解，推动油价显著下跌，并影响了全球能源股与股市的表现。"
-      },
-      "people": [
-       "Benjamin Netanyahu",
-       "Gadi Eisenkot"
-      ],
-      "photo": "oil refinery",
-      "per": [
-       {
-        "id": "6666f9c76375",
-        "t": "美以中东冲突有望缓和，油价跌至8月以来新低",
-        "says": "由于中东冲突有望解决，原油价格暴跌至8月以来最低水平。美国国会投票和以色列总理的更迭带动油价下滑。",
-        "same": [
-         "油价下跌",
-         "中东缓和"
-        ],
-        "view": null
-       },
-       {
-        "id": "c935f6d4d6f5",
-        "t": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-        "says": "报道提及美联储紧缩预期与中东降温导致纽约原油跌至76美元。",
-        "same": [
-         "油价下跌"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "8cbd2e5a",
-     "v": 2,
-     "at": "2026-12-13T00:00:12.741Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-3",
-     "t": "航运成本与高盛分析",
-     "ids": [
-      "8de84418be7a",
-      "6da25ef97ab8",
-      "e7865b407316",
-      "45a01f6d7fdc",
-      "65f77f0d97d3",
-      "57d90c683e1c",
-      "18572cb425c5",
-      "44d7f2abc7dd",
-      "b23484d0e72b",
-      "1b7f723e9dbc"
-     ],
-     "w": {
-      "short": "中东油轮遇袭推高油价",
-      "key": "中东油轮频遭袭击加剧供应忧虑，推升国际油价并使航运成本保持高位。",
-      "title": "中东油轮频遭袭击加剧供应担忧，国际油价上涨且航运成本高企",
-      "summary": "近期中东地区发生多起油轮遇袭事件，引发市场对原油供应中断的强烈担忧，推动国际油价上涨并录得周涨幅。同时，霍尔木兹海峡及周边海域的航运安全面临严峻考验，分析指出在中东冲突解决前，航运成本和运费将持续保持高位。",
-      "common": [
-       {
-        "t": "中东油轮遇袭加剧供应忧虑",
-        "src": [
-         "Reuters",
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "国际油价录得周涨幅",
-        "src": [
-         "Reuters",
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "霍尔木兹海峡油轮频遭袭击",
-        "src": [
-         "CNBC Asia",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "高盛表示在中东冲突解决前高昂的航运成本将持续存在。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "自美伊战争爆发以来，霍尔木兹海峡已有至少200艘船只遭到袭击。",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "伊朗伊斯兰革命卫队海军宣布对霍尔木兹海峡的管理进入“新阶段”。",
-        "src": "CNBC Asia"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "CNBC Asia"
-        ],
-        "t": "伊朗通过保持袭击强度并扩大地理范围，意图提高美国维护商船进出波斯湾角色的成本，并在外交中保留筹码。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "运费保持高位是因为中东冲突有效削减了原油油轮供应，且波斯湾以外需要更多船只进行船对船转运以恢复原油出口。"
-       }
-      ],
-      "unknown": "目前实际受袭船只的具体数字是否因船东顾虑而被低估尚不完全确定。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东油轮遇袭与航运受阻加剧了全球原油供应中断的担忧，推高了国际油价与全球航运成本。"
-      },
-      "people": [],
-      "photo": "oil tanker",
-      "per": [
-       {
-        "id": "45a01f6d7fdc",
-        "t": "中东油轮遭袭引发供应忧虑，油价持续上涨",
-        "says": "中东油轮遇袭加剧供应担忧，推动国际油价扩大涨幅。",
-        "same": [
-         "油轮遇袭",
-         "供应忧虑",
-         "油价上涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "57d90c683e1c",
-        "t": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
-        "says": "中东油轮遇袭引发供应担忧，国际油价有望录得全周涨幅。",
-        "same": [
-         "油轮遇袭",
-         "供应忧虑",
-         "周涨幅"
-        ],
-        "view": null
-       },
-       {
-        "id": "8de84418be7a",
-        "t": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
-        "says": "伊朗在多起袭击中打击多艘油轮，布伦特原油收高且周涨幅超5%。",
-        "same": [
-         "油轮袭击",
-         "霍尔木兹海峡",
-         "周涨幅"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "6da25ef97ab8",
-        "t": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
-        "says": "油轮遇袭支撑油价反弹并稳守80美元上方。",
-        "same": [
-         "油轮遇袭",
-         "油价反弹"
-        ],
-        "view": null
-       },
-       {
-        "id": "e7865b407316",
-        "t": "高盛：中东冲突结束前，航运成本将保持高位",
-        "says": "高盛称中东冲突解决前高昂航运成本将持续，油价录得周涨幅。",
-        "same": [
-         "中东冲突",
-         "航运成本",
-         "周涨幅"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "65f77f0d97d3",
-        "t": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
-        "says": "霍尔木兹海峡已有至少200艘船只遭袭，能源供应链安全面临考验。",
-        "same": [
-         "霍尔木兹海峡",
-         "船只遭袭"
-        ],
-        "view": null
-       },
-       {
-        "id": "18572cb425c5",
-        "t": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
-        "says": "探讨伊朗瞄准船对船转运对海峡航运的影响。",
-        "same": [
-         "霍尔木兹海峡",
-         "航运"
-        ],
-        "view": null
-       },
-       {
-        "id": "44d7f2abc7dd",
-        "t": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
-        "says": "分析伊朗针对海峡战略调整的相关情况。",
-        "same": [
-         "霍尔木兹海峡"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "20b90840",
-     "v": 2,
-     "at": "2026-12-19T18:14:44.444Z",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-4",
-     "t": "伊朗战事动态与对美指控",
-     "ids": [
-      "40461f6e91f9",
-      "d14ee1d2d08d",
-      "58c32d1bb870",
-      "ebb9e00d7bdc"
-     ],
-     "w": {
-      "short": "霍尔木兹海峡油轮频遭袭击",
-      "key": "伊朗反击封锁引发中东油轮遇袭，美国安全保障受质疑",
-      "title": "中东局势紧张：伊朗采取反击封锁措施，油轮频遭袭击",
-      "summary": "随着霍尔木兹海峡油轮遭袭事件激增，外界开始质疑美国在面对伊朗反击封锁时的坚持能力。伊朗宣布采取阶段性措施打破海上封锁，并指控美国持续武装异见人士。同时，罗马尼亚附近也发生商船遭无人机袭击事件。",
-      "common": [],
-      "single": [
-       {
-        "t": "伊朗伊斯兰革命卫队声称本周在海峡内单日袭击了8艘油轮。",
-        "src": "Al Jazeera"
-       },
-       {
-        "t": "伊朗指控美国持续武装异见人士，并在过去一个月查获近500件走私武器。",
-        "src": "Al Jazeera"
-       },
-       {
-        "t": "罗马尼亚附近海域有三艘商船遭到无人机袭击，导致船只起火及人员失踪。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "美国总统特朗普坚称该封锁是历史上最有效的封锁之一，并表示目前不再寻求达成结束战争的协议。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "军事分析人士认为，尽管伊朗未击沉所有油轮，但通过少数成功的袭击成功动摇了船东和保险商对美国安全保障的信心。"
-       }
-      ],
-      "unknown": "目前罗马尼亚袭击事件中无人机的具体来源尚未明确查明。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东油轮遭袭对全球原油供应链构成潜在威胁，加剧了地缘政治冲突升级的担忧。"
-      },
-      "people": [
-       "Donald Trump",
-       "Nicusor Dan"
-      ],
-      "photo": "oil tanker in the sea",
-      "per": [
-       {
-        "id": "ebb9e00d7bdc",
-        "t": "伊朗经济遭受重压但抵抗崩溃",
-        "says": "伊朗经济承受重压。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "40461f6e91f9",
-        "t": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-        "says": "罗马尼亚附近海域的三艘商船遭到无人机袭击，引发多方谴责。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "d14ee1d2d08d",
-        "t": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
-        "says": "伊朗采取措施打破封锁并袭击油轮，引发外界对美国应对能力的质疑。",
-        "same": [],
-        "view": "看法 B"
-       },
-       {
-        "id": "58c32d1bb870",
-        "t": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
-        "says": "伊朗指控美国武装异见人士并查获走私武器。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "6871c4dc",
-     "v": 2,
-     "at": "2026-12-19T22:01:57.965Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "5bd2d6d3-6",
-     "t": "胡塞武装袭击沙特发电站与地标",
-     "ids": [
-      "3946919c35a4",
-      "82eec8b8e662"
-     ],
-     "w": {
-      "short": "胡塞袭击沙特电厂",
-      "key": "胡塞武装声称袭击沙特发电站并促请港口撤离",
-      "title": "胡塞武装声称袭击沙特发电站，促请红海港口撤离",
-      "summary": "也门胡塞武装声称袭击了沙特阿拉伯西南部吉赞地区的发电站，并呼吁红海沿岸的所有沙特港口撤离。与此同时，沙特领导的军事联盟在也门附近采取了针对走私船只的行动。双方冲突持续升级，导致多地出现人员伤亡和设施受损。",
-      "common": [],
-      "single": [
-       {
-        "t": "沙特领导的军事联盟对三艘涉嫌走私物资进入也门港口的船只采取了行动。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中东局势持续紧张，可能对全球能源供应与航运安全造成进一步影响。"
-      },
-      "people": [],
-      "photo": "power station",
-      "per": [
-       {
-        "id": "3946919c35a4",
-        "t": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
-        "says": "也门胡塞武装声称袭击了沙特西南部的三座发电站，并敦促红海沿岸的沙特港口撤离。",
-        "same": [
-         "袭击沙特发电站",
-         "萨那遭空袭"
-        ],
-        "view": null
-       },
-       {
-        "id": "82eec8b8e662",
-        "t": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
-        "says": "报道了沙特领导联军空袭也门萨那以及胡塞武装袭击沙特发电厂的消息。",
-        "same": [
-         "袭击沙特发电站",
-         "萨那遭空袭"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "dbeb7076",
-     "v": 2,
-     "at": "2026-12-20T00:45:16.531Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "b081918192ac"
-   ],
-   "stories": {
-    "9163a7c4a278": {
-     "id": "9163a7c4a278",
-     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-     "zh": "也门胡塞武装声称对沙特发动新一轮袭击",
-     "short": "胡塞武装袭沙特",
-     "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-12T21:59:37.000Z",
-     "sum": "也门胡塞武装宣称对沙特阿拉伯首都及港口等多处目标发动了袭击。此前该组织还在亚丁对海岸警卫队发动袭击并造成人员伤亡。中东紧张局势再度升温。"
-    },
-    "58dbfe4159c6": {
-     "id": "58dbfe4159c6",
-     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-     "zh": "也门冲突升级 胡塞武装封锁塔伊兹交通网络",
-     "short": "也门局势再度紧张",
-     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-11T12:58:21.000Z"
-    },
-    "6666f9c76375": {
-     "id": "6666f9c76375",
-     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "zh": "美以中东冲突有望缓和，油价跌至8月以来新低",
-     "short": "中东战局缓和油价大跌",
-     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC Business",
-     "cat": "finance",
-     "published": "2026-12-11T13:53:36.000Z",
-     "sum": "受美国与以色列相关事件进展影响，市场对中东敌对行动出现缓和迹象抱有期望。基准国际油价因此大幅下挫，跌至去年八月以来的最低水平。能源市场正密切关注后续地缘政治走向。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "credit": "BBC Business",
-      "kind": "A"
-     }
-    },
-    "c935f6d4d6f5": {
-     "id": "c935f6d4d6f5",
-     "title": "$76.00 in focus as WTI Oil touches lows on hopes of Iran de-escalation and expectations of Fed tightening",
-     "zh": "美联储紧缩预期与中东降温 纽约原油跌至76美元",
-     "short": "纽约期油跌触76美元",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHh3VG1oZzRfTTduWWphbkc0aVgzOEVVM2h5b3Rla0hXVDY5ejFORzhGT25Yal9YTkxtOUFBcHRnNkVWdDBDemJpUy1mby1fbk1ZTS1ha011clJ0SE5WaGFOZURIUTE2VmlTX3lzMnpKSEVXaWNwRXlfTnYzb2dLRktHNDkxdWliVmtjMU41ako3ZWxpTUdWVi1GbWMzcnVxZUFjc1BRcVRxTWpLQTVRdEFLSHVPQnZ4Uzg4b3dGTV9fVVZCR3VxX3VDY1Nnak0yMnBjc2hZZlpLWlVyVnhLM2lpWEJYUDYxaXc?oc=5",
-     "source": "www.tmgm.com",
-     "cat": "finance",
-     "published": "2026-12-11T13:06:02.000Z"
-    },
-    "b081918192ac": {
-     "id": "b081918192ac",
-     "title": "Iran declares new public holiday to save energy as war exacerbates shortages",
-     "zh": "伊朗宣布新公众假期以节约能源，战争加剧燃料短缺",
-     "short": "伊朗放假节约能源",
-     "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-11T14:27:28.000Z"
-    },
-    "8de84418be7a": {
-     "id": "8de84418be7a",
-     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-     "zh": "油轮袭击蔓延至霍尔木兹海峡之外，布伦特原油持稳于90美元左右",
-     "short": "油轮受袭油价坚挺",
-     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-     "source": "CNBC Asia",
-     "cat": "finance",
-     "published": "2026-12-18T10:57:12.000Z",
-     "sum": "由于油轮袭击事件不断增加，市场对原油供应中断的担忧加剧，推动布伦特原油价格保持坚挺，并有望录得周线涨幅。袭击范围已超越霍尔木兹海峡，地缘政治风险持续对全球能源市场构成压力。投资者正密切关注中东局势对原油供应链的进一步冲击。",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    "6da25ef97ab8": {
-     "id": "6da25ef97ab8",
-     "title": "Above $80: Crude Oil holds firm as tanker attacks support recovery",
-     "zh": "油轮遇袭支撑油价反弹国际原油稳守80美元关口上方",
-     "short": "油轮遇袭油价破80",
-     "url": "https://www.tmgm.com/eng/analysis/market-news/article/crude-oil-holds-above-80-as-tanker-attacks-feed-a-recovery-202612181651",
-     "source": "www.tmgm.com",
-     "cat": "finance",
-     "published": "2026-12-18T17:00:12.000Z",
-     "sum": "油轮遭遇袭击事件支撑了原油价格反弹，国际原油价格稳固在每桶80美元上方。"
-    },
-    "e7865b407316": {
-     "id": "e7865b407316",
-     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-     "zh": "高盛：中东冲突结束前，航运成本将保持高位",
-     "short": "航运成本料居高不下",
-     "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:37:49.000Z",
-     "sum": "高盛分析指出，在中东冲突彻底结束之前，全球航运成本预计将持续维持在高水平。地缘政治紧张局势对供应链造成的扰乱，直接推升了海运费用。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "45a01f6d7fdc": {
-     "id": "45a01f6d7fdc",
-     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-     "zh": "中东油轮遭袭引发供应忧虑，油价持续上涨",
-     "short": "中东油轮遭袭油价涨",
-     "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-17T05:41:47.000Z",
-     "sum": "由于中东地区发生油轮遇袭事件，市场对原油供应中断的担忧加剧，推动国际油价进一步扩大涨幅。地缘政治紧张局势再次成为影响能源市场的主导因素。"
-    },
-    "40461f6e91f9": {
-     "id": "40461f6e91f9",
-     "title": "Drones hit three ships off Romania, leaving one captain missing",
-     "zh": "无人机袭击罗马尼亚附近三艘船只，一名船长失踪",
-     "short": "罗附近船只遭袭失踪",
-     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-18T23:24:58.000Z",
-     "sum": "罗马尼亚苏利纳港附近海域遭两波无人机袭击，导致三艘船只受损、一名船长失踪。事件发生在乌克兰边境附近，引发国际社会对黑海航运安全的强烈担忧。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "57d90c683e1c": {
-     "id": "57d90c683e1c",
-     "title": "Oil set for weekly gain on Middle East tanker attacks",
-     "zh": "中东油轮遇袭事件频发，国际原油价格或录得单周上涨",
-     "short": "中东油轮遇袭国际油价走高",
-     "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-18T14:13:32.000Z",
-     "sum": "由于中东地区发生油轮遇袭事件，引发市场对原油供应中断的担忧。国际油价受到地缘局势推动，有望录得全周涨幅。"
-    },
-    "d14ee1d2d08d": {
-     "id": "d14ee1d2d08d",
-     "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-     "zh": "伊朗反击封锁，美国在霍尔木兹海峡能坚持多久？",
-     "short": "美伊霍尔木兹对峙",
-     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-18T10:35:35.000Z",
-     "sum": "随着油轮遭袭事件激增以及美国航空母舰持续留守海上，外界开始质疑美国在面对伊朗反击封锁时能够坚持多久。这一对峙局势凸显了霍尔木兹海峡航运安全的脆弱性，并对全球原油供应链构成潜在威胁。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "44d7f2abc7dd": {
-     "id": "44d7f2abc7dd",
-     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-     "zh": "伊朗针对霍尔木兹海峡的“新阶段”战略调整会是什么？",
-     "short": "伊朗调整海峡战略",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-17T15:43:36.000Z"
-    },
-    "65f77f0d97d3": {
-     "id": "65f77f0d97d3",
-     "title": "At least 200 ships attacked in Hormuz since start of war",
-     "zh": "霍尔木兹海峡自战事爆发以来至少200艘船只遭袭",
-     "short": "霍尔木兹海峡200船受袭",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-19T04:21:55.000Z",
-     "sum": "作为全球重要的能源运输咽喉，霍尔木兹海峡自美伊战争爆发以来，已有至少200艘船只遭到袭击。该航道已成为冲突的核心区域之一。能源供应链安全面临严峻考验。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/2ee12eaf-hormuz.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "18572cb425c5": {
-     "id": "18572cb425c5",
-     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-     "zh": "伊朗瞄准船对船货物转运，霍尔木兹海峡航运会否受打击？",
-     "short": "伊朗盯紧船运转让",
-     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T13:29:43.000Z"
-    },
-    "58c32d1bb870": {
-     "id": "58c32d1bb870",
-     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-     "zh": "伊朗战争直播：德黑兰指控美国武装异见人士并缴获武器",
-     "short": "伊朗指控美武装异见",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T00:00:00.000Z",
-     "sum": "伊朗指控美国持续武装异见人士，并在过去一个月内查获了近500件走私武器。这加剧了地区紧张局势，引发外界对地缘政治冲突升级的担忧。"
-    },
-    "ebb9e00d7bdc": {
-     "id": "ebb9e00d7bdc",
-     "title": "Iran's economy is under siege, but resisting collapse",
-     "zh": "伊朗经济遭受重压但抵抗崩溃",
-     "short": "伊朗经济承压未崩溃",
-     "url": "https://www.reuters.com/world/middle-east/irans-economy-is-under-siege-resisting-collapse-2026-12-18/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-18T18:22:31.000Z"
-    },
-    "b23484d0e72b": {
-     "id": "b23484d0e72b",
-     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-     "zh": "德国在乌克兰与伊朗战争中呼吁保障海上航行安全",
-     "short": "德呼吁保障海上航行",
-     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-18T17:33:00.000Z"
-    },
-    "1b7f723e9dbc": {
-     "id": "1b7f723e9dbc",
-     "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
-     "zh": "胡塞武装袭击沙特地标建筑，沙特经济受战争冲击",
-     "short": "沙特地标遭袭",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-19T04:38:26.000Z",
-     "sum": "胡塞武装对沙特地标建筑发动袭击，迫使沙特优先考虑国防安全。这一局势影响了其原本旨在实现经济多元化的宏伟规划。区域内的安全风险正进一步加剧。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/09/d3217bdb-9896-4389-9698-ad71cc47255b-AFP---Saudi-Arabia---Riyadh---Middle-East---19092026.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "3946919c35a4": {
-     "id": "3946919c35a4",
-     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-     "zh": "胡塞武装声称袭击沙特发电站，敦促港口撤离",
-     "short": "胡塞武装称袭击沙特",
-     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T20:02:06.000Z",
-     "sum": "也门胡塞武装宣称对沙特阿拉伯的发电站发动了袭击，并敦促相关港口进行人员撤离。随着也门战事进一步加剧，该地区的紧张局势急剧升温。袭击事件引发外界对中东能源基础设施安全的担忧。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "82eec8b8e662": {
-     "id": "82eec8b8e662",
-     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-     "zh": "沙特领导联军空袭萨那，胡塞武装袭击沙特发电厂",
-     "short": "沙特联军空袭萨那",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-19T17:19:35.000Z"
-    }
-   },
-   "name": "中东冲突与油轮袭击",
-   "en": "Middle East conflict tanker attacks",
-   "wiki": "Red Sea crisis",
-   "cat": "world",
-   "last": "2026-12-19T22:00:30.693Z",
-   "hidden": false,
-   "short": "中东冲突与油轮袭击",
-   "key": "油轮遇袭致油价剧烈波动",
-   "overview": "也门胡塞武装与伊朗在红海及霍尔木兹海峡发动多次袭击，多艘油轮与商船受损；与此同时市场对局势缓和的预期导致国际油价大幅震荡，引发全球供应链与航运成本的高度关注。",
-   "minorText": [
-    "伊朗宣布设立新公众假期以节约能源，战争导致燃料短缺加剧"
-   ],
-   "links": [
-    {
-     "from": "5bd2d6d3-3",
-     "to": "5bd2d6d3-2",
-     "t": "油轮遇袭引发供应担忧并推动国际油价上涨及波动"
-    },
-    {
-     "from": "5bd2d6d3-4",
-     "to": "5bd2d6d3-3",
-     "t": "霍尔木兹海峡油轮遭袭事件激增引发外界关注"
-    },
-    {
-     "from": "5bd2d6d3-1",
-     "to": "5bd2d6d3-6",
-     "t": "胡塞武装持续在多条战线发动袭击并针对沙特目标"
-    }
-   ],
-   "img": {
-    "src": "https://dam.mediacorp.sg/image/upload/s--aKYzIAPZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T033413Z_1_LYNXNPEMBH093_RTROPTP_3_FREIGHTS-COMMODITIES-GOLDMAN-SACHS.JPG?itok=mNE2qPYx",
-    "credit": "CNA Business",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 3,
-    "sources": 9,
-    "stories": 21,
-    "gdelt": null,
-    "wiki": {
-     "title": "Red Sea crisis",
-     "views": 476,
-     "ratio": 1.2
-    },
-    "at": "2026-12-20T00:48:11.808Z"
+    "at": "2026-12-20T06:08:19.578Z"
    }
   },
   {
@@ -3033,7 +3386,7 @@
    "lines": [
     {
      "id": "44667fa9-1",
-     "t": "泰国公民被诱骗参战证实",
+     "t": "多国公民受诱骗赴乌克兰前线",
      "ids": [
       "89e543c2938c",
       "4bd6380269ce",
@@ -3215,10 +3568,10 @@
      "published": "2026-12-19T11:10:31.000Z"
     }
    },
-   "name": "东南亚人受骗参战",
-   "en": "Southeast Asians tricked Russia Ukraine war",
+   "name": "东南亚人受骗参战俄乌",
+   "en": "Southeast Asians tricked Russia war",
    "wiki": "2024 Russian mobilization",
-   "cat": "world",
+   "cat": "sea",
    "last": "2026-12-19T14:01:14.565Z",
    "hidden": false,
    "short": "东南亚人受骗赴俄参战",
@@ -3235,7 +3588,7 @@
     "stories": 6,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-20T00:49:02.036Z"
+    "at": "2026-12-20T06:08:54.792Z"
    }
   },
   {
@@ -4980,319 +5333,6 @@
      "ratio": 0.8
     },
     "at": "2026-12-19T22:05:22.933Z"
-   }
-  },
-  {
-   "id": "3ebeb542",
-   "first": "2026-12-18T11:11:36.838Z",
-   "lines": [
-    {
-     "id": "3ebeb542-1",
-     "t": "日本央行加息至31年来新高",
-     "ids": [
-      "dcd6a6f306e6",
-      "2647a256ab55",
-      "1429ef076b3b",
-      "70eb8d6dd62e",
-      "e3a050f65975",
-      "f11ffc353b55",
-      "c4095078cece",
-      "88a3096ae59c"
-     ],
-     "w": {
-      "short": "日本央行加息至31年新高",
-      "key": "日本央行将基准利率上调25个基点至1.5%",
-      "title": "日本央行加息至31年来新高 推进货币政策正常化",
-      "summary": "日本央行宣布将政策利率上调25个基点至1.5%，创下31年来最高水平，以应对通胀压力并推动货币政策正常化。该决定在货币政策委员会上以7票对2票通过，两位委员投下反对票。分析认为此举旨在防止通胀过度超出2%的目标。",
-      "common": [
-       {
-        "t": "日本央行将政策利率上调25个基点至1.5%",
-        "src": [
-         "CNBC Asia",
-         "CNA Business",
-         "Kitco"
-        ]
-       },
-       {
-        "t": "利率决定以7票赞成2票反对通过",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "浅田统一郎和佐藤绫野投下反对票",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "创下31年来最高水平",
-        "src": [
-         "CNBC Asia",
-         "CNA Business"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "黄金因美元走强等因素下跌，白银挫跌2.5%",
-        "src": "Kitco"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "加息属于极低利率环境下的货币政策正常化，而非紧缩性冲击，反映出决策层对经济基本面有信心。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "CNBC Asia"
-        ],
-        "t": "央行面临的挑战不仅是让通胀达到2%，更是防止其因日元走弱和全球人工智能热潮而大幅超出该水平。"
-       }
-      ],
-      "unknown": null,
-      "impact": {
-       "my": "尽管日本银行态度鹰派，令吉仍微幅收低。",
-       "sea": null,
-       "world": "日本央行加息叠加美元走强，导致黄金白银等贵金属价格下跌。"
-      },
-      "people": [
-       "Kazuo Ueda",
-       "Toichiro Asada",
-       "Ayano Sato"
-      ],
-      "photo": "Bank of Japan headquarters",
-      "per": [
-       {
-        "id": "f11ffc353b55",
-        "t": "日本二战后最大规模军事扩军",
-        "says": "日本二战后最大规模军事扩军。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "dcd6a6f306e6",
-        "t": "日本央行加息至31年来新高，核心通胀率持续攀升",
-        "says": "日本央行将政策利率上调25个基点至1.5%，达到31年新高，投票结果为7比2。",
-        "same": [
-         "加息至1.5%",
-         "31年新高",
-         "7票赞成2票反对"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "2647a256ab55",
-        "t": "日本央行加息至31年来最高水平",
-        "says": "日本央行在为期两天的会议后决定将政策利率上调25个基点至1.5%。",
-        "same": [
-         "加息至1.5%",
-         "31年新高",
-         "7票赞成2票反对"
-        ],
-        "view": null
-       },
-       {
-        "id": "1429ef076b3b",
-        "t": "日本央行将加息至31年高位并暗示未来将进一步加息",
-        "says": "日本央行将利率上调至1.5%的31年高位，并释放未来继续加息信号。",
-        "same": [
-         "加息至1.5%",
-         "31年新高"
-        ],
-        "view": null
-       },
-       {
-        "id": "70eb8d6dd62e",
-        "t": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
-        "says": "日本央行隔夜再次加息，将基准利率上调25个基点至1.50%。",
-        "same": [
-         "加息至1.5%",
-         "7票赞成2票反对"
-        ],
-        "view": null
-       },
-       {
-        "id": "e3a050f65975",
-        "t": "日本政府基于强烈危机感重构防卫战略并大幅提升国防预算",
-        "says": "日本政府批准大幅提高防卫预算并调整国家安全战略。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "c4095078cece",
-        "t": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
-        "says": "日本央行以7票赞成、2票反对上调政策利率25个基点至1.5%。",
-        "same": [
-         "加息至1.5%",
-         "31年新高",
-         "7票赞成2票反对"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "88a3096ae59c",
-        "t": "尽管日本银行态度鹰派，令吉微幅收低",
-        "says": "尽管日本银行态度鹰派，令吉仍微幅收低。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "b4fe732d",
-     "v": 2,
-     "at": "2026-12-19T22:01:27.332Z",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "dcd6a6f306e6": {
-     "id": "dcd6a6f306e6",
-     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-     "zh": "日本央行加息至31年来新高，核心通胀率持续攀升",
-     "short": "日本央行加息至新高",
-     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-     "source": "CNBC Asia",
-     "cat": "finance",
-     "published": "2026-12-18T03:58:03.000Z",
-     "sum": "日本央行宣布将基准利率上调至1.5%，创下31年来的最高水平。由于核心通胀率与整体物价上涨，加上日元疲软及劳动力短缺，促使央行今年第三次加息。市场普遍预期未来可能还会进一步加息。",
-     "img": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-      "credit": "CNBC Asia",
-      "kind": "A"
-     }
-    },
-    "2647a256ab55": {
-     "id": "2647a256ab55",
-     "title": "BOJ raises interest rates to 31-year high",
-     "zh": "日本央行加息至31年来最高水平",
-     "short": "日本央行加息创31年新高",
-     "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:03:46.000Z",
-     "sum": "日本央行宣布上调基准利率，利率水平攀升至31年来的最高点，标志着其超宽松货币政策的进一步逆转。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--daDBswtv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T030346Z_1_LYNXNPEMBH07T_RTROPTP_3_JAPAN-BOJ.JPG?itok=5keG2PR3",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "1429ef076b3b": {
-     "id": "1429ef076b3b",
-     "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-     "zh": "日本央行将加息至31年高位并暗示未来将进一步加息",
-     "short": "日本央行拟将利率升至新高",
-     "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-17T21:47:05.000Z",
-     "sum": "日本央行预计将政策利率上调至31年来的最高水平，并释放出未来继续加息的信号。不过，其政策利率与美联储的利率相比仍存在较大差距，这导致日元汇率依然面临被抛售的压力。此举标志着日本长期以来的超宽松货币政策持续走向正常化。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--_Cv-NTOZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T210202Z_2_LYNXNPEMBG279_RTROPTP_3_JAPAN-BOJ.JPG?itok=I11FRxG-",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "c4095078cece": {
-     "id": "c4095078cece",
-     "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
-     "zh": "日经指数扩大涨幅，日本央行加息后日元保持坚挺",
-     "short": "日经涨日元企稳",
-     "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-18T03:18:51.000Z",
-     "sum": "在日本央行宣布加息之后，日元汇率保持坚挺，东京股市日经指数进一步扩大涨幅。市场对央行货币政策正常化做出了积极反应，投资情绪受到提振。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--gStyO5JI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T031504Z_1_LYNXNPEMBH08D_RTROPTP_3_JAPAN-ECONOMY-YEN.JPG?itok=2rAKad2A",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "88a3096ae59c": {
-     "id": "88a3096ae59c",
-     "title": "Ringgit ends marginally lower despite BOJ’s hawkish stance",
-     "zh": "尽管日本银行态度鹰派，令吉微幅收低",
-     "short": "日银鹰派令吉微跌",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/ringgit-ends-marginally-lower-despite-boj-s-hawkish-stance",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-18T10:39:00.000Z"
-    },
-    "70eb8d6dd62e": {
-     "id": "70eb8d6dd62e",
-     "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
-     "zh": "日本央行加息叠加美元走强，黄金跌破3650美元白银挫2.5%",
-     "short": "日央行加息金银齐挫",
-     "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-18T13:57:35.000Z",
-     "sum": "在日本央行宣布加息以及美元走强的双重打压下，贵金属市场遭遇抛售。国际现货黄金价格跌破每盎司3650美元，白银价格单日下跌2.5%。"
-    },
-    "e3a050f65975": {
-     "id": "e3a050f65975",
-     "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-     "zh": "日本政府基于强烈危机感重构防卫战略并大幅提升国防预算",
-     "short": "日本改革防卫大增军费",
-     "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-18T15:55:31.000Z",
-     "sum": "日本政府宣布对国家安全战略进行全面调整，并批准大幅提高防卫预算。日本首相高市早苗表示这一决定源于强烈的危机感，并将国防建设作为其施政的首要任务。"
-    },
-    "f11ffc353b55": {
-     "id": "f11ffc353b55",
-     "title": "Japan's biggest postwar military buildup reaches factories and homes",
-     "zh": "日本二战后最大规模军事扩军",
-     "short": "日本军事扩军加速",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
-     "source": "Reuters",
-     "cat": "world",
-     "published": "2026-12-18T15:10:51.000Z"
-    }
-   },
-   "name": "日本央行加息",
-   "en": "Bank of Japan rate hike",
-   "wiki": "Bank of Japan",
-   "cat": "finance",
-   "last": "2026-12-19T14:01:14.564Z",
-   "hidden": false,
-   "heat": {
-    "score": 2,
-    "sources": 6,
-    "stories": 8,
-    "gdelt": null,
-    "wiki": {
-     "title": "Bank of Japan",
-     "views": 226,
-     "ratio": 1.6
-    },
-    "at": "2026-12-19T22:06:12.205Z"
-   },
-   "short": "日本央行加息至1.5%",
-   "key": "日本央行加息25个基点至31年新高",
-   "overview": "日本央行宣布将政策利率上调25个基点至1.5%，创下31年来最高水平，旨在应对通胀压力并推动货币政策正常化，投票结果为7票对2票。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-    "credit": "CNBC Asia",
-    "kind": "A"
    }
   },
   {
@@ -15881,7 +15921,7 @@
    "wiki": "Fort Hood shooting",
    "cat": "world",
    "last": "2026-12-06T03:52:21.759Z",
-   "hidden": false,
+   "hidden": true,
    "short": "胡德堡枪击案凶手伏法",
    "key": "美军行刑队枪决胡德堡枪击案凶手",
    "overview": "美国陆军在得克萨斯州胡德堡基地，以行刑队方式处决了17年前制造重大枪击案的凶手，这是美军多年来首次执行死刑。",
@@ -24981,5 +25021,5 @@
    }
   }
  ],
- "updated": "2026-12-20T00:49:02.036Z"
+ "updated": "2026-12-20T06:08:54.792Z"
 }
