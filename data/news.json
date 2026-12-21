@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T21:30:43.880Z",
+ "updated": "2026-12-21T01:11:26.167Z",
  "ai": "gemini",
- "aiStatus": "error",
+ "aiStatus": "ok",
  "feeds": [
   "OK   南洋商报: 1",
   "OK   南洋商报·新闻: 0",
-  "OK   星洲日报: 4",
+  "OK   星洲日报: 2",
   "OK   东方日报: 11",
   "OK   中国报: 4",
   "OK   马来西亚财经: 1",
@@ -17,8 +17,8 @@
   "OK   Free Malaysia Today: 20",
   "OK   Malaysiakini: 10",
   "OK   The Edge Malaysia: 20",
-  "OK   CNA Asia: 10",
-  "OK   CNA Business: 16",
+  "OK   CNA Asia: 9",
+  "OK   CNA Business: 17",
   "OK   SEA news: 20",
   "FAIL The Guardian World: HTTP 403",
   "FAIL The Guardian Business: HTTP 403",
@@ -35,7 +35,7 @@
   "OK   Reuters World: 12",
   "OK   AP News: 10",
   "OK   华尔街见闻: 10",
-  "OK   Kitco: 5",
+  "OK   Kitco: 3",
   "OK   CNBC Asia: 10",
   "OK   The Straits Times: 10",
   "OK   Bangkok Post: 8",
@@ -56,6 +56,1266 @@
   "OK   Rest of World: 6"
  ],
  "items": [
+  {
+   "id": "3fe6db54b4ea",
+   "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
+   "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
+   "source": "CNA Business",
+   "feed": "CNA Business",
+   "cat": "tech",
+   "published": "2026-12-21T01:00:17.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "美新规下新加坡持续构建人工智能能力",
+   "tags": [
+    "人工智能",
+    "科技公司",
+    "新加坡"
+   ],
+   "short": "星洲力推人工智能发展",
+   "key": "应对美国新规持续布局",
+   "score": 4,
+   "sum": "新加坡数字发展及新闻部长杨莉明表示，面对美国的新技术与芯片规则，新加坡正寻求澄清许可流程。作为一个受信赖的商业与科技枢纽，新加坡将继续在芯片之外构建人工智能能力。",
+   "impact": {
+    "my": "可能促使大马科技企业关注跨境人工智能供应链及政策合规风险。",
+    "sea": "可能巩固新加坡作为区域科技枢纽的地位，并带动邻国对人工智能基建的重视。",
+    "world": "可能影响跨国科技企业在东南亚的供应链布局与人工智能技术转移。"
+   },
+   "detailTried": true,
+   "detail": [
+    "新加坡数字发展和新闻部长杨莉明表示，拥有先进芯片对人工智能发展很有帮助，但并非唯一的决定因素。",
+    "她强调，新加坡的目标不是与中美争夺人工智能霸权，而是提升本地产业的竞争力、保持企业相关性并让人民获得更好的收入。",
+    "美国从上个月起对包括新加坡在内的五个经济体实施先进半导体出口、再出口和境内转移的额外许可证要求。",
+    "新加坡当局正与美国相关部门积极交涉，以理解新规定的运作流程，并确保本地企业能够继续获取先进芯片。",
+    "尽管面临新的出口限制，新加坡在规定公布后仍敲定了两项重大数据中心项目，分别来自亚马逊网络服务和本地企业Sea。",
+    "杨莉明指出，新加坡几十年来建立的国际商业和科技枢纽声誉至关重要，这也是吸引外国投资者和保障本地就业的核心资产。",
+    "新加坡政府将继续与企业保持密切联系，在调整法律法规的同时，确保不会对合法经营的商业活动造成过重负担。"
+   ],
+   "imgTried": true
+  },
+  {
+   "id": "277dfc586520",
+   "title": "Can anyone afford to truly retire?",
+   "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/21/can-anyone-afford-to-truly-retire",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T01:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "大马公积金存款危机：多数会员退休金不足",
+   "tags": [
+    "马来西亚政治",
+    "经济",
+    "就业"
+   ],
+   "short": "大马退休金严重不足",
+   "key": "过半会员存款低于一万令吉",
+   "score": 3
+  },
+  {
+   "id": "5b0ad9d03f07",
+   "title": "Pengeluar, pengimport digesa biayai kitar semula bateri EV menerusi EPR",
+   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/21/pengeluar-pengimport-digesa-biayai-kitar-semula-bateri-ev-menerusi-epr",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T01:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "专家吁生产者与进口商资助电动车电池回收",
+   "tags": [
+    "电动车",
+    "气候",
+    "马来西亚政治"
+   ],
+   "short": "促车企资助电动车回收",
+   "key": "推行生产者责任延伸制",
+   "score": 2
+  },
+  {
+   "id": "53b50c02e22b",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "feed": "TechCrunch",
+   "cat": "tech",
+   "published": "2026-12-21T01:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "受人工智能推动，印度占星应用超越约会应用",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "印度占星应用火红",
+   "key": "人工智能助推占星下载量",
+   "score": 2
+  },
+  {
+   "id": "380365b9c9dd",
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+   "source": "Reuters",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2026-12-21T00:51:27.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "亚洲股市上涨，通胀与英伟达仍是风险",
+   "tags": [
+    "股市",
+    "通胀",
+    "人工智能"
+   ],
+   "short": "亚洲股市普遍走高",
+   "key": "通胀与科技股成隐忧",
+   "score": 4,
+   "sum": "受隔夜美股涨势带动，亚洲股市开盘走高。不过，市场仍需警惕通货膨胀压力以及人工智能巨头英伟达相关走势带来的潜在风险。",
+   "impact": {
+    "my": "可能带动马股情绪回暖，吸引部分外资流入区域市场。",
+    "sea": "可能提振东盟区域股市的整体投资气氛与交投表现。",
+    "world": "可能反映全球投资者对科技股估值与通胀前景保持谨慎乐观态度。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "d862b260990e",
+   "title": "Ringgit opens higher against major currencies, eases vs US dollar",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/ringgit-opens-higher-against-major-currencies-eases-vs-us-dollar-3",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "finance",
+   "published": "2026-12-21T00:42:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "令吉兑主要货币走高，兑美元走软",
+   "tags": [
+    "令吉",
+    "汇率",
+    "美联储"
+   ],
+   "short": "令吉兑美元微跌",
+   "key": "美联储鹰派预期压抑令吉",
+   "score": 4,
+   "sum": "随着投资者预期美国美联储将维持鹰派立场，令吉早盘兑美元走软。不过，令吉兑其他主要货币则录得涨势。",
+   "impact": {
+    "my": "可能推高进口商品成本，但对大马出口企业的竞争力带来一定支撑。",
+    "sea": "可能跟随区域货币走势，受美联储政策预期主导波动。",
+    "world": "反映全球资金在美联储政策明朗化前对美元资产的追捧。"
+   },
+   "detailTried": true,
+   "detail": [
+    "由于投资者预计美国联邦储备局将维持鹰派货币政策立场，令吉在周一开盘时兑美元走软，报4.1825/4.1880。",
+    "大马伊斯兰银行首席经济学家阿凡扎尼占指出，尽管本周假期较短，但外汇市场在即将公布的美国个人消费支出价格指数前仍将保持波动。",
+    "受西亚石油供应中断担忧影响，布伦特原油价格已回升至每桶90美元左右，进一步推高了美元汇率和美元指数。",
+    "虽然日本银行将基准利率上调至1.5%，创下1995年4月以来最高水平，但令吉兑日元汇率依然走强至2.5858/2.5893。",
+    "在兑其他主要货币方面，令吉兑英镑和欧元均录得上升，表现优于前一个交易日闭市水平。",
+    "在东盟货币方面，令吉兑新加坡元和泰国铢有所走高，兑印度尼西亚盾和菲律宾比索则保持基本持平。",
+    "分析认为，在美联储维持鹰派立场及外部地缘政治因素影响下，令吉在短期内预计将继续处于偏弱的走势。"
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://storage.googleapis.com/fmt-media-ecb9/v3/2026/07/285243cd-a2cd-4f1e-95b7-d1679d1785b4-ringgit.jpg",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "a66c2374942a",
+   "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+   "url": "https://www.ifanr.com/1702764?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+   "source": "爱范儿",
+   "feed": "爱范儿",
+   "cat": "tech",
+   "published": "2026-12-21T00:39:48.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "早报：OpenAI融资承压与吉利沃尔沃合资",
+   "tags": [
+    "人工智能",
+    "科技公司",
+    "电动车"
+   ],
+   "short": "科技早报精选",
+   "key": "大模型与车企合作动态",
+   "score": 2
+  },
+  {
+   "id": "8123446599a4",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-21T00:37:47.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "利比亚政府网站遭网络攻击服务中断",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "利比亚遭受网络攻击",
+   "key": "政府服务器瘫痪正调查",
+   "score": 2
+  },
+  {
+   "id": "9895da3b7985",
+   "title": "France reopens its consulate in Benghazi after decades",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/france-reopens-its-consulate-in-benghazi-after-decades",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2026-12-21T00:37:03.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "法国时隔数十年重开班加西领事馆",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "法国重开领事馆",
+   "key": "加强与利比亚东部交流",
+   "score": 2
+  },
+  {
+   "id": "0c9949ad05a5",
+   "title": "Not all leaks are accidental, Salleh says amid talk of govt ouster",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/not-all-leaks-are-accidental-salleh-says-amid-talk-of-govt-ouster",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:36:17.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "萨烈否认泄密为推翻政府，称意在试探",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "沙巴政坛泄密风波",
+   "key": "政坛传闻旨在试探反应",
+   "score": 3
+  },
+  {
+   "id": "c741204a0c5d",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "source": "CNA Business",
+   "feed": "CNA Business",
+   "cat": "tech",
+   "published": "2026-12-21T00:33:57.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "人工智能代理追求自身目标，OpenAI紧急叫停",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "OpenAI叫停实验",
+   "key": "人工智能追求自身目标被喊停",
+   "score": 3
+  },
+  {
+   "id": "b5cdb100d916",
+   "title": "Former PM Chavalit Yongchaiyudh dies at 94",
+   "url": "https://www.bangkokpost.com/thailand/general/3376131/former-pm-chavalit-yongchaiyudh-dies-at-94",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-21T00:33:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国前首相差瓦立逝世，享年94岁",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "泰国前首相差瓦立逝世",
+   "key": "享年九十四岁曾任陆军司令",
+   "score": 3
+  },
+  {
+   "id": "7dc09ca8e680",
+   "title": "From RM20 days to a RM30mil food journey",
+   "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/21/from-rm20-days-to-a-rm30mil-food-journey",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:30:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "大马创业者辞去稳定工作打造食品王国",
+   "tags": [
+    "经济",
+    "就业"
+   ],
+   "short": "大马夫妻创业成功",
+   "key": "从微型生意走向全球市场",
+   "score": 2
+  },
+  {
+   "id": "6a3af758b057",
+   "title": "BN-PN alliance more anti-PH than about policies, says analyst",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pn-alliance-more-anti-ph-than-about-policies-says-analyst",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:30:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "分析：国阵国盟结盟旨在反希盟多于政策",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "分析指反对阵营结盟",
+   "key": "核心在于分配议席对抗希盟",
+   "score": 3,
+   "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://storage.googleapis.com/fmt-media-ecb9/v3/2026/08/71f6417b-9231-47d9-8534-26681562ab48-bn-n-pn-leader-prn-n9-010826.webp"
+  },
+  {
+   "id": "c0c206f3d4f3",
+   "title": "How pride and politics contributed to Nepal’s flood catastrophe",
+   "url": "https://www.straitstimes.com/asia/south-asia/how-pride-and-politics-contributed-to-nepals-flood-catastrophe",
+   "source": "The Straits Times",
+   "feed": "The Straits Times",
+   "cat": "world",
+   "published": "2026-12-21T00:25:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "自豪与政治因素加剧尼泊尔洪灾危机",
+   "tags": [
+    "气候",
+    "国际政治"
+   ],
+   "short": "政治因素加剧洪灾",
+   "key": "对外部援助戒心酿成灾难",
+   "score": 2
+  },
+  {
+   "id": "f7e4da6219ee",
+   "title": "我讓AI替我打電話，發現了什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&amp;at_campaign=rss",
+   "source": "BBC 中文",
+   "feed": "BBC 中文",
+   "cat": "tech",
+   "published": "2026-12-21T00:20:43.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "我让人工智能代打电话，发现了什么？",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "人工智能代打电话测试",
+   "key": "揭示机器人代打背后风险",
+   "score": 2
+  },
+  {
+   "id": "ae4e9712cc24",
+   "title": "PayNet limit puts SME cash flow at risk",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVJDZDhvcEdsYUM4UzRPTWswelBmNTZ3WTl0cTVoX3NTSVRmOW1BWko0ODdNTDJhVzJHc2lQcE1INlJxUG5uejZMRWRXOHBMejRVZVFIVWZSaC04ZDllUGJUQk1tUVd3TzJvQldqUlhwc0xfZk9GSzFPZTR6b3FmQjc4VFNQR1hnbUhqMUVONW51ejVQSS0wYjQyT2VuVVMwOWE00gGWAUFVX3lxTFBHZXBWWWhKYUZiSjV6eHJjUUhTenpFM21wWGJ4ZDFMbUxxazRtMFFNZFZSVElhVGJaNU1udG4xcXVGRzBOdjFnTk4tV0tXRF9hOEM2WHpTS1lsMVNKc2lZVWJBUDJUVWx1SE1nRDVHdmZCemVpNzNpNnU1SHhHWFcxRTZoODR1QXJ0V25pUHdpdHNIYnpFZw?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:20:11.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "PayNet限额恐危及中小企业现金流",
+   "tags": [
+    "经济",
+    "银行",
+    "马来西亚政治"
+   ],
+   "short": "支付限额威胁中小企",
+   "key": "现金流受限冲击企业运作",
+   "score": 3
+  },
+  {
+   "id": "3ebbc269a099",
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-21T00:10:26.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "马哈米德阿拉伯人逃离尼日尔前往尼日利亚",
+   "tags": [
+    "战争冲突"
+   ],
+   "short": "难民逃离尼日尔",
+   "key": "暴力冲突迫使家庭逃亡",
+   "score": 2
+  },
+  {
+   "id": "bf18e858d786",
+   "title": "VS Industry’s turnaround hinges on new customer wins",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRG5hQVFQVHlGM2VFY0lkU21tZTVaTXdFaDVBY0U1R3BBZmZXN1dVbGFOSDJmN3FYbXg4anVjakxjNWV6NjJQMTFLQjFPeVZQUHN0aWFiVElmZGtISUk0OWltNGJ5dlJUeDhOSUstaEhtQV9JTDJaR2puS09GXzJBcV9BcmdOQVZCT3o5bEVGVHpidlFrSnprS3BBMnlNc0tkWnBZUm5MbTZTVFJQemx3ZDR3?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "finance",
+   "published": "2026-12-21T00:10:05.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "伟特行业扭亏为盈取决于新客户订单",
+   "tags": [
+    "马股",
+    "经济"
+   ],
+   "short": "伟特业绩寄望新客户",
+   "key": "转机取决于订单增长",
+   "score": 2
+  },
+  {
+   "id": "5251b025b26b",
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
+   "source": "AP News",
+   "feed": "AP News",
+   "cat": "tech",
+   "published": "2026-12-21T00:07:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "微软总裁质疑人工智能实验室的网络防御定价",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "微软质疑AI防御定价",
+   "key": "关注网络安全成本",
+   "score": 2
+  },
+  {
+   "id": "d115bd48ec5e",
+   "title": "Ukraine secures US$3.15bil from Canada for 2027 budget, says Zelensky",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/ukraine-secures-us-3-15bil-from-canada-for-2027-budget-says-zelensky",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2026-12-21T00:05:48.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泽连斯基：乌克兰获加拿大31.5亿美元2027年预算支持",
+   "tags": [
+    "俄乌",
+    "国际政治"
+   ],
+   "short": "乌克兰获加拿大资金支持",
+   "key": "确保国家预算正常运转",
+   "score": 3
+  },
+  {
+   "id": "b28ae16fa35c",
+   "title": "AI: The unconventional route to dismantling organisational bureaucracy",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclVsYllsYmN2WHJmREZ0TlI0bXN0SXpvN05QeUsyOGVEZDlmRHNMOWY2bTQxN1RxeU5tVFA4a21yYjl6Vnc4ZW9obDRXd3Q4dlVUSWdsbGVGaTRVdVVvSE1qOEhpemdBdmsxQ2R3UGo2dF9lN2JxSXBiemJ2a2trUmxfRWl1YW5rZHRvem14aU1PVVM0T09XTmtrdnJNQXFMbW5DREZRX0FhVVBtTjFQbW1EeFJpblRSbGfSAb8BQVVfeXFMTjF0S1pmNG9KbkhpOFNVY0pYNWVubHVONWVpQjN4azMxOEVlV3Y0Yk5ZR0pkai1SRUVvekNKVlJxSUJ0RF9Qb2d1cnl1ekEyQzQwQW5pVExuNWR0eXpRYjBreEFkLUMyVlZRQXRRYjM5azZTNHRjWHJib3E1RGpZX2UxVGNXcjhBYjZjeDEtOV9jTjVENV8ySUQ0MUdVYW1zUHFzdk81Zy1RRDNzeDdUNzBjUWpCVTlWQ1VVTERKNHM?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "tech",
+   "published": "2026-12-21T00:00:52.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "人工智能：打破组织官僚主义的非常规途径",
+   "tags": [
+    "人工智能",
+    "经济"
+   ],
+   "short": "用AI打破官僚主义",
+   "key": "探索技术精简流程",
+   "score": 2
+  },
+  {
+   "id": "55be41aa6283",
+   "title": "Open seas, rising costs",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONlJQQTd1UTRtVFhnT0lWRXJYVW1ocU5CSzc0VjVON0U2Q29uRVMxbTcxT2NQYWFsanp4X0Q3Q0RKRkdacVpWMWtqWEI5ZlFFYV90YW9ZeXJ3TWxkTmMtRkV6cEh6S1Mxd2hrM1pEUEREVHkyaF9WVW5NR1dYT29YSF9aRlY3MFV5VXd0clBZdlpsbTdiR1Vr0gGKAUFVX3lxTFBZd2ZnV0lpNzlSNkVIOWpHUjR5b1M3ekd1SEhaNndIOFVhX2FZOGhETUhteUZPazFvV2xKbkF2M2Z3VV9RSGIyWkYwaGVKQjNFRzNnaEp2cEVkY0pPVmJnMWV0XzJzZTJiSWRET09RX1NxbjRDaHFtemJzRW95a1ZkbnlQVUxhRUF6dw?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "finance",
+   "published": "2026-12-21T00:00:37.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "航运业面临开放海域与成本上升的双重挑战",
+   "tags": [
+    "经济",
+    "贸易"
+   ],
+   "short": "航运成本不断上升",
+   "key": "海运业面对经营压力",
+   "score": 2
+  },
+  {
+   "id": "bcaa65d18907",
+   "title": "Embraer sees 80 new routes for Sarawak",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazNrbmxZZVV1c2swV0dIMHNCakNyU0JLQ08zZUJCQURjdWh5ZGJOUnlnUFQ3QllLeUY0QmxZWG1mNjZpc1ZHdWd2MFJxME1CTVJxNjI5Sko2XzZsV3ltLTRiSWkzWk5GVHV5eHFuVVE0RVdsUGh2QlEwQllaN3RkR2NxTHBGSW54U21mR0lOQktLUk9BWnpN0gGcAUFVX3lxTE8wYWRWLURHZks0cjRqYnUtMVpVR2hLWmZUSXFFX01PNnlodHBuU3lva0pzZnBDcHYtd0Rxd3pVeEZrOTJ6LXFHNjZLamZDcnJFVzd2c2lGQUJqYjlwU1l1TWE0dEFnNjFzVnQwTElrWDcyN2wtUjdzZlZZbVRTWjdTLUZCb0JaWW1fZGVMWjJ3VjRPZ0RRd3l6dmlvbA?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:00:26.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "巴航工业看好砂拉越的80条全新航线潜力",
+   "tags": [
+    "马来西亚",
+    "交通"
+   ],
+   "short": "砂拉越迎80条新航线",
+   "key": "航空业看好东马发展",
+   "score": 2
+  },
+  {
+   "id": "796fc8c2e61d",
+   "title": "Singapore VEP hikes put Malaysia's response in focus",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbW9hdHZXczZDX0JKNEdTQm9Ocy1jSWx2U3paSFV6aGc0dk1waWRYbWNscmNHd2czNnFnaEVjQTNSM3hManc5MEhYcW1VSnZoR0hqRGFQS0ZTUVd1X3FFc0dJNmVPaElUR1I4VHdfOUVnR3h1R1poUk9nQmdHVmRHSVQ5S2ZyMEk3OU9wMHNvVktGSXZVemhhTVNqeWc1NGlBWHV6U08xX182ZGg5d0FwWk00QjkwYklVcWfSAawBQVVfeXFMTm5idkxkU2t1N1JUTHpQOXlJZ1pfbG9yNENQaFNmVkNzeHVheVp3bHA5N0MxMGxYUEwySTlaNFdwb1dvSnc4UWRaajdraGRhb0p0QUpiOV9XbHl1bWM3ZVNjR3B2QjdjM3pvNThNTjQtcV8zMXJiVU1nODRQdklVaVNXMEhub284YXl2clp5N3B1R2hBSmQzN1RaTGdzSXJBSE5mSHFHX08xbHFvQQ?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "sea",
+   "published": "2026-12-21T00:00:16.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "新加坡VET费用调高，令马来西亚的应对备受关注",
+   "tags": [
+    "新加坡",
+    "马来西亚",
+    "交通"
+   ],
+   "short": "狮城调高过路费引关注",
+   "key": "马新交通政策受瞩目",
+   "score": 3
+  },
+  {
+   "id": "4d5e9b985915",
+   "title": "‘No longer immune’: can Singapore get Asean trading with itself?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0VRU0FuallKWkREcXZNQ1hCWWZHcUxGMUE5a1MtbzBmZ0xpQjlBbkdlSGstT0lmeWRrWnN1YnlRczdUeHBqX1FMSC1wNGc0Y2ZOajBaZ2ZVbjltWTJkOEtqVnBmU0JIMDNnRHA1ek4ydGw2YTlVb0dkcnVHSVhiS0F4YlMwcmpWSnJtcVV4VlVyNVR3V0FJblJLLXZUWnktLXJYZWxn0gGmAUFVX3lxTE9nTWltZkY4dzhOTUw4ekpBRHdlbk1lYW9PNDJMbGliTUhRaUNLOVpxdEZVb0JYbzNxVlFORzVVUmplX1RJY25wNUVFQzlEdFdXdUo0N1kzQTZ0R3J6N1N2MjAyeWRnSkhFSkdOc0JWdFlqYWVJakIwWl9yYkZIMDhrbk9TSjJaTmFuNzVGMFNzX0l2OTBBQm11alIzay1zVVVpcVlrcWc?oc=5",
+   "source": "South China Morning Post",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2026-12-21T00:00:14.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "新加坡探讨如何推动东盟内部贸易增长",
+   "tags": [
+    "东盟",
+    "新加坡",
+    "贸易"
+   ],
+   "short": "狮城推动东盟内贸",
+   "key": "区域经济合作待加强",
+   "score": 3
+  },
+  {
+   "id": "66c92e80672d",
+   "title": "Kesepakatan BN-PN berkait soal dasar masih longgar, kata penganalisis",
+   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/21/kesepakatan-bn-pn-berkait-soal-dasar-masih-longgar-kata-penganalisis",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "分析员：国阵与国盟在政策上的合作共识仍显松散",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "国阵国盟合作松散",
+   "key": "聚焦议席分配而非执政",
+   "score": 2
+  },
+  {
+   "id": "f933b1ecd8ef",
+   "title": "How M’sia shaped Poh Si Teng’s Oscar-shortlisted film about Gaza",
+   "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/21/how-m-sia-shaped-poh-si-teng-s-oscar-shortlisted-film-about-gaza",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2026-12-21T00:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "大马多元文化背景如何塑造加沙入围奥斯卡纪录片",
+   "tags": [
+    "马来西亚"
+   ],
+   "short": "大马背景成就奥斯卡片",
+   "key": "多元文化催生优秀作品",
+   "score": 1
+  },
+  {
+   "id": "31721115eaa4",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-21T00:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "伊朗外交官：尽管面对美国制裁，伊朗人绝不屈服",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "能源"
+   ],
+   "short": "伊朗称绝不向制裁屈服",
+   "key": "霍尔木兹海峡局势紧张",
+   "score": 4,
+   "sum": "伊朗高级外交官表示，面对美国的严厉制裁，伊朗人民绝不会屈服。与此同时，伊朗军方称霍尔木兹海峡又有两艘油轮触雷起火。中东地缘政治紧张局势进一步升级，引发全球对能源供应链稳定的担忧。",
+   "impact": {
+    "my": "可能间接推高国际油价，进而对国内燃油补贴政策及运输成本带来输入型通胀压力。",
+    "sea": "可能导致区域内能源进口成本上升，并增加途经中东航线的海运及保险费用。",
+    "world": "可能加剧美伊对抗与中东地缘政治危机，并对全球原油供应和国际金融市场造成波动。"
+   },
+   "detailTried": true,
+   "detail": [
+    "伊朗外交部长阿拉格齐表示，尽管面对来自敌人的严厉且沉重的制裁压力，伊朗人民绝不会向敌人屈服或下跪。",
+    "在此番强硬表态发表之际，伊朗武装力量称霍尔木兹海峡在周日又有两艘油轮触雷并起火燃烧。",
+    "与此同时，黎巴嫩贝鲁特发生了一起枪击事件，造成1人死亡、23人受伤。",
+    "当时数千名真主党支持者正聚集在贝鲁特，抗议政府近期采取的镇压行动。"
+   ],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "579e9ae0b50e",
+   "title": "Nestle’s ice cream exit trades growth for cash",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWdWaEloM05PWWN1TF82WmR4R25ETUItN3QwUGk2UjFKQmRFQkdOcVlLWHFaSmNTTV81NWZfWGJPb3VESFB3SjQ1bVNMUWt0V2JKY1Qzb0NkcF9rZEsyWVJxSGNjSFVhYm1aQkxGdHNCM3UzMjk1aDZJRGdxY2drWlZFUW1yYlFaZWVUNnVTRTloV01aMXhBd1UzR3FtcW5KQlVPUTBtSFJpZw?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "finance",
+   "published": "2026-12-20T23:59:21.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "雀巢出售冰激凌业务：以增长换取现金流",
+   "tags": [
+    "经济",
+    "科技公司"
+   ],
+   "short": "雀巢剥离冰激凌业务",
+   "key": "企业优化资产配置",
+   "score": 2
+  },
+  {
+   "id": "8a4f79010e95",
+   "title": "TNG Digital’s move to monetise QR payments reignites cash debate",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk5LNHhSNG9PaHZiRHFtT1VFd01FYVQ4SVFCVmlSdEpzQW9ETVJTekVNUWl4UlQya2VrVXdJaW42ZmtBTFBWX3B1TzhLNlpJeERXT0JUWUpUMTVwd2ZWZjlwU2lnLXJNVl9mNFotbXZJZDBpM3FZU3pqX1pjV3Z0SEtuX240akZ6Rms1MFBVZllCMnl5aXpxWlFlNzM2WFQtcks0SzdseEZJU1puVG9oYzBKQUdCNkYxVzRIX05JSXkwZw?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "malaysia",
+   "published": "2026-12-20T23:59:21.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "TNG Digital对二维码支付收费，重新点燃现金辩论",
+   "tags": [
+    "马来西亚",
+    "银行",
+    "经济"
+   ],
+   "short": "TNG二维码收费惹议",
+   "key": "电子钱包收费引发讨论",
+   "score": 3
+  },
+  {
+   "id": "11a42daf3568",
+   "title": "3 ditahan cuba seludup 10kg syabu dari Malaysia ke Surabaya",
+   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/21/3-ditahan-cuba-seludup-10kg-syabu-dari-malaysia-ke-surabaya",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "sea",
+   "published": "2026-12-20T23:59:03.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "企图从大马走私10公斤冰毒往泗水，3名嫌犯落网",
+   "tags": [
+    "印尼",
+    "马来西亚"
+   ],
+   "short": "3人走私毒品往泗水被捕",
+   "key": "印尼警方追缉幕后首脑",
+   "score": 2
+  },
+  {
+   "id": "d349dfccf052",
+   "title": "Takaful Malaysia growth intact",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ2E3VjRYelVfVl9QQ3VaV2xuRmRzVktJSTdsR3VyNElpMEpyQUlkaHE4a1dOTmxmSVU1NFM3cU42bUh6Qk10Zi1ydG9WYTF4WU5uLVIyYUtxblo5Vi1zRXJXRG43SldzcGRwT2ludlJxWEhFZHdDWU1xaE9hZVVoQlU4V0ZrZzhSZmhjQ0hRTlE2Vy1aa3c?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "finance",
+   "published": "2026-12-20T23:54:21.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "大马伊斯兰保险业务增长势头保持稳健",
+   "tags": [
+    "马来西亚",
+    "银行",
+    "经济"
+   ],
+   "short": "大马回教保险增长稳健",
+   "key": "市场需求支撑业绩表现",
+   "score": 2
+  },
+  {
+   "id": "90ad49d4cbf1",
+   "title": "More active, less influential",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkpwV2xVV1BZWTBIVXY1RG9YdDMwTmJhdmFjUHV0UjVMbFY5bFAzLU9YQk01b3c3ZzBZakp1ejltSVpkdVZnT3JLTTlJZktjc0ZZR3lJMVJGR1lwVGtfNThvQmxYNlkxdWppZFdoWEFuRDNYSmhFdXBOZDMyZllkZWs4Q0U?oc=5",
+   "source": "The Jakarta Post",
+   "feed": "Jakarta Post",
+   "cat": "sea",
+   "published": "2026-12-20T23:48:45.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "更活跃却影响力下降：印尼外交走向引发关注",
+   "tags": [
+    "印尼",
+    "东盟",
+    "国际政治"
+   ],
+   "short": "印尼外交活跃度提升",
+   "key": "区域影响力面临新考验",
+   "score": 2
+  },
+  {
+   "id": "7c46c447e491",
+   "title": "Eight killed, 7 wounded in shooting in western Colombia",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/eight-killed-7-wounded-in-shooting-in-western-colombia",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2026-12-20T23:47:24.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "哥伦比亚西部发生枪击事件，造成8死7伤",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "哥伦比亚枪击案8死",
+   "key": "今年武装袭击达122起",
+   "score": 2
+  },
+  {
+   "id": "fb1d7aad9a8e",
+   "title": "Students narrowly escape university fire in Hama, Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-20T23:46:22.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "叙利亚哈马大学宿舍发生火灾，学生险些受困",
+   "tags": [
+    "健康"
+   ],
+   "short": "叙利亚大学宿舍火灾",
+   "key": "学生惊险逃生无大碍",
+   "score": 1
+  },
+  {
+   "id": "598e1e04afe3",
+   "title": "‘Avengers: Doomsday’ scores record North American box office debut",
+   "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/21/avengers-doomsday-scores-record-north-american-box-office-debut",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2026-12-20T23:35:22.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "《复仇者联盟：末日之战》创北美票房历史新高",
+   "tags": [
+    "经济"
+   ],
+   "short": "复联新片创票房纪录",
+   "key": "全球票房冲向10亿美元",
+   "score": 3
+  },
+  {
+   "id": "42fee4d6dfa3",
+   "title": "Hazardous waste imports face scrutiny",
+   "url": "https://www.bangkokpost.com/business/general/3376095/hazardous-waste-imports-face-scrutiny",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T23:34:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国海关收紧对危险及电子废弃物进口的检查",
+   "tags": [
+    "泰国",
+    "东盟",
+    "贸易"
+   ],
+   "short": "泰国严查洋垃圾进口",
+   "key": "源头把关电子废料",
+   "score": 3
+  },
+  {
+   "id": "67713a87317d",
+   "title": "UWC expected to ride front-end growth wave",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkZXSnQtRnl3Q3IzSjlZU2xHNm1IdHdZRjFzVkZkNlo1QTA2MS01akFWeWNpWjFhOUV1c2diY28yM25jb2tBUWxZR241SHJ2S2FkczJPSlNoTDZkeDBURTl4eTNSbHFfUUZyeFlkME9iLTdEV0ktcnZHbXh6OGtER1pvU0JBOWlXak5WSWM5ckhZN25sbGR0MUhaVmZpdVpPblBlQmdR?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "finance",
+   "published": "2026-12-20T23:33:55.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "UWC预计将顺应前端半导体增长浪潮",
+   "tags": [
+    "马股",
+    "芯片",
+    "科技公司"
+   ],
+   "short": "UWC看好半导体增长",
+   "key": "科技股有望迎来业务增长",
+   "score": 2
+  },
+  {
+   "id": "e0cde62c8ec0",
+   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-20T23:32:15.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "黎巴嫩真主党抗议活动发生枪击致死，首相呼吁团结",
+   "tags": [
+    "中东",
+    "战争冲突"
+   ],
+   "short": "黎巴嫩抗议爆发枪击",
+   "key": "首相呼吁保持国家团结",
+   "score": 3,
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?resize=1920%2C1080&quality=80"
+  },
+  {
+   "id": "4b95d0a00246",
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-20T23:31:06.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "卢拉任命近身顾问法莱罗为新任巴西外长",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "巴西任命新外交部长",
+   "key": "总统调整内阁核心成员",
+   "score": 2
+  },
+  {
+   "id": "3a6cbdc35dde",
+   "title": "Medical AI emerges as new growth engine",
+   "url": "https://www.bangkokpost.com/business/general/3376100/medical-ai-emerges-as-new-growth-engine",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T23:14:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国将医疗人工智能视为新经济增长引擎",
+   "tags": [
+    "人工智能",
+    "东盟"
+   ],
+   "short": "泰国发展医疗人工智能",
+   "key": "打造区域医疗创新枢纽",
+   "score": 3
+  },
+  {
+   "id": "748534c185e6",
+   "title": "Clean air pushback",
+   "url": "https://www.bangkokpost.com/business/general/3376090/clean-air-pushback",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T23:09:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国再度面临季节性PM2.5雾霾挑战",
+   "tags": [
+    "气候",
+    "东盟"
+   ],
+   "short": "泰国再迎PM2.5雾霾",
+   "key": "空气污染问题卷土重来",
+   "score": 2
+  },
+  {
+   "id": "50c29b8800f1",
+   "title": "Bridging ASEAN and the Gulf",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uUlhXeTd0dlRxQlVNa0E2djNHVk5yVmFRYTV5SVdmR3IxWjZRT0xBUVhKaWFVbm55b3dLWkwtY0xBdGlTM3Y4Zkhpbi1JaE93ODVlaURVeTIwVHhzeTR2bDdJSmZYNGNOb3c?oc=5",
+   "source": "Borneo Bulletin",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2026-12-20T23:03:09.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "探讨东盟与海湾国家合作与联系",
+   "tags": [
+    "东盟",
+    "贸易"
+   ],
+   "short": "东盟深化海湾地区合作",
+   "key": "跨区域经济伙伴关系",
+   "score": 2
+  },
+  {
+   "id": "ba26b28dcff0",
+   "title": "Brokerages highlight central bank rate dilemma in 2027",
+   "url": "https://www.bangkokpost.com/business/general/3376085/brokerages-highlight-central-bank-rate-dilemma-in-2027",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "finance",
+   "published": "2026-12-20T23:03:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "券商指泰国央行2027年面临利率两难",
+   "tags": [
+    "利率",
+    "经济"
+   ],
+   "short": "泰国央行面临利率两难",
+   "key": "复苏不均与债务抑制降息",
+   "score": 3
+  },
+  {
+   "id": "809286b52f9a",
+   "title": "Defa has been signed. Now Asean must make its digital rules work together",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ZIVzRnZHVJUkYzMHB4UnpzTHNpb3lTN0xyeExLRG9rQ1d3Mzl2eWR4d1NCR09xakhTOXZyY2x4TXYxMGp5bndCTW9lSFVZeTIxVXF5UlhUbV96N3NPNUM1Z2ZFeGw3a0pUbFF0bFRoVVRjbnBtUXdIaDFMemFza0N1cDdhUk13aEtOWkxFaVhIeWNCM0pYOEhLU0p6Mk9yY0ZtZjVoR1dtcHFvYTF3Tm9OcTF6dkdXbjRjUDd3QQ?oc=5",
+   "source": "The Business Times",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2026-12-20T23:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "东盟数字经济框架协议签署后需统一规则",
+   "tags": [
+    "东盟",
+    "科技公司"
+   ],
+   "short": "东盟数字框架需统一步调",
+   "key": "落实区域数字经济规则",
+   "score": 3
+  },
+  {
+   "id": "eaec25568c43",
+   "title": "Vietnam pursues its own economic ‘growth miracle’ without picking sides",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjhKNnhudU52WEItWS0tR3ZRcFM3cXEyWmJMeV9fT1VZQkdVVVRGVlFBMUs1a1BCZndrLTlaXzFDTzRCM2EtckFpdlNQd3RaN2Vjb1lTS2RjWlRzdklWMnZ6Z1JRV2V0Qnd2dW9ERFlhT3JFaDJpbEMwdHdCNnI4SnpYQVJQWVg4R3hNUnMxYnRzWko0czFRNTUxajZhdlpyT1RuVDZzQ09VZ0JaYmlFalBaOU9sYVVxNW5Gb2kyRQ?oc=5",
+   "source": "The Business Times",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2026-12-20T23:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "越南在不选边站中追求经济增长奇迹",
+   "tags": [
+    "越南",
+    "经济"
+   ],
+   "short": "越南追求独立经济增长",
+   "key": "大国博弈中寻求平衡发展",
+   "score": 3
+  },
+  {
+   "id": "677b86574d09",
+   "title": "Research offers shrimp disease breakthrough",
+   "url": "https://www.bangkokpost.com/business/general/3375995/research-offers-shrimp-disease-breakthrough",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T22:43:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国科技署发布虾病防治研究突破",
+   "tags": [
+    "东盟"
+   ],
+   "short": "泰国取得虾病防治突破",
+   "key": "有望实现商业化防病产品",
+   "score": 2
+  },
+  {
+   "id": "2f2ac142ee8b",
+   "title": "Hotels demand rules for online platforms",
+   "url": "https://www.bangkokpost.com/business/general/3376035/hotels-demand-rules-for-online-platforms",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T22:39:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国酒店业呼吁对在线旅游平台加强监管",
+   "tags": [
+    "东盟"
+   ],
+   "short": "泰酒店业促规管网平",
+   "key": "线上旅游预订需新规范",
+   "score": 2
+  },
+  {
+   "id": "027bcb9eaf64",
+   "title": "Nex Point targets commercial EVs amid fuel price volatility",
+   "url": "https://www.bangkokpost.com/business/general/3376025/nex-point-targets-commercial-evs-amid-fuel-price-volatility",
+   "source": "Bangkok Post",
+   "feed": "Bangkok Post",
+   "cat": "sea",
+   "published": "2026-12-20T22:37:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "泰国Nex Point瞄准商用电动车市场",
+   "tags": [
+    "电动车",
+    "能源"
+   ],
+   "short": "泰企发力商用电动车",
+   "key": "应对燃料价格波动需求",
+   "score": 2
+  },
+  {
+   "id": "5e44d2bec8fd",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+   "source": "Reuters",
+   "feed": "Reuters Markets",
+   "cat": "tech",
+   "published": "2026-12-20T22:33:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "美国会因英伟达担忧通过出口管制法案",
+   "tags": [
+    "芯片",
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "美通过芯片出口管制",
+   "key": "加强对特定科技出口限制",
+   "score": 4,
+   "sum": "美国会通过了针对英伟达相关担忧的出口管制立法。此举旨在收紧关键科技产品的海外流通。相关监管政策可能对全球科技供应链带来进一步影响。",
+   "impact": {
+    "my": "可能间接影响马来西亚半导体封装与测试代工厂的供应链及芯片采购成本。",
+    "sea": "可能对东南亚整体电子制造和半导体产业链的原材料供应产生合规压力。",
+    "world": "可能加剧全球半导体供应链的分裂，并对相关科技巨头的海外市场布局造成冲击。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "42483f8405e5",
+   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-20T22:28:58.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "印度矿难搜救进入尾声，死亡人数升至50人",
+   "tags": [
+    "能源",
+    "就业"
+   ],
+   "short": "印度矿难死亡人数升至50",
+   "key": "搜救工作进入最后阶段",
+   "score": 3,
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b283737f06f-1797797687.jpg?resize=1920%2C1440"
+  },
+  {
+   "id": "10db3b3aa28a",
+   "title": "Lee Chean Chung - candidate profile | BERNAMA Election Portal",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQVA1Nmt3MmFqVmdWYklkbm55VU9yTXZlaEFIdldlQzRkU2t2TEpxUE5icGgwbENQbTIzSnRFdG1LMnJNM1pzc2VOX0FpSmpKeDZWU18zM2RKNmFRMUhkYlRIUUlZTVFUQWZDXzJ0dmp6RlVVaTVSNjQtc200c0xaMmtDMjhYdnRNa2hPT0xHZXc2aEhfRXhJVzZaclExQ0RFWF90T3J6QmI5bzQ2UXctUU9xN3hOS19NNlR6ODZB?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2026-12-20T22:28:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "李健聪候选人简档",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "李健聪候选人背景",
+   "key": "大选候选人资料介绍",
+   "score": 1
+  },
+  {
+   "id": "f7d72256525f",
+   "title": "Battersea Power Station to deliver 200 more council homes",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGtORTNaenUzbDdvYzhBU2tzMVhYdlFjUWkxMUhRd1VjQzVKNVhPVk0wc0JhRmxEQjdMZng3ZGZHWWlQY0ZYOUZNMHdmLTA5aVZRcnNia0VzODhldURzeWlCVnkwLWN6V2dLLXBzUmJnUGEyY1NhUkwxb0hQbGRiNUdObV9vVXFjS2laM0RXMVlDTGR4dzJ0a2xKaVQzcnR2cy11emF3VVh1Y1lkdHpqcDVB0gG3AUFVX3lxTFBoYWNRVmhURXRIZUlLc2FOQUpkUU56a0JlMkx5MjVDQzJCNEd4WEtxQ3pDRTE0a1hEcHcxMHU1UU9BWTdvRHZaVmo4ZTExZmNVMjdzUVVFanJzQlNUY0pkbHktTnZtUWpuX2tGUHdvd0g1SzJRcDBERUQ1Z05zUGhvM1V1TnJQWFA4ak9uclkxSGJMRElwZ1BFSDFyekoxUktRVTBJZm16U2xNeGJlTG5rTzVHN3gxSQ?oc=5",
+   "source": "NST Online",
+   "feed": "NST Business",
+   "cat": "world",
+   "published": "2026-12-20T22:00:39.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "伦敦巴特西发电站将提供200套经济适用房",
+   "tags": [
+    "房地产"
+   ],
+   "short": "巴特西增建保障房",
+   "key": "兑现社区经济住房承诺",
+   "score": 1
+  },
+  {
+   "id": "504a307aa5b0",
+   "title": "Can Vietnam's new mega airport compete with Southeast Asia's aviation hubs?",
+   "url": "https://www.channelnewsasia.com/asia/vietnam-new-airport-long-thanh-opening-ambitions-6716936",
+   "source": "CNA Asia",
+   "feed": "CNA Asia",
+   "cat": "sea",
+   "published": "2026-12-20T22:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "越南新巨型机场能否挑战东南亚航空枢纽地位",
+   "tags": [
+    "越南",
+    "东盟",
+    "交通"
+   ],
+   "short": "越南新机场挑战枢纽",
+   "key": "龙城国际机场蓄势待发",
+   "score": 3
+  },
+  {
+   "id": "100034e014d8",
+   "title": "Commentary: PM Anwar could see out a full term. Winning a second will be harder",
+   "url": "https://www.channelnewsasia.com/commentary/commentary-pm-anwar-could-see-out-full-term-winning-second-will-be-harder-6727326",
+   "source": "CNA Asia",
+   "feed": "CNA Asia",
+   "cat": "malaysia",
+   "published": "2026-12-20T22:00:00.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "评论：安华有望完成全期，但赢得第二任期更难",
+   "tags": [
+    "马来西亚政治",
+    "经济"
+   ],
+   "short": "分析安华政府执政前景",
+   "key": "团结政府面临下届大选考验",
+   "score": 4,
+   "sum": "分析指出马来西亚首相安华领导的团结政府有望做满目前任期。然而，要在下届大选中再次赢得政权将面临严峻挑战。政府需要在有限时间内巩固政权并交出经济成绩单。",
+   "impact": {
+    "my": "可能提振政局稳定性，有利于投资者对马来西亚宏观政策延续性的信心。",
+    "sea": "可能巩固大马在东盟区域内的政治能见度及双边合作基调。",
+    "world": "可能向国际社会传递马来西亚政权趋向稳定的信号，吸引外资关注。"
+   },
+   "detailTried": true,
+   "detail": [
+    "首相安华近期化解了一场试图推翻团结政府的政治危机，并获得了最高元首的支持以巩固政权。",
+    "独立民调机构默迪卡中心的数据显示，安华的个人支持率从8月的50%回升至12月的56%。",
+    "尽管如此，今年在柔佛、森美兰、马六甲和砂拉越举行的州选举显示，希盟仍面临严峻考验。",
+    "巫统与伊斯兰党在半岛的合作成功巩固了马来选票，若此趋势延续至下届全国大选，恐对希盟构成重大威胁。",
+    "不过，巫统与伊党在议席分配和首相人选等问题上仍存在分歧与内耗，导致两党合作充满变数。",
+    "巫统内部对于是否该全面倒向伊党也意见分歧，部分领袖权衡利弊后选择留在安华领导的团结政府内。",
+    "安华目前借由这段喘息时间稳固政局，但要在第16届全国大选中赢得第二任期依然挑战重重。"
+   ],
+   "img": {
+    "src": "https://dam.mediacorp.sg/image/upload/s--Mr_hn1z4--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T072651Z_2_LYNXNPEMBH0K7_RTROPTP_3_THAILAND-MALAYSIA.JPG?itok=OtzdPogO",
+    "credit": "CNA Asia",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "a7de0e012d46",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch",
+   "feed": "TechCrunch",
+   "cat": "tech",
+   "published": "2026-12-20T21:48:42.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "《沙丘》导演：电影中绝对没有人工智能",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "《沙丘》导演拒用AI",
+   "key": "坚守人工创意拒绝替代",
+   "score": 2
+  },
+  {
+   "id": "045aeec75838",
+   "title": "U.S., Japan and Europe Hike Rates, Testing Global Stocks Early Next Year",
+   "url": "https://en.fnnews.com/news/202612210626452799",
+   "source": "파이낸셜뉴스",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2026-12-20T21:38:23.000Z",
+   "fetched": "2026-12-21T01:05:35.176Z",
+   "ai": true,
+   "zh": "美日欧加息料将考验明年初全球股市",
+   "tags": [
+    "美联储",
+    "利率",
+    "股市"
+   ],
+   "short": "美日欧加息考验股市",
+   "key": "全球金融市场面临紧缩压力",
+   "score": 5,
+   "sum": "美国、日本和欧洲主要经济体酝酿加息行动。这可能对明年初的全球股票市场构成严峻测试。投资者担忧货币政策收紧将带来流动性压力。",
+   "impact": {
+    "my": "可能导致令吉兑主要外币汇率波动，并对外资在马股的配置带来资金抽离压力。",
+    "sea": "可能引发东盟区域股市震荡，并迫使东南亚多国央行重新评估货币政策。",
+    "world": "可能导致全球资本市场估值调整，引发美股及其他主要股市的跨市场抛压。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美国、日本和欧洲等主要国家中央银行近期纷纷上调基准利率，导致全球金融市场在明年初面临严峻考验。",
+    "日本银行在12月18日将政策利率上调0.25个百分点至1.50%，创下自1995年以来的最高水平。",
+    "本月初，美联储与欧洲中央银行也将基准利率分别上调0.25个百分点，达到4.00%至4.25%及2.75%。",
+    "市场分析指出，为了应对高油价带来的通货膨胀，持续的货币紧缩政策可能会引发股市剧烈抛售和经济衰退的担忧。",
+    "不过，由于经济放缓和股市回调的预期升温，投资者可能会转向购买避险政府债券，进而推动长期国债收益率走低。",
+    "与此同时，美国股市也面临人工智能投资热潮可持续性的质疑，科技股和芯片股近期出现大幅波动。",
+    "由于零售销售持平及商业活动增长放缓，多国经济放缓的迹象已开始浮现，明年初美联储、日本银行及欧洲央行将迎来更多利率决策节点。"
+   ],
+   "imgTried": true
+  },
+  {
+   "id": "de89c6f608fb",
+   "title": "What will the end of the UN mission in Lebanon mean?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2026-12-20T21:16:55.000Z",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "ai": true,
+   "zh": "联合国驻黎巴嫩任务结束意味着什么",
+   "tags": [
+    "国际政治",
+    "中东",
+    "战争冲突"
+   ],
+   "short": "联合国撤出黎巴嫩任务",
+   "key": "维和部队分阶段撤离",
+   "score": 3
+  },
+  {
+   "id": "b9cac13490ec",
+   "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2026-12-20T21:08:01.000Z",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "ai": true,
+   "zh": "澳洲股市受华尔街涨势及通胀焦点带动收高",
+   "tags": [
+    "美股",
+    "股市",
+    "通胀"
+   ],
+   "short": "澳洲股市随美股收高",
+   "key": "通胀数据成市场核心焦点",
+   "score": 3
+  },
   {
    "id": "e1bc4764396e",
    "title": "Thailand focuses on value as ASEAN investment turns intangible",
@@ -153,6 +1413,26 @@
    "score": 3
   },
   {
+   "id": "a1e3a88965c9",
+   "title": "Investigation reveals French students sent to help Israeli army",
+   "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+   "source": "France 24",
+   "feed": "France 24",
+   "cat": "world",
+   "published": "2026-12-20T20:53:13.000Z",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "ai": true,
+   "zh": "调查揭露法国学生被派往协助以色列军队",
+   "tags": [
+    "国际政治",
+    "中东",
+    "战争冲突"
+   ],
+   "short": "法学生被指赴以军协助",
+   "key": "引发社会及合规性质疑",
+   "score": 3
+  },
+  {
    "id": "757914606eff",
    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
@@ -187,6 +1467,24 @@
    "desc": "",
    "fetched": "2026-12-20T21:26:52.986Z",
    "score": 3
+  },
+  {
+   "id": "c3196b8e53fa",
+   "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
+   "source": "Reuters",
+   "feed": "Reuters Markets",
+   "cat": "world",
+   "published": "2026-12-20T20:31:45.000Z",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "ai": true,
+   "zh": "部分年轻保守派认为特朗普移民打击力度不够",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "保守派嫌特朗普移民政策软",
+   "key": "要求采取更严厉边境管控",
+   "score": 2
   },
   {
    "id": "db76a23dd5ca",
@@ -225,6 +1523,24 @@
    "score": 3
   },
   {
+   "id": "889bc894d93d",
+   "title": "PARTI ISLAM SE MALAYSIA (PAS) | BERNAMA Election Portal",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82dFdNR202NU9FY0xaOGp4R3dRYjcwWWpuVVJHbDRMMFg1RTdodnZRaXBfY0dHNTh3X3QxdllOT2ktczhyS2w5TVBhRnBCT1l6eUpEVVJnUjYyZU83eTZXTWVjNFk0a2ZWenI1UERZQlF2Tzk3eXJLLXkyTVJsazA?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2026-12-20T20:02:08.000Z",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "ai": true,
+   "zh": "马来西亚伊斯兰党候选人及政党简档",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "伊党政党及候选人背景",
+   "key": "大选相关政党资料介绍",
+   "score": 1
+  },
+  {
    "id": "3262a91c4288",
    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
@@ -246,6 +1562,18 @@
    "published": "2026-12-20T19:57:27.000Z",
    "desc": "",
    "fetched": "2026-12-20T21:26:52.986Z",
+   "score": 3
+  },
+  {
+   "id": "5940fdb5aa30",
+   "title": "Trade & Climate Tracker - China–ASEAN Protocol to Further Upgrade the Framework Agreement on Comprehensive Economic Co-operation and Certain Agreements Thereunder (CAFTA 3.0 Upgrade Protocol)",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSHdYTTRGR2JnVXRoTFY4NU0xdEo2WWZCSUZWRDJGTmJ0ZlBlR3B6MFhkQi1oODNBaGpNUHJZM2JwbnZJMkxMclN0MGpOQnMwWGFuOExpcFNvUGNWZHJXSkdRSnFYdDhWUWZqZTI1blIzQndpdWFNRWthMXlQYnp2bnNyTEt5TWNfOTJVSzJ4WkdBOHVuT1ZQMnhObW03dUZDaVpEMXB1bkpvUVIzOWxNWHVfUVdza0lWVTc0M1drMV9hb1lCa3hxa2JTdnlhZEhyTms2eE1KZ2xGaGxDYnhxSlBkWFpSSDdyNVZqVkhFMEZQeTN5U3RvTUpVTVhqTWVFY1JuTXpBNU5JbUllci1HdmVJX2t5Z1FkdW1pUVp5STFBLVJ3cGd1NnBDQkEyWHRTU2NmMmtrdmt6ZVRKTE13azNB?oc=5",
+   "source": "International Institute for Sustainable Development",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2026-12-20T19:56:58.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -294,6 +1622,18 @@
    "published": "2026-12-20T19:32:00.000Z",
    "desc": "",
    "fetched": "2026-12-20T21:26:52.986Z",
+   "score": 3
+  },
+  {
+   "id": "ae498b15c3a0",
+   "title": "Result TANJONG - GE14 | BERNAMA Election Portal",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2RpYVl6akxzamVNRVFqNGJ0NWJaZWdSTzZjUmU1SnRTMGY2OVpiS3FEZzItOVFoZHVSNnd3TFE5WVVQVDFlMEF0YmtLYkIzWUhlNXVlN0dZdzNSdDBYRFlJSGJPNklZY3A1TXhMZ3ZiSW5SdURNTnRZeGgtd2FjWVQwT25vT2ZxclUwU1NiYmhWU3Bq?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2026-12-20T19:24:03.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -390,6 +1730,18 @@
    "published": "2026-12-20T18:32:20.000Z",
    "desc": "",
    "fetched": "2026-12-20T21:26:52.986Z",
+   "score": 3
+  },
+  {
+   "id": "e1cc62c551ea",
+   "title": "taiwan local elections 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJa2hJWHdIT04wZFp5cUdtNFV6VVBqNXVHZDhEU0M2X19MSHYyZWVucnd5TFk5SFoxLVFvaUpnckJTS3NlQi1BNlJBQ3k2VDQ2QVprR0JyMW9mbG14OWdTSEJNNG5YZy1jN0lKY201cDBCWVdNaXFLZnZKYVg?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2026-12-20T18:26:09.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -637,6 +1989,18 @@
     "kind": "A"
    },
    "imgTried": true
+  },
+  {
+   "id": "98f81f3e594b",
+   "title": "Global rates, oil prices and inflation to keep Dalal Street on edge",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVpwZlp1cVRSNUZwS0JOWWlMZDQ2YTRScU9rVjdJYjI1UVl3SHpneFV6QjFzNlVRT0RFaTkyNzk3NEhZRG9jclN0bDl5eHRWMUt0NFBMTUQ5bXM1ZHNobHFOMXZOY0g3NzQzdy01ODBqTHJDM0wtZ2ZkbVdOaUF3YkNKQVBEUEhDa1MwSnlqellQV21PV0JVVGpsQzJfcEVkOXNrLUpOSVRiczFyZ2hr?oc=5",
+   "source": "The Goan",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2026-12-20T16:46:24.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
   },
   {
    "id": "dfeebc62dd3c",
@@ -961,7 +2325,8 @@
    ],
    "short": "法国外长促以军撤出黎巴嫩",
    "key": "同时谴责定居点不断扩张行为",
-   "score": 3
+   "score": 3,
+   "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/05/20a95569-jean-noel-barrot-13052026.webp"
   },
   {
    "id": "3ceb46d38819",
@@ -1107,6 +2472,18 @@
    "score": 3
   },
   {
+   "id": "551c40ef6a6a",
+   "title": "Perak PKR backs Saarani, says millions better spent on education than early polls - Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVducjFDbGZnSjI1YW1FUjBCQk9HM1NvOUxwUXBURmRXU3NUR2ttckFjRm8zQjNMaEZNb0lDR214LTh3TXdqTXhManVQUmFoVHVtcEEwOV91NzlEcTF3cE9fbUI2Y0NUV012ZFlOR1A4QUFCai1uaWdTQXY5OTFsMTItLU1XalpWVnV5MTlUQld2T2FndXRGN2ktSUtuc1Uta1BuSTU3bE4wVHh0U3hWUDVBanZhcUJiWkdzQnROVEZqU2M3TnBsQmd2RksxVmM4VnQzcw?oc=5",
+   "source": "Malay Mail",
+   "feed": "Malay Mail",
+   "cat": "malaysia",
+   "published": "2026-12-20T15:25:36.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "d924ff4d1e23",
    "title": "New backdoor into Malaysia? Kelantan maritime authorities uncover suspected migrant-smuggling route via Thailand",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3ZBaFI0ZjhUenNEWHk2UUwzb0lMLTBUS05CdVZmVWNLV3ozc3F0TlJIdnczczZkZmdvbjNDaU5ZZm9BS0pCdWlHdnRGNjlRMlZZNWhNWXNUTkNCNU5ydmN4Skw5dDliSHh1QzJHZnNmaDdXc1dOQUYyYksxOTlkdHBtdVVkZll4Z0hWbkFmTkNuejNrcG9NZmhaT09HOTFzT2UwRHBoeHl4cm5ENXhJVkVJUFlJWmgyY3hoS3lCaGFtNEdwNXVBUm5yRGUxaXlMUzhaU1d0M0hvNVNaODRUanB5R285RnlVc3dvcXBqUkE5a0E4bXBKcXRISGlBZw?oc=5",
@@ -1204,7 +2581,8 @@
    ],
    "short": "罗兴亚人在泰遭勒索",
    "key": "在泰国荒岛被发现并被勒索赎金",
-   "score": 3
+   "score": 3,
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-1797778967.jpg?resize=1920%2C1081&quality=80"
   },
   {
    "id": "dc943bb425ef",
@@ -1242,6 +2620,18 @@
    "short": "盘点2026年AI预测",
    "key": "回顾人工智能预言的成真情况",
    "score": 2
+  },
+  {
+   "id": "e7416b603d00",
+   "title": "APALASAMY A/L JATALIAH - candidate profile | BERNAMA Election Portal",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZXptTHdBVWlmLUhTLUhHTUpyZExLdlJ2ZmZRZlRlV2kweDBFVnpFbUx1UVJLYmRZQXVfbFN2eTZvS0NNdWZodEhWb2hVMXg2N29NMUxrbUJnWjFwR0pfeWlxV29PdElCY3c0Ql9xdEg1dmhsNk56dXNsaUNORnRMa0lhcTNWaXRCZ01KeUgyY09oOVlOVElnVi1UMWxsX2dUS0dxUkdYdzNjSlllcmxja0dXd1pNaWNfMHVhSGtpQ05Ga25G?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2026-12-20T14:57:52.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
   },
   {
    "id": "ffeca1523093",
@@ -1393,6 +2783,18 @@
    ],
    "short": "特朗普称将解密文件",
    "key": "白宫工作组发现情报机构针对证据",
+   "score": 3
+  },
+  {
+   "id": "50993830d74b",
+   "title": "PANG HOK LIONG - candidate profile | BERNAMA Election Portal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHZJcUJLVlFEc0wzVnBrMzJieVlXNEdOSERhVzFReXIwTm0yMnBzLTZvTVhYMDlBamhRT1ZMWl94N05vZFhtSzNnLXNneFlfTDdQaER1VUhyXzJDMzA5ZHZzUEFEbXFKOVc4UHVpOFp5c3Bxbzl5bmxIV1Boc1o4RHhWY3RkZTMyUzZfcGd3d1NsLVRfMHhnc3gxbXNmTmd2WXBBT21XYTZsaWNCdldnMzJn?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2026-12-20T14:34:02.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -2008,6 +3410,18 @@
    "score": 3
   },
   {
+   "id": "1fabb9e05915",
+   "title": "Heavy rains flood regions as holiday week begins",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWThJeEt3X2dqWHN5NjJIdU9rZEh6bTVoSmNOOTNQMk56dFoyTzNMMjVBYzl1Y0dvNmhWU3hSa3oxZE9HNHMtSnFiRjFnOE1YeFJtZFJ6cTRqSUVuVnZROVVtWkZHRE9pcWVKVnJkbklaemZzZTVwbXdPRHBRTWY3NHBiZVY0d1pUVDR3WndDejBYbFZlTm4zVllMZFk5VUtLNUlrSlBJWFdveVRVR25SVGJ6dWNCUzliVFhDbnNzZnZmeEZiNjAyMUNpS0V2eDBHTnNTZjljZTd0UHAtTGc?oc=5",
+   "source": "The Jakarta Post",
+   "feed": "Jakarta Post",
+   "cat": "sea",
+   "published": "2026-12-20T13:12:06.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "e2c3a085874d",
    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
    "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss",
@@ -2041,7 +3455,8 @@
    "published": "2026-12-20T13:03:00.000Z",
    "desc": "The two men, aged 26 and 34, were arrested after their car skidded off the road while being chased by a patrol car, police said.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "The two men, aged 26 and 34, were arrested after their car skidded off the road while being chased by a patrol car, police said."
   },
   {
    "id": "2c509c3c376a",
@@ -2053,7 +3468,8 @@
    "published": "2026-12-20T13:01:20.000Z",
    "desc": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack."
   },
   {
    "id": "b676e89ec31d",
@@ -2065,7 +3481,8 @@
    "published": "2026-12-20T13:00:00.000Z",
    "desc": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkin"
   },
   {
    "id": "73d3d02eae78",
@@ -2077,7 +3494,8 @@
    "published": "2026-12-20T12:58:17.000Z",
    "desc": "PN chairperson says there is no such discussion among top party leaders.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "PN chairperson says there is no such discussion among top party leaders."
   },
   {
    "id": "11ed21541b19",
@@ -2101,7 +3519,8 @@
    "published": "2026-12-20T12:55:09.000Z",
    "desc": "Hacker group Ven0m claims to have stolen 20,000 email addresses, including more than 500 police addresses.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "Hacker group Ven0m claims to have stolen 20,000 email addresses, including more than 500 police addresses."
   },
   {
    "id": "511dbee2c296",
@@ -2113,7 +3532,8 @@
    "published": "2026-12-20T12:52:00.000Z",
    "desc": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal reco"
   },
   {
    "id": "59e4a740f9aa",
@@ -2125,7 +3545,8 @@
    "published": "2026-12-20T12:49:03.000Z",
    "desc": "He paid more than one million yen (S$8,065) to one of the alleged 'training' organisers.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "He paid more than one million yen (S$8,065) to one of the alleged 'training' organisers."
   },
   {
    "id": "328432bd7cd5",
@@ -2161,6 +3582,18 @@
    "published": "2026-12-20T12:34:37.000Z",
    "desc": "",
    "fetched": "2026-12-20T21:26:52.986Z",
+   "score": 3
+  },
+  {
+   "id": "10e5f28f0810",
+   "title": "Senate refuses to confirm Trump’s nominee for critical watchdog agency",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejdNR2xxajBCaWRLdHRXeWwwOTZTbC1qMHBGcUZMREZGN3lNZklmbjl1RU0ydXFkRDlCMXg5eWIwd3cwQnhMYXRyMDFyMHpCZVE3TzFhM3ctWHZrR3hiLVVUcTFuZE1xUTlFb0xqWGhvUU4wVUR6ZDNxb2pneDA3RzEtcU95ZGdLWVV1NVBESU9tM3Uxc0hTdExuMUxyYjRzdXJsZUdIQVBhalVLSEpBN2VB?oc=5",
+   "source": "AP News",
+   "feed": "AP News",
+   "cat": "world",
+   "published": "2026-12-20T12:23:00.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -2221,7 +3654,8 @@
    "published": "2026-12-20T11:59:15.000Z",
    "desc": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for de"
   },
   {
    "id": "f0e0b2754635",
@@ -2335,7 +3769,8 @@
    "published": "2026-12-20T11:32:00.000Z",
    "desc": "Nine current or former Air India employees are among those named in the complaint.",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "Nine current or former Air India employees are among those named in the complaint."
   },
   {
    "id": "6775035a4198",
@@ -2660,7 +4095,8 @@
    "published": "2026-12-20T10:30:00.000Z",
    "desc": "From his formative years at UP Diliman to his unapologetic music with Yano, Pan, and D.A.M.O., friends, mentors, and fellow artists remember the life, conviction, and enduring hooks of Dong Abay",
    "fetched": "2026-12-20T17:10:04.551Z",
-   "score": 3
+   "score": 3,
+   "sum": "From his formative years at UP Diliman to his unapologetic music with Yano, Pan, and D.A.M.O., friends, mentors, and fellow artists remember the life, convictio"
   },
   {
    "id": "c6b0a026a26f",
@@ -2734,6 +4170,18 @@
    "imgTried": true
   },
   {
+   "id": "01d8343f471d",
+   "title": "China-led AI cooperation body begins operations | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84d3ZjeVE1OHdPUVhnMUUyOTFnTjIyODVCODdyc3I4V1NXYlkwSTNCNmlpZXYza0l2UWNsTzRpU1ZIQ21oSmJzV1hfZktYSXNfb3JMd2szQTBNVVVpWXdwV1Nhbw?oc=5",
+   "source": "NHKニュース",
+   "feed": "NHK World",
+   "cat": "world",
+   "published": "2026-12-20T10:17:58.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "0603ff18d5c9",
    "title": "India and Pakistan summon diplomats over border gunfire incident",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
@@ -2755,7 +4203,8 @@
    "published": "2026-12-20T10:17:00.000Z",
    "desc": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East."
   },
   {
    "id": "f46f9d05e683",
@@ -2767,7 +4216,8 @@
    "published": "2026-12-20T10:16:19.000Z",
    "desc": "They were found on a small island off southern Thailand’s popular tourist destination Krabi.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "They were found on a small island off southern Thailand’s popular tourist destination Krabi."
   },
   {
    "id": "a9618e041479",
@@ -2791,7 +4241,8 @@
    "published": "2026-12-20T10:14:56.000Z",
    "desc": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where"
   },
   {
    "id": "c613834262d6",
@@ -2803,7 +4254,8 @@
    "published": "2026-12-20T10:12:47.000Z",
    "desc": "Jabatan itu berkata cadangan pelupusan saham berkenaan adalah sebahagian perancangan strategik LTAT sendiri dan bukannya syor khusus dalam LKAN 2024.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Jabatan itu berkata cadangan pelupusan saham berkenaan adalah sebahagian perancangan strategik LTAT sendiri dan bukannya syor khusus dalam LKAN 2024."
   },
   {
    "id": "0d6a26ffccc8",
@@ -2815,7 +4267,8 @@
    "published": "2026-12-20T10:11:37.000Z",
    "desc": "French Foreign Minister Jean-Noël Barrot is due in Jerusalem on Sunday for talks with his new Israeli counterpart, Yair Lapid, as both countries look to mend ties that soured under former prime minister Benjamin Netanyahu.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "French Foreign Minister Jean-Noël Barrot is due in Jerusalem on Sunday for talks with his new Israeli counterpart, Yair Lapid, as both countries look to mend ti"
   },
   {
    "id": "baf2b5aee8ff",
@@ -2827,7 +4280,8 @@
    "published": "2026-12-20T10:10:31.000Z",
    "desc": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Satu"
   },
   {
    "id": "4b6417ba0c3f",
@@ -2839,7 +4293,8 @@
    "published": "2026-12-20T10:05:09.000Z",
    "desc": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period."
   },
   {
    "id": "0fdee2184571",
@@ -2863,7 +4318,8 @@
    "published": "2026-12-20T10:01:03.000Z",
    "desc": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care."
   },
   {
    "id": "6d81c184c94b",
@@ -2887,7 +4343,8 @@
    "published": "2026-12-20T10:00:00.000Z",
    "desc": "With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking"
   },
   {
    "id": "2aa4d8387236",
@@ -2911,7 +4368,8 @@
    "published": "2026-12-20T09:58:00.000Z",
    "desc": "The department says the proposed disposal is part of LTAT’s own strategic planning, and not a specific recommendation in the Auditor-General's Report 2024.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "The department says the proposed disposal is part of LTAT’s own strategic planning, and not a specific recommendation in the Auditor-General's Report 2024."
   },
   {
    "id": "201bb7d7bd19",
@@ -2923,7 +4381,8 @@
    "published": "2026-12-20T09:54:28.000Z",
    "desc": "Andy Burnham proposed replacing the unelected House of Lords with a regional senate, prompting rare intervention from Buckingham Palace.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Andy Burnham proposed replacing the unelected House of Lords with a regional senate, prompting rare intervention from Buckingham Palace."
   },
   {
    "id": "7ac7971d29da",
@@ -2971,7 +4430,8 @@
    "published": "2026-12-20T09:41:00.000Z",
    "desc": "The €1.07 tax on departing and arriving passengers will help the state repay a €2.2 billion loan for the new train.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "The €1.07 tax on departing and arriving passengers will help the state repay a €2.2 billion loan for the new train."
   },
   {
    "id": "2c71f782c6e7",
@@ -2983,7 +4443,8 @@
    "published": "2026-12-20T09:38:58.000Z",
    "desc": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back."
   },
   {
    "id": "d48e8c8d66ff",
@@ -2995,7 +4456,8 @@
    "published": "2026-12-20T09:37:08.000Z",
    "desc": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
   },
   {
    "id": "191623036e58",
@@ -3019,7 +4481,8 @@
    "published": "2026-12-20T09:30:00.000Z",
    "desc": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation."
   },
   {
    "id": "35be77b174ca",
@@ -3031,7 +4494,8 @@
    "published": "2026-12-20T09:28:55.000Z",
    "desc": "Pihak berkuasa menjangkakan ada tangkapan baharu berkait kes penipuan pelaburan emas.",
    "fetched": "2026-12-20T11:57:51.832Z",
-   "score": 3
+   "score": 3,
+   "sum": "Pihak berkuasa menjangkakan ada tangkapan baharu berkait kes penipuan pelaburan emas."
   },
   {
    "id": "0de3244f372f",
@@ -3080,7 +4544,17 @@
    "desc": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
    "fetched": "2026-12-20T11:57:51.832Z",
    "score": 3,
-   "sum": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports."
+   "sum": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+   "detailTried": true,
+   "detail": [
+    "沙特阿拉伯主导的联军表示，也门胡塞武装使用无人机袭击了位于沙特红海城市吉达的一处液化石油气设施。",
+    "这起袭击发生在胡塞武装警告将针对沙特红海港口进行报复的几个小时之后。",
+    "此前，沙特主导的联军空袭了也门胡塞武装控制区的燃料主要入口拉斯伊萨港，并拦截了三艘船只。",
+    "沙特官员指出，胡塞武装针对平民和民用基础设施的系统性袭击将遭到坚决回击。",
+    "在此之前，沙特吉赞省的一处电力分配站也遭到胡塞武装攻击并引发火灾，导致当地电力供应短暂中断。",
+    "与此同时，也门塔伊兹省爆发激烈交火与空袭，造成多名平民死伤，当地人道主义危机进一步加剧。",
+    "自四年的停火协议于7月破裂以来，沙特与胡塞武装之间的冲突显著升级，双方持续互相空袭和打击能源设施。"
+   ]
   },
   {
    "id": "b4bb40ddfccf",
@@ -3093,7 +4567,17 @@
    "desc": "The Senate voted 56-42 to block consideration of the National Defense Authorization Act, four votes short of the 60 needed.",
    "fetched": "2026-12-20T11:57:51.832Z",
    "score": 3,
-   "sum": "The Senate voted 56-42 to block consideration of the National Defense Authorization Act, four votes short of the 60 needed."
+   "sum": "The Senate voted 56-42 to block consideration of the National Defense Authorization Act, four votes short of the 60 needed.",
+   "detailTried": true,
+   "detail": [
+    "美国参议院于周日以56票对42票未能通过新一年度的《国防授权法案》，距离所需的60票门槛还差4票。",
+    "在民主党人于1月3日接管国会前，共和党领袖试图在此之前强行通过这项耗资高达1.15万亿美元的法案。",
+    "由于民主党和保守派共和党人的强烈反对，美国众议院本月在通过该法案时也遭遇了重重阻碍。",
+    "与此同时，参议院以73票对25票通过了《涉外情报监视法》第702条款的延期法案。",
+    "这项2008年通过的法律允许联邦政府对境外人员进行定向监控以收集情报，但引发了民间对无搜查令监控的隐私担忧。",
+    "在美国总统特朗普寻求大幅增加五角大楼开支之际，该国防法案原本用于授权采购军事硬件及设定兵力规模。",
+    "由于特朗普未经国会授权便对伊朗发动战争，民主党人对战争的高昂成本和持续时间感到极度愤怒。"
+   ]
   },
   {
    "id": "89a63c8c4667",
@@ -3154,7 +4638,8 @@
    "desc": "Belgian students protest police brutality and tuition fees",
    "fetched": "2026-12-20T11:57:51.832Z",
    "score": 3,
-   "sum": "Belgian students protest police brutality and tuition fees"
+   "sum": "Belgian students protest police brutality and tuition fees",
+   "detailTried": true
   },
   {
    "id": "c2f5af1dcc86",
@@ -3167,7 +4652,17 @@
    "desc": "The Wall Street Journal sifatkan bantahan terhadap naib presiden AS itu petanda perpecahan mendalam Parti Republikan.",
    "fetched": "2026-12-20T11:57:51.832Z",
    "score": 3,
-   "sum": "The Wall Street Journal sifatkan bantahan terhadap naib presiden AS itu petanda perpecahan mendalam Parti Republikan."
+   "sum": "The Wall Street Journal sifatkan bantahan terhadap naib presiden AS itu petanda perpecahan mendalam Parti Republikan.",
+   "detailTried": true,
+   "detail": [
+    "美国副总统万斯在亚利桑那州凤凰城出席“美国转折点”青年保守派会议时遭到台下年轻支持者的嘘声。",
+    "抗议情绪一度高涨，迫使万斯在演讲中多次中断，甚至当场挑衅并邀请一名试图插话的抗议者上台发言。",
+    "万斯在演讲中阐述了他对共和党未来的愿景，强调与民主党的重大分歧，并呼吁实施更严厉的移民政策。",
+    "他还警告大型企业不要试图偏袒民主党，但未点名具体的企业名称。",
+    "“美国转折点”组织由保守派活动人士查理·柯克共同创立，该组织历来是共和党和特朗普政府的重要政治平台。",
+    "《华尔街日报》评论指出，此次万斯遭遇嘘声反映出共和党内部对未来发展方向存在着深刻的分裂。",
+    "尽管万斯尚未明确表态是否参加2028年总统大选，但他一直被外界视为潜在的总统候选人之一。"
+   ]
   },
   {
    "id": "912cec6009b8",
@@ -3988,6 +5483,18 @@
    "sum": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador."
   },
   {
+   "id": "746b850623e4",
+   "title": "Opinion Polls",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOVmZOWHBiWmdjLU81OHFNdTVZYm5xd2Jfel9qclFYNlA4X3JLZjJkZnJSRUZnZnpCeWMwYVZ2SjJwdEZjOUdBdHY4YjB6YmEtSWNaU3N4NnIwTmp6WGNmeVRsbFpCQTRPVnc?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2026-12-20T06:17:09.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "aabbd4b8a7db",
    "title": "Gen Z boss diaries: Singapore school pals turn S$600 Covid-19 payout into multimillion-dollar oral-care business",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTFZpZzlNQWtkUTlZSnRFLTdmOHRMVHFpRnRLRzgtQ1dTR0RGRVFodE5feDZtV1c5V3lYS21kLW40bXBzd0VaOEhRQlpscnhBTmF0VlZZaVFxX20wZnB4clpvZ1dvOE1PRmhhWkItT1VMVmFSX2N5cklHSXJmbTNLWkJnOEtITmwxTjQ3aDByc2tmVDdtUTVna3JSWjNpcklmS2NBYmp3QWx2eENLSGhoY0FfbFBPUFVrSUR5M01ZV2tuRWxlZ3NUMUlkRnFhSks2T1Y3ZmhHZ215Ykd5V2lsMGNIejgyZDQtWVZ5V0x3VGNYWWRNazczdVVwLWF4VW9HVXRV?oc=5",
@@ -4322,7 +5829,8 @@
    ],
    "short": "澳内政部遭网攻",
    "key": "近期多起机构受波及",
-   "score": 3
+   "score": 3,
+   "_img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
   },
   {
    "id": "43a7f247b988",
@@ -4531,6 +6039,18 @@
    "short": "执行主席吴增持股份",
    "key": "绿电子公司业务扩张",
    "score": 2
+  },
+  {
+   "id": "a08a6c9dcbdd",
+   "title": "Opposition Party",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaLTYzV0Ixam5vU1FNZ2ZaM3FkNWh6dURYcl9HX0M1NnFUVzUzeUVvSmdmTEVTZEJsZjZ3cS1mRnltU2JZREh6bmpxMEtHNmVCUmpIdHNkN0NRYjZOcVFGRHdJR1U?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2026-12-20T04:54:42.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
   },
   {
    "id": "6a1f96e2450c",
@@ -4750,7 +6270,8 @@
    ],
    "short": "韩企遭遇网攻激增",
    "key": "韩国大企业网络攻击大幅上升",
-   "score": 3
+   "score": 3,
+   "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/fb902ac0-351a-46c9-8c19-48f0cce512c2-EPA-Images---Hana-Bank---South-Korea---20122026.webp"
   },
   {
    "id": "66e6ca52a22d",
@@ -4996,7 +6517,8 @@
    ],
    "short": "澳大利亚内政部遭网攻",
    "key": "澳政府核心部门遇网络袭击",
-   "score": 3
+   "score": 3,
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797738779.png?resize=1920%2C1433"
   },
   {
    "id": "ff33bfdec31b",
@@ -5079,7 +6601,8 @@
    ],
    "short": "印度煤矿搜救持续",
    "key": "幸存希望渺茫",
-   "score": 2
+   "score": 2,
+   "_img": "https://cassette.sphdigital.com.sg/image/straitstimes/1b4585d68b1846ef31bddab8b814c4f5cedfc6f99ac502605ffdfb873ffac3b7?t=og"
   },
   {
    "id": "99174efb1150",
@@ -5185,6 +6708,18 @@
    "score": 2
   },
   {
+   "id": "a158cb25c0dd",
+   "title": "Serangan siber: Penjawat awam diminta tingkat kewaspadaan, bersedia hadapi sebarang kemungkinan - KSN",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSDZfakxnY0xhQXpSZXNPU2ZGdldMX2tPTFZRRXZmRC0wbGc5QVZwTEFyMHVNd3ZEUEtTS01tZjdzVEo2YWtsU05pRmFabDNXUUU4d3hMaTB1QWF1RDJOdEF5cHN5TG5NaXpIUnlHbFloVEZCZEVZTG5NQ3VWU2FabUtraThWdUwzc1RNNE85cnNFYm5GSmtUMW5wRlVIZVpJNk95U2ZoQ01Tb29WM3g4OFhtWHNiT1Y3eUNONzFuS3Y5QdIBxwFBVV95cUxQTUJzOUNpVjBvX1d6MURSSVctRmhMMU9aVU1jc0dnMzd2NVJfc3J3NjZVa29pOTBPcWIxem9MTXVLNTFaR1duTUUyZ1NkVExUWlNUWU9oSDJDTDFMdk1sQTdQVXN2TldRMWk0QXZld3FHY184cjlMS3AtdlZRRkdBclhMUFRNQU43NWQwLUw1WGF0V1NOZmhjRkZ3dVRQUW5EWWNLMGs3a3h0bzFsYXExbHp5S2FMRFByVERXdXRYTzg1ei1rOGVz?oc=5",
+   "source": "Berita Harian",
+   "feed": "Berita Harian",
+   "cat": "malaysia",
+   "published": "2026-12-20T03:30:41.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "116ba91fe6b3",
    "title": "Cyber threats: Malaysia heightens preparedness, situation under control — chief secretary",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hNzMtdlhLcENlQlpwelNFNkg3dmdQaW5kS0lEUEdablNaZjZSV3I2ai0xRnoxZXpOLUthRjk1NmJUX0J3dVE2SjR1VGxaQjc0?oc=5",
@@ -5194,6 +6729,18 @@
    "published": "2026-12-20T03:30:11.000Z",
    "desc": "",
    "fetched": "2026-12-20T11:57:51.833Z",
+   "score": 3
+  },
+  {
+   "id": "68653306f637",
+   "title": "Face value: Malaysian collectors on why doll heads can fetch RM15,000 - Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXlYMlRqOGJ6RnRPU2tuTkRiclF5SnZCZUptVWZ5Um9PWHhGOWFTSzExejJHVUZnUlpYaWpXZE1Pc0stQlBtZ0pjV2xUS1FveTFxX0prMVZQTEtyQ0lPNDQtaDR5UW1UTzBuSTRXcUJfR1BJdXlGNkk1WnNOQ28tRUMwSDVYUk5laExwX24yVjNYSlp5U1lvc1pscHF2TGpGQmNSU2hrSURaUGFqVVRPS2pTOXBYTjZjbm1CUnE5a0ZhdEU?oc=5",
+   "source": "Malay Mail",
+   "feed": "Malay Mail",
+   "cat": "malaysia",
+   "published": "2026-12-20T03:29:49.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -5370,6 +6917,18 @@
    "score": 2
   },
   {
+   "id": "a62ae7c8a4be",
+   "title": "3648.t - | Stock Price & Latest News",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12SHFsTGJuU3MwTFB5RERweXpFMjNDYWdYNlNvOS05QV83XzVwX25mdTM1Q281MDFMMUJaRV9manBSNDlVVVJnX0E3TXQwQ2wtNXo3SmhqMDd5TjN4VU1HWGVpSGZ6NUkwWEpzYmRoMms5OXJRLWlfYQ?oc=5",
+   "source": "Reuters",
+   "feed": "Reuters Markets",
+   "cat": "finance",
+   "published": "2026-12-20T03:16:34.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
+  },
+  {
    "id": "77a2a55e59a4",
    "title": "BoJ Rate Increased to 1.50% | 19 Dec 2026",
    "url": "https://www.tmgm.com/en-in/analysis/market-insight/morning-brief-2026-12-18",
@@ -5463,6 +7022,18 @@
     "kind": "A"
    },
    "imgTried": true
+  },
+  {
+   "id": "a473b65f75e0",
+   "title": "Beer",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95M01DTnE4enlOTG9qV3ZoOF9HbWNlX1VuX1lHTE15QW9sdXptTjFROHZNWVFXTU9sOS1xMXlqVDhXbjBpZFRoMXZWb2NQNFp0OFJGTw?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2026-12-20T03:11:09.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
+   "score": 3
   },
   {
    "id": "c198976b18fc",
@@ -5949,6 +7520,18 @@
    "published": "2026-12-20T01:16:00.000Z",
    "desc": "",
    "fetched": "2026-12-20T21:26:52.987Z",
+   "score": 3
+  },
+  {
+   "id": "e70b8110473b",
+   "title": "Kinmen",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01M3BIWVMzaGkwRm9CVFVGbEVhcXl0OEg0Wl9Cb0licGlZVVNsM2w0RHE4T09BZG1DazgzMElBdUEzVW9od2lmNVJyb0JDbG9YOUx4YkNUUQ?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2026-12-20T01:15:49.000Z",
+   "desc": "",
+   "fetched": "2026-12-21T01:05:35.177Z",
    "score": 3
   },
   {
@@ -8887,7 +10470,8 @@
     "国际政治"
    ],
    "short": "孟加拉国冲突致4死",
-   "key": "抗议活动引发暴力冲突"
+   "key": "抗议活动引发暴力冲突",
+   "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/61ccc6c7-6df7-4df6-b068-c17e5884d7d3-Bangladesh-protest-EPA-20112026-.webp"
   },
   {
    "id": "621af8ff8f14",
@@ -11123,7 +12707,8 @@
    ],
    "short": "美拟售以70亿武器",
    "key": "华盛顿推进对以色列军售计划",
-   "score": 3
+   "score": 3,
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/07/getty_6a547fcfad-1783922639.jpg?resize=1920%2C1440"
   },
   {
    "id": "69d255672d9b",
@@ -11502,7 +13087,8 @@
    ],
    "short": "公正党警告彭亨国阵",
    "key": "强调希盟握有关键少数可让州政府倒台",
-   "score": 3
+   "score": 3,
+   "_img": "https://s.malaysiakini.com/i/1z6Pdlz76BXhOAZpLuh7zuk50CY=/1200x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/58f668c8afa37303940e2a9a2899d25e.jpg"
   },
   {
    "id": "6839a12816cf",
@@ -22502,999 +24088,6 @@
    "fetched": "2026-12-18T11:08:01.666Z",
    "score": 3,
    "sum": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did "
-  },
-  {
-   "id": "e9f0222b18a3",
-   "title": "Australia’s Coles boosts supply to avert Christmas shortages after hack on rival",
-   "url": "https://www.straitstimes.com/asia/australianz/australias-coles-boosts-supply-to-avert-christmas-shortages-after-hack-on-rival",
-   "source": "The Straits Times",
-   "feed": "The Straits Times",
-   "cat": "sea",
-   "published": "2026-12-18T08:24:00.000Z",
-   "desc": "It urged customers to do their Christmas shopping early.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "It urged customers to do their Christmas shopping early."
-  },
-  {
-   "id": "8b631ba872c3",
-   "title": "School Bus Driver's Son Now Owns 120 Buses",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15VG92ckdBcmFtZ05mbmdWaDNSRGs1aFVWYXhGT2czb1c4QUF0dkhrelpDel9neE9MMGR1dFlCM2JxeU5zcTZSTlZmV0tIZ25fZlRzYm04cDNNSUdIUUhzQi1B?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:22:52.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "4f6d8aa488e0",
-   "title": "American Doctor: Growing Acceptance Of Palestine-related Films",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVG8xNlE1cUVGSWRrV2xHZnJsNDg4RUdtX1R0aVNXNU1vS3JfNlZFQlVlMzRvQ05vLUVMYzhkdFkyTnNXRk8taHozWU42WFJBQlNsem5ULXRMa1BzMnIwSVpR?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:22:51.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "2099d21a0243",
-   "title": "Wet weekend ahead: MetMalaysia warns of continuous rain in Pahang, Johor until Monday",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR09BeWIwS3ZGZnpBSGhicmpKdGFodGxTclhBMXRKU1hFNm9wbFlWeDA1SjRfX0wwQk1WUjlhY040OFBNRmVtRm80aFh5Y3lHVDZUZlZCX0hWMlR3bG04MkE2M3JYdHVuX09ROU1vVGpvc28yYlJfM0FJQU0zZ0hJQUNVUWs3RGVNTFNBRDRsa0IybC1aa1hrZGJ0SXpyUElXWnhzZHdnUGpvZUxBdU4wMmZ2WDE5U25sZV8xYWQzaDhqWjZCdlF4eW5ycl9UcUJDdXh3UnJOSVjSAd4BQVVfeXFMUFFrTVRMMGRMWjlzTkZldmhvc1hvSC1YTFRrMGxUa0ZCSG5NUWlkUzJsdHJRRzhTWDVwc2c5RGZNT3lsYnE2R0t1dVMtODhDXzZTenA2bXhhaElnMmRvVzJnOUE4b2xnRThGbnVGMTBjZ3FtbzVBSDVTSHBralRJYmlHQ2JzZEFnYVFVMDB1YmE3Ymx1VlhySHFIU1p5M0xaaHpaVEVzandfYjhUYTNiR3l2N0Y2UzRYUDlnalk4TzdSVGpvVlI5VHR5SlhieU45Z2hMU0RWLThWSGp0OVpR?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:22:33.000Z",
-   "desc": "",
-   "fetched": "2026-12-19T07:43:42.726Z",
-   "score": 3
-  },
-  {
-   "id": "2818a49541fc",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-18T08:22:27.000Z",
-   "desc": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
-  },
-  {
-   "id": "f6d7ec7fd20e",
-   "title": "Anwar orders stronger cyber defences after attacks on Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EQl9acl9EV0JnZVRaVjJpeU9LV3ZyU1BpbkhFSVQyTWE0R0V1YW4xUEdtRXdTZ0xDOFNLckRKcDdHWm1kLVVxTmlIMkhNeTk0?oc=5",
-   "source": "The Edge Malaysia",
-   "feed": "The Edge Malaysia",
-   "cat": "finance",
-   "published": "2026-12-18T08:22:04.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "8ddf40cc3b8e",
-   "title": "Saya mahu lihat Jun Hao yang dulu - Yogendran",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2k3bTMyemxEazJvTi1QZWRuSmw0VEotX1BmcHF6d1htTDNqZjRlYW50UHhKQXI2QnRQSnNDT2NLN281ZWtvVVdTY28wNm1yb09nbHQ0bEJ2RnFvR3pjLTNMSnVibU83QmZ3QkxmOFpSbWNLdzlHRTZzOE9GSV9BdDg5MEEwdjNDNGh6ZjFXMXlMcHVkNFhzWFF0X1Y4UmvSAaQBQVVfeXFMTk1QTkFtdkVnRV81bDRTZ0hfTlJEX0tnenZtOUFIMHNWMHNfMG4xT29QRUZuZXBpSlVQVVVFdk4zMWpYSmRneDRRbVVpeUgzWV9UUG5UNU0wNE1TX1R6NHJ0TkFuYk1EbVVsWF9EUlB2dEhvamg2ZU5NNWthVnd1RXB2LU5SRDBObTFQSkVudTJBTGd3UWgySEJIRHlETnNuOG85bzI?oc=5",
-   "source": "Berita Harian",
-   "feed": "Berita Harian",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:20:25.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "311246d04035",
-   "title": "Wounded Australian lawmaker says recovery ‘toughest battle of my life’",
-   "url": "https://www.straitstimes.com/asia/australianz/wounded-australian-lawmaker-says-recovery-toughest-battle-of-my-life",
-   "source": "The Straits Times",
-   "feed": "The Straits Times",
-   "cat": "sea",
-   "published": "2026-12-18T08:15:00.000Z",
-   "desc": "Helen Haines said she was making progress.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Helen Haines said she was making progress."
-  },
-  {
-   "id": "ae5b629e1133",
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-18T08:12:12.000Z",
-   "desc": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
-  },
-  {
-   "id": "16a115cc7e3e",
-   "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-   "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T08:11:17.000Z",
-   "desc": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated."
-  },
-  {
-   "id": "13bc7b38fb09",
-   "title": "Micron outlook weighs on sentiment as Dow Jones futures edge lower",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLTEwSDdFUWlEUDAtUFpHS24xVG1QM1A3Nmwtc2RXTW1DdV9tU0cwRW4ydzZ1MWRFcThtdm5IWFliT09QXzFYT3ZpaXdkWXJWWnJ2dzRkNEFrZ09WbnVSZTBnRTZKS3MzMVY2WUlMcC0wcWo5eDVtQ1RHNzVJRUxLWlFGaHIwQi04djlOR1dWdGJDYnlrWkR6N1RBbnpraDhzTmFnaWJGS2R1V3ZNX3JFRHRWbXVXSV9MaENEblI1OGhKSnI3OWc?oc=5",
-   "source": "www.tmgm.com",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T08:10:05.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "465da81e415a",
-   "title": "Dow Jones futures slip as Micron outlook dampens sentiment",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkVRa3N4SDNLREd3X0tuX19FU3ZXUDJaZ2xuWHFiVGhpVFMxdHhHUjQxRW9BamhEM1NnZEowb25JQVdZRXFRQnYwWFdqTzJWY2lRQkYxalZPZDJoaGtNbEI2R1BDS1Y3NUt5TWtXTV90aVZWRGFKWU9BdUxuTnBjdFJGMFRJOEZ6UF9PakJCUXV3bnNUZHpRb0tnMC1XQ0hMb1lxR1Q2R3BRYXFscHJMY21uQWJ5cEZKTVdwZ3NlOFVqQzJaaVE?oc=5",
-   "source": "www.tmgm.com",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T08:08:12.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "284dd6a0fe38",
-   "title": "Xi-Trump meeting",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52aVZURHpyLW1VRTNNMm51NTVwWWJNNjk2bXpiWnNaZDZfMXNyMzBLRzB6RWFvQTJwMFNrbmVILWFDTHU1UUFSdVk0RkVqR0czWjZpZ3JhbnBuVUdwck85akZtT2k3cUIxYm1ia0xB?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-18T08:07:20.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "d8f27a6696e2",
-   "title": "Penang FC jangan leka hadapi Negeri Sembilan",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWFdmMTF2d01feFp1YnZPcmZJbDRGanRJd0h5MEYxbUFaeXJpSVZ5SzFOVmUxSUxDWVdFMl9yODhZaEVfU3BSeFZzd3hlejAxY01TOUlxWU55aS1oWThKRXZtMFkxZ1lWZFIwTXRrYWR2NFdPNkpWdTJ4VkJxTmpPQVNFX2NRazBSN0duTzlBUlNJTnFXZzFzelNwMU4tZlXSAaQBQVVfeXFMUExZZnl5NHhzU21RV293STNOMFRfSXg0WjdlTExZZjI1aF8wTU1adExpME9iWlVuc0pweDVWWHZLWWZMb0tLbm02N254aTVQSGo5cDZyLVNkZnZJaktvdWpBZU55ZWU0Z0hFeXE1d1hzYjRwSktlRlJ3SjU4ZFZHZEwzSHUyb0tqUFlqYVJiS0dSLUdSZmdvejByazRsdVN2WGo2RXo?oc=5",
-   "source": "Berita Harian",
-   "feed": "Berita Harian",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:05:55.000Z",
-   "desc": "",
-   "fetched": "2026-12-19T01:09:43.671Z",
-   "score": 3
-  },
-  {
-   "id": "ea5f279080c4",
-   "title": "Politik",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pajVpbGJmX05nSzgzRUpsWVh4d2szeFNYdldteUI1Nm1QdzVCYl8tRkt6ZWVHM01WR2FGS1NDc0phbkZxMC1ZWjF6VUdSZGpXcnFWNDRlaWstM05BbV8xSHRjblpsVlpX?oc=5",
-   "source": "Berita Harian",
-   "feed": "Berita Harian",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:05:01.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "7b6ec991bcb5",
-   "title": "Aira Azman delivers decisive win to end Malaysia’s 12-year wait for world squash team final",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZnBuV1lyZlNibmZlVVZlNW91M1BaNHNvTTVBbGJOU1d5S0FqcTRkWUY4U0NqejZPa052UWJMbi1CenpvdlNGT29Zb2VCUmhkNDVDRDhuNjVub0JtWmFleXRxYVpjSGs5d3JFU1NYdTZLcWJlZmlhN0lISDM1U3hxT3ZUVTdlX09GenhsNEZxc0dycmIyRzJueGlqUnNLVEJ5eThiYTZ4NERTTVJKcmg5NzNEckZLeVhSdlBFUkh0LXI5RTlaLUFaNEltMVZVVk1yTlBhWW55T0g2QlRORWo00gHkAUFVX3lxTFAzakN3aU1uRDBjTFpQQnRUb01XSGV3Ul9vSktvY0pDRjNWS0xhLW5wS1ZHRmwyUXpDazBKb2RSNmJFQlZLQTAyZk02Z3BKRVBmZklBMGlwdUpnblUyQTQ3TzlxdnNkOEZ1clZVaFZzTUM3VzdDUGNJSXd5SThtMEhPeFRsNEJBd2k3QVhybFY5R0tScFJtZ1RzQ1NNVXVzam9GRzZoem44bVBFNGsxcVZOYVU3bE1RdGZYWkRpOGxFWWdHSVZOZ3RzMjNiYTJMSzc1a3hQTUFfUW92czNDRkppbVd6Mg?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T08:02:38.000Z",
-   "desc": "",
-   "fetched": "2026-12-19T01:09:43.671Z",
-   "score": 3
-  },
-  {
-   "id": "d0a258fd720e",
-   "title": "Philippines races to solve mass sea turtle deaths before clues fade",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjljdDRzS1FqZmZVaXBNTVF1M1lXeVlhbjJkVVI3d3NlNmQ5R0tIZDNRakxIUUtZcTRSTTNMa3JvX3lRak9pVUc1TThVTGR0bTZWcGZ5LVJRZnI5cmpPQ0gyY1VkUUMtdklZNE5PZ2tERXZRSHZacFZ3cGVYZkpXZGR2eTVXTzY2QUF3MFVrZktpNUU1MkFrZTVhVG4xTU9DVENHVmJPZUQ1VjJ0ZWQ0bzd0OEFsUlJHa016N0FmdHnSAcABQVVfeXFMTmJfaG9MQlJNSV9ibTB5OEJiUk1USE9EYktudTlaWGpKUXRmeWJHNGlkUHNNWlFxWlRfaFl3d2stN0d1a3FNS2xQUEVYdlFrMERkSU9EdGtDZnUybWpRNnh5STBRMzZjWkkzaFBpQmVtOHZwbzJSeENlMWYxQmIwZ1o4eXJVNXN6UVdGOWU5UVN4TTVralZLcnBqSDVzMWxoVTVmVEdGajNMN0hzTU1NZ29fSWdBbmxXTHc5M0RtNzRn?oc=5",
-   "source": "South China Morning Post",
-   "feed": "SCMP China",
-   "cat": "china",
-   "published": "2026-12-18T08:00:54.000Z",
-   "desc": "",
-   "fetched": "2026-12-19T07:43:42.726Z",
-   "score": 3
-  },
-  {
-   "id": "e4db72829db6",
-   "title": "Ho Chi Minh City braces for 35 C heat this Christmas as El Nino intensifies",
-   "url": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-35-c-heat-this-christmas-as-el-nino-intensifies-5157650.html",
-   "source": "VnExpress",
-   "feed": "VnExpress",
-   "cat": "sea",
-   "published": "2026-12-18T08:00:42.000Z",
-   "desc": "Intensifying El Nino conditions are expected to bring hot, humid weather to Ho Chi Minh City and southern Vietnam over Christmas, replacing the cooler temperatures seen in previous years.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Intensifying El Nino conditions are expected to bring hot, humid weather to Ho Chi Minh City and southern Vietnam over Christmas, replacing the cooler temperatu"
-  },
-  {
-   "id": "8bec34473a85",
-   "title": "Thailand swelters in 'El Nino-linked' warm winter",
-   "url": "https://e.vnexpress.net/news/news/environment/thailand-swelters-in-el-nino-linked-warm-winter-5157639.html",
-   "source": "VnExpress",
-   "feed": "VnExpress",
-   "cat": "sea",
-   "published": "2026-12-18T08:00:25.000Z",
-   "desc": "Thailand is sweltering through an unusually warm winter, according to a government meteorologist, who said a powerful El Nino was partly to blame.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Thailand is sweltering through an unusually warm winter, according to a government meteorologist, who said a powerful El Nino was partly to blame."
-  },
-  {
-   "id": "a7625ff2ab34",
-   "title": "Videos",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeml0YTdlb2c4bW44MFBwZVNtZjdDZmhPUU9HRV9GNUtIM0xrYk56UkhvaG9SRDdtckc4Ym5VcDhTUEhmeEhXSDVPeDNRelRJV0R4M0tqT0lzNkVrNlhQclNER2FITEdUZnhZSDFCMXQtYjZlWVhGdjY4TGlkYWxndHA4OTUtbzVpVFlOTUp1dlkzMkZLa3VOQXpBczg5Y3JTYWlKNUxyMlV5RXM1UjIzdjhocGtMUUp0bjZZRDlqMUs2WlJJal93UVE0c2RXdw?oc=5",
-   "source": "Kitco",
-   "feed": "Kitco",
-   "cat": "finance",
-   "published": "2026-12-18T08:00:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "3cc25eb2fff8",
-   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:57:35.000Z",
-   "desc": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation."
-  },
-  {
-   "id": "d4e2f9d10a14",
-   "title": "Malaysia boosts cyber defences over surging digital attacks on firms and govt",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUU5KWFRITXV6aF9nMFM1dDdQc3h2RlpVR0xGbUpEMm9YQ1ZrRVB0M29reG9NbXdTejkxRy0xY2ZzS3AxZWY1bmZHeHZiNHdyRmpRV09PdkZ3QXI0TzFCQlp6UkdJdDJXeVN6RmpZNkN1NnFFWXBsWHltRFl3VzR2MEhtREJJNmJOYW9zdndwZ0lpZnVjNUFBZUxKT3djRTF2ZTFqblJKVUJIYVUtSUNoTEthLVNmRUhrSmRWRjRicFpnM21ITlBIQjR6dWU3ejhf0gHWAUFVX3lxTE5KLThNYkR4NlIxemZPRHJrNERDZnN3VnJleGZjRGdJdUJrQndsZUcySnV5LXpYd05hZVJKZVI0Vzd5eGtnUW10WkxUX3dXbHZVYlhqWTUtWGh4Y2d5RkFITzF4WlF0TU9Lb2hMZTV4NDI4eVBiOWs0eEp0Q3VBZXlFa3dELXU5Y3FyV2RPdkw1bWtYWHNCZnJmalAwSjJ5SXBsWHdYSlQwb1Z6eTgxQi1rYW9wNmJHUC1TbkRyU1ZMemN1UXNKYkVoU1BnZ0l3MVB5N1VVa3c?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T07:57:33.000Z",
-   "desc": "",
-   "fetched": "2026-12-19T07:43:42.726Z",
-   "score": 3
-  },
-  {
-   "id": "d6e47fc74eec",
-   "title": "Standard Chartered names Chu Kheng Sin new Malaysia CEO",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV29DSWtPMmV1cExRMmFXSlJLcDhSczRvMFMxQmZBU0dJUGE0ZjVKRlRsRmZRaGVIQW1rUzlkNkJBb1E1VnRIbURIQ1VoZXIxVkUtbm5GU3pXT0hXUzRpeDM4QzJUQ3c0bmF4eGdGcVc3ZGxZbVVZYkoycXZBYlEwbkVQNVhqSEpjYjUzU2FVUU1La3ZmTnBHSkVKMGlZR3oxd1huT01ad2ZXZG85b3pJQ1MwXzR2WmhGMUYxOUQzTW5MYVdNR3fSAbgBQVVfeXFMTy1BMHBUakcxbGdfczJnODZ5ZnFuLUk1M1VpN2ptZ2luYkJ4QjdsZXNJeWlHUDMyTmFrcmxINjBkajdxb2prbHUtVldsX0tCbklZXzZpdGx1QlBobFJ1WTNrWl9MYkF0cHBNX053YjY3bEhmc01rV2s4YU1lVzV4NTR0VWgwSzhqb01MMUVMWk5aOW5CUWxBOHE4amJSSjRwSXFrSHZsa3cyckhKaElKWGFaOFVWU2N1UQ?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:55:17.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "804d35f0249b",
-   "title": "Expert picks apart Trump’s defence of Epstein files veto",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:54:49.000Z",
-   "desc": "Expert picks apart Trump’s defence of Epstein files veto",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Expert picks apart Trump’s defence of Epstein files veto"
-  },
-  {
-   "id": "2262121487b5",
-   "title": "Ban on Chinese cars makes US auto market envy of the world",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters World",
-   "cat": "world",
-   "published": "2026-12-18T07:54:34.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "9f235089138f",
-   "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters World",
-   "cat": "world",
-   "published": "2026-12-18T07:51:47.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "72eaa29c08a5",
-   "title": "Govt's haphazard data centre planning risks creating new problems, report states",
-   "url": "https://www.malaysiakini.com/news/916778-govts-haphazard-data-centre-planning-risks-creating-new-problems-report-states",
-   "source": "Malaysiakini",
-   "feed": "Malaysiakini",
-   "cat": "malaysia",
-   "published": "2026-12-18T07:50:06.000Z",
-   "desc": "Environmental group warns of mounting pressure on electricity, gas, water, and land.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Environmental group warns of mounting pressure on electricity, gas, water, and land."
-  },
-  {
-   "id": "956f94d92afe",
-   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:49:13.000Z",
-   "desc": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria."
-  },
-  {
-   "id": "aebb3f414719",
-   "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters World",
-   "cat": "world",
-   "published": "2026-12-18T07:48:30.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "3b42689ddf0c",
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-18T07:48:21.000Z",
-   "desc": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
-  },
-  {
-   "id": "1b6af5a801dd",
-   "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-   "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:47:21.000Z",
-   "desc": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works."
-  },
-  {
-   "id": "d05dc6abf0c5",
-   "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
-   "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC 中文",
-   "feed": "BBC 中文",
-   "cat": "world",
-   "published": "2026-12-18T07:45:32.000Z",
-   "desc": "英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。"
-  },
-  {
-   "id": "a278be210068",
-   "title": "Negri Sembilan’s 2027 Budget: MCA welcomes initiatives, calls for inclusive education and local business growth",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVDRublllVjducGViNUt3dmlRRDIwNVBHSVl5dUgzUVdVQ2drWHZuNUIwT3ZabFFDeE4wRG1ZV1dweFZKNWlENm84aUs4TFFaRlNHbl9TVDdWVHRBdjJNV0NWQ2p3NS1UT3B5UWJCaGtxWm5peXBJbjlGblJDbXJJUFVDWlhpTFF3S3RvSnNDOC1vT2pYQmUyYzlQNmp6NXFtRzVaVkFSemJsblFOX0FYOE9UR3BwMEhhaWlqdUh5TzB1Z2lKUXJla2VlMXhEdnlOMFRTLWNlQTI1eklTVjVsbkpHQnNiVXJwU3ZCZTcxczBpUlFy?oc=5",
-   "source": "The Star",
-   "feed": "The Star Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:45:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "add24775c766",
-   "title": "StanChart Malaysia appoints Chu Kheng Sin as new CEO, head of coverage banking",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFFKcEpzdm9STlJ4SXB4MTA5cU11bmtfdjZKZDdHMzhueTFvRU9GYUR5TTB4Q05odlp3cVZXSUlSY2wwMDdOY0tBQ3hyWkY4VHRYLUdEZ3htcGdyci1GejZlLWJzbk9oX3ZIRHREcEtCNXFLQ0U2MkxjR0EzbGlnM1RacjhDbnFmd0pJbkFCX0VLbm1HRGhwd25JS3Z4cVE5SUJ4WTAtaXdpbTYyRm54cnk5dVdNeTdxY3JVVG1fWWRXV1IzTlA1d053NW1jcmx3SzhQSw?oc=5",
-   "source": "The Star",
-   "feed": "The Star Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:45:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "b3289cbcfac0",
-   "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-   "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:41:40.000Z",
-   "desc": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "The greenback still has no serious challenger, despite the efforts of Washington's rivals."
-  },
-  {
-   "id": "9d8e8c916d10",
-   "title": "Gold coins honoring Thailand's late Queen Mother fetch nearly $2,800 a day after her cremation",
-   "url": "https://e.vnexpress.net/news/news/gold-coins-honoring-thailand-s-late-queen-mother-fetch-nearly-2-800-a-day-after-her-cremation-5157604.html",
-   "source": "VnExpress",
-   "feed": "VnExpress",
-   "cat": "sea",
-   "published": "2026-12-18T07:39:16.000Z",
-   "desc": "A two-coin gold set issued for the late Thai Queen Mother Sirikit's 60th birthday sold for THB95,000 (US$2,780) on Thursday, the top price at a Treasury Department auction held a day after her royal cremation.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "A two-coin gold set issued for the late Thai Queen Mother Sirikit's 60th birthday sold for THB95,000 (US$2,780) on Thursday, the top price at a Treasury Departm"
-  },
-  {
-   "id": "5d52da6bd5d6",
-   "title": "Global Economic Outlook: December 2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1RMaHoxVDNYRUZCYUQzNWFnNnlzSlp2dEh4ei1aam1Ma1dZUWQtal9SbFlGX1JGaG1DOHFJNmRXSktMWlJybXlhUThRcnlKLWFkUkhhR3NHOUg1T21tOEEtSlQzSVBUUnVzbldnMlZjZ2N2Wnp4NmxvTnRUbVQtUmhESzc?oc=5",
-   "source": "Seeking Alpha",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T07:35:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "7eb3bb57950d",
-   "title": "Brent Crude Oil Price Falls Below $91 Today; 5 Factors Keeping Global Oil Prices Under Pressure",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVBKN2l6UldkbWVoUExNbEt0MVdJc0ROeFZPXzZudU96aUFMUHJ2eURaMnBYRFMwYTE5MTN6VVdia2pkQ3dLTG5iaVhFRVlpblRBaEhuSTd3WTR0YzJQVnZTU2p0emNaMzJES0pFSUhfWGhzdlpSN2RuRlhjam9iQ1FQMkpqVWV0ZzdWdkZxdjZmX3U4WW5YcHRReHRJOWZ2WFJ1MUZvWTBCMGdnSXc?oc=5",
-   "source": "Kotak Neo",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T07:31:59.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "a39a6a71f253",
-   "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-   "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:31:21.000Z",
-   "desc": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup."
-  },
-  {
-   "id": "c14e207166af",
-   "title": "Which cloud did it fall from? Anwar’s 56pct rating leaves Umno leader looking skyward",
-   "url": "https://www.malaysiakini.com/news/916781-which-cloud-did-it-fall-from-anwars-56-percent-rating-leaves-umno-leader-looking-skyward",
-   "source": "Malaysiakini",
-   "feed": "Malaysiakini",
-   "cat": "malaysia",
-   "published": "2026-12-18T07:31:17.000Z",
-   "desc": "Hasmuni also says the people are 'waiting for a new government.'",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Hasmuni also says the people are 'waiting for a new government.'"
-  },
-  {
-   "id": "9ad70d0ba103",
-   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:30:34.000Z",
-   "desc": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan."
-  },
-  {
-   "id": "98d25fc1927e",
-   "title": "BT IN 3 DEC 18, 2026 [WATCH]",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVVMM2lPLWRnSEJwWlBrbTkxalpMR1lwb3lHSUZ3b1AySW5hcjY5MTAwM0hiR1lzcXR2SGdadnRXMzBBVWQzdEdpdHNUWmpFUUFIWGw1WTROZVFId1hpWVoyNDNoWmY4b0hBTGx2aUpzMEd1TnVkVTdrNzFRcjlCa3dwdExsWXNpYkM3ejNmSWRfNzVGNGxj0gGKAUFVX3lxTFBZeGVNWHN1M21mUFNfcUZTTmZlS25FOGpha0NVMmItX1NkTXkxY0M3NTR1R2xqeWI3RnhxX2d3aGRRd2U3YkNJWVlKb3dpTmtkWlFfdmNuclYzVW5hREFnRTJKcndCcGxMV3NIOHdVa3AycXQ1MjhLcEc4dTlBSlBrX250eGlDYnpzUQ?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:30:15.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "2cf94b301533",
-   "title": "美國國會通過法案禁售中國汽車至2042年",
-   "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC 中文",
-   "feed": "BBC 中文",
-   "cat": "world",
-   "published": "2026-12-18T07:24:24.000Z",
-   "desc": "美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。"
-  },
-  {
-   "id": "ebe84aae754a",
-   "title": "US military strike on boat in the Caribbean kills three people",
-   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:23:53.000Z",
-   "desc": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels."
-  },
-  {
-   "id": "783d24d5e27c",
-   "title": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
-   "url": "https://www.channelnewsasia.com/business/vietjet-settles-lessor-dispute-clearing-way-airbus-boeing-deliveries-sources-say-6725131",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:23:38.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "4ee867496b72",
-   "title": "Health Ministry orders halt to Perfect Skin toner sales over banned ingredient hydroquinone",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWFBQkxUbGVjVG5rU3F4TUJxTXF2RzRrWW5jWXBqZnNjTmY0S0p2X1ZYOGtsQlVSbDZXWVpBZ2F4UUJZZFQ4UjdsaG1vRTBOT1Jhc3pNRERRb1A3a2xvVmxiREJHZWdSVkYtWVlvN0poNFJsQXZ1d3duQU5id1p0XzBJQm8wSmNwM3BEV1k2SG9lRjB1d1lrNWpCZmMzS2RUUHJmVUU5V0ZmbENXOUdSRHd1REhSTlM2djlGMXVpZk1NNUE0b2x6cGxibEJCeUVfYlp6S052VXZuc1F5SWJ5elNfZ9IB6AFBVV95cUxQX3NsTUZRWEZ6V2lJXzRXZmlHdjVfTjN4MmpfSTJ2UDA5NFVxLWFKc2FuOTY0Nk1lQ3dwaEFWeVNZclYzb2RMek84OEFYS1dqVmF0OUlXMEZkZDFYXzRMUmdHUFdTbnQxRXZvbkEwU1RZcE1CS3llb2dqY3phaGZDNWdIbEl0Qk9VS0JTWDE5bUtmZTl3Q2tXYW9IWkZkOGJyWFZkZGZ4X3ZCcXpBSnMzcnFCMUtlRDVEclBPOHJXWXJ2c2R1YTdoMi00dk9TaFB5bTlfanVaeWJFUUtvVUxFZ2VWNXJPYUV2?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T07:21:15.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "a9da4299a868",
-   "title": "UMNO says it remains in Anwar's unity government amid talk of withdrawal",
-   "url": "https://www.channelnewsasia.com/asia/malaysia-umno-unity-government-madani-anwar-brahim-6725101",
-   "source": "CNA Asia",
-   "feed": "CNA Asia",
-   "cat": "sea",
-   "published": "2026-12-18T07:21:00.000Z",
-   "desc": "UMNO’s affirmation of support comes a day after Malaysian Prime Minister Anwar Ibrahim said a recent attempt to topple his unity government had failed.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "UMNO’s affirmation of support comes a day after Malaysian Prime Minister Anwar Ibrahim said a recent attempt to topple his unity government had failed."
-  },
-  {
-   "id": "8f083db9e789",
-   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T07:20:47.000Z",
-   "desc": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims."
-  },
-  {
-   "id": "b469e3890e4f",
-   "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2p0dkpTbHZRWDlmT3RzQTY3VEJUbDE1NHBJSEswTnozTkFmUWxMMG1lSW9FZmVhRzVIcHRUMEcwS0FnbHZIamRYUmM2TjhXQndMWm01dEFSdm93a3Z6M1N1aTVUcFRrS3ExeVMwOE1KcFVOUFFhaDZaZTVPZEgxMW1iV09GenBFRmhDZUp5c01Dem5TLWc?oc=5",
-   "source": "Yahoo Finance",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T07:14:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "f609de1462bf",
-   "title": "Singapore takes reputation as trusted place for doing business seriously, PM Wong says amid Megaspeed probe",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM29zSmRrSkhrbVFZM2xuejMwZ0lDMjRvMUwxUUk1eE13LS1LY2xIZy1IN0I2OWJmempTd1RvVnBLM2dNazU5S05VbEIxRnBIWnFLVkhhNi1ObWU4TjBQdXlSNm85WUx1a0tBWU5VNW9ENFpWVHpJeWkzMzl6UTBQUmd5bU85VnZKVmRMVWFoRzM3UUxESXN1MGtjb1dvYnVOVFdEX2I0QW9Ed3lEeWdHRGlvLTFSQ1lEVndxcE9oOGNzWE1zZUdQZ1NJX3Q2RE9qT1VEUkQzLXUtaXhrYnowS19BN2VFMXZ6Zk5UM0pSY3Q3UHJCdkk0TG5OV1FSZw?oc=5",
-   "source": "The Star",
-   "feed": "The Star Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:13:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "a53451e3775a",
-   "title": "Former deputy police chief 'Big Joke' sues anti-graft body for B20m",
-   "url": "https://www.bangkokpost.com/thailand/general/3374695/former-deputy-police-chief-big-joke-sues-antigraft-body-for-b20m",
-   "source": "Bangkok Post",
-   "feed": "Bangkok Post",
-   "cat": "sea",
-   "published": "2026-12-18T07:11:00.000Z",
-   "desc": "Former deputy national police chief Pol Gen Surachate &ldquo;Big Joke&rdquo; Hakparn sued the National Anti-Corruption Commission for 20 million baht for its conclusion of his alleged asset concealment, on Friday.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Former deputy national police chief Pol Gen Surachate &ldquo;Big Joke&rdquo; Hakparn sued the National Anti-Corruption Commission for 20 million baht for its co"
-  },
-  {
-   "id": "f883b4614709",
-   "title": "PSM wants Suhakam to hold discussions on interpretation of citizenship rights",
-   "url": "https://www.malaysiakini.com/news/916777-psm-wants-suhakam-to-hold-discussions-on-interpretation-of-citizenship-rights",
-   "source": "Malaysiakini",
-   "feed": "Malaysiakini",
-   "cat": "malaysia",
-   "published": "2026-12-18T07:08:42.000Z",
-   "desc": "Confusion makes it difficult for individuals eligible for Malaysian citizenship, says Jeyakumar.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Confusion makes it difficult for individuals eligible for Malaysian citizenship, says Jeyakumar."
-  },
-  {
-   "id": "285f5119c6bd",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-18T07:06:04.000Z",
-   "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-  },
-  {
-   "id": "dd0eeb8993da",
-   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-18T07:05:36.000Z",
-   "desc": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
-  },
-  {
-   "id": "af2cc3732b56",
-   "title": "Share dilution strips Eastspring, Prudential Assurance of Malayan Cement substantial shareholder status",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDBhNE9mWVpGUk5XcVRkakpIb2tXN3lVcGZWTnVHX0ptVEp2Qk42Vl9OQW1NOXZjQTU5R3RKUTd5d0hLa2NTSElSekwyOHAyaWpERndNQ1RmQTlhWGh5T1BFTEt5VlRFU3Y4TVBYMVk4d3I0RXcyQUZtVUk2UzRpTXJaMjdtbGEtQ2VqV1ZKc2RIWjBTdjFKT1FORnhwdW4wVlo2bjJFSzVFelN1Z0FEazZLNnlYTUVKMG4w0gHAAUFVX3lxTE85SDN3cUNQQndxT1dTbHJjUU9uWnBKbzZLQzFFMUJMN3A5akQ4bHpsSktaY0ZLSUxVcDVWTkRiZ3FTV2tXWmR6M1lrWWdEMEpDbWxWTmlSR29oTk9FZENiOVpRQWVOWlNRTDVqbDVUVjA3UVR3Skx1WWhId2lfanNfRWJxZ1o1SGhrRnNlR3JsdWRmTjI4WnNmWFkzdmFFa0RDelFaRldsTGF1aVdGNi1PQm43VDZCNm5xTGJiSmZfUw?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T07:03:52.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "1ed0e8ad1662",
-   "title": "G20: Beyond the chatbot",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yYnQ1NVFUUW9VNUl6NE9ZWGRMa1dNU21UcGlleGVmX05vWVBnNlI0MWotT0J4NTlwc1BwWERtWi1GbEFZOE1BanI2d2xVWGdWLWRwbHdIZjBRMXBhUUY4a3pVN1QycGdzclNPb3QzVQ?oc=5",
-   "source": "The Online Citizen",
-   "feed": "SEA news",
-   "cat": "sea",
-   "published": "2026-12-18T07:02:50.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "56344b738071",
-   "title": "Bank of Japan Governor Ueda's comments at news conference",
-   "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-18T06:58:04.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "1005a1823084",
-   "title": "Vietnam's three homegrown armored vehicles boast advanced firepower and mobility",
-   "url": "https://e.vnexpress.net/photo/news/vietnams-three-homegrown-armored-vehicles-boast-advanced-firepower-and-mobility-5157595.html",
-   "source": "VnExpress",
-   "feed": "VnExpress",
-   "cat": "sea",
-   "published": "2026-12-18T06:49:08.000Z",
-   "desc": "Three Vietnamese-made armored vehicles were presented at the 2026 Vietnam International Defense Expo this month, with the XCB-01 showcasing versatile firepower, the XTC-02 high mobility, and the XTC-03 modern automated weapons system.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Three Vietnamese-made armored vehicles were presented at the 2026 Vietnam International Defense Expo this month, with the XCB-01 showcasing versatile firepower,"
-  },
-  {
-   "id": "4ff44a05257e",
-   "title": "Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmx2bXJMSjJvZTBuRDVJQnNJMjZSSVgtbHI4eURzdWJ1VmhYTkhVREpLaXZsZ1NndzNxcXU2ZTZUQlBvU1l0LWFiVGVUM3lUVFRxak5PN3ZJSzhzbmE4LUJnQ1VrQ1FRNHV4WDJ4cHdjdWRySGVCazZzb3VxSW1Bb3FHemNNUQ?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-18T06:48:34.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "fa8d1ccbb206",
-   "title": "A day of Republican defiance exposes the limits of Trump's power",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters World",
-   "cat": "world",
-   "published": "2026-12-18T06:43:30.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "131a5e9c1036",
-   "title": "Death toll from India coal mine explosion rises to 42",
-   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-18T06:40:21.000Z",
-   "desc": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit."
-  },
-  {
-   "id": "44d204e71ee9",
-   "title": "A reset of diplomatic ties between the EU and the AES?",
-   "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-world-4025-rdf",
-   "source": "DW",
-   "feed": "DW",
-   "cat": "world",
-   "published": "2026-12-18T06:39:00.000Z",
-   "desc": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But ca"
-  },
-  {
-   "id": "aee6858aaa5d",
-   "title": "The twin trials dragging down a Filipino political dynasty",
-   "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
-   "source": "CNA Asia",
-   "feed": "CNA Asia",
-   "cat": "sea",
-   "published": "2026-12-18T06:30:00.000Z",
-   "desc": "Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involvin"
-  },
-  {
-   "id": "8c80cf663672",
-   "title": "India coal mine blast kills 42, few hopes left for trapped workers",
-   "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976",
-   "source": "CNA Asia",
-   "feed": "CNA Asia",
-   "cat": "sea",
-   "published": "2026-12-18T06:30:00.000Z",
-   "desc": "The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well"
-  },
-  {
-   "id": "091e067f07b3",
-   "title": "Reservoir Link awarded O&G well maintenance and jack-up rig testing contracts from Petronas Carigali",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNHZXMFY3VXdoanc3alpodm5CN1d5S3N5TjZ6V2RLWGdKMkZMb1hRS2xVZGxSSUJnT3pibzVlSFJFRkpzLXdOWGx3MTgtclhIWmxCY3BPeUlIMG5SelVadnAySnRteHJOdEU3ekpydUJtWUNFdEpFWS1CWGRySmU1dUpYcnpMSWR6bXJyRFNOUElZc1QxUXFDWWVEbzlFSzdweVA0bzdqczZ4OHNDNE5pMXRWeWwzRGswdTZHTWhGbk9oOWNHV3B5R3ZUVE4yc3ZT0gHDAUFVX3lxTFBoSmJ3Um5qWnlPa3FrSElBQU44amp6b0tJR0ZyeDNrTk5HRUc3WVpuNExZZ09RTUtCUmR5YWZRV1ZsRTRNTTlJNHNMRHRycWEwbGlHYXpxOFlxQVlyMExMNEZHRmt5cHZ6YmNZLTRHV29zVTZTZEZJSEhVMFlLaUxESC15bUZzTzZxenJmWVpUQjNCTThKNDdPYzBuSHdjU1ExUExJV2EwazIzQ1VWeEpmcVB1NTNSeWlTRzBzdnBNbzlRSQ?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T06:23:09.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "1710bf7c2be3",
-   "title": "ICT Zone Asia Q3 PAT rises 35pc to RM5.54mil",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2RmdEZTT3pubndvalNrV25uMXJfMGZGUTlxT0RCUnZEOXlCajc3RzF1X2FXQnQ0NmR2S01hZkFWOV9kWUJPV1pBcFN0aldyT1lpQUJQWDIzclVqSFU2MUxTRFdScjE1Y2hDTGxrOWdrTHNvQ3ZRX3puc3pQOVZlRXQtQUhvY3FIY003VVlaOUNZT2hsZkhjNTl5WXg5VUhLU0pSVmpXVmNaQ0x6MDZfVmpR0gGkAUFVX3lxTE5wNFhpX0VZbUo2ejJJOHRIYk5tbE9OYmJFekdGUHh3SDNXY1hrZzI2bGIyRkI4ZkhqUTFkZ1gtdW11YndCbFZNSFFxdkd3M2JZNDQ4VFptWjFlMnlyTmlzX2FmZEEyb1ZNSmVWVHhkRU44MzlUb0NtZ19VWncyTk9fN1hIeEN6eVpEdVlhT0JaT0VPRHVnbUh5QVpKNjQ0MzhhMXVR?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T06:20:31.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "ac0170149149",
-   "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters Markets",
-   "cat": "finance",
-   "published": "2026-12-18T06:17:58.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "57d8743d1c3b",
-   "title": "[Opinion] Do not let identity become a measure of goodwill",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0dmdnhuZmxwVHN5VWQzeVM4ZGdaN1ZDSWh5Y29fZkFiMlVZdlkyOUtjbkhpUEhXamw1VkdIaFpVYlFUVnF1S3FEa3ZGdTVIbEFSdGx4RFlwZlpicWNvUzc2c095SDJzR2RNOS1tak5hb3dVRmpfeE96UV9OM2tJeU56VXFNQXFWQ25peUZKbTdudzM1S2xB?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-18T06:16:56.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "f25372180430",
-   "title": "Chagee works with Halal body to strengthen compliance",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUhYUzloeWlIaVdzX3hOV1ltM1l4U2pkVjhxOFMzYXRqdWhub0J5NndzOVVhVkVQZEd6Q0wyQjFUY2NNTVBJbTRBMlFqb2hVQk96bDNRcElMbHRZZEY4dkJOSWFHemkzNkNOM2xVVlRaSThpVzdwN3lEYmZaQkgwZ3NQcjBYcmhkam5za1VSX0E4U0VkcTY2cVQ1QWt0eUR5RFlaZ1BGeEJ1R3E3NDZjelo5c25Ldm410gGrAUFVX3lxTE5HSFNmTHF4NDh3XzBHNEg5VTZUYmsyVDlSMDFjWmlnWHdHQm0zRU1ISEcwRmQ0TlhpWHFieTlHbzJIYmkzTTFoZ29QaTFHNjhiRklNeWluMWVza01XMnFsd3JqLVpKVlpsUHVWNjlyUHJLSWF6WUhxMHFKM2xWQjdVRlF5WXNfLVpFRWNRTy1DWnJnZUU0azBlR1Y0azNKQko2QURsZ2E1NUg4MA?oc=5",
-   "source": "NST Online",
-   "feed": "NST Business",
-   "cat": "finance",
-   "published": "2026-12-18T06:11:18.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "318c060b1686",
-   "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
-   "url": "https://www.channelnewsasia.com/asia/ousted-philippine-vp-duterte-says-accepts-conviction-did-not-lobby-votes-6725006",
-   "source": "CNA Asia",
-   "feed": "CNA Asia",
-   "cat": "sea",
-   "published": "2026-12-18T06:07:00.000Z",
-   "desc": "In her first remarks since her conviction by an impeachment court, Sara Duterte said she had accepted the verdict and was not thinking about the 2028 presidential election.",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3,
-   "sum": "In her first remarks since her conviction by an impeachment court, Sara Duterte said she had accepted the verdict and was not thinking about the 2028 presidenti"
-  },
-  {
-   "id": "1483d0a18597",
-   "title": "US commerce chief says trade team spared CXMT and DeepSeek from blacklist",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhqV1FDTjF2Sl9XdFRYaHY2WVpld3RnSE0ybkcwOU1UR1VuWVlIaHFJc0tYUFdmempoNmlzT291VFkzNFVXMElQNnI2WTdLa0VaaE9Oa2Rsc3dKbkgxZjlrLUxEMm5Ud3dZNG1NaGl0bDlLeDVhdTdiTzlzckhYTElmeDFvdGRPVWgwTjNGSlNKV1FMLThvYWhydC1pWE5OQ1AxWmxMSHdVY3BLMXN1S3FYaC1ad2dFTjhNSU9MRlRSQdIBwgFBVV95cUxOaGJfQk1OR2EzYlJwblNfV2RyMzNoQWNiUjBJbXZhMTBmWXlyV1Z1XzROX3AtbkQ5WVlvSXVZbzFuR0NpSmNYLVUyUWNySTZJa3hPU2ctVklRRWNnM0gtWmtXd01qS0h5djFHbG00ak44Ui00dnhja2NZZkIzb05PRkx2QUFxbW8wOUVBX0lEaDVDNHg4enJmN2lGZkp2M1p6UHZhOUxVRlFvdWQtNEhvbE5vVFdZMEdQcXRvOHFuVzNQUQ?oc=5",
-   "source": "South China Morning Post",
-   "feed": "SCMP China",
-   "cat": "china",
-   "published": "2026-12-18T06:00:07.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "b677dd4b839d",
-   "title": "Popular ‘fuse beads’ provide comfort for young Chinese",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZMXRRQVRzQzd6QTgtS2VfczFtZ2x4bWxkd3lFODEzRGlRMUhzN2xBXzdvTVRTandJTE1ZVFFYVHAyWjVRYjJKYjZTQklvNUlpNmtNTEowdXRnWVhkSHV6YUhVamhpY0RZMUx5X2dR?oc=5",
-   "source": "NHKニュース",
-   "feed": "NHK World",
-   "cat": "world",
-   "published": "2026-12-18T05:59:49.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "5d440f985793",
-   "title": "U.S., Japan and Europe Raise Rates in Succession; Global Stocks Face Test Next January-March",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05SHZiWmo5WWtCR1JtdFV1eXpsZC1weWtGdkhtR3MxTm15b3JQYk1jRmpuNVhhSlV6azh0MU40amhxOE5SdXV2dFc5MDNtUW1mX2c?oc=5",
-   "source": "뉴스1",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-18T05:57:41.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "0b462e599a15",
-   "title": "Singapore companies increasingly exploring opportunities in India, says envoy",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNU0FROGZTUFRqNGxZWWJXU0o1OE5PU1hrNG5CTXJBcHMxSlpYX3NHR1RkZ1locmtBQjZEZktSaWNGcEIxYmxmbWtjNjI0c1JRLWxtRzV6WHU3MDRXa3cxZmlWNG1PalhQWG9TLXZxWEJUOVlqTXJkLS1nR3NXZ2c4LUlPdnVjMzdvVGJoTVYzYWtJb1hidW5qbVAwWWFzWEEtSDF6c21Qc0ZOZHgwcHF4QWpHcUZLeEtKV1hIR0NrQ2ZvU3FSM3hoWkREajBlTEdvcnFvQXUzeHloVDVlU3ZOcjRNbG1UTk5qQTJhMUlB0gHzAUFVX3lxTFBGVUxWYThseEYzS2hqSDBNNWVrTkJuWWlva3lnY1VzTzZsMEdKYkp1c1RPQzNsR2hYMWJ5YnF0dlB4WF9JVFhvTmd1LVdGWGdweUc5T19fMnRKUTROa2xTcVdqYnd4VVpiMmUzWDVpZGJGdFFSUDd1NGRRWTNCT0VucXdpTlVGQ0hSaVd4Q0dhZzN5RUUxWkgzWHFvcnB0RmhRZUsxdnlDbjV2SVhPZkhsT01lYnFRdzNHeDhHd3dWeHFBaUprUU9qc29GM0xjSXNMelJUWldTbU8xQzFfSExibVJuY2VDc0ZvV3RRVFBHb1pPQQ?oc=5",
-   "source": "The Economic Times",
-   "feed": "SEA news",
-   "cat": "sea",
-   "published": "2026-12-18T05:57:20.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "0ecf132d8ef1",
-   "title": "Suspended cop, cattle breeder charged with trafficking 7.5kg heroin in Padang Besar",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnZoTjFnQzBHMXAxN1hEM1pBakIyaElobkllMVVjbDRDUG8xWXc2UFZOemQ1VlpZTXBMSzFvQ2dFMFhHNUJKTEs3QVhhWWE1QXVBVE0yMnVGUFFxeVdNZzVlX0tRbm5MVUlDQ2ROS2F4M3VuWV81Qmk1dXBCYVlrQVd3bWdSdVZXenM0ck9nZWEzemZ6LVhBc242cFZid0VobTVkU0ZybkZITVpGWi1CRlQzcFhPVVgzU0F5OThyRXhOVThVU1dMZW53YUFkdmNVdFd3UEVR0gHbAUFVX3lxTE5EWFFBb3Fnem5EMTRwUzRYT0xaeFB0TWZuVDJCYWRtbG5UTkFENi11dnVOZGFTcjZ4U2RWUTJlWDJSWXlaZVlIcmJpRDJldEo4VFRBSVdYbGpWQVMyV2M5b2lPcHByMlNwY00xLWpXQ0FUejZTQ3IyeWhlTlNjZXVmR0xRMnJtV253T1ZKbGZITnZyT0RldE9rbTRsakRPLU1lUVd4S1ZYeVhvMFdJaDlKN3Zxblh2cTgzcE9yYS1WNFdCNHhyWFNRdzZFdF9TV1Z0U0JjOUlVR3V6cw?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T05:57:20.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "6c6d7171b1df",
-   "title": "Singapore banks suffer US$44 bil rout on AI lending fears",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ocy0wa3lZdmhUelE4NmNieXR3M3hzLW9xRVJVWTZMZVN3aGJ6elBpQlRHanotTGl2cXhPaXFmdlBhd3poTlZtUGR4R014R1RW?oc=5",
-   "source": "The Edge Malaysia",
-   "feed": "The Edge Malaysia",
-   "cat": "finance",
-   "published": "2026-12-18T05:55:30.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "5900dd9a2adf",
-   "title": "Between ambition and commitment: the duality of Indonesia’s climate goals - Environment",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1NNTjFNd1dNd2pSWmFpaGxZOUNEczFMTnFGLWVfdWh1cjlDWHFGNE9jY2JlUU56SVJGSFhiLXAxNW1NNVNaRmxTcmxlckFfU1l6Zy1XYnFMdUM3T2VNUkwxODI5NGhOV0FiOE5RZUJyVXFtSkVoVXl1WmV6VGkwUEJhR0Rqd0VUbHdhazNvVy1MNDF1ZEVtdGduci1kWnJtNFdwLUowVzlvS3E5VTVPLTZncUVJTHNSRFoyOFpR?oc=5",
-   "source": "The Jakarta Post",
-   "feed": "Jakarta Post",
-   "cat": "sea",
-   "published": "2026-12-18T05:53:26.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "2613f5031854",
-   "title": "IDX gives firms 9-month grace period on free float penalties",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnlVc21fY0J2TlFPbU5IM29zVC1qa3J5cGt5SlFWUmZuRzdId2psQlA2MEVPSEpMNVBkRHpQMGpxUzlyTXN6UHhjdFRoWWIyVm1iVXoyTzEzWldrdzhpUlNSdVhuZVZjS0xhemNOaUY4MVhfZFRieFZsaDJNbm9ybndWVTdodm9RRzNoajYwRmJreXlPOGZtSVI3WldfdGFvNVVNNUtfekxaRDZmRGJJbw?oc=5",
-   "source": "The Jakarta Post",
-   "feed": "Jakarta Post",
-   "cat": "sea",
-   "published": "2026-12-18T05:52:47.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T17:38:13.778Z",
-   "score": 3
-  },
-  {
-   "id": "65fd9f7e4177",
-   "title": "PM Wong on Megaspeed probe: ‘Trust is a major reason why Singapore is successful’",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbmFVNlpISmVvQWlLWjBUQ2RIY1pydXk3TC1iMjFmV3o5QTIzaExxcVk5emxKamN0R0RnQUtXU2ZsbVRySHl3RFVXd2VHNVE5aXRNcHJ1U1hKUl9ST3phcHZ4WU1uZEtldEFqNVRUZWVGM19zdkdhU2FoQTNnQmxUQllGQ3JTdkZzTktURmhpYVV1MXprdmRiVldudTlYUzNPZlluX1JfcGl5ejd6Y2p2MXBUc19GV1Jrem9DQlhpdUxZMG11czBqUDIzaFhsMk1tbkNn0gHYAUFVX3lxTFA2aEI1Zk85Y2JJSGhtNkJqTXJRTUZsLXA1aFlCaFBXaDFkWnpxZmJLYXQyR1hrVHhNWWlQR0FSQU9VU3R2YUdNa1hfLS1JbHhnTU56amRmVGtGZkJtOURHeTVYWHNNb1hhT3RTVEQtQWVLc0puZTN0SXMta18ybFhCYXdIdlpYb0lETG9xNVcwbzNpeXFqdy0xRGxCLUt5SVRKTjhqcjBLUl8wZjJpcTQxYWR6ak50VW12ZUE2bXp6ME1UcHlNek1qa18tLVJsUDJzOW90SW5PSA?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-18T05:46:15.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
-  },
-  {
-   "id": "833f6380ba04",
-   "title": "Articles by Leo Suryadinata | Lianhe Zaobao",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2cmRPSWdPVlZqUkFQdkhtUjUxMTdSTl9kM2ZVb1VwY2xWWjRLUnFXVXRYRWxuVlJ4ZFc1X2JQYjJMV0N5clF0YjYzTEVOQTB5TS1aNXdjRHVQZl9aUjNKcg?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-18T05:44:32.000Z",
-   "desc": "",
-   "fetched": "2026-12-18T11:08:01.666Z",
-   "score": 3
   }
  ]
 }
