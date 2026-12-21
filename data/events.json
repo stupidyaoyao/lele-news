@@ -667,10 +667,14 @@
    "heat": {
     "score": 2,
     "sources": 4,
-    "stories": 10,
+    "stories": 21,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-20T12:01:24.715Z"
+    "wiki": {
+     "title": "Politics of Malaysia",
+     "views": 47,
+     "ratio": 0.8
+    },
+    "at": "2026-12-21T07:27:33.251Z"
    }
   },
   {
@@ -685,7 +689,102 @@
       "883b8c1badec",
       "2637064c0198",
       "68d09931dd1b"
-     ]
+     ],
+     "w": {
+      "short": "大马银行设1万转账限额",
+      "key": "大马各银行即日起实施每笔1万令吉的数码转账临时限额以应对网络安全威胁。",
+      "title": "大马各银行实施1万令吉转账限额与系统干扰争议",
+      "summary": "随着马来西亚国家网络安全威胁级别调高，国内各银行与金融机构即日起对特定数码支付服务实施每笔1万令吉的临时限额。受影响的服务包括DuitNow转账、二维码及共享自动提款机跨行即时转账。同时，部分银行在落实安全措施期间也出现了线上服务中断或干扰的情况。",
+      "common": [
+       {
+        "t": "大马各银行与金融机构即日起实施每笔1万令吉的数码转账临时限额。",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "国家网络安全威胁级别调高促使银行落实安全措施。",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "国家银行指出部分银行的数码服务可能会出现暂时性中断或干扰。",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "伊斯兰银行与渣打银行的线上服务正逐步恢复，但部分功能仍受影响。",
+        "src": "The Edge Malaysia"
+       },
+       {
+        "t": "马来西亚国家银行提醒公众慎防假冒银行或索取个人资料的网络诈骗。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚数码服务中断的具体持续时间以及全部受影响的金融机构名单。",
+      "impact": {
+       "my": "马来西亚国内所有零售与企业客户的数码转账与支付服务受到即时限额与系统干扰的影响。",
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "digital banking security",
+      "per": [
+       {
+        "id": "36406c2b3e65",
+        "t": "伊斯兰银行与渣打银行正全面恢复线上服务",
+        "says": "伊斯兰银行与渣打银行的线上服务正逐步恢复，但部分功能因安全增强措施而仍受影响。",
+        "same": [
+         "线上服务受影响"
+        ],
+        "view": null
+       },
+       {
+        "id": "883b8c1badec",
+        "t": "银行实施数码交易临时限额1万令吉",
+        "says": "大马各银行与金融机构即日起实施1万令吉数码转账临时限额，以应对网络安全威胁。",
+        "same": [
+         "1万令吉限额"
+        ],
+        "view": null
+       },
+       {
+        "id": "2637064c0198",
+        "t": "防范网络安全威胁 大马各银行暂设1万令吉数码转账限额",
+        "says": "随着网络安全威胁级别提高，DuitNow等服务暂时设定每日1万令吉的上限。",
+        "same": [
+         "威胁级别提高"
+        ],
+        "view": null
+       },
+       {
+        "id": "68d09931dd1b",
+        "t": "国家银行称部分银行数码服务或受短暂干扰",
+        "says": "国家银行表示部分金融机构的数码服务可能会在执行限额期间出现短暂干扰。",
+        "same": [
+         "服务短暂干扰"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "4f2f775c",
+     "v": 2,
+     "at": "2026-12-21T07:19:10.776Z",
+     "img": {
+      "src": "https://assets.theedgemarkets.com/BANK%20ISLAM_BANK%20ISLAM.jpg",
+      "credit": "The Edge Malaysia",
+      "kind": "A"
+     }
     },
     {
      "id": "03a69152-2",
@@ -785,15 +884,23 @@
    "cat": "finance",
    "last": "2026-12-21T01:06:50.593Z",
    "hidden": false,
-   "short": "大马银行转账限额争议",
-   "key": "银行收紧转账限额引发社会热议",
-   "overview": "马来西亚各大银行近期陆续收紧网上转账限额与安全验证机制，旨在打击网络诈骗，但部分民众与企业批评此举影响资金周转便利性。",
+   "short": "大马银行转账设限额",
+   "key": "各银行对数码转账实施1万令吉限额",
+   "overview": "应对网络安全威胁，大马银行即日起对DuitNow等数码支付实施1万令吉临时限额，部分银行服务出现短暂干扰。",
    "minorText": [],
    "links": [],
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kuala_Lumpur_Malaysia_Skyline-01.jpg/960px-Kuala_Lumpur_Malaysia_Skyline-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "CEphoto, Uwe Aranas · Wikimedia Commons · CC BY-SA 3.0",
-    "kind": "B"
+    "src": "https://assets.theedgemarkets.com/BANK%20ISLAM_BANK%20ISLAM.jpg",
+    "credit": "The Edge Malaysia",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 2,
+    "sources": 4,
+    "stories": 6,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-21T07:28:19.944Z"
    }
   },
   {
@@ -984,6 +1091,14 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Shahbag_Projonmo_Square_Uprising_Demanding_Death_Penalty_of_the_War_Criminals_of_1971_in_Bangladesh_32.jpg/960px-Shahbag_Projonmo_Square_Uprising_Demanding_Death_Penalty_of_the_War_Criminals_of_1971_in_Bangladesh_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credit": "Avijit04 · Wikimedia Commons · CC BY-SA 3.0",
     "kind": "B"
+   },
+   "heat": {
+    "score": 1,
+    "sources": 3,
+    "stories": 5,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-21T07:28:41.276Z"
    }
   },
   {
@@ -1183,7 +1298,19 @@
    "overview": "澳大利亚、韩国、西班牙等多国政府机构与关键基础设施近期遭遇网络攻击，导致服务中断及数据外泄，人工智能工具助长黑客活动引发安全担忧。",
    "minorText": [],
    "links": [],
-   "img": null
+   "img": null,
+   "heat": {
+    "score": 1,
+    "sources": 3,
+    "stories": 6,
+    "gdelt": null,
+    "wiki": {
+     "title": "Cyberattack",
+     "views": 312,
+     "ratio": 0.7
+    },
+    "at": "2026-12-21T07:29:27.658Z"
+   }
   },
   {
    "id": "70789a2f",
@@ -2249,7 +2376,82 @@
       "3fe6db54b4ea",
       "5e44d2bec8fd",
       "57c8f2d7a1e9"
-     ]
+     ],
+     "w": {
+      "short": "美国限制AI芯片出口",
+      "key": "美国推出出口管制新规收紧先进芯片流通，引发全球供应链及各国应对关注。",
+      "title": "美国收紧人工智能芯片出口管制与全球影响",
+      "summary": "美国通过了针对人工智能芯片担忧的出口管制立法，旨在收紧关键科技产品的海外流通。新规对多个经济体施加额外的许可证要求，引发对芯片去向及供应链的关注。同时，科技巨头对先进处理器的需求持续推动市场增长。",
+      "common": [
+       {
+        "t": "美国收紧人工智能芯片出口管制",
+        "src": [
+         "Reuters",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "新加坡官员指出新规要求企业需适应许可证流程并积极与美方沟通",
+        "src": "CNA Business"
+       },
+       {
+        "t": "英伟达向中国客户暂停部分人工智能芯片发货并卷入走私丑闻",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "英伟达暂停向中国客户发货的具体原因目前还不清楚。",
+      "impact": {
+       "my": null,
+       "sea": "新加坡面临美国对先进半导体出口、转口及境内转移的新许可证要求。",
+       "world": "美国收紧出口管制立法和新规对全球科技供应链带来进一步影响。"
+      },
+      "people": [
+       "Josephine Teo",
+       "Jensen Huang"
+      ],
+      "photo": "microchip",
+      "per": [
+       {
+        "id": "5e44d2bec8fd",
+        "t": "美国会因英伟达担忧通过出口管制法案",
+        "says": "美国会通过了针对英伟达相关担忧的出口管制立法。此举旨在收紧关键科技产品的海外流通。",
+        "same": [
+         "出口管制"
+        ],
+        "view": null
+       },
+       {
+        "id": "3fe6db54b4ea",
+        "t": "美新规下新加坡持续构建人工智能能力",
+        "says": "新加坡是受到美国先进半导体额外许可证要求的经济体之一。当局正与美方交涉以了解相关担忧并协助企业。",
+        "same": [
+         "许可证"
+        ],
+        "view": null
+       },
+       {
+        "id": "57c8f2d7a1e9",
+        "t": "全球为何争夺人工智能芯片？",
+        "says": "英伟达已向中国客户暂停部分人工智能芯片发货。先进图形处理器被广泛用于训练和运行人工智能模型。",
+        "same": [
+         "人工智能芯片"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "0e625fb0",
+     "v": 2,
+     "at": "2026-12-21T07:19:27.119Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -2930,7 +3132,7 @@
     "stories": 54,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-21T01:09:24.789Z"
+    "at": "2026-12-21T07:30:16.113Z"
    }
   },
   {
@@ -3161,7 +3363,7 @@
      "views": 311,
      "ratio": 1
     },
-    "at": "2026-12-21T01:10:47.767Z"
+    "at": "2026-12-21T07:30:32.632Z"
    }
   },
   {
@@ -3286,7 +3488,81 @@
      "ids": [
       "7e6b82e765ef",
       "de89c6f608fb"
-     ]
+     ],
+     "w": {
+      "short": "联合国维和任务调整",
+      "key": "联合国驻黎巴嫩维和任务即将结束，驻叙利亚任务则获延长。",
+      "title": "联合国驻黎巴嫩与叙利亚维和任务面临调整与独立调查呼吁",
+      "summary": "联合国在黎巴嫩的维和任务将分阶段结束，而叙利亚的维和任务则得到延长。与此同时，尼泊尔与叙利亚外长呼吁对导致维和人员身亡的以色列空袭事件展开联合国主导的独立调查。这些任务均处于以色列军队活动及占领的地区。",
+      "common": [
+       {
+        "t": "联合国在黎巴嫩与叙利亚的维和任务受到关注。",
+        "src": [
+         "France 24",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "尼泊尔与叙利亚外长呼吁对以军空袭致维和人员身亡事件展开联合国主导的独立调查。",
+        "src": "France 24"
+       },
+       {
+        "t": "联合国驻黎巴嫩维和任务将分阶段结束，而驻叙利亚任务已获延长。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "James Bays",
+       "Imad Salamey"
+      ],
+      "photo": "UN peacekeepers",
+      "per": [
+       {
+        "id": "7e6b82e765ef",
+        "t": "尼泊尔与叙利亚要求独立调查以军空袭致维和人员身亡事件",
+        "says": "尼泊尔与叙利亚外长呼吁对一起导致数名尼泊尔维和人员身亡的以色列空袭事件展开联合国主导的独立调查。",
+        "same": [
+         "维和任务",
+         "以色列"
+        ],
+        "view": null
+       },
+       {
+        "id": "de89c6f608fb",
+        "t": "联合国驻黎巴嫩任务结束意味着什么",
+        "says": "联合国驻黎巴嫩维和任务将分阶段结束，但驻叙利亚的任务已获延长，两地均是以军活动区域。",
+        "same": [
+         "维和任务",
+         "以色列"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "c797decc",
+     "v": 2,
+     "at": "2026-12-21T07:23:45.333Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Self_photo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Isalamey · Wikimedia Commons · CC BY-SA 4.0",
+        "kind": "B",
+        "person": "Imad Salamey"
+       }
+      ]
+     }
     }
    ],
    "minor": [
@@ -3397,13 +3673,19 @@
    "cat": "world",
    "last": "2026-12-21T01:06:50.592Z",
    "hidden": false,
-   "short": "贝鲁特抗议枪击",
-   "key": "真主党支持者抗议爆发枪击致死",
-   "overview": "黎巴嫩贝鲁特发生真主党支持者抗议并引发枪击致一人死亡，法国呼吁以色列撤军并加强黎巴嫩武装力量。",
+   "short": "黎巴嫩与真主党局势",
+   "key": "贝鲁特抗议枪击致死，联合国维和任务将结束",
+   "overview": "真主党支持者在贝鲁特举行抗议并发生枪击事件致人死亡；同时，联合国在黎巴嫩的维和任务宣布将分阶段结束。",
    "minorText": [
     "联合国安理会批准撤出近50年的黎巴嫩维和部队"
    ],
-   "links": [],
+   "links": [
+    {
+     "from": "31b0ea69-1",
+     "to": "31b0ea69-2",
+     "t": "贝鲁特的抗议与局势紧张发生在联合国维和任务调整的背景之下"
+    }
+   ],
    "img": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Beirut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credit": "Benutzer:Robysan from the German Wikiped · Wikimedia Commons · CC BY-SA 3.0",
@@ -4409,7 +4691,63 @@
       "a37bd512ee04",
       "f3cd52df5937",
       "88f1c8c0ea8b"
-     ]
+     ],
+     "w": {
+      "short": "西岸交通管制加剧危机",
+      "key": "以色列在约旦河西岸实施大范围交通管制并关闭超50个检查站。",
+      "title": "以色列在约旦河西岸实施大范围交通管制并关闭超50个检查站",
+      "summary": "以色列在约旦河西岸实施大范围交通管制，并关闭了超过50个检查站。同时，加沙地带的家庭正在哀悼在空袭中身亡的母女。此外，有报道指出苏丹战争仍是全球最大的人道主义危机。",
+      "common": [],
+      "single": [
+       {
+        "t": "加沙家庭哀悼在以色列空袭中身亡的母女。",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "苏丹战争仍是全球最大的人道主义危机。",
+        "src": "DW"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东战事及人道主义危机持续引发国际社会关注。"
+      },
+      "people": [],
+      "photo": "West Bank checkpoint",
+      "per": [
+       {
+        "id": "a37bd512ee04",
+        "t": "加沙家庭哀悼在以色列空袭中身亡的母女",
+        "says": "报道了加沙家庭哀悼在以色列空袭中身亡的母女。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "f3cd52df5937",
+        "t": "以色列在约旦河西岸实施大范围交通管制，关闭超50个检查站",
+        "says": "以色列在约旦河西岸实施大范围交通管制，关闭了超过50个检查站。",
+        "same": [
+         "西岸交通管制"
+        ],
+        "view": null
+       },
+       {
+        "id": "88f1c8c0ea8b",
+        "t": "苏丹战争仍是全球最大的人道主义危机",
+        "says": "指出苏丹战争仍然是全球最大的人道主义危机。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "5e3d34dd",
+     "v": 2,
+     "at": "2026-12-21T07:19:59.200Z",
+     "img": null
     }
    ],
    "minor": [
@@ -13247,7 +13585,7 @@
    "wiki": null,
    "cat": "world",
    "last": "2026-12-07T03:18:54.347Z",
-   "hidden": false,
+   "hidden": true,
    "short": "巴基斯坦矿山遭袭",
    "key": "铜金矿遭武装袭击致死伤与绑架",
    "overview": "巴基斯坦西南部一处加拿大公司运营的铜金矿项目遭武装分子汽车炸弹袭击，造成多人死伤及多国人员被绑架，俾路支解放阵线宣称负责，巴政府指责印度幕后策划。",
@@ -14864,7 +15202,7 @@
    "wiki": "Cryptocurrency crash",
    "cat": "finance",
    "last": "2026-12-07T03:18:54.347Z",
-   "hidden": false,
+   "hidden": true,
    "short": "比特币暴跌与AI安全危机",
    "key": "AI发现密码学漏洞引发加密货币暴跌与全球市场震荡",
    "overview": "人工智能巨头发现互联网密码学底层数学弱点，引发加密货币市场剧烈抛售与比特币暴跌。同时，全球股市在科技股带领下迎来反弹，美联储政策与人工智能投资成本仍受市场关注。",
@@ -26637,5 +26975,5 @@
    }
   }
  ],
- "updated": "2026-12-21T01:11:24.448Z"
+ "updated": "2026-12-21T07:30:32.632Z"
 }
