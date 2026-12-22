@@ -333,7 +333,7 @@
      "views": 8746,
      "ratio": 1.1
     },
-    "at": "2026-12-22T07:37:10.176Z"
+    "at": "2026-12-22T15:51:56.587Z"
    }
   },
   {
@@ -668,7 +668,7 @@
      "views": 1,
      "ratio": 2
     },
-    "at": "2026-12-22T07:34:24.712Z"
+    "at": "2026-12-22T15:52:43.758Z"
    }
   },
   {
@@ -1089,7 +1089,7 @@
      "views": 430,
      "ratio": 0.9
     },
-    "at": "2026-12-22T07:35:15.127Z"
+    "at": "2026-12-22T15:53:32.085Z"
    }
   },
   {
@@ -1472,7 +1472,7 @@
     "stories": 10,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-22T07:35:31.614Z"
+    "at": "2026-12-22T15:54:09.610Z"
    }
   },
   {
@@ -3031,10 +3031,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Gaza war",
-     "views": 3652,
-     "ratio": 0.9
+     "views": 3518,
+     "ratio": 0.8
     },
-    "at": "2026-12-22T07:36:22.064Z"
+    "at": "2026-12-22T15:54:57.993Z"
    }
   },
   {
@@ -4042,7 +4042,7 @@
      "views": 341,
      "ratio": 6
     },
-    "at": "2026-12-22T07:37:26.706Z"
+    "at": "2026-12-22T15:55:34.791Z"
    }
   },
   {
@@ -5312,7 +5312,88 @@
      "ids": [
       "6b4e8b3047c6",
       "6f97e89ccfdd"
-     ]
+     ],
+     "w": {
+      "short": "国会议员敦促审查英伟达",
+      "key": "美参议员敦促司法部严查英伟达收购案",
+      "title": "美参议员敦促司法部审查英伟达收购案以防垄断",
+      "summary": "美国参议员敦促司法部密切审查英伟达对Hugging Face的收购，担忧此举进一步巩固其人工智能芯片市场主导地位。相关收购此前已面临审查，双方对交易的影响持有不同看法。英伟达预计该收购将在2027年上半年完成。",
+      "common": [
+       {
+        "t": "美国参议员敦促司法部审查英伟达收购案。",
+        "src": [
+         "Reuters",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "英伟达的困境激发股东推动董事会进行改革。",
+        "src": "Reuters"
+       },
+       {
+        "t": "参议员沃伦警告该交易可能使英伟达更有权力操纵市场。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "议员认为此收购可能进一步巩固人工智能芯片制造商的主导地位并操纵市场。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "Hugging Face总裁反击称英伟达已承诺保持平台中立与开放。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国国会议员敦促司法部审查英伟达收购案，引发市场对人工智能芯片主导地位的关注。"
+      },
+      "people": [
+       "Elizabeth Warren",
+       "Clement Delangue"
+      ],
+      "photo": "microchip processor",
+      "per": [
+       {
+        "id": "6f97e89ccfdd",
+        "t": "英伟达的困境激发股东推动董事会进行改革",
+        "says": "英伟达的困境激发股东推动董事会进行改革。",
+        "same": [
+         "英伟达"
+        ],
+        "view": null
+       },
+       {
+        "id": "6b4e8b3047c6",
+        "t": "美国参议员敦促司法部审查英伟达收购案",
+        "says": "美国参议员敦促司法部密切审查英伟达收购案，警告可能巩固其人工智能芯片市场主导地位。",
+        "same": [
+         "审查英伟达收购案"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "974530a2",
+     "v": 2,
+     "at": "2026-12-22T15:50:20.278Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--WoRMoKCM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T215348Z_2_LYNXMPEMBK1QT_RTROPTP_3_NVIDIA-CEO-LUTNICK.JPG?itok=Vt01upAe",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -28362,5 +28443,5 @@
    }
   }
  ],
- "updated": "2026-12-22T07:37:26.706Z"
+ "updated": "2026-12-22T15:55:34.791Z"
 }
