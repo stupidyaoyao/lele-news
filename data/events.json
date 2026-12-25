@@ -1,42 +1,970 @@
 {
  "events": [
   {
+   "id": "07afc06b",
+   "first": "2026-12-21T01:06:50.593Z",
+   "lines": [
+    {
+     "id": "07afc06b-1",
+     "t": "各国政府与企业遭网络攻击",
+     "ids": [
+      "f396e8a3ca28",
+      "ab8d48221af6",
+      "2a03fc12da92",
+      "b7d67774d7ba",
+      "3df8437188b4",
+      "8123446599a4",
+      "df980ebad3da",
+      "b11b34d2bb39"
+     ],
+     "w": {
+      "short": "全球网络攻击频发",
+      "key": "各国政府与企业频遭人工智能驱动的网络攻击",
+      "title": "全球多国政府与企业频遭网络攻击，运营与供应链受阻",
+      "summary": "近期全球多国政府部门与大型企业频繁遭遇网络攻击，导致线上服务中断及供应链受扰。多个国家的官方指出，这些攻击借助了人工智能技术，造成了广泛的影响。各相关机构已采取预防措施并加紧修复系统。",
+      "common": [
+       {
+        "t": "多国政府部门和企业近期频遭网络攻击",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "Al Jazeera",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "攻击活动借助了人工智能技术",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "网络攻击导致部分线上服务及运营中断",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "澳大利亚内政部为了安全起见，已将部分在线表格和门户网站暂时下线",
+        "src": "BBC World"
+       },
+       {
+        "t": "韩国大型企业今年前十五天报告的网络攻击数量较去年同期急剧增加",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "西班牙交通管理局表示其服务遭到网络攻击，中断可能持续数日",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚澳大利亚内政部受影响的具体服务细节，以及韩国受攻击企业的具体名单。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "多国政府部门与大型企业频繁遭遇网络攻击，导致服务中断、供应链受阻及数据外泄风险增加。"
+      },
+      "people": [
+       "Tony Burke",
+       "Anthony Albanese"
+      ],
+      "photo": "cyber security attack",
+      "per": [
+       {
+        "id": "f396e8a3ca28",
+        "t": "澳大利亚内政部遭遇新一波网络攻击",
+        "says": "澳大利亚内政部正在应对网络事件，已将部分在线服务下线，官员指出受人工智能驱动的黑客攻击频率前所未见。",
+        "same": [
+         "遭遇网络攻击",
+         "人工智能技术"
+        ],
+        "view": null
+       },
+       {
+        "id": "ab8d48221af6",
+        "t": "韩国企业网络攻击事件急剧增加",
+        "says": "韩国大型企业报告的网络攻击事件激增，金融机构和电池制造商等遭到系统黑客攻击和客户数据泄漏。",
+        "same": [
+         "遭遇网络攻击",
+         "人工智能技术",
+         "服务中断"
+        ],
+        "view": null
+       },
+       {
+        "id": "2a03fc12da92",
+        "t": "加拿大艾伯塔省政府系统遭网络攻击",
+        "says": "加拿大艾伯塔省政府系统遭到网络攻击。",
+        "same": [
+         "遭遇网络攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "b7d67774d7ba",
+        "t": "澳大利亚内政部遭遇网络攻击",
+        "says": "澳大利亚内政部成为数周来引发供应链混乱和经济损失的攻击浪潮中的最高目标。",
+        "same": [
+         "遭遇网络攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "3df8437188b4",
+        "t": "西班牙铁路运营商遭网络攻击，个人数据外泄",
+        "says": "西班牙铁路运营商遭到网络攻击并导致个人数据外泄。",
+        "same": [
+         "遭遇网络攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "8123446599a4",
+        "t": "利比亚政府网站遭网络攻击服务中断",
+        "says": "利比亚政府网站遭到网络攻击导致服务中断。",
+        "same": [
+         "遭遇网络攻击",
+         "服务中断"
+        ],
+        "view": null
+       },
+       {
+        "id": "df980ebad3da",
+        "t": "葡萄牙最大银行因网络攻击暂停线上服务",
+        "says": "葡萄牙最大银行因遭受网络攻击而暂停了线上服务。",
+        "same": [
+         "遭遇网络攻击",
+         "服务中断"
+        ],
+        "view": null
+       },
+       {
+        "id": "b11b34d2bb39",
+        "t": "西班牙交通管理局称其服务遭到网络攻击",
+        "says": "西班牙交通及道路安全管理局的服务遭到网络攻击，欧洲企业和公共服务近期普遍受到人工智能驱动的网络攻击波及。",
+        "same": [
+         "遭遇网络攻击",
+         "人工智能技术",
+         "服务中断"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "eae2beb5",
+     "v": 2,
+     "at": "2026-12-22T00:24:49.389Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2025_Tony_Burke_-_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "UK Home Office · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Tony Burke"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Anthony Albanese"
+       }
+      ]
+     }
+    },
+    {
+     "id": "07afc06b-2",
+     "t": "微软纳德拉警告",
+     "ids": [
+      "68bbd97b214c",
+      "df546ffcb556",
+      "70e02b673f88"
+     ],
+     "w": {
+      "short": "人工智能加剧网络安全威胁",
+      "key": "微软总裁警告人工智能助长网络攻击并呼吁降低防范成本",
+      "title": "微软纳德拉警告人工智能加剧网络安全威胁并呼吁降低防范成本",
+      "summary": "微软总裁纳德拉指出，人工智能的发展降低了网络攻击的门槛，使得攻击变得更容易且更具破坏性。他呼吁科技行业与人工智能实验室降低防御成本，并让防御方更早接触先进工具以应对威胁。多起网络安全事件与数据泄漏也凸显了当前数字环境的严峻挑战。",
+      "common": [
+       {
+        "t": "微软总裁纳德拉警告人工智能令网络攻击变得更容易和更快。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "他呼吁科技行业降低网络安全防御的成本。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "纳德拉在文章中批评人工智能实验室从自己制造的网络安全危机中牟利。",
+        "src": "TechCrunch"
+       },
+       {
+        "t": "荷兰数据保护局上周警告人工智能辅助的网络攻击激增。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球网络安全威胁随着人工智能技术的普及而加剧，企业防御成本不断上升。"
+      },
+      "people": [
+       "Satya Nadella"
+      ],
+      "photo": "cybersecurity digital threat",
+      "per": [
+       {
+        "id": "68bbd97b214c",
+        "t": "微软纳德拉警告人工智能令网络攻击更容易并呼吁降低防范成本",
+        "says": "指出人工智能普及降低了网络攻击门槛，呼吁开发成本更低的防御手段。",
+        "same": [
+         "人工智能令网络攻击更容易",
+         "呼吁降低防御成本"
+        ],
+        "view": null
+       },
+       {
+        "id": "df546ffcb556",
+        "t": "微软总裁纳德拉警告人工智能降低网络攻击门槛",
+        "says": "人工智能模型识别漏洞更快，导致系统脆弱并对全球经济构成永久税收般的防护成本。",
+        "same": [
+         "人工智能令网络攻击更容易",
+         "呼吁降低防御成本"
+        ],
+        "view": null
+       },
+       {
+        "id": "70e02b673f88",
+        "t": "微软总裁痛批人工智能实验室制造网络安全危机",
+        "says": "批评前沿人工智能实验室制造危机并从中牟利，呼吁投入更多精力于防御进展。",
+        "same": null,
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "17930a39",
+     "v": 2,
+     "at": "2026-12-22T07:31:05.243Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/2e267a6a-627e-41c0-8532-2996fc7f5f76-Satya-Nadella-EPA.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "07afc06b-3",
+     "t": "马来西亚安全举措",
+     "ids": [
+      "5f03ec595a72",
+      "300adda1deb4",
+      "3fd3c0c7fb4d"
+     ],
+     "w": {
+      "short": "大马提升网络安全警戒",
+      "key": "面对全球网络威胁加剧，大马调高安全威胁级别并强化防范。",
+      "title": "全球网络威胁升级，大马全面收紧网络安全防御措施",
+      "summary": "由于国内外网络威胁不断攀升，马来西亚政府将国家网络安全威胁级别从温和调至警戒。国家网络安全机构与通讯及多媒体委员会等部门采取多项举措，包括指示关键基础设施落实安全措施，公积金局也暂时限制在线账户访问以防范风险。",
+      "common": [
+       {
+        "t": "大马国家网络安全威胁级别从温和提升至警戒。",
+        "src": [
+         "ET CIO SEA",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "威胁升级源于网络攻击日益精密及人工智能技术的滥用。",
+        "src": [
+         "ET CIO SEA",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "国家网络安全机构指示关键信息基础设施运营者落实12项防范措施。",
+        "src": "ET CIO SEA"
+       },
+       {
+        "t": "公积金局暂时限制用户访问网络与移动端账户以应对网络威胁。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "当局建议公众使用强大密码、启用多重身份验证并防范金融诈骗。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "大马政府与机构提升威胁级别并收紧关键基础设施与数字平台的安全管控。",
+       "sea": null,
+       "world": "全球网络威胁不断演变，促使各国加强防御。",
+       "world_cn": null
+      },
+      "people": [
+       "Megat Zuhairy Megat Tajuddin"
+      ],
+      "photo": "cybersecurity operations center",
+      "per": [
+       {
+        "id": "5f03ec595a72",
+        "t": "网络威胁等级攀升，马来西亚强制推行12项网络安全举措",
+        "says": "国家网络安全机构指示关键信息基础设施运营者落实12项防范措施，并计划建设专属人工智能网络安全实验室。",
+        "same": [
+         "威胁级别提升",
+         "人工智能滥用"
+        ],
+        "view": null
+       },
+       {
+        "id": "300adda1deb4",
+        "t": "公积金局因网络威胁上升，暂时限制用户访问网络与移动端账户",
+        "says": "公积金局作为预防措施，暂时限制马来西亚用户的网络与移动端账户访问。",
+        "same": [
+         "威胁级别提升"
+        ],
+        "view": null
+       },
+       {
+        "id": "3fd3c0c7fb4d",
+        "t": "网络安全威胁升级，公众受促加强防范",
+        "says": "当局呼吁公众与各界收紧网络安全防范措施，应对精密的大规模网络攻击。",
+        "same": [
+         "威胁级别提升",
+         "人工智能滥用"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "7716ea62",
+     "v": 2,
+     "at": "2026-12-23T02:10:17.839Z",
+     "img": {
+      "src": "https://etimg.etb2bimg.com/thumb/msid-136947445,imgsize-31156,width-1200,height=627,overlay-etciosea,resizemode-75/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises.jpg",
+      "credit": "ET CIO SEA",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "07afc06b-4",
+     "t": "企业遭黑客袭击",
+     "ids": [
+      "125d315ec707",
+      "c69cd5f5ea0f"
+     ],
+     "w": {
+      "short": "企业与机构遭黑客袭击",
+      "key": "多家企业与政府机构遭遇网络攻击事件引发关注。",
+      "title": "全球企业与机构遭遇网络攻击事件频发",
+      "summary": "近期多家企业和政府机构遭遇网络攻击事件。大华银行凯基证券发现约95,000名客户可能受到网络攻击影响，并已采取安全加固措施。同时，美国邮政局也面对网络安全事件，黑客组织宣称窃取了相关数据库，官方正展开调查。",
+      "common": [
+       {
+        "t": "相关机构正针对网络攻击事件展开调查或应对",
+        "src": [
+         "联合早报",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "大华银行凯基证券初步调查显示，约95,000名使用开户服务的客户可能受影响，暂无证据显示密码或资产遭盗用。",
+        "src": "联合早报"
+       },
+       {
+        "t": "名为The Cabal的黑客组织声称窃取了美国邮政局的数据库，美国邮政局表示系统仍正常运作。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚美国邮政局遭遇的网络攻击是否与近期的微软软件漏洞有关。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "多国企业与政府机构面临网络安全威胁，引发外界对企业数据与系统安全的关注。"
+      },
+      "people": [],
+      "photo": "cyber security",
+      "per": [
+       {
+        "id": "125d315ec707",
+        "t": "大华银行凯基证券网络攻击或影响万名客户",
+        "says": "大华银行凯基证券发现约95,000名客户可能受网络攻击影响，并强调目前无证据显示密码或资产遭未经授权的盗用。",
+        "same": [
+         "展开调查"
+        ],
+        "view": null
+       },
+       {
+        "id": "c69cd5f5ea0f",
+        "t": "美国邮政局遭遇网络安全事件，黑客组织声称负责",
+        "says": "美国邮政局正应对网络安全事件，黑客组织The Cabal宣称窃取了多个数据库，官方正积极展开遏制与调查。",
+        "same": [
+         "网络攻击"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "0606f5d2",
+     "v": 2,
+     "at": "2026-12-23T16:32:46.873Z",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7",
+      "credit": "联合早报",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "07afc06b-5",
+     "t": "兴业与马银行网络服务中断",
+     "ids": [
+      "7c574e29f594",
+      "0d9887f8c9f7",
+      "aa6817aabcaf",
+      "95e9fd476ea8",
+      "c434d7e7e5bc"
+     ],
+     "w": {
+      "short": "大马多家银行服务中断",
+      "key": "面对网络威胁，大马多家银行加强防护并出现服务中断",
+      "title": "兴业与马银行等机构面对网络安全威胁，数码银行服务出现中断",
+      "summary": "由于网络安全威胁上升，马来西亚多家银行如马银行和兴业银行纷纷采取预防措施或调整服务，导致部分网站和移动银行服务出现间歇性中断。国家银行表示金融系统依然稳健，并提醒公众留意银行的安全防护措施。",
+      "common": [
+       {
+        "t": "马银行延长网页暂停服务",
+        "src": [
+         "Free Malaysia Today",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "兴业银行服务间歇性中断",
+        "src": [
+         "Free Malaysia Today",
+         "The Straits Times"
+        ]
+       },
+       {
+        "t": "国家银行回应安全措施",
+        "src": [
+         "Free Malaysia Today",
+         "The Straits Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "国家安全理事会将全国网络威胁级别从“中等”提升至“警戒”。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "国家网络安全局发布了关于网络攻击数码中断前后的应对清单。",
+        "src": "Malaysiakini"
+       }
+      ],
+      "views": [],
+      "unknown": "未披露具体是什么直接网络攻击或漏洞导致了此次各大银行的实时中断。",
+      "impact": {
+       "my": "公众的数码银行日常交易受到一定程度的干扰与不便。",
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "digital banking security",
+      "per": [
+       {
+        "id": "7c574e29f594",
+        "t": "兴业银行与马来亚银行面对网络安全威胁报告数码银行服务中断",
+        "says": "兴业银行和马银行因应对网络威胁而调整服务，并向客户致歉。",
+        "same": [
+         "兴业银行中断",
+         "马银行暂停"
+        ],
+        "view": null
+       },
+       {
+        "id": "0d9887f8c9f7",
+        "t": "网络威胁促使大马银行加强系统安全防护",
+        "says": "多家大马银行暂时关闭网页服务，国行强调金融体系依然稳健。",
+        "same": [
+         "国行回应",
+         "马银行暂停"
+        ],
+        "view": null
+       },
+       {
+        "id": "aa6817aabcaf",
+        "t": "数码中断：大马人如何应对网络攻击风险",
+        "says": "国家网络安全局发布了应对网络中断的防范指南。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "95e9fd476ea8",
+        "t": "大马网络威胁级别上升，当局敦促加强数据保护",
+        "says": "大马网络威胁级别上升，当局敦促加强数据保护。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "c434d7e7e5bc",
+        "t": "兴业银行报告网上银行服务出现间歇性中断",
+        "says": "兴业银行报告网上银行服务出现间歇性中断。",
+        "same": [
+         "兴业银行中断"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "2e11d4fb",
+     "v": 2,
+     "at": "2026-12-25T10:19:05.146Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/6edc1ec8-rhb-bank-resize-311025.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "c5dd11cfe308",
+    "dc32d790f8c0"
+   ],
+   "stories": {
+    "f396e8a3ca28": {
+     "id": "f396e8a3ca28",
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "zh": "澳大利亚内政部遭遇新一波网络攻击",
+     "short": "澳内政部遭网攻",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-20T05:26:43.000Z"
+    },
+    "ab8d48221af6": {
+     "id": "ab8d48221af6",
+     "title": "South Korean firms see sharp rise in cyberattacks",
+     "zh": "韩国企业网络攻击事件急剧增加",
+     "short": "韩企遭遇网攻激增",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/20/south-korean-firms-see-sharp-rise-in-cyberattacks",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-20T04:25:23.000Z"
+    },
+    "2a03fc12da92": {
+     "id": "2a03fc12da92",
+     "title": "Cyberattack targets govt systems in Canada’s Alberta",
+     "zh": "加拿大艾伯塔省政府系统遭网络攻击",
+     "short": "加拿大加省遭网攻",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/cyberattack-targets-govt-systems-in-canada-s-alberta",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-20T04:03:14.000Z"
+    },
+    "b7d67774d7ba": {
+     "id": "b7d67774d7ba",
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "zh": "澳大利亚内政部遭遇网络攻击",
+     "short": "澳大利亚内政部遭网攻",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-20T03:55:02.000Z"
+    },
+    "3df8437188b4": {
+     "id": "3df8437188b4",
+     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+     "zh": "西班牙铁路运营商遭网络攻击，个人数据外泄",
+     "short": "西班牙铁路遭黑客攻击",
+     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-19T20:24:59.000Z"
+    },
+    "8123446599a4": {
+     "id": "8123446599a4",
+     "title": "Cyberattack targets Libya’s government websites, disrupts services",
+     "zh": "利比亚政府网站遭网络攻击服务中断",
+     "short": "利比亚遭受网络攻击",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-21T00:37:47.000Z"
+    },
+    "df980ebad3da": {
+     "id": "df980ebad3da",
+     "title": "Bank terbesar Portugal gantung perkhidmatan dalam talian akibat serangan siber",
+     "zh": "葡萄牙最大银行因网络攻击暂停线上服务",
+     "short": "葡最大银行遭网攻",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/22/bank-terbesar-portugal-gantung-perkhidmatan-dalam-talian-akibat-serangan-siber",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-21T23:01:40.000Z"
+    },
+    "b11b34d2bb39": {
+     "id": "b11b34d2bb39",
+     "title": "Spain's traffic authority says services hit by cyberattack",
+     "zh": "西班牙交通管理局称其服务遭到网络攻击",
+     "short": "西班牙交通局遭网络攻击",
+     "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
+     "source": "CNA Business",
+     "cat": "world",
+     "published": "2026-12-21T16:13:32.000Z"
+    },
+    "68bbd97b214c": {
+     "id": "68bbd97b214c",
+     "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+     "zh": "微软纳德拉警告人工智能令网络攻击更容易并呼吁降低防范成本",
+     "short": "纳德拉警告AI助长网络攻击",
+     "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
+     "source": "Reuters",
+     "cat": "tech",
+     "published": "2026-12-21T16:30:38.000Z",
+     "sum": "微软总裁纳德拉指出，人工智能技术的普及正在降低网络攻击的门槛，使得黑客发动攻击变得更加容易。他呼吁科技行业必须开发并推广成本更低的防御手段，以应对日益严峻的网络安全威胁。网络安全防护已成为全球数字化进程中的当务之急。"
+    },
+    "df546ffcb556": {
+     "id": "df546ffcb556",
+     "title": "Microsoft’s Nadella warns AI eases cyberattacks, urges cheaper defences",
+     "zh": "微软总裁纳德拉警告人工智能降低网络攻击门槛",
+     "short": "微软示警AI助长网络攻击",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/microsoft-s-nadella-warns-ai-eases-cyberattacks-urges-cheaper-defences",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-21T05:44:00.000Z",
+     "sum": "微软首席执行官纳德拉发出警告，称人工智能正在降低黑客发起网络攻击的技术门槛。他呼吁科技行业尽快且低成本地为防御方提供先进的人工智能工具，以对抗日益严峻的数字威胁。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/2e267a6a-627e-41c0-8532-2996fc7f5f76-Satya-Nadella-EPA.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "70e02b673f88": {
+     "id": "70e02b673f88",
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "zh": "微软总裁痛批人工智能实验室制造网络安全危机",
+     "short": "微软批AI实验室制造危机",
+     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-21T21:55:48.000Z"
+    },
+    "5f03ec595a72": {
+     "id": "5f03ec595a72",
+     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
+     "zh": "网络威胁等级攀升，马来西亚强制推行12项网络安全举措",
+     "short": "大马强制12项网络安全",
+     "url": "https://ciosea.economictimes.indiatimes.com/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises/136947445",
+     "source": "ET CIO SEA",
+     "cat": "malaysia",
+     "published": "2026-12-22T16:16:41.000Z",
+     "sum": "随着国家网络威胁等级攀升，马来西亚当局宣布强制实施12项网络安全措施，以加强国家关键基础设施和机构的数字防御体系。",
+     "img": {
+      "src": "https://etimg.etb2bimg.com/thumb/msid-136947445,imgsize-31156,width-1200,height=627,overlay-etciosea,resizemode-75/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises.jpg",
+      "credit": "ET CIO SEA",
+      "kind": "A"
+     }
+    },
+    "300adda1deb4": {
+     "id": "300adda1deb4",
+     "title": "KWSP had sementara akses i-Akaun, laman web bagi pengguna Malaysia",
+     "zh": "公积金局因网络威胁上升，暂时限制用户访问网络与移动端账户",
+     "short": "公积金局限登录防黑客",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/22/kwsp-had-sementara-akses-i-akaun-laman-web-bagi-pengguna-malaysia",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-22T15:48:32.000Z",
+     "sum": "马来西亚雇员公积金局（EPF）宣布暂时限制用户访问其网站及i-Akaun账户。该机构表示，此举是一项防范性措施，旨在应对日益严峻的网络安全威胁。"
+    },
+    "3fd3c0c7fb4d": {
+     "id": "3fd3c0c7fb4d",
+     "title": "Public urged to tighten cybersecurity as threat level rises",
+     "zh": "网络安全威胁升级，公众受促加强防范",
+     "short": "网络安全威胁升级",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/public-urged-to-tighten-cybersecurity-as-threat-level-rises",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-22T14:23:00.000Z",
+     "sum": "大马通讯及多媒体委员会与国家网络安全机构指出，由于网络攻击日益精密，相关安全威胁级别已从温和调至警戒。当局呼吁公众与各界进一步收紧网络安全防范措施。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/04/2408bcb7-hacker-and-scammer-fmt-180324-1-1.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "125d315ec707": {
+     "id": "125d315ec707",
+     "title": "UOB Kay Hian cyber attack may affect 10,000 more clients; reason for CapitaStar app outage unclear",
+     "zh": "大华银行凯基证券网络攻击或影响万名客户",
+     "short": "大华银行遭遇网攻",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZloyZTdORjdTZl9PUlpsV1l3TVVOWVFnUXRHeFRNSnhWZUVxam54SElTcFkwRVVqOXdWN2ZpTnJ2a1h6Vlo4U3R6X2pfQU9GN1FhbEZUZ29VbWs0bXdMNndGZnkwdHlCeHR4REZhSkhQSDBTdU54aV9iNF9vOS1kZUg5R3gxdHAzbzRwdWM3TFhYY1R6N0tmUVBCTU1oY3ZqanpXYXFrWHVsaDhIdVhmMzhfTVY0VEd3SHZxN1RQc1Nsb1BqVmRPeUl5NkdHZkNJekRhdXBB?oc=5",
+     "source": "联合早报",
+     "cat": "sea",
+     "published": "2026-12-22T14:50:10.000Z"
+    },
+    "c69cd5f5ea0f": {
+     "id": "c69cd5f5ea0f",
+     "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
+     "zh": "美国邮政局遭遇网络安全事件，黑客组织声称负责",
+     "short": "美邮政局遭遇黑客袭击",
+     "url": "https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-21T23:42:38.000Z"
+    },
+    "7c574e29f594": {
+     "id": "7c574e29f594",
+     "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+     "zh": "兴业银行与马来亚银行面对网络安全威胁报告数码银行服务中断",
+     "short": "大马双银行数码服务中断",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-24T14:31:00.000Z",
+     "sum": "在网络安全威胁升级的背景下，兴业银行和马来亚银行报告了数码银行服务出现中断。各大银行正进一步收紧和提升其网络安全防范措施，以应对频发的网络事件。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/6edc1ec8-rhb-bank-resize-311025.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "0d9887f8c9f7": {
+     "id": "0d9887f8c9f7",
+     "title": "Cyberthreats prompt banks in Malaysia to beef up security",
+     "zh": "网络威胁促使大马银行加强系统安全防护",
+     "short": "大马银行加强网络安全",
+     "url": "https://www.straitstimes.com/asia/se-asia/cyberthreats-prompt-banks-in-malaysia-to-beef-up-security",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2026-12-25T01:30:00.000Z"
+    },
+    "aa6817aabcaf": {
+     "id": "aa6817aabcaf",
+     "title": "Digital disruptions: Here's how Malaysians can get ready for cyberattacks",
+     "zh": "数码中断：大马人如何应对网络攻击风险",
+     "short": "大马网络威胁警报升级",
+     "url": "https://www.malaysiakini.com/news/917106-digital-disruptions-heres-how-malaysians-can-get-ready-for-cyberattacks",
+     "source": "Malaysiakini",
+     "cat": "tech",
+     "published": "2026-12-24T02:02:59.000Z"
+    },
+    "c5dd11cfe308": {
+     "id": "c5dd11cfe308",
+     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "zh": "云flare：12月网络攻击求助激增3000%",
+     "short": "AI黑客攻击激增30倍",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-23T16:43:29.000Z",
+     "sum": "网络安全公司Cloudflare报告称，随着AI驱动的黑客工具普及，12月份针对网络攻击求助的呼叫量暴增了3000%。攻击者正利用人工智能加速网络攻击Campaign，并广泛利用被忽视的安全漏洞。"
+    },
+    "dc32d790f8c0": {
+     "id": "dc32d790f8c0",
+     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "zh": "加拿大银行在网络攻击警告后缓解取现担忧",
+     "short": "加拿大银行缓解提现担忧",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "finance",
+     "published": "2026-12-24T19:16:27.000Z"
+    },
+    "95e9fd476ea8": {
+     "id": "95e9fd476ea8",
+     "title": "Malaysia urges stronger data protection as national cyber threat level rises",
+     "zh": "大马网络威胁级别上升，当局敦促加强数据保护",
+     "short": "大马网络威胁升级",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0lBYlRvMktBaGNoSUFYV3RjbmV5VXE2OThSM0M1NTRCUDVVUFVuNC00QlVnUG11dF9KU3RWWlVraGwwVDhEek04NUF2cFluWVVpTGc0aXRQYjZYZ3Vnek5ZMGRmMlhPcVBBNVk2VUVMVWZOaGxCMlRBTWJheXR1aUxyX013X0dLQ1ZyVGp3VTZBMGFsUFFoVUo5c0tNLVpsdVlqeHdjZzI3SU05aEU5ZXczZ0NORHlSWVByTlVFcXZOT1NUTU13T1FKOVl3VWhOTjd6aHl5elNzUQ?oc=5",
+     "source": "ET CIO SEA",
+     "cat": "malaysia",
+     "published": "2026-12-24T13:39:25.000Z"
+    },
+    "c434d7e7e5bc": {
+     "id": "c434d7e7e5bc",
+     "title": "RHB Bank reports intermittent online banking disruptions",
+     "zh": "兴业银行报告网上银行服务出现间歇性中断",
+     "short": "兴业银行网银中断",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsSDBjVDYyZmxHQzhLSjMyTWhycUlnSGo1RW1teF9lX25NNUk2UklkT2FacUdhVmFkVmtyVkJRRVV2cW1oQ0dNVHlROWZ1Yy1S?oc=5",
+     "source": "The Edge Malaysia",
+     "cat": "finance",
+     "published": "2026-12-24T13:07:27.000Z"
+    }
+   },
+   "name": "大马银行网络安全与服务中断",
+   "en": "Malaysia banking cyber security outage",
+   "wiki": "Cybersecurity in Malaysia",
+   "cat": "malaysia",
+   "last": "2026-12-25T10:16:28.630Z",
+   "hidden": false,
+   "short": "大马银行网安警报与服务中断",
+   "key": "大马调升网安警戒，银行因应威胁暂停服务",
+   "overview": "人工智能助长全球网络攻击浪潮，大马将威胁级别调至警戒，马银行及兴业银行等机构采取预防措施，导致部分线上服务中断。",
+   "minorText": [
+    "网络服务商Cloudflare称去年12月收到的网络攻击求助激增30倍。",
+    "加拿大银行业在网络攻击警报发出后出面安抚民众的取现担忧。"
+   ],
+   "links": [
+    {
+     "from": "07afc06b-5",
+     "to": "07afc06b-3",
+     "t": "提到大马网络威胁级别上调及国家网络安全局发布防范措施"
+    }
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/6edc1ec8-rhb-bank-resize-311025.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 11,
+    "stories": 23,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-25T10:25:12.009Z"
+   }
+  },
+  {
+   "id": "cd794184",
+   "first": "2026-12-25T10:16:28.630Z",
+   "lines": [
+    {
+     "id": "cd794184-1",
+     "t": "暴风雪导致航班大乱与断电",
+     "ids": [
+      "36e8084411ca",
+      "8a7194690de3",
+      "d6ab6dd17b9e",
+      "f3f92e4c225a",
+      "96194117adce"
+     ]
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "36e8084411ca": {
+     "id": "36e8084411ca",
+     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+     "zh": "圣诞前夕风暴致美国航班大乱并发出洪水警报",
+     "short": "风暴致美国航班大乱",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-25T01:21:15.000Z"
+    },
+    "8a7194690de3": {
+     "id": "8a7194690de3",
+     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "zh": "美国遭遇冬季风暴致超25万户家庭断电",
+     "short": "美国遭遇冬季风暴断电",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-24T20:24:59.000Z"
+    },
+    "d6ab6dd17b9e": {
+     "id": "d6ab6dd17b9e",
+     "title": "Bad weather threatens havoc on US holiday travel",
+     "zh": "恶劣天气威胁美国假期出行：暴风雪恐致延误",
+     "short": "美恶劣天气威胁出行",
+     "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-23T17:33:39.000Z"
+    },
+    "f3f92e4c225a": {
+     "id": "f3f92e4c225a",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "zh": "美国恶劣天气引发假期交通混乱",
+     "short": "美恶劣天气致航班混乱",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/wretched-weather-in-us-prompts-holiday-travel-chaos",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-24T21:35:43.000Z"
+    },
+    "96194117adce": {
+     "id": "96194117adce",
+     "title": "Storms spark US holiday travel chaos",
+     "zh": "美国暴风雪导致节日期间航空旅行陷入混乱",
+     "short": "美暴风雪致航班大乱",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-24T21:31:00.000Z"
+    }
+   },
+   "name": "美国遭遇严重冬季风暴",
+   "en": "United States winter storm blizzard",
+   "wiki": "Winter storm",
+   "cat": "world",
+   "last": "2026-12-25T10:16:28.630Z",
+   "hidden": false,
+   "short": "美国遭强冬季风暴袭击",
+   "key": "极寒风暴席卷全美多地陷入瘫痪",
+   "overview": "强冬季风暴席卷全美带来极端严寒和降雪，导致多州电力供应中断、交通大面积受阻并造成人员伤亡。",
+   "minorText": [],
+   "links": [],
+   "img": null
+  },
+  {
    "id": "727f8669",
    "first": "2026-12-24T10:10:30.533Z",
    "lines": [
     {
      "id": "727f8669-1",
-     "t": "通胀数据支撑美联储加息预期",
+     "t": "通胀数据支撑加息预期与金价下跌",
      "ids": [
       "582313ee2545",
       "8a48eea4ab46",
       "b1c4643f1563",
       "0adffbccf281",
-      "5b464095a33e"
+      "5b464095a33e",
+      "52ed34a81b6f",
+      "aa6cc674c611"
      ],
      "w": {
-      "short": "美经济数据推高加息预期",
-      "key": "美经济强劲推高加息预期美元走强",
-      "title": "美国经济与通胀数据支撑美联储加息预期 美元走强金价承压下跌",
-      "summary": "美国最新经济数据与通胀指标保持坚挺，强化了市场对美联储进一步加息的预期。受此影响，美元指数持续攀升，而国际黄金价格则承压走低，并触及数周低点。市场目前正密切消化未来的紧缩路径以及债券收益率变动对各类资产的影响。",
+      "short": "通胀数据支撑加息与金价跌",
+      "key": "美国通胀与增长数据支撑美联储加息预期，导致国际金价受压下跌。",
+      "title": "美国通胀与经济数据支撑美联储加息预期 国际金价承压下跌",
+      "summary": "美国最新的通胀和经济增长数据推动市场对美联储进一步加息的预期增强，美元走强并带动贵金属价格受压下挫。多家媒体报道指出，通胀压力持续以及强劲的经济指标令黄金价格录得下跌或面临连续数周的跌势。投资者正密切评估高利率环境对贵金属市场带来的后续影响。",
       "common": [
        {
-        "t": "强劲的美国经济与通胀数据强化了市场对美联储进一步加息的预期。",
+        "t": "美国通胀数据和经济表现支撑美联储加息预期",
         "src": [
          "Reuters",
-         "CNA Business"
+         "CNA Business",
+         "Kitco",
+         "The Financial Express"
         ]
        },
        {
-        "t": "在加息预期与经济指标支撑下，国际黄金价格持续承压下跌。",
+        "t": "美联储加息预期与美元走强导致黄金价格下跌",
         "src": [
          "Reuters",
-         "Kitco"
-        ]
-       },
-       {
-        "t": "美国经济表现强劲及通胀居高不下推高了美元汇率。",
-        "src": [
          "CNA Business",
          "Kitco"
         ]
@@ -44,82 +972,100 @@
       ],
       "single": [
        {
-        "t": "受能源驱动的通胀担忧推高债券收益率，国际金价跌至超过三周以来的最低水平。",
-        "src": "Reuters"
-       },
-       {
-        "t": "美国第三季度国内生产总值按年增长4.3%，联邦基金利率期货反映1月加息概率达85%。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "经济学家拉沃尼亚指出，当前股市价格已充分消化未来4至5次、累计100至125个基点的加息空间。",
+        "t": "三井住友经济学家表示当前股市已消化4至5次加息预期。",
         "src": "Seeking Alpha"
+       },
+       {
+        "t": "瑞士宝盛银行预计去美元化及央行购金将成为金价潜在利好，未来三到十二个月金价看高。",
+        "src": "Kitco"
        }
       ],
       "views": [],
       "unknown": null,
       "impact": {
-       "my": "美元走强可能导致令吉汇率短期面临下行压力，并加剧输入型通胀风险。",
-       "sea": "区域货币普遍受强美元压制，东南亚央行或需维持偏鹰政策以防资金外流。",
-       "world": "美联储维持高利率预期推高债券收益率并压制金价，全球金融市场流动性或进一步收紧。"
+       "my": "美国加息预期和美元走强可能对外汇市场及令吉汇率产生波动压力。",
+       "sea": "东南亚区域金融市场及货币可能因美元走强和资金回流美国而面临汇率震荡。",
+       "world": "全球大宗商品与贵金属市场受美元汇率及各国央行货币政策紧缩预期的直接牵动。"
       },
-      "people": [],
-      "photo": "US dollar banknotes",
+      "people": [
+       "Karl Schamotta",
+       "Han Tan"
+      ],
+      "photo": "US dollar banknotes and gold bars",
       "per": [
        {
         "id": "8a48eea4ab46",
         "t": "美国数据支撑美联储加息预期，黄金价格下跌",
-        "says": "美国最新经济数据增强了美联储加息预期，导致黄金价格承压下跌，投资者重新评估其避险价值。",
+        "says": "受美国经济数据推动加息预期增强，黄金价格承压下跌。",
         "same": [
-         "加息预期升温",
-         "金价受压下跌"
+         "加息预期",
+         "黄金价格下跌"
         ],
         "view": null
        },
        {
         "id": "b1c4643f1563",
         "t": "能源通胀担忧推高债券收益率 国际金价创三周新低",
-        "says": "能源驱动的通胀担忧推升债券收益率，令国际黄金价格跌至超过三周新低。",
+        "says": "能源通胀推高债券收益率，使国际金价创下三周新低。",
         "same": [
-         "金价受压下跌"
+         "黄金价格下跌"
         ],
         "view": null
        },
        {
         "id": "582313ee2545",
         "t": "通胀与经济增长数据支撑美联储加息预期，美元走强",
-        "says": "美国通胀与国内生产总值数据坚挺，市场加大对美联储后续加息的押注，美元指数走强。",
+        "says": "美国通胀保持高位及经济强劲增长支撑美元走强，强化1月加息预期。",
         "same": [
-         "加息预期升温",
-         "美元汇率走强"
+         "加息预期",
+         "美元走强"
         ],
         "view": null
        },
        {
         "id": "0adffbccf281",
         "t": "三井住友经济学家拉沃尼亚称美股已消化4至5次加息预期",
-        "says": "机构经济学家认为，当前美股市场已充分反映未来4至5次、累计100至125个基点的加息预期。",
-        "same": [
-         "加息预期升温"
-        ],
+        "says": "当前股市已充分反映未来的多次加息空间。",
+        "same": [],
         "view": null
        },
        {
         "id": "5b464095a33e",
         "t": "美国通胀数据公布前美元走强，黄金延续跌势",
-        "says": "在通胀数据公布前夕美元呈现强势，国际金价承压并延续下跌走势。",
+        "says": "美元走强及加息预期在通胀数据公布前施压黄金连续三日下跌。",
         "same": [
-         "美元汇率走强",
-         "金价受压下跌"
+         "美元走强",
+         "黄金价格下跌",
+         "加息预期"
+        ],
+        "view": null
+       },
+       {
+        "id": "52ed34a81b6f",
+        "t": "美国11月通胀率升至3.8%，核心物价创三年新高",
+        "says": "美国11月通胀率及核心价格升至三年新高，超出市场预期。",
+        "same": [
+         "通胀"
+        ],
+        "view": null
+       },
+       {
+        "id": "aa6cc674c611",
+        "t": "受美联储加息担忧影响，黄金价格面临连续第三周下跌",
+        "says": "受通胀担忧与加息预期影响，金价录得连续第三周下跌，但分析师看好中长期走势。",
+        "same": [
+         "加息预期",
+         "黄金价格下跌",
+         "通胀"
         ],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "df143d42",
+     "loose": true,
+     "sig": "0727614b",
      "v": 2,
-     "at": "2026-12-24T10:17:57.614Z",
+     "at": "2026-12-25T10:16:55.532Z",
      "img": {
       "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
       "credit": "CNA Business",
@@ -250,14 +1196,6 @@
       "credit": "联合早报",
       "kind": "A"
      }
-    },
-    {
-     "id": "727f8669-3",
-     "t": "美国通胀数据上升与加息预期",
-     "ids": [
-      "aa6cc674c611",
-      "52ed34a81b6f"
-     ]
     },
     {
      "id": "727f8669-4",
@@ -502,7 +1440,7 @@
     }
    },
    "name": "美联储加息预期与美国通胀",
-   "en": "Federal Reserve rate hike US inflation",
+   "en": "Federal Reserve rate hike inflation",
    "wiki": "Federal Reserve",
    "cat": "finance",
    "last": "2026-12-25T03:00:25.326Z",
@@ -538,10 +1476,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Federal Reserve",
-     "views": 766,
-     "ratio": 1
+     "views": 693,
+     "ratio": 0.9
     },
-    "at": "2026-12-25T03:08:34.553Z"
+    "at": "2026-12-25T10:23:40.446Z"
    }
   },
   {
@@ -1071,7 +2009,7 @@
     },
     {
      "id": "4fb54741-6",
-     "t": "Meta智能眼镜被欧洲多国禁售",
+     "t": "荷兰法院下令禁售Meta眼镜",
      "ids": [
       "cc764ac27cc2",
       "32bedaa32649",
@@ -1347,9 +2285,9 @@
      "published": "2026-12-24T13:45:26.000Z"
     }
    },
-   "name": "AI大模型安全与监管争议",
-   "en": "Artificial intelligence model safety regulation",
-   "wiki": "Artificial intelligence safety",
+   "name": "Meta智能眼镜因隐私被禁",
+   "en": "Meta smart glasses banned privacy",
+   "wiki": "Meta Quest",
    "cat": "tech",
    "last": "2026-12-25T03:00:25.326Z",
    "hidden": false,
@@ -1383,737 +2321,11 @@
     "stories": 25,
     "gdelt": null,
     "wiki": {
-     "title": "Artificial intelligence safety",
-     "views": 14,
+     "title": "Meta Quest",
+     "views": 179,
      "ratio": 1.1
     },
-    "at": "2026-12-25T03:10:20.678Z"
-   }
-  },
-  {
-   "id": "07afc06b",
-   "first": "2026-12-21T01:06:50.593Z",
-   "lines": [
-    {
-     "id": "07afc06b-1",
-     "t": "各国政府与企业遭网络攻击",
-     "ids": [
-      "f396e8a3ca28",
-      "ab8d48221af6",
-      "2a03fc12da92",
-      "b7d67774d7ba",
-      "3df8437188b4",
-      "8123446599a4",
-      "df980ebad3da",
-      "b11b34d2bb39"
-     ],
-     "w": {
-      "short": "全球网络攻击频发",
-      "key": "各国政府与企业频遭人工智能驱动的网络攻击",
-      "title": "全球多国政府与企业频遭网络攻击，运营与供应链受阻",
-      "summary": "近期全球多国政府部门与大型企业频繁遭遇网络攻击，导致线上服务中断及供应链受扰。多个国家的官方指出，这些攻击借助了人工智能技术，造成了广泛的影响。各相关机构已采取预防措施并加紧修复系统。",
-      "common": [
-       {
-        "t": "多国政府部门和企业近期频遭网络攻击",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "Al Jazeera",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "攻击活动借助了人工智能技术",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "网络攻击导致部分线上服务及运营中断",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "CNA Business"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "澳大利亚内政部为了安全起见，已将部分在线表格和门户网站暂时下线",
-        "src": "BBC World"
-       },
-       {
-        "t": "韩国大型企业今年前十五天报告的网络攻击数量较去年同期急剧增加",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "西班牙交通管理局表示其服务遭到网络攻击，中断可能持续数日",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚澳大利亚内政部受影响的具体服务细节，以及韩国受攻击企业的具体名单。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "多国政府部门与大型企业频繁遭遇网络攻击，导致服务中断、供应链受阻及数据外泄风险增加。"
-      },
-      "people": [
-       "Tony Burke",
-       "Anthony Albanese"
-      ],
-      "photo": "cyber security attack",
-      "per": [
-       {
-        "id": "f396e8a3ca28",
-        "t": "澳大利亚内政部遭遇新一波网络攻击",
-        "says": "澳大利亚内政部正在应对网络事件，已将部分在线服务下线，官员指出受人工智能驱动的黑客攻击频率前所未见。",
-        "same": [
-         "遭遇网络攻击",
-         "人工智能技术"
-        ],
-        "view": null
-       },
-       {
-        "id": "ab8d48221af6",
-        "t": "韩国企业网络攻击事件急剧增加",
-        "says": "韩国大型企业报告的网络攻击事件激增，金融机构和电池制造商等遭到系统黑客攻击和客户数据泄漏。",
-        "same": [
-         "遭遇网络攻击",
-         "人工智能技术",
-         "服务中断"
-        ],
-        "view": null
-       },
-       {
-        "id": "2a03fc12da92",
-        "t": "加拿大艾伯塔省政府系统遭网络攻击",
-        "says": "加拿大艾伯塔省政府系统遭到网络攻击。",
-        "same": [
-         "遭遇网络攻击"
-        ],
-        "view": null
-       },
-       {
-        "id": "b7d67774d7ba",
-        "t": "澳大利亚内政部遭遇网络攻击",
-        "says": "澳大利亚内政部成为数周来引发供应链混乱和经济损失的攻击浪潮中的最高目标。",
-        "same": [
-         "遭遇网络攻击"
-        ],
-        "view": null
-       },
-       {
-        "id": "3df8437188b4",
-        "t": "西班牙铁路运营商遭网络攻击，个人数据外泄",
-        "says": "西班牙铁路运营商遭到网络攻击并导致个人数据外泄。",
-        "same": [
-         "遭遇网络攻击"
-        ],
-        "view": null
-       },
-       {
-        "id": "8123446599a4",
-        "t": "利比亚政府网站遭网络攻击服务中断",
-        "says": "利比亚政府网站遭到网络攻击导致服务中断。",
-        "same": [
-         "遭遇网络攻击",
-         "服务中断"
-        ],
-        "view": null
-       },
-       {
-        "id": "df980ebad3da",
-        "t": "葡萄牙最大银行因网络攻击暂停线上服务",
-        "says": "葡萄牙最大银行因遭受网络攻击而暂停了线上服务。",
-        "same": [
-         "遭遇网络攻击",
-         "服务中断"
-        ],
-        "view": null
-       },
-       {
-        "id": "b11b34d2bb39",
-        "t": "西班牙交通管理局称其服务遭到网络攻击",
-        "says": "西班牙交通及道路安全管理局的服务遭到网络攻击，欧洲企业和公共服务近期普遍受到人工智能驱动的网络攻击波及。",
-        "same": [
-         "遭遇网络攻击",
-         "人工智能技术",
-         "服务中断"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "eae2beb5",
-     "v": 2,
-     "at": "2026-12-22T00:24:49.389Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2025_Tony_Burke_-_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "UK Home Office · Wikimedia Commons · CC BY 4.0",
-        "kind": "B",
-        "person": "Tony Burke"
-       },
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
-        "kind": "B",
-        "person": "Anthony Albanese"
-       }
-      ]
-     }
-    },
-    {
-     "id": "07afc06b-2",
-     "t": "微软纳德拉警告",
-     "ids": [
-      "68bbd97b214c",
-      "df546ffcb556",
-      "70e02b673f88"
-     ],
-     "w": {
-      "short": "人工智能加剧网络安全威胁",
-      "key": "微软总裁警告人工智能助长网络攻击并呼吁降低防范成本",
-      "title": "微软纳德拉警告人工智能加剧网络安全威胁并呼吁降低防范成本",
-      "summary": "微软总裁纳德拉指出，人工智能的发展降低了网络攻击的门槛，使得攻击变得更容易且更具破坏性。他呼吁科技行业与人工智能实验室降低防御成本，并让防御方更早接触先进工具以应对威胁。多起网络安全事件与数据泄漏也凸显了当前数字环境的严峻挑战。",
-      "common": [
-       {
-        "t": "微软总裁纳德拉警告人工智能令网络攻击变得更容易和更快。",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "他呼吁科技行业降低网络安全防御的成本。",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "纳德拉在文章中批评人工智能实验室从自己制造的网络安全危机中牟利。",
-        "src": "TechCrunch"
-       },
-       {
-        "t": "荷兰数据保护局上周警告人工智能辅助的网络攻击激增。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球网络安全威胁随着人工智能技术的普及而加剧，企业防御成本不断上升。"
-      },
-      "people": [
-       "Satya Nadella"
-      ],
-      "photo": "cybersecurity digital threat",
-      "per": [
-       {
-        "id": "68bbd97b214c",
-        "t": "微软纳德拉警告人工智能令网络攻击更容易并呼吁降低防范成本",
-        "says": "指出人工智能普及降低了网络攻击门槛，呼吁开发成本更低的防御手段。",
-        "same": [
-         "人工智能令网络攻击更容易",
-         "呼吁降低防御成本"
-        ],
-        "view": null
-       },
-       {
-        "id": "df546ffcb556",
-        "t": "微软总裁纳德拉警告人工智能降低网络攻击门槛",
-        "says": "人工智能模型识别漏洞更快，导致系统脆弱并对全球经济构成永久税收般的防护成本。",
-        "same": [
-         "人工智能令网络攻击更容易",
-         "呼吁降低防御成本"
-        ],
-        "view": null
-       },
-       {
-        "id": "70e02b673f88",
-        "t": "微软总裁痛批人工智能实验室制造网络安全危机",
-        "says": "批评前沿人工智能实验室制造危机并从中牟利，呼吁投入更多精力于防御进展。",
-        "same": null,
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "17930a39",
-     "v": 2,
-     "at": "2026-12-22T07:31:05.243Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/2e267a6a-627e-41c0-8532-2996fc7f5f76-Satya-Nadella-EPA.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "07afc06b-3",
-     "t": "马来西亚安全举措",
-     "ids": [
-      "5f03ec595a72",
-      "300adda1deb4",
-      "3fd3c0c7fb4d"
-     ],
-     "w": {
-      "short": "大马提升网络安全警戒",
-      "key": "面对全球网络威胁加剧，大马调高安全威胁级别并强化防范。",
-      "title": "全球网络威胁升级，大马全面收紧网络安全防御措施",
-      "summary": "由于国内外网络威胁不断攀升，马来西亚政府将国家网络安全威胁级别从温和调至警戒。国家网络安全机构与通讯及多媒体委员会等部门采取多项举措，包括指示关键基础设施落实安全措施，公积金局也暂时限制在线账户访问以防范风险。",
-      "common": [
-       {
-        "t": "大马国家网络安全威胁级别从温和提升至警戒。",
-        "src": [
-         "ET CIO SEA",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "威胁升级源于网络攻击日益精密及人工智能技术的滥用。",
-        "src": [
-         "ET CIO SEA",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "国家网络安全机构指示关键信息基础设施运营者落实12项防范措施。",
-        "src": "ET CIO SEA"
-       },
-       {
-        "t": "公积金局暂时限制用户访问网络与移动端账户以应对网络威胁。",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "当局建议公众使用强大密码、启用多重身份验证并防范金融诈骗。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "大马政府与机构提升威胁级别并收紧关键基础设施与数字平台的安全管控。",
-       "sea": null,
-       "world": "全球网络威胁不断演变，促使各国加强防御。",
-       "world_cn": null
-      },
-      "people": [
-       "Megat Zuhairy Megat Tajuddin"
-      ],
-      "photo": "cybersecurity operations center",
-      "per": [
-       {
-        "id": "5f03ec595a72",
-        "t": "网络威胁等级攀升，马来西亚强制推行12项网络安全举措",
-        "says": "国家网络安全机构指示关键信息基础设施运营者落实12项防范措施，并计划建设专属人工智能网络安全实验室。",
-        "same": [
-         "威胁级别提升",
-         "人工智能滥用"
-        ],
-        "view": null
-       },
-       {
-        "id": "300adda1deb4",
-        "t": "公积金局因网络威胁上升，暂时限制用户访问网络与移动端账户",
-        "says": "公积金局作为预防措施，暂时限制马来西亚用户的网络与移动端账户访问。",
-        "same": [
-         "威胁级别提升"
-        ],
-        "view": null
-       },
-       {
-        "id": "3fd3c0c7fb4d",
-        "t": "网络安全威胁升级，公众受促加强防范",
-        "says": "当局呼吁公众与各界收紧网络安全防范措施，应对精密的大规模网络攻击。",
-        "same": [
-         "威胁级别提升",
-         "人工智能滥用"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "7716ea62",
-     "v": 2,
-     "at": "2026-12-23T02:10:17.839Z",
-     "img": {
-      "src": "https://etimg.etb2bimg.com/thumb/msid-136947445,imgsize-31156,width-1200,height=627,overlay-etciosea,resizemode-75/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises.jpg",
-      "credit": "ET CIO SEA",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "07afc06b-4",
-     "t": "企业遭黑客袭击",
-     "ids": [
-      "125d315ec707",
-      "c69cd5f5ea0f"
-     ],
-     "w": {
-      "short": "企业与机构遭黑客袭击",
-      "key": "多家企业与政府机构遭遇网络攻击事件引发关注。",
-      "title": "全球企业与机构遭遇网络攻击事件频发",
-      "summary": "近期多家企业和政府机构遭遇网络攻击事件。大华银行凯基证券发现约95,000名客户可能受到网络攻击影响，并已采取安全加固措施。同时，美国邮政局也面对网络安全事件，黑客组织宣称窃取了相关数据库，官方正展开调查。",
-      "common": [
-       {
-        "t": "相关机构正针对网络攻击事件展开调查或应对",
-        "src": [
-         "联合早报",
-         "CNA Business"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "大华银行凯基证券初步调查显示，约95,000名使用开户服务的客户可能受影响，暂无证据显示密码或资产遭盗用。",
-        "src": "联合早报"
-       },
-       {
-        "t": "名为The Cabal的黑客组织声称窃取了美国邮政局的数据库，美国邮政局表示系统仍正常运作。",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚美国邮政局遭遇的网络攻击是否与近期的微软软件漏洞有关。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "多国企业与政府机构面临网络安全威胁，引发外界对企业数据与系统安全的关注。"
-      },
-      "people": [],
-      "photo": "cyber security",
-      "per": [
-       {
-        "id": "125d315ec707",
-        "t": "大华银行凯基证券网络攻击或影响万名客户",
-        "says": "大华银行凯基证券发现约95,000名客户可能受网络攻击影响，并强调目前无证据显示密码或资产遭未经授权的盗用。",
-        "same": [
-         "展开调查"
-        ],
-        "view": null
-       },
-       {
-        "id": "c69cd5f5ea0f",
-        "t": "美国邮政局遭遇网络安全事件，黑客组织声称负责",
-        "says": "美国邮政局正应对网络安全事件，黑客组织The Cabal宣称窃取了多个数据库，官方正积极展开遏制与调查。",
-        "same": [
-         "网络攻击"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "0606f5d2",
-     "v": 2,
-     "at": "2026-12-23T16:32:46.873Z",
-     "img": {
-      "src": "https://cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7",
-      "credit": "联合早报",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "07afc06b-5",
-     "t": "大马银行系统受网络威胁影响",
-     "ids": [
-      "7c574e29f594",
-      "0d9887f8c9f7",
-      "aa6817aabcaf"
-     ]
-    }
-   ],
-   "minor": [
-    "c5dd11cfe308",
-    "dc32d790f8c0"
-   ],
-   "stories": {
-    "f396e8a3ca28": {
-     "id": "f396e8a3ca28",
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "zh": "澳大利亚内政部遭遇新一波网络攻击",
-     "short": "澳内政部遭网攻",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-20T05:26:43.000Z"
-    },
-    "ab8d48221af6": {
-     "id": "ab8d48221af6",
-     "title": "South Korean firms see sharp rise in cyberattacks",
-     "zh": "韩国企业网络攻击事件急剧增加",
-     "short": "韩企遭遇网攻激增",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/20/south-korean-firms-see-sharp-rise-in-cyberattacks",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-20T04:25:23.000Z"
-    },
-    "2a03fc12da92": {
-     "id": "2a03fc12da92",
-     "title": "Cyberattack targets govt systems in Canada’s Alberta",
-     "zh": "加拿大艾伯塔省政府系统遭网络攻击",
-     "short": "加拿大加省遭网攻",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/cyberattack-targets-govt-systems-in-canada-s-alberta",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-20T04:03:14.000Z"
-    },
-    "b7d67774d7ba": {
-     "id": "b7d67774d7ba",
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "zh": "澳大利亚内政部遭遇网络攻击",
-     "short": "澳大利亚内政部遭网攻",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-20T03:55:02.000Z"
-    },
-    "3df8437188b4": {
-     "id": "3df8437188b4",
-     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-     "zh": "西班牙铁路运营商遭网络攻击，个人数据外泄",
-     "short": "西班牙铁路遭黑客攻击",
-     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "tech",
-     "published": "2026-12-19T20:24:59.000Z"
-    },
-    "8123446599a4": {
-     "id": "8123446599a4",
-     "title": "Cyberattack targets Libya’s government websites, disrupts services",
-     "zh": "利比亚政府网站遭网络攻击服务中断",
-     "short": "利比亚遭受网络攻击",
-     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-21T00:37:47.000Z"
-    },
-    "df980ebad3da": {
-     "id": "df980ebad3da",
-     "title": "Bank terbesar Portugal gantung perkhidmatan dalam talian akibat serangan siber",
-     "zh": "葡萄牙最大银行因网络攻击暂停线上服务",
-     "short": "葡最大银行遭网攻",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/22/bank-terbesar-portugal-gantung-perkhidmatan-dalam-talian-akibat-serangan-siber",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-21T23:01:40.000Z"
-    },
-    "b11b34d2bb39": {
-     "id": "b11b34d2bb39",
-     "title": "Spain's traffic authority says services hit by cyberattack",
-     "zh": "西班牙交通管理局称其服务遭到网络攻击",
-     "short": "西班牙交通局遭网络攻击",
-     "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
-     "source": "CNA Business",
-     "cat": "world",
-     "published": "2026-12-21T16:13:32.000Z"
-    },
-    "68bbd97b214c": {
-     "id": "68bbd97b214c",
-     "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-     "zh": "微软纳德拉警告人工智能令网络攻击更容易并呼吁降低防范成本",
-     "short": "纳德拉警告AI助长网络攻击",
-     "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-     "source": "Reuters",
-     "cat": "tech",
-     "published": "2026-12-21T16:30:38.000Z",
-     "sum": "微软总裁纳德拉指出，人工智能技术的普及正在降低网络攻击的门槛，使得黑客发动攻击变得更加容易。他呼吁科技行业必须开发并推广成本更低的防御手段，以应对日益严峻的网络安全威胁。网络安全防护已成为全球数字化进程中的当务之急。"
-    },
-    "df546ffcb556": {
-     "id": "df546ffcb556",
-     "title": "Microsoft’s Nadella warns AI eases cyberattacks, urges cheaper defences",
-     "zh": "微软总裁纳德拉警告人工智能降低网络攻击门槛",
-     "short": "微软示警AI助长网络攻击",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/microsoft-s-nadella-warns-ai-eases-cyberattacks-urges-cheaper-defences",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-21T05:44:00.000Z",
-     "sum": "微软首席执行官纳德拉发出警告，称人工智能正在降低黑客发起网络攻击的技术门槛。他呼吁科技行业尽快且低成本地为防御方提供先进的人工智能工具，以对抗日益严峻的数字威胁。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/2e267a6a-627e-41c0-8532-2996fc7f5f76-Satya-Nadella-EPA.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "70e02b673f88": {
-     "id": "70e02b673f88",
-     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-     "zh": "微软总裁痛批人工智能实验室制造网络安全危机",
-     "short": "微软批AI实验室制造危机",
-     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-21T21:55:48.000Z"
-    },
-    "5f03ec595a72": {
-     "id": "5f03ec595a72",
-     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
-     "zh": "网络威胁等级攀升，马来西亚强制推行12项网络安全举措",
-     "short": "大马强制12项网络安全",
-     "url": "https://ciosea.economictimes.indiatimes.com/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises/136947445",
-     "source": "ET CIO SEA",
-     "cat": "malaysia",
-     "published": "2026-12-22T16:16:41.000Z",
-     "sum": "随着国家网络威胁等级攀升，马来西亚当局宣布强制实施12项网络安全措施，以加强国家关键基础设施和机构的数字防御体系。",
-     "img": {
-      "src": "https://etimg.etb2bimg.com/thumb/msid-136947445,imgsize-31156,width-1200,height=627,overlay-etciosea,resizemode-75/news/security/malaysia-mandates-12-cybersecurity-measures-as-national-threat-level-rises.jpg",
-      "credit": "ET CIO SEA",
-      "kind": "A"
-     }
-    },
-    "300adda1deb4": {
-     "id": "300adda1deb4",
-     "title": "KWSP had sementara akses i-Akaun, laman web bagi pengguna Malaysia",
-     "zh": "公积金局因网络威胁上升，暂时限制用户访问网络与移动端账户",
-     "short": "公积金局限登录防黑客",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/22/kwsp-had-sementara-akses-i-akaun-laman-web-bagi-pengguna-malaysia",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-22T15:48:32.000Z",
-     "sum": "马来西亚雇员公积金局（EPF）宣布暂时限制用户访问其网站及i-Akaun账户。该机构表示，此举是一项防范性措施，旨在应对日益严峻的网络安全威胁。"
-    },
-    "3fd3c0c7fb4d": {
-     "id": "3fd3c0c7fb4d",
-     "title": "Public urged to tighten cybersecurity as threat level rises",
-     "zh": "网络安全威胁升级，公众受促加强防范",
-     "short": "网络安全威胁升级",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/public-urged-to-tighten-cybersecurity-as-threat-level-rises",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-22T14:23:00.000Z",
-     "sum": "大马通讯及多媒体委员会与国家网络安全机构指出，由于网络攻击日益精密，相关安全威胁级别已从温和调至警戒。当局呼吁公众与各界进一步收紧网络安全防范措施。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/04/2408bcb7-hacker-and-scammer-fmt-180324-1-1.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "125d315ec707": {
-     "id": "125d315ec707",
-     "title": "UOB Kay Hian cyber attack may affect 10,000 more clients; reason for CapitaStar app outage unclear",
-     "zh": "大华银行凯基证券网络攻击或影响万名客户",
-     "short": "大华银行遭遇网攻",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZloyZTdORjdTZl9PUlpsV1l3TVVOWVFnUXRHeFRNSnhWZUVxam54SElTcFkwRVVqOXdWN2ZpTnJ2a1h6Vlo4U3R6X2pfQU9GN1FhbEZUZ29VbWs0bXdMNndGZnkwdHlCeHR4REZhSkhQSDBTdU54aV9iNF9vOS1kZUg5R3gxdHAzbzRwdWM3TFhYY1R6N0tmUVBCTU1oY3ZqanpXYXFrWHVsaDhIdVhmMzhfTVY0VEd3SHZxN1RQc1Nsb1BqVmRPeUl5NkdHZkNJekRhdXBB?oc=5",
-     "source": "联合早报",
-     "cat": "sea",
-     "published": "2026-12-22T14:50:10.000Z"
-    },
-    "c69cd5f5ea0f": {
-     "id": "c69cd5f5ea0f",
-     "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
-     "zh": "美国邮政局遭遇网络安全事件，黑客组织声称负责",
-     "short": "美邮政局遭遇黑客袭击",
-     "url": "https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-21T23:42:38.000Z"
-    },
-    "7c574e29f594": {
-     "id": "7c574e29f594",
-     "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
-     "zh": "兴业银行与马来亚银行面对网络安全威胁报告数码银行服务中断",
-     "short": "大马双银行数码服务中断",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-24T14:31:00.000Z",
-     "sum": "在网络安全威胁升级的背景下，兴业银行和马来亚银行报告了数码银行服务出现中断。各大银行正进一步收紧和提升其网络安全防范措施，以应对频发的网络事件。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/6edc1ec8-rhb-bank-resize-311025.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "0d9887f8c9f7": {
-     "id": "0d9887f8c9f7",
-     "title": "Cyberthreats prompt banks in Malaysia to beef up security",
-     "zh": "网络威胁促使大马银行加强系统安全防护",
-     "short": "大马银行加强网络安全",
-     "url": "https://www.straitstimes.com/asia/se-asia/cyberthreats-prompt-banks-in-malaysia-to-beef-up-security",
-     "source": "The Straits Times",
-     "cat": "malaysia",
-     "published": "2026-12-25T01:30:00.000Z"
-    },
-    "aa6817aabcaf": {
-     "id": "aa6817aabcaf",
-     "title": "Digital disruptions: Here's how Malaysians can get ready for cyberattacks",
-     "zh": "数码中断：大马人如何应对网络攻击风险",
-     "short": "大马网络威胁警报升级",
-     "url": "https://www.malaysiakini.com/news/917106-digital-disruptions-heres-how-malaysians-can-get-ready-for-cyberattacks",
-     "source": "Malaysiakini",
-     "cat": "tech",
-     "published": "2026-12-24T02:02:59.000Z"
-    },
-    "c5dd11cfe308": {
-     "id": "c5dd11cfe308",
-     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-     "zh": "云flare：12月网络攻击求助激增3000%",
-     "short": "AI黑客攻击激增30倍",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-23T16:43:29.000Z",
-     "sum": "网络安全公司Cloudflare报告称，随着AI驱动的黑客工具普及，12月份针对网络攻击求助的呼叫量暴增了3000%。攻击者正利用人工智能加速网络攻击Campaign，并广泛利用被忽视的安全漏洞。"
-    },
-    "dc32d790f8c0": {
-     "id": "dc32d790f8c0",
-     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-     "zh": "加拿大银行在网络攻击警告后缓解取现担忧",
-     "short": "加拿大银行缓解提现担忧",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "finance",
-     "published": "2026-12-24T19:16:27.000Z"
-    }
-   },
-   "name": "全球网络安全与银行攻击威胁",
-   "en": "Global cyber attacks banking security threat",
-   "wiki": "Cyberattack",
-   "cat": "finance",
-   "last": "2026-12-25T03:00:25.326Z",
-   "hidden": false,
-   "short": "全球网络攻击事件",
-   "key": "人工智能驱动的网络攻击波及全球多国",
-   "overview": "近期全球多国政府与企业频繁遭遇人工智能驱动的网络攻击，导致服务中断及数据泄露。微软总裁纳德拉警告攻击门槛已降低，各国及企业正紧急采取防范措施。",
-   "minorText": [],
-   "links": [
-    {
-     "from": "07afc06b-1",
-     "to": "07afc06b-2",
-     "t": "多国官方指出攻击借助了人工智能技术，呼应了微软纳德拉关于人工智能降低攻击门槛的警告。"
-    },
-    {
-     "from": "07afc06b-3",
-     "to": "07afc06b-1",
-     "t": "马来西亚为应对全球范围内的网络威胁，将威胁级别调至警戒并采取防范举措。"
-    }
-   ],
-   "img": null,
-   "heat": {
-    "score": 3,
-    "sources": 8,
-    "stories": 16,
-    "gdelt": null,
-    "wiki": {
-     "title": "Cyberattack",
-     "views": 371,
-     "ratio": 0.8
-    },
-    "at": "2026-12-24T10:23:03.179Z"
+    "at": "2026-12-25T10:24:27.564Z"
    }
   },
   {
@@ -2765,7 +2977,7 @@
     },
     {
      "id": "6fb186ae-7",
-     "t": "佐哈里留任与党内危机",
+     "t": "巫统部长去留与党内危机",
      "ids": [
       "ad31ecffeb5b",
       "e63eb21aae51",
@@ -2779,16 +2991,18 @@
       "23b2252aefdf",
       "e73fac59f641",
       "b674021820f6",
-      "770ecec6f33b"
+      "770ecec6f33b",
+      "797c6e6346a6",
+      "d21920a2a59d"
      ],
      "w": {
-      "short": "巫统辞职与元首谕令",
-      "key": "巫统宣布撤回对安华政府的支持并呈交辞职信，但国家元首谕令所有部长及副部长留任以确保政局稳定。",
-      "title": "国阵退出团结政府风波：巫统呈辞与元首谕令留任引发政坛动荡",
-      "summary": "国阵主席阿末扎希宣布撤回对安华政府的支持，并提交了巫统全数部长与副总长的辞职信。然而，国家元首苏丹易卜拉欣随后谕令所有阁员留任，以维持国家行政与政治稳定。尽管如此，党内对于是否听从元首谕令或遵守党最高理事会决议仍存分歧。",
+      "short": "巫统部长去留风波",
+      "key": "国阵宣布退出团结政府引发巫统部长辞职与政坛震荡",
+      "title": "巫统部长呈辞与国阵退盟引发政坛风暴，元首谕令留任以维持政局稳定",
+      "summary": "国阵宣布撤回对首相安华领导的团结政府的支持，并声称所有巫统部长及副部长已呈交辞职信。不过，国家元首苏丹易卜拉欣随后谕令所有部长及副部长留任政府，以确保国家政局稳定与行政顺利。与此同时，巫统党内对于是否遵从元首谕令或执行党意也出现不同立场与危机。",
       "common": [
        {
-        "t": "国阵宣布撤回对安华政府的支持",
+        "t": "国阵宣布撤回对团结政府的支持并失去信心",
         "src": [
          "Free Malaysia Today",
          "The Edge Malaysia",
@@ -2797,21 +3011,43 @@
         ]
        },
        {
-        "t": "巫统全数部长与副部长已呈交辞职信",
+        "t": "巫统全部七名部长和五名副部长已提交辞职信",
         "src": [
          "Free Malaysia Today",
          "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "国家元首谕令所有部长及副部长留任以维持政治稳定",
+        "src": [
+         "Free Malaysia Today",
+         "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "阿末扎希指控安华试图在未经党同意下撤换其副首相职",
+        "src": [
+         "Free Malaysia Today",
+         "The Edge Malaysia",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "安华表示政府仍拥有足够的国会多数议席维持执政",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
         ]
        }
       ],
       "single": [
        {
-        "t": "安华拥有沙巴和沙捞越盟友的支持，国会多数议席暂时保住",
-        "src": "Al Jazeera"
+        "t": "卡立诺丁透露安华曾多次致电联系并讨论接任副首相职务事宜",
+        "src": "The Straits Times"
        },
        {
-        "t": "卡立诺丁表示安华曾多次致电欲委任其为副首相，但他要求安华先与党主席协商",
-        "src": "The Straits Times"
+        "t": "沙巴与砂拉越的盟友承诺将继续支持安华以保持政权",
+        "src": "Al Jazeera"
        }
       ],
       "views": [
@@ -2822,21 +3058,22 @@
          "The Edge Malaysia",
          "Al Jazeera"
         ],
-        "t": "扎希指控安华试图在未经党同意下撤换其副首相职，此举旨在从内部瓦解巫统。"
+        "t": "国阵撤回支持与撤换副首相的动向，是安华为分裂巫统或意图从内部瓦解政党的手段。"
        },
        {
         "label": "看法 B",
         "src": [
-         "Free Malaysia Today"
+         "Free Malaysia Today",
+         "The Straits Times"
         ],
-        "t": "巫统内部警告，若有领袖违抗党意选择留在内阁，将面临被开除党籍或纪律处分的风险。"
+        "t": "尽管首相及元首希望内阁成员留任，但巫统最高理事会已一致拒绝所有内阁职位并坚决退盟。"
        }
       ],
-      "unknown": "目前尚不确定最终会有多少巫统阁员选择违抗党意跟随元首谕令长期留任。",
+      "unknown": "目前尚不确定最终是否会有巫统部长违抗党意选择留在内阁，以及这会否导致相关党员遭到开除纪律处分。",
       "impact": {
-       "my": "国阵退出及巫统内阁去留风波直接冲击安华团结政府的稳定性，并为未来的大选埋下变数。",
-       "sea": "马来西亚政局的动荡可能引起区域投资者对该国政策连续性的关注。",
-       "world": "事件属于马来西亚内政，对全球影响有限。"
+       "my": "国阵退出及巫统部长的去留引发政治动荡，直接考验安华团结政府的执政合法性与政治稳定性。",
+       "sea": "马来西亚政坛的重大变动可能引发区域投资者对该国政策连续性的关注。",
+       "world": "跨国投资者与国际观察员正密切关注大马政权演变对东南亚政治经济格局的长远影响。"
       },
       "people": [
        "Anwar Ibrahim",
@@ -2847,38 +3084,40 @@
        {
         "id": "ad31ecffeb5b",
         "t": "元首谕令所有部长及副部长留任政府",
-        "says": "国家元首苏丹易卜拉欣谕令所有部长与副部长留任，以确保政治稳定和行政顺利。",
+        "says": "国家元首苏丹易卜拉欣谕令所有部长及副部长留在联邦政府内，以保障政治稳定并确保国家行政顺利进行。",
         "same": [
          "元首谕令留任",
-         "呈辞职信"
+         "政权稳定"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "e63eb21aae51",
         "t": "阿斯拉夫：巫统所有部长及副部长已呈交辞职信",
-        "says": "巫统总秘书阿斯拉夫证实所有12名巫统部长与副部长已依党决议呈交辞职信。",
+        "says": "巫统总秘书阿斯拉夫证实所有巫统阁员已呈辞，并指安华企图分裂巫统的计谋已经失败。",
         "same": [
-         "呈辞职信",
-         "撤回支持"
+         "巫统部长呈辞",
+         "退出政府"
         ],
         "view": "看法 A"
        },
        {
         "id": "812e3ad54f03",
         "t": "大马国防部长卡立宣布将于12月24日辞职",
-        "says": "巫统副主席卡立证实将于12月24日卸任防长，并透露安华此前曾联系探讨其接任副首相职事宜。",
+        "says": "巫统副主席卡立诺丁确认在党的指示下卸任国防部长，并透露安华此前曾致电讨论接任副首相职。",
         "same": [
-         "撤回支持"
+         "巫统退出政府",
+         "辞职信"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "b971d44c7681",
         "t": "留任内阁的巫统领袖面临被开除的风险",
-        "says": "巫统最高理事洛曼警告，任何坚持留在政府内阁的巫统领袖将面临被开除党籍的风险。",
+        "says": "巫统最高理事洛曼警告，任何选择违抗党意继续留在安华内阁的巫统领袖将面临被开除党籍的风险。",
         "same": [
-         "退出团结政府"
+         "面临开除风险",
+         "拒绝内阁职位"
         ],
         "view": "看法 B"
        },
@@ -2886,15 +3125,18 @@
         "id": "398be5d4f4b7",
         "t": "分析师：违抗扎希德意愿的巫统部长或面临开除出党风险",
         "says": "",
-        "same": [],
-        "view": null
+        "same": [
+         "违抗党意开除"
+        ],
+        "view": "看法 B"
        },
        {
         "id": "5f8cf9bce19d",
         "t": "国阵退出后安华政权暂时保住，但未来大选面临严峻考验",
-        "says": "安华在沙巴和沙捞越盟友支持下保住国会多数，但分析认为国阵退出将使未来政局动荡。",
+        "says": "安华在国阵退出后仍获得东马沙砂盟友支持以维持国会多数，但分析人士认为未来政局依然动荡。",
         "same": [
-         "撤回支持"
+         "国阵退出",
+         "维持多数议席"
         ],
         "view": "看法 A"
        },
@@ -2902,22 +3144,26 @@
         "id": "cec3b6f9b41f",
         "t": "佐哈里：若党召开紧急会议，愿解释遵从元首谕令留任立场",
         "says": "",
-        "same": [],
-        "view": null
+        "same": [
+         "遵从元首谕令"
+        ],
+        "view": "看法 B"
        },
        {
         "id": "2b8bb3dd4aa4",
         "t": "佐哈里决定留任部长：我知道自己在做什么",
         "says": "",
-        "same": [],
-        "view": null
+        "same": [
+         "决定留任部长"
+        ],
+        "view": "看法 B"
        }
       ]
      },
-     "loose": true,
-     "sig": "70f9787c",
+     "loose": false,
+     "sig": "db6ad84a",
      "v": 2,
-     "at": "2026-12-25T03:00:30.965Z",
+     "at": "2026-12-25T10:16:35.183Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/1d01a532-sultan-ibrahim-bernama-300626.webp",
       "credit": "Free Malaysia Today",
@@ -2934,25 +3180,30 @@
       "2afbf3369801",
       "ab1bd9be9144",
       "27d82933421c",
-      "797c6e6346a6",
-      "d21920a2a59d",
       "3d2419989731"
      ],
      "w": {
-      "short": "巫统与伊党探讨合作",
-      "key": "国阵撤回对政府支持后，巫统与伊党领袖会面推动合作",
-      "title": "国阵撤回支持后巫统与伊党接触，公正党促巫统重新考虑",
-      "summary": "国阵日前撤回对首相安华领导的团结政府的支持，引发政坛动荡。巫统主席阿末扎希与伊党主席阿都哈迪会面，双方誓言向前看并推动穆斯林团结。与此同时，公正党领袖呼吁巫统重新考虑退府决定，并建议让扎希暂时休假。",
+      "short": "国阵退出政府与巫伊合作",
+      "key": "国阵撤回对政府支持后，巫统与伊党领袖会面推动合作。",
+      "title": "国阵撤回对政府支持后，巫统与伊党领袖会面商讨合作",
+      "summary": "国阵宣布撤回对首相安华领导的政府的支持后，巫统与伊党领袖展开会面，探讨加强两党在国家层面的政治合作。公正党领袖则呼吁巫统重新考虑退府决定，并建议让主席扎希告假以避免党失去权力。",
       "common": [
        {
-        "t": "国阵早前宣布撤回对首相安华的政治支持。",
+        "t": "国阵撤回对首相安华及政府的支持",
         "src": [
          "Malaysiakini",
          "Free Malaysia Today"
         ]
        },
        {
-        "t": "巫统与伊党领袖会面并商讨进一步合作。",
+        "t": "巫统与伊党领袖会面并推动政治合作",
+        "src": [
+         "Malaysiakini",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "扎希因不满失去副首相职而采取行动",
         "src": [
          "Malaysiakini",
          "Free Malaysia Today"
@@ -2961,16 +3212,31 @@
       ],
       "single": [
        {
-        "t": "公正党领袖建议巫统让扎希休假，以避免全党因个人失去副首相职而失势。",
+        "t": "公正党领袖建议巫统让扎希告假，以避免全党失去政府权力",
         "src": "Free Malaysia Today"
        }
       ],
-      "views": [],
-      "unknown": "目前尚不清楚巫统与伊党是否会正式恢复国民共识或签署选举协议。",
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Malaysiakini"
+        ],
+        "t": "伊党领袖认为，人民在州选中的意愿显示基层强烈支持巫伊合作，双方应向前看并落实穆斯林团结议程。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "公正党领袖认为，巫统不应仅因扎希一人失势而牺牲全党在政府中的地位和功能。"
+       }
+      ],
+      "unknown": "目前尚不清楚巫统与伊党是否会正式恢复全民共识或确立选举协议。",
       "impact": {
-       "my": "国阵撤回支持与巫伊靠拢直接冲击马来西亚现有的团结政府政局。",
-       "sea": null,
-       "world": null
+       "my": "国阵撤回支持与巫伊走近将直接动摇马来西亚团结政府的国会优势并引发政局重组。",
+       "sea": "无直接重大影响。",
+       "world": "无直接重大影响。"
       },
       "people": [
        "Ahmad Zahid Hamidi",
@@ -2981,74 +3247,74 @@
        {
         "id": "066b1af1a3b2",
         "t": "国阵退府后，扎希与哈迪誓言向前看、不犯第二次错",
-        "says": "巫统与伊党领袖会面商讨合作，并强调汲取过去历史教训推动穆斯林团结。",
+        "says": "国阵撤回支持后，巫统与伊党领袖会面展现合作意愿，并强调顺应基层民意推动团结。",
         "same": [
-         "巫统与伊党会面",
-         "国阵退府"
+         "巫伊领袖会面",
+         "探讨政治合作"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "e66627e7545e",
         "t": "公正党领袖促巫统重新考虑退出政府决定",
-        "says": "公正党领袖质问是否值得为扎希一人让全党失去政府职能，并建议让扎希暂时休假。",
+        "says": "公正党领袖质疑巫统是否值得为扎希一人失去政权，并建议让扎希告假以留守政府。",
         "same": [
-         "国阵退府"
+         "撤回政府支持",
+         "扎希失去副揆"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "20f9abfa3257",
         "t": "分析：若巫统沦为小伙伴，扎希或被迫让步支持他党领袖任相",
-        "says": "分析政治局势动向。",
-        "same": [],
+        "says": "分析国阵与国盟合作走向。",
+        "same": [
+         "政治合作"
+        ],
         "view": null
        },
        {
         "id": "2afbf3369801",
         "t": "端依布拉欣称国阵退党将加速国盟与国阵之间的合作进程",
-        "says": "探讨国盟与国阵合作进程。",
+        "says": "伊党领袖认为退党有助加速国盟与国阵合作。",
         "same": [
-         "国阵退府"
+         "巫伊合作"
         ],
         "view": null
        },
        {
         "id": "ab1bd9be9144",
         "t": "纳吉布女儿：巫统可顺应时代，但原则绝不妥协",
-        "says": "提及巫统顺应时代与坚守原则。",
-        "same": [],
+        "says": "谈论巫统的发展原则。",
+        "same": [
+         "巫统动荡"
+        ],
         "view": null
        },
        {
         "id": "27d82933421c",
         "t": "国盟署理主席端易布拉欣：国阵退出政府后协商第16届大选更易",
-        "says": "指出退府利于大选协商。",
+        "says": "提及大选协商更便利。",
         "same": [
-         "国阵退府"
+         "选举合作"
         ],
         "view": null
        },
        {
-        "id": "797c6e6346a6",
-        "t": "巫统特别大会成党领导层试金石，区部主席如是说",
-        "says": "特大将考验党内领导层。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "d21920a2a59d",
-        "t": "巫统特别大会将考验党内领导层，区部领袖如是说",
-        "says": "特大将成为领导层试金石。",
-        "same": [],
+        "id": "3d2419989731",
+        "t": "卜艾反驳巫统无反对党DNA之说",
+        "says": "反驳关于巫统反对党身份的言论。",
+        "same": [
+         "巫统立场"
+        ],
         "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "134dbc8c",
+     "loose": false,
+     "sig": "07a47ccb",
      "v": 2,
-     "at": "2026-12-25T03:02:51.078Z",
+     "at": "2026-12-25T10:17:19.365Z",
      "img": {
       "src": "https://s.malaysiakini.com/i/IloalFwYuc0zJYE6DgPU8aVoaMs=/1200x0/filters:strip_exif()/file/attachments/918/image52_339845.png",
       "credit": "Malaysiakini",
@@ -3870,13 +4136,13 @@
    },
    "name": "马来西亚政坛与巫统动荡",
    "en": "Malaysia politics UMNO crisis",
-   "wiki": "United Malays National Organisation",
+   "wiki": "Politics of Malaysia",
    "cat": "malaysia",
    "last": "2026-12-25T03:00:25.325Z",
    "hidden": false,
-   "short": "大马政坛与巫统动荡",
-   "key": "巫统退府引轩然大波，元首谕令阁员留任",
-   "overview": "巫统与国阵宣布撤回对安华团结政府的支持并引发政坛动荡，扎希否认倒阁传闻，国家元首随后谕令全体阁员留任以维持稳定，安华则凭借东马盟友支持保住国会多数。",
+   "short": "马来西亚政坛与巫统动荡",
+   "key": "巫统退出团结政府引动政局，安华政权面临考验",
+   "overview": "马来西亚政坛因巫统宣布退出安华领导的团结政府而陷入动荡，尽管扎希否认倒阁传闻，国家元首随后谕令巫统阁员留任以维稳，安华也凭借沙砂盟友及诚信党支持保持国会多数。",
    "minorText": [
     "哈迪促尽早举行第16届全国大选",
     "哈迪促举行提前大选，称团结政府违背民主规范",
@@ -3889,17 +4155,17 @@
     {
      "from": "6fb186ae-7",
      "to": "6fb186ae-3",
-     "t": "国家元首谕令阁员留任，回应了此前扎希否认倒阁及巫统退府引发的危机。"
+     "t": "巫统部长去留风波中，扎希此前已强烈驳斥倒阁传闻。"
     },
     {
      "from": "6fb186ae-6",
      "to": "6fb186ae-2",
-     "t": "国阵宣布撤回支持后，安华依靠沙巴和砂拉越的支持及国会多数继续稳固政权。"
+     "t": "国阵撤回支持后，安华仍依靠国会多数与东马支持维持政权。"
     },
     {
      "from": "6fb186ae-8",
-     "to": "6fb186ae-7",
-     "t": "巫统退府及提交辞职信引发领导层危机，伊党与巫统会面商讨进一步合作。"
+     "to": "6fb186ae-5",
+     "t": "国阵退出政府后，引发了巫统与伊党探讨合作及后续政治重组。"
     }
    ],
    "img": {
@@ -3913,11 +4179,11 @@
     "stories": 63,
     "gdelt": null,
     "wiki": {
-     "title": "United Malays National Organisation",
-     "views": 337,
+     "title": "Politics of Malaysia",
+     "views": 131,
      "ratio": 1.1
     },
-    "at": "2026-12-25T03:08:54.240Z"
+    "at": "2026-12-25T10:25:32.977Z"
    }
   },
   {
@@ -5422,13 +5688,15 @@
     },
     {
      "id": "70789a2f-15",
-     "t": "多方对美国半导体出口限制的反应",
+     "t": "美国芯片限制与法案签署",
      "ids": [
       "093fbce3f1c1",
       "e5d28f33abb3",
       "5dee6f1dc3c6",
       "b310b43b3941",
-      "61002b52229d"
+      "61002b52229d",
+      "09cad9710d22",
+      "644173531a5f"
      ],
      "w": {
       "short": "美芯片管制与影响",
@@ -5641,7 +5909,7 @@
     },
     {
      "id": "70789a2f-18",
-     "t": "美中同意将贸易休战期延长",
+     "t": "美中同意延长贸易休战六个月",
      "ids": [
       "7a4478e98a2e",
       "696973854112",
@@ -5795,14 +6063,6 @@
      "ids": [
       "0ad257c7e0bf",
       "f5cc8e7eef3d"
-     ]
-    },
-    {
-     "id": "70789a2f-20",
-     "t": "美国限制中国获取AI芯片法案",
-     "ids": [
-      "09cad9710d22",
-      "644173531a5f"
      ]
     }
    ],
@@ -6849,9 +7109,9 @@
      "sum": "美国方面表示将签署重磅芯片法案，以加强本土半导体产业发展。中国对此表态强烈，誓言采取坚决反制措施维护自身权益。"
     }
    },
-   "name": "美中芯片战与贸易战",
-   "en": "US China chip trade war",
-   "wiki": "United States-China trade war",
+   "name": "美中芯片战与贸易休战延长",
+   "en": "US China chip war trade truce",
+   "wiki": "China–United States trade war",
    "cat": "tech",
    "last": "2026-12-25T03:00:25.325Z",
    "hidden": false,
@@ -6890,8 +7150,12 @@
     "sources": 29,
     "stories": 84,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-25T03:09:44.812Z"
+    "wiki": {
+     "title": "China–United States trade war",
+     "views": 376,
+     "ratio": 1.5
+    },
+    "at": "2026-12-25T10:25:51.194Z"
    }
   },
   {
@@ -7273,7 +7537,7 @@
     },
     {
      "id": "2984bda9-4",
-     "t": "圣诞停火协议生效与各方反应",
+     "t": "圣诞停火协议生效与乌俄空袭",
      "ids": [
       "a9cc4a860bd0",
       "7e95f34deb94",
@@ -7454,14 +7718,159 @@
     },
     {
      "id": "2984bda9-6",
-     "t": "马斯克证实星链在乌克兰降速",
+     "t": "乌克兰前线与星链降速争议",
      "ids": [
       "eeae4b191d54",
       "c777b28070ed",
       "a2be356e1eea",
       "8d49d68931af",
       "8d012382775b"
-     ]
+     ],
+     "w": {
+      "short": "星链承认限制乌军网速",
+      "key": "星链限制乌克兰无人机网速",
+      "title": "SpaceX承认对乌克兰星链实施降速 归咎乌方违规用于无人机作战",
+      "summary": "马斯克旗下的太空探索技术公司（SpaceX）承认在10月对乌克兰的卫星网络服务实施了速度限制，理由是乌方未经授权将网络广泛用于无人机作战，违反了合同条款。乌克兰方面则表示限制措施实施前未收到任何预警，导致拦截无人机等前线军事行动受阻。双方目前对于合同是否允许低速空中设备使用该网络各执一词。",
+      "common": [
+       {
+        "t": "SpaceX承认在10月份限制了乌克兰的卫星网络连接速度。",
+        "src": [
+         "BBC World",
+         "The Verge",
+         "CNA Business",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "SpaceX指责乌克兰违约将该网络服务用于无人机军事行动。",
+        "src": [
+         "BBC World",
+         "The Verge",
+         "CNA Business",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "乌克兰与美国空军达成的协议中涉及约3500条用于乌克兰的星盾漫游线路。",
+        "src": [
+         "BBC World",
+         "The Verge",
+         "CNA Business",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "乌克兰方面表示降速发生前未获预先通知，且恰逢俄罗斯空袭显著升级。",
+        "src": [
+         "BBC World",
+         "The Verge"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "乌克兰总统泽连斯基表示网络限速使得乌方拦截无人机无法跟上俄罗斯的沙赫德无人机。",
+        "src": "BBC World"
+       },
+       {
+        "t": "SpaceX指责乌方除了专用线路外，还在零售购买的商业版星链Mini终端上进行军事行动。",
+        "src": "The Verge"
+       },
+       {
+        "t": "美国民主党议员计划在1月掌控国会两院后就乌克兰网络受阻一事展开调查。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC World",
+         "The Verge",
+         "CNA Business",
+         "Al Jazeera"
+        ],
+        "t": "SpaceX认为网络服务仅限陆地和海上和平或特定用途，乌克兰违约用于无人机作战故采取限速手段。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World",
+         "The Verge",
+         "Al Jazeera"
+        ],
+        "t": "乌克兰方面认为涉及低速空中平台的用途已纳入现有合同允许范围，限速毫无预警且严重阻碍军事防御。"
+       }
+      ],
+      "unknown": "美国国防部与空军尚未公开证实限速决定是否符合双方合约规定，且此前SpaceX与白宫对谁下达降速指令说法不一。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "凸显私人商业卫星与通信技术在现代战争中的主导地位与潜在风险，引发全球对国防通信过度依赖私营企业的担忧。"
+      },
+      "people": [
+       "Elon Musk",
+       "Volodymyr Zelenskyy"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "eeae4b191d54",
+        "t": "马斯克旗下星链承认在乌克兰限制无人机军事使用",
+        "says": "SpaceX承认因乌克兰违规将网络用于无人机而对其限速，泽连斯基称此举严重影响拦截俄军无人机。",
+        "same": [
+         "承认10月限速",
+         "指控违规作战",
+         "涉3500条线",
+         "俄空袭加剧时"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "c777b28070ed",
+        "t": "太空探索技术公司承认在乌克兰故意放慢星链网速",
+        "says": "SpaceX称美国空军合同明确排除军机使用，但乌方大规模违规，因此针对高速设备设定了速度上限。",
+        "same": [
+         "承认10月限速",
+         "指控违规作战",
+         "涉3500条线",
+         "俄空袭加剧时"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "a2be356e1eea",
+        "t": "SpaceX称因乌克兰未经授权使用无人机而放慢星链速度",
+        "says": "SpaceX首次公开证实限速决定，而美国国会民主党人正准备就乌克兰网络受干扰事件展开调查。",
+        "same": [
+         "承认10月限速",
+         "指控违规作战",
+         "涉3500条线"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "8d012382775b",
+        "t": "马斯克证实乌克兰星链降速，指基辅违反合同",
+        "says": "SpaceX强调星链仅供民用与和平目的，并指责乌军擅自利用零售端商业设备执行前线作战任务。",
+        "same": [
+         "承认10月限速",
+         "指控违规作战",
+         "涉3500条线"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "baef11c5",
+     "v": 2,
+     "at": "2026-12-25T10:20:54.762Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -7900,15 +8309,15 @@
      }
     }
    },
-   "name": "SpaceX星链在乌克兰限速",
-   "en": "SpaceX Starlink speed limit Ukraine",
-   "wiki": "Starlink",
-   "cat": "tech",
+   "name": "俄乌战争与圣诞停火",
+   "en": "Russia Ukraine Christmas ceasefire",
+   "wiki": "Russian invasion of Ukraine",
+   "cat": "world",
    "last": "2026-12-25T03:00:25.325Z",
    "hidden": false,
-   "short": "俄乌节日停火生效",
-   "key": "美斡旋圣诞停火生效，俄乌战事持续交织",
-   "overview": "特朗普敦促乌克兰推进和平谈判，俄乌在经历圣诞前夕的大规模空袭与轰炸后，美国斡旋的临时停火协议正式生效，各方对长期和平前景持谨慎态度。",
+   "short": "俄乌战争与圣诞停火",
+   "key": "节日停火协议正式生效，多方呼吁延长",
+   "overview": "在美国斡旋下，俄乌节日停火协议在经历前夕的大规模空袭后正式生效；与此同时，特朗普敦促泽连斯基与普京达成和平协议，基辅市民在艰难环境中庆祝圣诞，而星链限速争议也引发关注。",
    "minorText": [
     "基辅市中心汽车爆炸案造成四死一伤，警方展开调查",
     "乌克兰在战场上反击，同时承受俄军空袭重压",
@@ -7919,12 +8328,12 @@
     {
      "from": "2984bda9-3",
      "to": "2984bda9-4",
-     "t": "俄罗斯在圣诞停火协议生效前夕对乌克兰发动了密集空袭。"
+     "t": "3报道了停火前夕的猛烈空袭，4则提及停火协议在经历这些空袭后正式生效。"
     },
     {
-     "from": "2984bda9-4",
-     "to": "2984bda9-1",
-     "t": "美国斡旋停火并探讨其作为结束战争一步的可能性。"
+     "from": "2984bda9-2",
+     "to": "2984bda9-3",
+     "t": "2报道了战地圣诞与俄军空袭，3详细说明了停火前夕空袭导致的破坏与伤亡。"
     }
    ],
    "img": {
@@ -7938,11 +8347,11 @@
     "stories": 38,
     "gdelt": null,
     "wiki": {
-     "title": "Starlink",
-     "views": 2197,
-     "ratio": 1.4
+     "title": "Russian invasion of Ukraine",
+     "views": 822,
+     "ratio": 0.9
     },
-    "at": "2026-12-25T03:10:37.179Z"
+    "at": "2026-12-25T10:26:41.212Z"
    }
   },
   {
@@ -33000,5 +33409,5 @@
    }
   }
  ],
- "updated": "2026-12-25T03:10:53.685Z"
+ "updated": "2026-12-25T10:26:41.212Z"
 }
