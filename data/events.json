@@ -480,16 +480,19 @@
     "kind": "A"
    },
    "heat": {
-    "score": 4,
+    "score": 5,
     "sources": 8,
     "stories": 14,
-    "gdelt": null,
+    "gdelt": {
+     "ratio": 5,
+     "share": 0.1332
+    },
     "wiki": {
      "title": "Sheikh Hasina",
      "views": 10304,
      "ratio": 3.3
     },
-    "at": "2026-12-27T19:40:27.363Z"
+    "at": "2026-12-27T23:44:47.028Z"
    }
   },
   {
@@ -2182,7 +2185,82 @@
      "ids": [
       "de1d91a59eae",
       "b6cc761dcc18"
-     ]
+     ],
+     "w": {
+      "short": "沙巴主权不容置疑",
+      "key": "马来西亚坚决拒绝菲律宾对沙巴的无理声索并加强安保",
+      "title": "马方反击菲律宾沙巴声索：地位早已尘埃落定、东海岸安保升级",
+      "summary": "针对菲律宾外交部重提对沙巴部分地区的主权声索，马来西亚外交部与沙巴首长严词拒绝，强调沙巴地位早已确定且不容协商。大马武装部队已提高警惕，加强沙巴东海岸及海上边界的安全戒备。",
+      "common": [
+       {
+        "t": "菲律宾重提沙巴主权声索",
+        "src": [
+         "CNA Asia",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "大马拒绝菲方无理声索",
+        "src": [
+         "CNA Asia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "大马武装部队总长表示将密切监控潜在挑衅与越境行为",
+        "src": "CNA Asia"
+       },
+       {
+        "t": "沙巴首长指出沙巴人民在六十多年前已通过自决权决定加入马来西亚",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "坚定捍卫沙巴领土主权与国家安全。",
+       "sea": "引发马菲两国的领土主权争议与外交交锋。",
+       "world": null
+      },
+      "people": [
+       "Malek Razak Sulaiman",
+       "Hajiji Noor"
+      ],
+      "photo": "naval patrol boat",
+      "per": [
+       {
+        "id": "de1d91a59eae",
+        "t": "针对菲律宾重提主权声索，大马加强沙巴海域安保",
+        "says": "大马武装部队正密切监控潜在挑衅与越境行为，并强调沙巴主权不容协商。",
+        "same": [
+         "重提声索",
+         "拒绝声索"
+        ],
+        "view": null
+       },
+       {
+        "id": "b6cc761dcc18",
+        "t": "哈芝芝：马尼拉对沙巴重复声索毫无意义",
+        "says": "沙巴首长批评马尼拉的声索毫无建设性，并重申沙巴的地位早已尘埃落定。",
+        "same": [
+         "重提声索",
+         "拒绝声索"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "d53590c4",
+     "v": 2,
+     "at": "2026-12-27T23:43:07.196Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--TF20yr6U--/c_crop,h_883,w_1569,x_13,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2024/09/10/FDZ_9362.jpg?itok=nHVWSXNp",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -3247,37 +3325,27 @@
    "cat": "malaysia",
    "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
-   "short": "马来西亚政局风云",
-   "key": "国阵撤回支持再反转，安华政权现稳固",
-   "overview": "马来西亚政坛经历剧烈震荡，国阵一度宣布退出安华领导的团结政府并引发内阁辞职风波，随后在国家元首谕令与各方斡旋下，国阵决定重回政府原职，安华政权暂时恢复稳定。",
+   "short": "马来西亚政局与大选动向",
+   "key": "国阵撤回支持再重回政府，安华政权历经风波后维持稳定",
+   "overview": "国阵与巫统经历撤回对安华政府支持、阁员辞职及元首谕令留任风波后，最终宣布重回团结政府。同时，各政党正积极为未来大选布局，而全国关卡系统故障与沙巴主权问题也引发社会关注。",
    "minorText": [
-    "伊党促尽早举行第16届全国大选",
-    "伊党促举行提前大选，称团结政府违背民主规范",
+    "哈迪促尽早举行第16届全国大选",
+    "哈迪促举行提前大选，称团结政府违背民主规范",
     "国盟将优先解决自身第16届大选议席分配",
-    "诚信党青年团促伊党主席举行闪电大选",
+    "诚信团青年团促伊党主席举行闪电大选",
     "国盟要求土团党就支持安华及希盟作解释",
     "国盟向土团党发出两周通知，要求解释违背联盟精神的行为"
    ],
    "links": [
     {
      "from": "6fb186ae-7",
-     "to": "6fb186ae-13",
-     "t": "国阵原宣布部长呈辞，后在晋见元首并经调整后决定重回政府担任原职"
+     "to": "6fb186ae-10",
+     "t": "国阵部长呈辞后，国家元首谕令所有阁员留任以维持政局稳定"
     },
     {
-     "from": "6fb186ae-6",
+     "from": "6fb186ae-13",
      "to": "6fb186ae-7",
-     "t": "国阵撤回对安华政府的支持并导致内阁辞职风波"
-    },
-    {
-     "from": "6fb186ae-10",
-     "to": "6fb186ae-13",
-     "t": "国家元首下令阁员留任及后续国阵重回政府的决定"
-    },
-    {
-     "from": "6fb186ae-8",
-     "to": "6fb186ae-11",
-     "t": "巫统与伊党领袖会面探讨合作与未来动向"
+     "t": "扎希德宣布国阵在晋见元首后将重回团结政府并保留原职"
     }
    ],
    "img": {
@@ -3289,16 +3357,13 @@
     "score": 4,
     "sources": 17,
     "stories": 94,
-    "gdelt": {
-     "ratio": 1,
-     "share": 0.0082
-    },
+    "gdelt": null,
     "wiki": {
      "title": "Politics of Malaysia",
      "views": 63,
      "ratio": 0.5
     },
-    "at": "2026-12-27T19:40:49.458Z"
+    "at": "2026-12-27T23:45:20.561Z"
    }
   },
   {
@@ -5201,7 +5266,7 @@
      "views": 2,
      "ratio": 1
     },
-    "at": "2026-12-27T19:41:40.337Z"
+    "at": "2026-12-27T23:46:10.134Z"
    }
   },
   {
@@ -6723,7 +6788,73 @@
       "470822877bd7",
       "0eb32cd8f3a7",
       "83cd70de3548"
-     ]
+     ],
+     "w": {
+      "short": "伊拉克民兵袭击美军基地",
+      "key": "伊拉克真主党旅声称对科威特美军基地袭击负责",
+      "title": "伊拉克真主党旅声称袭击科威特美军基地以报复美军",
+      "summary": "伊拉克武装组织真主党旅声称对科威特的美军基地发动无人机袭击，以此报复早前造成指挥官及伊朗人死亡的袭击。科威特外交部对此类来自伊拉克领土的袭击予以强烈谴责，指其威胁地区安全与稳定。",
+      "common": [
+       {
+        "t": "伊拉克武装组织声称对科威特美军基地袭击负责。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "科威特外交部谴责来自伊拉克领土的武装袭击并警告其威胁区域安全。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势再度紧张，美军基地与周边国家安全面临威胁。"
+      },
+      "people": [],
+      "photo": "military base",
+      "per": [
+       {
+        "id": "470822877bd7",
+        "t": "伊拉克亲伊朗民兵声称袭击科威特美军基地",
+        "says": "报道了伊拉克亲伊朗民兵声称袭击科威特美军基地的事宜。",
+        "same": [
+         "袭击美军基地"
+        ],
+        "view": null
+       },
+       {
+        "id": "0eb32cd8f3a7",
+        "t": "伊拉克真主党旅声称对科威特袭击事件负责",
+        "says": "伊拉克真主党旅承认对科威特的美军基地发动袭击，科威特外交部对此表示谴责。",
+        "same": [
+         "袭击美军基地"
+        ],
+        "view": null
+       },
+       {
+        "id": "83cd70de3548",
+        "t": "伊拉克代表团访伊拉克讨论油轮袭击与武装组织",
+        "says": "报道了相关代表团讨论油轮袭击与武装组织的相关议题。",
+        "same": null,
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "f3fb7d73",
+     "v": 2,
+     "at": "2026-12-27T23:42:39.191Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/cc9aa689-afp-a6ee6t6-kuwait-airport.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -7682,7 +7813,7 @@
      "views": 362,
      "ratio": 1.5
     },
-    "at": "2026-12-27T19:42:29.695Z"
+    "at": "2026-12-27T23:46:58.597Z"
    }
   },
   {
@@ -7919,6 +8050,14 @@
     "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
     "credit": "Malay Mail",
     "kind": "A"
+   },
+   "heat": {
+    "score": 1,
+    "sources": 3,
+    "stories": 8,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-27T23:47:47.658Z"
    }
   },
   {
@@ -7931,7 +8070,107 @@
      "ids": [
       "3fb73f1a1f93",
       "666f666d4667"
-     ]
+     ],
+     "w": {
+      "short": "尼日利亚圣诞踩踏19死",
+      "key": "尼日利亚慈善活动传发米引发踩踏造成19人死亡",
+      "title": "尼日利亚圣诞慈善活动发生严重踩踏事故致19死",
+      "summary": "尼日利亚南部卡拉巴尔因流传将派发圣诞大米的消息，吸引大批民众聚集，最终引发严重踩踏事故。事故造成至少19人死亡及12人受伤，死者包括多名女性和儿童。当地警方正对事件展开调查，人权组织则呼吁关注贫困与粮食危机。",
+      "common": [
+       {
+        "t": "尼日利亚南部城市卡拉巴尔发生踩踏事故。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "事故造成至少19人死亡及12人受伤。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "死者当中包括15名女性和数名男性及儿童。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "起因是流传将分发圣诞大米的信息导致大批民众聚集。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "警方已派员到场控制并驱散人群，目前仍在调查具体起因。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "警方正对一名曾在往年组织圣诞派发活动的参议员进行盘问。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "国际特赦组织尼日利亚分部呼吁当局彻查踩踏事件，并批评政府未能优先解决严重的贫困和粮食不安全问题。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "警方尚未最终确定踩踏事故的具体导火线，以及涉事参议员今年是否确实计划了派发活动。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Bola Tinubu",
+       "Asuquo Ekpenyong"
+      ],
+      "photo": "crowd stampede",
+      "per": [
+       {
+        "id": "3fb73f1a1f93",
+        "t": "尼日利亚圣诞派米引发踩踏事故致19死",
+        "says": "尼日利亚南部卡拉巴尔因虚假派米信息引发踩踏，造成19死12伤，警方正盘问相关参议员。",
+        "same": [
+         "卡拉巴尔踩踏事故",
+         "造成19死12伤",
+         "流传派米信息聚集",
+         "警方展开调查"
+        ],
+        "view": null
+       },
+       {
+        "id": "666f666d4667",
+        "t": "尼日利亚圣诞慈善活动发生踩踏事件致19死",
+        "says": "慈善活动前夕发生踩踏致19死12伤，国际特赦组织敦促调查并直指政府未能妥善应对粮食危机。",
+        "same": [
+         "卡拉巴尔踩踏事故",
+         "造成19死12伤",
+         "流传派米信息聚集",
+         "警方展开调查"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "474cf249",
+     "v": 2,
+     "at": "2026-12-27T23:43:21.431Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2019/04/Nigeria-Police-Polis-Reuters-260419.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
     },
     {
      "id": "05299299-2",
@@ -8099,12 +8338,16 @@
    "cat": "world",
    "last": "2026-12-27T07:01:26.439Z",
    "hidden": false,
-   "short": "乍得边境恐袭",
-   "key": "博科圣地袭击致乍得56名士兵死亡",
-   "overview": "恐怖组织博科圣地在乍得边境地区发动袭击，造成56名士兵丧生及多人受伤，乍得军方表示已击毙大量武装分子并承诺继续清剿。",
+   "short": "尼日利亚踩踏与乍得反恐",
+   "key": "尼日利亚踩踏19死，乍得击毙反恐武装",
+   "overview": "尼日利亚卡拉巴尔因虚假派米传言引发圣诞踩踏事故，造成19死12伤；同时，乍得边境遭遇博科圣地袭击致56名士兵丧生，军方随后展开清剿。",
    "minorText": [],
    "links": [],
-   "img": null,
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2019/04/Nigeria-Police-Polis-Reuters-260419.jpg",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
    "heat": {
     "score": 3,
     "sources": 6,
@@ -8115,7 +8358,7 @@
      "views": 6161,
      "ratio": 7
     },
-    "at": "2026-12-27T19:43:17.681Z"
+    "at": "2026-12-27T23:48:04.128Z"
    }
   },
   {
@@ -8886,7 +9129,91 @@
       "ce49a1f8bd8a",
       "2d0ba32999aa",
       "86bba5158014"
-     ]
+     ],
+     "w": {
+      "short": "中美芯片战升级",
+      "key": "中国誓言对美国新芯片管制采取反制并警告供应链混乱。",
+      "title": "中国誓言反制美国芯片管制 警告将引发全球供应链混乱",
+      "summary": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制，中国商务部与外交部对此表示强烈反对并誓言采取反制措施。中国警告称，此举将对全球生产与供应链造成严重混乱。同时，消息指出北京正考虑扩大稀土出口限制以应对美国的科技打压。",
+      "common": [
+       {
+        "t": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera",
+         "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "中国警告新出口管制法案将导致全球供应链混乱。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "中国正在考虑实施广泛的稀土出口限制，包括可能的彻底禁令作为反制。",
+        "src": "The Edge Malaysia"
+       },
+       {
+        "t": "新管制法案旨在堵住漏洞，禁止中国企业通过海外数据中心远程使用美国计算能力。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定北京是否已决定实施稀土等反制措施，以及具体哪些市场会成为目标。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中美芯片战升级及中国潜在的稀土限制，恐将进一步冲击全球半导体供应链与相关制造产业。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jensen Huang"
+      ],
+      "photo": "semiconductor chip",
+      "per": [
+       {
+        "id": "ce49a1f8bd8a",
+        "t": "中国誓言对美国芯片出口管制采取反制措施",
+        "says": "中国誓言对美国即将签署的芯片限制法案采取反制措施，并警告此举将导致全球供应链混乱。",
+        "same": [
+         "采取反制措施",
+         "供应链混乱"
+        ],
+        "view": null
+       },
+       {
+        "id": "2d0ba32999aa",
+        "t": "中国警告美国：出口管制法案恐致供应链混乱",
+        "says": "中国警告美国新的出口管制法案若签署成法，将给国际工业和供应链带来巨大震荡与混乱。",
+        "same": [
+         "供应链混乱"
+        ],
+        "view": null
+       },
+       {
+        "id": "86bba5158014",
+        "t": "消息称中国正考虑扩大稀土出口限制以应对美国芯片法案",
+        "says": "知情人士透露，中国正考虑实施广泛的稀土出口限制作为反制，以应对美国旨在限制先进人工智能芯片获取的法案。",
+        "same": [
+         "美国芯片法案"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "13ea153d",
+     "v": 2,
+     "at": "2026-12-27T23:42:55.591Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/d6d39464-us-china-chip.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
     },
     {
      "id": "727f8669-8",
@@ -8894,7 +9221,90 @@
      "ids": [
       "152434edb32d",
       "3fb98112b486"
-     ]
+     ],
+     "w": {
+      "short": "美中贸易休战支撑股市",
+      "key": "美中延长贸易休战提振全球股市上涨",
+      "title": "美中贸易休战与油价走软带动全球股市上涨",
+      "summary": "美中两国延长贸易休战期，加上油价走软，带动全球股市在假期前夕上涨。尽管美国收紧人工智能芯片出口管制的立法引发关注，美中仍维持沟通以避免全面贸易战。市场情绪因此受到鼓舞，表现普遍向好。",
+      "common": [
+       {
+        "t": "美中贸易休战及相关互动备受国际瞩目。",
+        "src": [
+         "Free Malaysia Today",
+         "South China Morning Post"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "华尔街股市在平安夜交投清淡中收高，道琼斯指数上涨0.9%。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "分析探讨在美中领导人任期最后阶段如何管控双边分歧并寻求合作空间。",
+        "src": "South China Morning Post"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "贸易休战延长与油价下跌有效提振了市场情绪，带动全球主要股市上涨。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "South China Morning Post"
+        ],
+        "t": "两国领导人任期最后阶段的互动与博弈直接牵动全球经济神经。"
+       }
+      ],
+      "unknown": "目前尚不确定美国收紧芯片出口管制法案的后续全面影响及美中关系的长期走向。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美中贸易休战与政策动向直接牵动全球经济神经，并带动国际股市与市场情绪波动。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jensen Huang",
+       "Gadi Eisenkot"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "152434edb32d",
+        "t": "美中达成贸易休战且油价走软，股市上涨",
+        "says": "美中延长贸易休战期提振了市场情绪，带动全球股市在假期前夕上涨，抵消了芯片出口管制带来的担忧。",
+        "same": [
+         "贸易休战",
+         "股市上涨"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "3fb98112b486",
+        "t": "美中元首任期最后两年，双方能为彼此做些什么？",
+        "says": "分析探讨了两国在领导人任期最后阶段如何管控双边分歧并寻求合作空间，其互动备受国际瞩目。",
+        "same": [
+         "美中互动"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "c1f6a57a",
+     "v": 2,
+     "at": "2026-12-27T23:43:34.239Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
     },
     {
      "id": "727f8669-9",
@@ -8902,7 +9312,64 @@
      "ids": [
       "291fcbe169a8",
       "e0ec82876ec0"
-     ]
+     ],
+     "w": {
+      "short": "SK海力士量产HBM4E",
+      "key": "SK海力士开始量产新一代HBM4E芯片",
+      "title": "SK海力士抢先量产HBM4E芯片 加剧与三星竞争",
+      "summary": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固其在人工智能数据中心关键组件的供应地位。此举正值该公司面临来自三星电子日益激烈的竞争之际。行业分析指出，这批产品目前主要用于向全球多家客户提供商业样品，实际大规模出货仍取决于后续平台的时间安排。",
+      "common": [],
+      "single": [
+       {
+        "t": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固人工智能数据中心关键组件的供应。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "SK海力士面临来自三星电子日益激烈的竞争，三星的出货量预计将在明年与SK海力士不相上下。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "新一代HBM4E芯片采用更先进的第六代10纳米级动态随机存取内存技术，提供更大的内存容量。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "SK海力士量产新一代HBM4E芯片，进一步加剧了全球人工智能芯片供应链的竞争态势。"
+      },
+      "people": [
+       "Justin Kim"
+      ],
+      "photo": "semiconductor microchip",
+      "per": [
+       {
+        "id": "291fcbe169a8",
+        "t": "联合早报：芯片产业发展与地缘政治动态",
+        "says": "相关地缘政治动态与芯片产业发展受到关注。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "e0ec82876ec0",
+        "t": "SK海力士开始量产HBM4E芯片，与三星竞争加剧",
+        "says": "SK海力士宣布量产新一代HBM4E芯片，以应对来自三星电子的激烈竞争并满足人工智能市场需求。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "bfdd1b36",
+     "v": 2,
+     "at": "2026-12-27T23:43:50.977Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HP_1820-0250.jpg/960px-HP_1820-0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mister rf · Wikimedia Commons · CC BY-SA 4.0",
+      "kind": "B"
+     }
     }
    ],
    "minor": [
@@ -9384,24 +9851,23 @@
    "cat": "tech",
    "last": "2026-12-27T07:01:26.438Z",
    "hidden": false,
-   "short": "美中芯片战与贸易休战",
-   "key": "美国收紧芯片限制，美中延长贸易休战期",
-   "overview": "美国国会通过法案收紧对华人工智能芯片出口管制，中国表示将坚决反制；与此同时，美中两国宣布将贸易休战协议延长六个月，叠加通胀与美联储加息预期，令全球金融市场出现波动。",
+   "short": "美中芯片战与贸易反制",
+   "key": "美国收紧对华人工智能芯片管制，中国誓言采取反制措施",
+   "overview": "美国国会通过法案严格限制中国获取人工智能芯片与制造设备，引发中国强烈反对并警告将扰乱全球供应链；同时，美中宣布延长贸易休战期，令全球股市在假期前夕普遍走高。",
    "minorText": [
     "房贷利率飙升致美国新屋销量跌至四年新低",
-    "联合早报：芯片产业发展与地缘政治动态",
     "中美关系最新动态与发展"
    ],
    "links": [
     {
      "from": "727f8669-6",
-     "to": "727f8669-5",
-     "t": "美国推动人工智能芯片限制法案的同时，美中宣布将贸易休战期延长六个月以提振市场情绪。"
+     "to": "727f8669-7",
+     "t": "美国收紧芯片出口管制，中国誓言反制并警告供应链混乱"
     },
     {
-     "from": "727f8669-1",
-     "to": "727f8669-2",
-     "t": "美国通胀数据支撑美联储加息预期，进而引发全球股市与金价的大幅波动。"
+     "from": "727f8669-8",
+     "to": "727f8669-6",
+     "t": "美中延长贸易休战期抵消了部分芯片出口管制带来的担忧"
     }
    ],
    "img": {
@@ -40066,5 +40532,5 @@
    }
   }
  ],
- "updated": "2026-12-27T19:44:05.013Z"
+ "updated": "2026-12-27T23:48:04.128Z"
 }
