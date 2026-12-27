@@ -161,81 +161,74 @@
     },
     {
      "id": "57dbc409-2",
-     "t": "哈西娜无视风险计划回国面临逮捕",
+     "t": "边境城镇与国内对立示威动荡",
      "ids": [
       "f956287b1661",
       "a7cf60ff6a4e",
       "0e1456cab5c4",
       "4d9d48ef0f7f",
       "ed42235109f6",
-      "3c64ab7aaa80"
+      "3c64ab7aaa80",
+      "6931c4df3f2a"
      ],
      "w": {
-      "short": "哈西娜拟回国面临逮捕",
-      "key": "孟加拉前总理哈西娜无视死刑判决与逮捕风险计划回国，引发国内严重动荡与安保升级。",
-      "title": "孟加拉前总理哈西娜无视风险计划回国，面临逮捕与国内动荡",
-      "summary": "孟加拉遭罢免前总理哈西娜计划从印度流亡地回国，虽然她面临因2024年镇压抗议活动被缺席判处的死刑及入境即被捕的警告，但她表现坚定。此计划导致孟加拉国边境与多地爆发示威抗议、道路封锁及暴力冲突，当局已全面收紧安保并部署警力准备应对。",
+      "short": "哈西娜计划回国引动荡",
+      "key": "孟加拉前总理哈西娜计划回国，引发国内边境动荡与安保升级。",
+      "title": "孟加拉前总理哈西娜计划回国引发边境动荡与严密戒备",
+      "summary": "孟加拉国遭罢免并被判处死刑的前总理哈西娜计划从印度回国，导致国内局势高度紧张。支持者与反对者爆发冲突，多地道路被封锁并发生纵火事件。当局已在边境和机场大幅增兵并严阵以待，警告她一旦入境将面临立即逮捕。",
       "common": [
        {
-        "t": "哈西娜计划从印度回国面临逮捕风险",
+        "t": "哈西娜计划从印度回国",
         "src": [
          "Free Malaysia Today",
+         "BBC World",
          "The Straits Times",
          "France 24"
         ]
        },
        {
-        "t": "哈西娜因2024年镇压抗议被缺席判处死刑",
+        "t": "她因2024年镇压抗议被缺席判处死刑",
         "src": [
          "Free Malaysia Today",
          "BBC World",
-         "The Straits Times"
+         "The Straits Times",
+         "France 24"
+        ]
+       },
+       {
+        "t": "当局在边境及相关地区加强安保并严阵以待",
+        "src": [
+         "Free Malaysia Today",
+         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "支持者封锁道路并发生纵火冲突，多地交通受阻",
+        "t": "总检察长警告哈西娜若入境将被立即逮捕",
+        "src": "The Straits Times"
+       },
+       {
+        "t": "支持者封锁道路导致南部多区交通中断并发生暴力冲突",
         "src": "BBC World"
-       },
-       {
-        "t": "当局在机场及边境部署特警、监狱车并收紧安保",
-        "src": "Free Malaysia Today"
        }
       ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "The Straits Times"
-        ],
-        "t": "总检察长指出哈西娜属于涉嫌反人类罪的逃犯，一旦入境将依法被立即逮捕并送往达卡。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "BBC World",
-         "The Straits Times"
-        ],
-        "t": "哈西娜本人拒绝承认指控，发表声明称死刑令无法吓退她，并表示没有任何力量能将她与人民分开。"
-       }
-      ],
-      "unknown": null,
+      "views": [],
+      "unknown": "目前尚不清楚哈西娜最终能否成功突破边境入境孟加拉国。",
       "impact": {
        "my": null,
        "sea": null,
        "world": null
       },
       "people": [
-       "Sheikh Hasina",
-       "Aminul Islam"
+       "Sheikh Hasina"
       ],
-      "photo": "police checkpoint",
+      "photo": null,
       "per": [
        {
         "id": "f956287b1661",
         "t": "孟加拉国汽车遭纵火，迎接被罢免的前总理哈西娜回归",
-        "says": "孟加拉国汽车遭纵火，迎接被罢免的前总理哈西娜回归",
+        "says": "孟加拉国发生汽车遭纵火事件，迎接被罢免的前总理哈西娜回归。",
         "same": [
          "哈西娜回归"
         ],
@@ -244,56 +237,69 @@
        {
         "id": "a7cf60ff6a4e",
         "t": "孟加拉国收紧安保，哈西娜修改回国计划",
-        "says": "当局在边境和机场收紧安保，哈西娜修改计划预计周一回国，她此前被缺席判处死刑。",
+        "says": "由于哈西娜修改回国计划并预计周一抵达，孟加拉国当局在边境和机场收紧了安保措施。",
         "same": [
-         "哈西娜回国",
-         "缺席判处死刑"
+         "修改回国计划",
+         "收紧安保"
         ],
         "view": null
        },
        {
         "id": "0e1456cab5c4",
         "t": "孟加拉国边境城镇因哈西娜计划回国而现动荡",
-        "says": "哈西娜支持者封锁道路并引发动荡，哈西娜表示死刑令不能吓倒她。",
+        "says": "哈西娜计划回国导致边境城镇出现动荡，支持者封锁道路引发冲突。",
         "same": [
-         "哈西娜回国"
+         "计划回国",
+         "边境动荡"
         ],
-        "view": "看法 B"
+        "view": null
        },
        {
         "id": "4d9d48ef0f7f",
         "t": "孟加拉国总检察长：遭罢免前总理哈西娜若回国将被立即逮捕",
-        "says": "总检察长警告哈西娜若回国将面临立即逮捕，她此前因2024年镇压抗议被判死刑。",
+        "says": "总检察长警告称，哈西娜若通过边境回国将面临立即逮捕。",
         "same": [
-         "缺席判处死刑"
+         "哈西娜若回国",
+         "将被立即逮捕"
         ],
-        "view": "看法 A"
+        "view": null
        },
        {
         "id": "ed42235109f6",
         "t": "前首相哈西娜将返回孟加拉国，面临逮捕风险",
-        "says": "流亡前首相哈西娜计划从印度回国，尽管面临逮捕及死刑判决风险，其政党坚称将按计划入境。",
+        "says": "流亡前首相哈西娜将返回孟加拉国，尽管面临死刑判决与逮捕风险。",
         "same": [
-         "面临逮捕风险",
-         "死刑判决"
+         "将返回孟加拉国",
+         "面临逮捕风险"
         ],
         "view": null
        },
        {
         "id": "3c64ab7aaa80",
         "t": "孟加拉国检察官称遭罢免前总理哈西娜若回国将面临逮捕",
-        "says": "孟加拉国检察官称遭罢免前总理哈西娜若回国将面临逮捕",
+        "says": "检察官表示遭罢免的前总理哈西娜若回国将面临逮捕。",
         "same": [
-         "面临逮捕"
+         "前总理哈西娜",
+         "将面临逮捕"
         ],
-        "view": "看法 A"
+        "view": null
+       },
+       {
+        "id": "6931c4df3f2a",
+        "t": "孟加拉国因哈西娜计划回国爆发对立示威",
+        "says": "孟加拉国因哈西娜计划回国而爆发对立示威活动。",
+        "same": [
+         "计划回国",
+         "爆发对立示威"
+        ],
+        "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "8cc37cd5",
+     "loose": false,
+     "sig": "e5353aa0",
      "v": 2,
-     "at": "2026-12-27T14:28:05.575Z",
+     "at": "2026-12-27T19:38:24.404Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/cb610fb1-sheikh-hasina-25012026.webp",
       "credit": "Free Malaysia Today",
@@ -434,23 +440,38 @@
      "source": "CNA Asia",
      "cat": "world",
      "published": "2026-12-27T12:29:00.000Z"
+    },
+    "6931c4df3f2a": {
+     "id": "6931c4df3f2a",
+     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+     "zh": "孟加拉国因哈西娜计划回国爆发对立示威",
+     "short": "孟加拉国爆发对立示威",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T18:46:51.000Z"
     }
    },
    "name": "孟加拉前总理哈西娜回国计划",
-   "en": "Sheikh Hasina return Bangladesh",
+   "en": "Hasina Bangladesh return arrest",
    "wiki": "Sheikh Hasina",
    "cat": "world",
-   "last": "2026-12-27T14:27:29.329Z",
+   "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
-   "short": "哈西娜无视风险计划回国",
-   "key": "孟加拉前总理哈西娜无视死刑威胁计划回国",
-   "overview": "遭罢黜并流亡印度的孟加拉国前总理谢赫·哈西娜无视死刑判决与政府警告，计划于周一返回国内，此举已引发支持者集会、暴力冲突及当局的严密戒备。",
+   "short": "哈西娜计划回国",
+   "key": "孟加拉前总理哈西娜无视死刑判决将回国",
+   "overview": "遭罢黜并流亡印度的孟加拉国前总理哈西娜计划无视风险回国，引发国内支持与反对派冲突，当局严阵以待并警告其入境即逮捕。",
    "minorText": [],
    "links": [
     {
      "from": "57dbc409-1",
      "to": "57dbc409-2",
-     "t": "哈西娜回国计划遭到现政府反对与面临逮捕风险"
+     "t": "哈西娜的回国计划引发了国内边境城镇的动荡与对立示威"
+    },
+    {
+     "from": "57dbc409-2",
+     "to": "57dbc409-1",
+     "t": "由于哈西娜计划回国，当局在边境和机场收紧安保并警告其将面临逮捕"
     }
    ],
    "img": {
@@ -461,14 +482,14 @@
    "heat": {
     "score": 4,
     "sources": 8,
-    "stories": 13,
+    "stories": 14,
     "gdelt": null,
     "wiki": {
      "title": "Sheikh Hasina",
      "views": 10304,
      "ratio": 3.3
     },
-    "at": "2026-12-27T14:31:15.944Z"
+    "at": "2026-12-27T19:40:27.363Z"
    }
   },
   {
@@ -1901,7 +1922,7 @@
     },
     {
      "id": "6fb186ae-13",
-     "t": "扎希德称国阵将留政府且大选将至",
+     "t": "扎希德谈国阵去留与大选时间表",
      "ids": [
       "3b3cb07d1e64",
       "5e2f99832d1f",
@@ -1910,96 +1931,85 @@
       "dbdc3536f218",
       "7b21c2039cbe",
       "432937b62c05",
-      "ca496a85f138"
+      "ca496a85f138",
+      "131aefa89332"
      ],
      "w": {
-      "short": "扎希称国阵留政府",
-      "key": "扎希德称国阵将续留政府，并指大选将至。",
-      "title": "扎希德称国阵将留政府且大选将至，大选权限引发讨论",
-      "summary": "巫统主席扎希德晋见国家元首后表示，国阵将继续留在联邦政府，原阁员将保留原职，并称元首谕令第16届大选须在指定时间内举行。不过，此说法引发外界及反对党领袖质疑，强调根据联邦宪法，只有首相才拥有建议解散国会及决定大选日期的权力。与此同时，相关言论也引起政坛对大选时机与权力的热议。",
+      "short": "国阵重回团结政府",
+      "key": "扎希德宣布国阵重回政府并保留原职，大选期引起宪法权限争议",
+      "title": "扎希德：晋见元首后国阵将重回政府，大选时间表惹争议",
+      "summary": "巫统主席阿末扎希德表示，在晋见国家元首后，国阵将重回安华的团结政府，阁员将保留原职。他也提到元首谕令大选最迟在2027年6月前举行，但引发外界对联邦宪法规定大选解散权归属首相的质疑。此外，他也强调此前撤回支持只为捍卫党尊严，无意推翻政府。",
       "common": [
        {
-        "t": "国阵将继续留任政府",
+        "t": "国阵将重回政府并保留原职",
         "src": [
          "Malay Mail",
          "CNA Asia"
         ]
        },
        {
-        "t": "阁员将保留原职",
+        "t": "此前撤回支持无意推翻政府",
         "src": [
          "Malay Mail",
          "CNA Asia"
-        ]
-       },
-       {
-        "t": "扎希德提及大选期限",
-        "src": [
-         "Malay Mail",
-         "CNA Asia",
-         "Malaysiakini"
         ]
        }
       ],
       "single": [
        {
-        "t": "扎希德称巫统早前的举动旨在捍卫尊严，无意推翻政府。",
+        "t": "巫统将于2027年1月9日举行特别代表大会，以细化大选准备工作",
         "src": "Malay Mail"
        },
        {
-        "t": "前助理指出联邦宪法未赋予元首设定大选日期的权力，须依首相建议。",
+        "t": "土团党前助理指出联邦宪法未赋予元首设定大选日期的权力，解散国会须依据首相建议",
         "src": "Malaysiakini"
        }
       ],
       "views": [],
-      "unknown": "目前对于元首是否曾下达关于大选日期的谕令尚不明确。",
+      "unknown": "目前尚不清楚国家元首是否曾下达关于大选具体日期的谕令。",
       "impact": {
-       "my": "国阵续留政府及大选言论牵动马来西亚政坛局势与各党博弈。",
+       "my": "国阵重回政府稳定了联邦政局，但大选时间表的言论引发了关于宪法权力的讨论。",
        "sea": null,
        "world": null
       },
       "people": [
        "Ahmad Zahid Hamidi",
-       "Sultan Ibrahim"
+       "Anwar Ibrahim"
       ],
       "photo": null,
       "per": [
        {
         "id": "3b3cb07d1e64",
         "t": "扎希：晋见元首后国阵将重回政府，大选6月前举行",
-        "says": "国阵在晋见元首后将重回联邦政府，阁员保留原职，并称元首谕令大选不迟于2027年6月举行。",
+        "says": "国阵将在晋见元首后重回政府担任原职，并称元首谕令大选不迟于2027年6月举行。",
         "same": [
-         "国阵将续留政府",
-         "阁员保留原职",
-         "提及大选期限"
+         "国阵将重回政府",
+         "无意推翻政府"
         ],
         "view": null
        },
        {
         "id": "5e2f99832d1f",
         "t": "扎希德：国阵将续留安华团结政府，阁员将保留原职",
-        "says": "国阵将继续服务于团结政府，原职官员保留原职，并强调此前撤回支持仅为捍卫党尊严而非推翻政府。",
+        "says": "国阵将继续留守安华的团结政府，阁员保留原职，巫统将在1月9日特大商讨大选准备。",
         "same": [
-         "国阵将续留政府",
-         "阁员保留原职",
-         "提及大选期限"
+         "国阵将重回政府",
+         "无意推翻政府"
         ],
         "view": null
        },
        {
         "id": "9eb39d5584bc",
         "t": "以色列反政府示威爆发冲突：百人被捕数十警受伤",
-        "says": "特拉维夫爆发反政府示威并引发冲突，造成数十名警察受伤及百人被捕。",
+        "says": "以色列特拉维夫爆发反政府示威并演变成冲突，导致百人被捕及数十名警察受伤。",
         "same": [],
         "view": null
        },
        {
         "id": "02e14a12e03c",
         "t": "扎希德暗示第16届大选后解散国会，多方指唯有首相能发起",
-        "says": "扎希德关于大选日期的言论引发质疑，前助理及土团党青年团领袖指出宪法规定大选时机取决于首相建议。",
-        "same": [
-         "提及大选期限"
-        ],
+        "says": "扎希德关于大选日期的言论引发质疑，前助理指出联邦宪法规定解散国会须依首相建议。",
+        "same": [],
         "view": null
        },
        {
@@ -2032,10 +2042,10 @@
        }
       ]
      },
-     "loose": false,
-     "sig": "eeb98aab",
+     "loose": true,
+     "sig": "231fba20",
      "v": 2,
-     "at": "2026-12-27T14:27:52.506Z",
+     "at": "2026-12-27T19:38:11.125Z",
      "img": {
       "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381713.webp",
       "credit": "Malay Mail",
@@ -2044,7 +2054,7 @@
     },
     {
      "id": "6fb186ae-14",
-     "t": "砂政盟重申支持安华并进行内阁改组",
+     "t": "砂拉越政盟内阁改组与立场",
      "ids": [
       "18299c486b0a",
       "1aa3262b2a57",
@@ -2168,7 +2178,7 @@
     },
     {
      "id": "6fb186ae-15",
-     "t": "沙巴领袖回应马尼拉对沙巴声索",
+     "t": "沙巴政局与菲方声索回应",
      "ids": [
       "de1d91a59eae",
       "b6cc761dcc18"
@@ -3219,40 +3229,55 @@
      "source": "Free Malaysia Today",
      "cat": "malaysia",
      "published": "2026-12-26T08:45:00.000Z"
+    },
+    "131aefa89332": {
+     "id": "131aefa89332",
+     "title": "Zahid kata Agong titah",
+     "zh": "扎希德称大选日期按惯例应由首相向国家元首呈报",
+     "short": "扎希德谈大选日期惯例",
+     "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/27/zahid-kata-agong-titah",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T13:24:51.000Z"
     }
    },
-   "name": "马来西亚政治与大选动向",
-   "en": "Malaysia politics general election",
+   "name": "马来西亚政局与大选动向",
+   "en": "Malaysia politics Zahid election",
    "wiki": "Politics of Malaysia",
    "cat": "malaysia",
-   "last": "2026-12-27T14:27:29.329Z",
+   "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
-   "short": "马来西亚政坛与巫统动荡",
-   "key": "巫统退出团结政府引动政局，安华政权面临考验",
-   "overview": "马来西亚政坛因巫统宣布退出安华领导的团结政府而陷入动荡，尽管扎希否认倒阁传闻，国家元首随后谕令巫统阁员留任以维稳，安华也凭借沙砂盟友及诚信党支持保持国会多数。",
+   "short": "马来西亚政局风云",
+   "key": "国阵撤回支持再反转，安华政权现稳固",
+   "overview": "马来西亚政坛经历剧烈震荡，国阵一度宣布退出安华领导的团结政府并引发内阁辞职风波，随后在国家元首谕令与各方斡旋下，国阵决定重回政府原职，安华政权暂时恢复稳定。",
    "minorText": [
-    "哈迪促尽早举行第16届全国大选",
-    "哈迪促举行提前大选，称团结政府违背民主规范",
+    "伊党促尽早举行第16届全国大选",
+    "伊党促举行提前大选，称团结政府违背民主规范",
     "国盟将优先解决自身第16届大选议席分配",
-    "诚信团青年团促伊党主席举行闪电大选",
+    "诚信党青年团促伊党主席举行闪电大选",
     "国盟要求土团党就支持安华及希盟作解释",
     "国盟向土团党发出两周通知，要求解释违背联盟精神的行为"
    ],
    "links": [
     {
      "from": "6fb186ae-7",
-     "to": "6fb186ae-3",
-     "t": "巫统部长去留风波中，扎希此前已强烈驳斥倒阁传闻。"
+     "to": "6fb186ae-13",
+     "t": "国阵原宣布部长呈辞，后在晋见元首并经调整后决定重回政府担任原职"
     },
     {
      "from": "6fb186ae-6",
-     "to": "6fb186ae-2",
-     "t": "国阵撤回支持后，安华仍依靠国会多数与东马支持维持政权。"
+     "to": "6fb186ae-7",
+     "t": "国阵撤回对安华政府的支持并导致内阁辞职风波"
+    },
+    {
+     "from": "6fb186ae-10",
+     "to": "6fb186ae-13",
+     "t": "国家元首下令阁员留任及后续国阵重回政府的决定"
     },
     {
      "from": "6fb186ae-8",
-     "to": "6fb186ae-5",
-     "t": "国阵退出政府后，引发了巫统与伊党探讨合作及后续政治重组。"
+     "to": "6fb186ae-11",
+     "t": "巫统与伊党领袖会面探讨合作与未来动向"
     }
    ],
    "img": {
@@ -3262,15 +3287,18 @@
    },
    "heat": {
     "score": 4,
-    "sources": 15,
-    "stories": 77,
-    "gdelt": null,
+    "sources": 17,
+    "stories": 94,
+    "gdelt": {
+     "ratio": 1,
+     "share": 0.0082
+    },
     "wiki": {
      "title": "Politics of Malaysia",
-     "views": 71,
+     "views": 63,
      "ratio": 0.5
     },
-    "at": "2026-12-27T00:46:07.871Z"
+    "at": "2026-12-27T19:40:49.458Z"
    }
   },
   {
@@ -4131,7 +4159,7 @@
     },
     {
      "id": "2984bda9-7",
-     "t": "俄军圣诞停火结束后空袭乌克兰",
+     "t": "俄袭击敖德萨货船及乌克兰指控",
      "ids": [
       "633f6c24d129",
       "631dae45ede5",
@@ -4145,16 +4173,17 @@
       "5a992fb83398",
       "d4f0c66d80d1",
       "a15a23dfafb3",
-      "639999ff7318"
+      "639999ff7318",
+      "72e809ec7e99"
      ],
      "w": {
-      "short": "俄军圣诞停火后空袭",
-      "key": "圣诞停火结束后俄军恢复空袭乌克兰多地导致人员伤亡。",
-      "title": "圣诞停火期结束后俄罗斯恢复空袭乌克兰多地",
-      "summary": "在短期的圣诞节停火协议到期后，俄罗斯恢复对乌克兰首都基辅及多个地区的导弹袭击，造成人员死伤并影响了当地的水电供应。乌克兰官方警告称俄罗斯可能在年底前发动更多大规模袭击，而双方未来仍计划在新年期间实施短暂的停火。",
+      "short": "俄恢复空袭乌克兰",
+      "key": "圣诞停火结束后俄军恢复对乌克兰多地空袭",
+      "title": "圣诞停火期结束后 俄罗斯恢复对乌克兰空袭并致人死伤",
+      "summary": "在圣诞节短期停火协议结束后，俄罗斯恢复对乌克兰首都基辅等多地的导弹袭击并造成人员伤亡。乌克兰指责莫斯科破坏外交努力并警告将有更多袭击，双方未来仍计划实施新的短暂停火。",
       "common": [
        {
-        "t": "圣诞停火结束后俄军对乌克兰发动导弹袭击",
+        "t": "圣诞停火期结束后俄罗斯恢复对乌克兰导弹袭击。",
         "src": [
          "AP News",
          "France 24",
@@ -4163,10 +4192,17 @@
         ]
        },
        {
-        "t": "袭击造成乌克兰首都基辅至少一人死亡",
+        "t": "首都基辅遭到袭击并造成人员伤亡。",
         "src": [
          "AP News",
          "France 24",
+         "BBC World",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "乌克兰警告莫斯科正准备在年底前发动更大规模的袭击。",
+        "src": [
          "BBC World",
          "Al Jazeera"
         ]
@@ -4174,8 +4210,16 @@
       ],
       "single": [
        {
-        "t": "乌克兰官员指控俄罗斯发射朝鲜制造的导弹袭击基辅发电厂",
+        "t": "乌克兰官员指控俄罗斯使用朝鲜制造的导弹袭击基辅发电厂。",
         "src": "Al Jazeera"
+       },
+       {
+        "t": "俄罗斯国防部说拦截了87架乌克兰无人机。",
+        "src": "BBC World"
+       },
+       {
+        "t": "基辅市长称袭击导致大片地区水源供应中断。",
+        "src": "BBC World"
        }
       ],
       "views": [],
@@ -4183,53 +4227,51 @@
       "impact": {
        "my": null,
        "sea": null,
-       "world": "俄乌冲突再度升级并持续对全球能源及地缘政治局势产生影响。"
+       "world": "俄乌冲突再度升级，进一步加剧了全球地缘政治紧张局势与能源设施安全的担忧。"
       },
       "people": [
        "Volodymyr Zelensky",
        "Vitali Klitschko"
       ],
-      "photo": "missile strike wreckage",
+      "photo": "missile strike damage",
       "per": [
        {
         "id": "633f6c24d129",
         "t": "停火结束俄罗斯导弹袭击基辅致1死，战事再起",
-        "says": "在短暂的圣诞节停火协议结束后，俄罗斯对乌克兰基辅发动新一轮导弹袭击，造成至少一人死亡。",
+        "says": "在短暂的圣诞节停火结束后，俄罗斯对基辅发动导弹袭击致1死，地缘局势再度升级。",
         "same": [
          "停火结束",
-         "导弹袭击",
-         "基辅1死"
+         "袭击基辅"
         ],
         "view": null
        },
        {
         "id": "802455128ca2",
         "t": "基辅市长称圣诞停火后遭到导弹袭击",
-        "says": "基辅市长表示圣诞停火结束后城市遭到导弹袭击。",
+        "says": "基辅市长表示圣诞停火结束后遭到导弹袭击。",
         "same": [
          "停火结束",
-         "导弹袭击"
+         "袭击基辅"
         ],
         "view": null
        },
        {
         "id": "631dae45ede5",
         "t": "圣诞停火期结束，乌克兰多地遭俄军导弹袭击",
-        "says": "在48小时圣诞停火期结束后，乌克兰首都基辅等地再次遭到俄罗斯弹道导弹袭击，造成人员伤亡。",
+        "says": "48小时圣诞停火期结束后，基辅等地再次遭俄军弹道导弹袭击造成伤亡。",
         "same": [
          "停火结束",
-         "导弹袭击"
+         "袭击基辅"
         ],
         "view": null
        },
        {
         "id": "b01aafcf3e3b",
         "t": "停火期结束后俄军恢复空袭乌克兰",
-        "says": "莫斯科在圣诞停火过期后恢复对乌克兰各地的空袭，弹道导弹击中基辅造成人员死伤及供水受影响。",
+        "says": "圣诞停火结束后俄军恢复空袭，基辅等地受袭致人死伤并影响基础设施。",
         "same": [
          "停火结束",
-         "导弹袭击",
-         "基辅1死"
+         "袭击基辅"
         ],
         "view": null
        },
@@ -4245,40 +4287,39 @@
        {
         "id": "914a6acc6f11",
         "t": "乌克兰指责俄罗斯向基辅发电厂发射朝鲜导弹",
-        "says": "乌克兰指控俄罗斯使用朝鲜制造的导弹袭击基辅发电厂，造成人员死伤并导致供水中断。",
+        "says": "乌克兰指责俄军在停火结束后发射朝鲜导弹袭击基辅发电厂并警告将有大规模空袭。",
         "same": [
          "停火结束",
-         "基辅1死"
+         "袭击基辅"
         ],
         "view": null
        },
        {
         "id": "5e7c7265fede",
         "t": "乌克兰基辅遭导弹袭击 致1死13伤",
-        "says": "在圣诞节停火协议到期后不久俄罗斯弹道导弹袭击基辅，造成至少1人死亡13人受伤。",
+        "says": "圣诞停火到期后俄罗斯导弹袭击基辅致1死13伤。",
         "same": [
          "停火结束",
-         "导弹袭击",
-         "基辅1死"
+         "袭击基辅"
         ],
         "view": null
        },
        {
         "id": "808cd471046a",
         "t": "俄罗斯重启对乌克兰各地空袭",
-        "says": "短期圣诞停火结束后俄罗斯对基辅等地发动新一轮空袭，导致多人死伤。",
+        "says": "圣诞停火结束后俄罗斯重启对基辅等地空袭导致多人死伤。",
         "same": [
          "停火结束",
-         "基辅1死"
+         "袭击基辅"
         ],
         "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "07fa393c",
+     "loose": false,
+     "sig": "eab1e0c6",
      "v": 2,
-     "at": "2026-12-27T14:27:35.221Z",
+     "at": "2026-12-27T19:37:55.095Z",
      "img": {
       "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "credit": "BBC World",
@@ -5095,13 +5136,29 @@
      "cat": "world",
      "published": "2026-12-27T14:03:36.000Z",
      "sum": "俄罗斯国防部表示，其夜间袭击击中了乌克兰敖德萨附近的货船，以及扎波罗热和捷尔诺波尔等地的电力设施。此次袭击导致相关地区的变压器厂和变电站受损。战事持续对当地能源基础设施造成进一步破坏。"
+    },
+    "72e809ec7e99": {
+     "id": "72e809ec7e99",
+     "title": "Russian attacks kill at least 13 across Ukraine",
+     "zh": "俄罗斯袭击造成乌克兰各地至少13人死亡",
+     "short": "俄军空袭乌克兰致死",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T16:30:35.000Z",
+     "sum": "俄罗斯对乌克兰多地发动无人机和航空炸弹袭击，造成至少13人死亡。与此同时，乌克兰也对俄罗斯的导弹零部件工厂进行了打击。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b312de3-1798385123.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
     }
    },
-   "name": "芬兰指控俄罗斯军机侵犯领空",
-   "en": "Finland airspace violation Russia",
-   "wiki": "2024 Finnish airspace violation",
+   "name": "俄罗斯恢复空袭乌克兰",
+   "en": "Russia missile strike Ukraine Kyiv",
+   "wiki": "Russian strikes on Ukraine",
    "cat": "world",
-   "last": "2026-12-27T14:27:29.328Z",
+   "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
    "short": "乌克兰战事再起与空袭",
    "key": "圣诞停火前后空袭持续，多国领空与供应链受波及",
@@ -5137,10 +5194,14 @@
    "heat": {
     "score": 4,
     "sources": 12,
-    "stories": 63,
+    "stories": 64,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-27T14:30:59.438Z"
+    "wiki": {
+     "title": "Russian strikes on Ukraine",
+     "views": 2,
+     "ratio": 1
+    },
+    "at": "2026-12-27T19:41:40.337Z"
    }
   },
   {
@@ -5940,7 +6001,7 @@
     },
     {
      "id": "5bd2d6d3-9",
-     "t": "真主党支持者封锁贝鲁特机场抗议",
+     "t": "贝鲁特支持者封锁机场与抗议冲突",
      "ids": [
       "7d6f0b845e4f",
       "b76f39a3635e",
@@ -6298,25 +6359,240 @@
     },
     {
      "id": "5bd2d6d3-12",
-     "t": "以色列空袭黎巴嫩真主党指挥官",
+     "t": "以色列空袭击毙真主党军事长官",
      "ids": [
       "2efc9a97b028",
       "e6e93b252931",
-      "17b670dd278c"
-     ]
+      "17b670dd278c",
+      "25ea0df04d51"
+     ],
+     "w": {
+      "short": "以色列空袭杀害真主党指挥官",
+      "key": "以色列空袭贝鲁特周边炸死真主党军事指挥官",
+      "title": "以色列空袭击毙真主党高级指挥官引发中东局势再度紧张",
+      "summary": "以色列在贝鲁特周边发动空袭，炸死了真主党高级军事指挥官穆罕默德·阿里·沙拉夫。真主党证实了其死讯并谴责此举，黎巴嫩总统也对袭击进行了强烈谴责。多方担忧此次军事行动将导致地区局势进一步恶化。",
+      "common": [
+       {
+        "t": "以色列空袭炸死了真主党高级军事指挥官穆罕默德·阿里·沙拉夫。",
+        "src": [
+         "NHKニュース",
+         "Al Jazeera",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "真主党确认了指挥官的死讯并对其遭到暗杀表示强烈谴责。",
+        "src": [
+         "NHKニュース",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "黎巴嫩总统对以色列的这次空袭进行了强烈谴责。",
+        "src": [
+         "Al Jazeera",
+         "BBC World"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "以色列国防部长表示，军方将在各条战线上采取行动，以防止敌人恢复和重建实力。",
+        "src": "BBC World"
+       },
+       {
+        "t": "真主党为筹备指挥官葬礼，宣布暂停封锁贝鲁特机场道路的静坐抗议。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "军事分析人士认为，此次定点清除行动显示以色列采取了旨在阻止真主党重建的新战略，且可能获得了美国总统的直接批准。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World"
+        ],
+        "t": "真主党高层警告称，这起暗杀事件开启了美以升级的新阶段，将对黎巴嫩及整个地区产生危险后果和影响。"
+       }
+      ],
+      "unknown": "目前尚不清楚真主党未来将采取何种具体报复行动，以及美以的新一轮军事升级是否会彻底打破现有的停火框架。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势再度紧张，引发国际社会对地区冲突扩大和局势动荡的广泛担忧。"
+      },
+      "people": [
+       "Mohammad Ali Sharaf",
+       "Joseph Aoun"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "2efc9a97b028",
+        "t": "以色列击毙真主党军事最高长官",
+        "says": "以色列军方称在贝鲁特郊外空袭炸死了真主党首席军事长官，并正准备应对可能的报复。",
+        "same": [
+         "击毙真主党指挥官"
+        ],
+        "view": null
+       },
+       {
+        "id": "e6e93b252931",
+        "t": "真主党指挥官遭暗杀，黎巴嫩陷入新一轮动荡",
+        "says": "以色列在贝鲁特南部炸死高级指挥官沙拉夫后，又对贝卡谷地发动了多次空袭。",
+        "same": [
+         "击毙真主党指挥官",
+         "空袭贝卡谷地"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "17b670dd278c",
+        "t": "Al Jazeera",
+        "says": "黎巴嫩总统强烈谴责以色列杀害真主党指挥官是危险升级，真主党为筹备葬礼暂停抗议。",
+        "same": [
+         "击毙真主党指挥官",
+         "黎巴嫩总统谴责"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "25ea0df04d51",
+        "t": "黎巴嫩真主党指挥官葬礼举行，此前在以色列空袭中丧生",
+        "says": "真主党在葬礼上警告该暗杀开启了美以升级的新阶段，将对整个地区产生危险后果。",
+        "same": [
+         "击毙真主党指挥官",
+         "黎巴嫩总统谴责"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "6a9663c7",
+     "v": 2,
+     "at": "2026-12-27T19:39:02.281Z",
+     "img": {
+      "src": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261227de98677_E0000318801_L.jpg",
+      "credit": "NHKニュース",
+      "kind": "A"
+     }
     },
     {
      "id": "5bd2d6d3-13",
-     "t": "胡塞武装导弹残骸落入利雅得致死",
+     "t": "胡塞武装导弹残骸致利雅得平民伤亡",
      "ids": [
       "4ce27c27cb58",
       "3f1e56843fdb",
       "b4aae85d55a2"
-     ]
+     ],
+     "w": {
+      "short": "利雅得导弹残骸致2死",
+      "key": "胡塞武装导弹残骸落入利雅得致两名妇女死亡",
+      "title": "胡塞武装导弹残骸袭击利雅得致2死24伤",
+      "summary": "沙特首都利雅得遭遭到拦截的胡塞武装导弹残骸击中，导致一埃及籍及一叙利亚籍女子死亡，另有24人受伤。这是自10月以来利雅得首次因袭击出现人员死亡。胡塞武装称此举是为报复沙特空袭，沙特则持续打击也门境内目标。",
+      "common": [
+       {
+        "t": "胡塞武装导弹残骸在利雅得导致两名妇女死亡并多人受伤。",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "死者分别为埃及籍和叙利亚籍，受伤人数达24人。",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "这是自10月以来利雅得首次发生因冲突导致的死亡事件。",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "胡塞武装发言人声称成功打击了利雅得的两座发电厂。",
+        "src": "BBC World"
+       },
+       {
+        "t": "利雅得副省长视察了袭击地点并慰问伤者。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚导弹残骸具体落在利雅得的哪个确切地点。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中东局势升级加剧了也门的人道主义危机并对地区安全造成威胁。"
+      },
+      "people": [
+       "Yahya Sarea"
+      ],
+      "photo": "missile debris in city street",
+      "per": [
+       {
+        "id": "4ce27c27cb58",
+        "t": "官员称胡塞武装被拦截导弹碎片致利雅得两名女子身亡",
+        "says": "沙特民防局称拦截的胡塞导弹碎片导致利雅得两名女子死亡、24人受伤，民用基础设施受损。",
+        "same": [
+         "导弹残骸致2死",
+         "一埃及一叙利亚",
+         "24人受伤"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "3f1e56843fdb",
+        "t": "沙特首都利雅得遭胡塞武装导弹残骸击中致2死",
+        "says": "周六利雅得因拦截胡塞导弹残骸造成2死24伤，为10月以来首次致命袭击，引发埃及外交部谴责。",
+        "same": [
+         "导弹残骸致2死",
+         "24人受伤",
+         "10月以来首次"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "b4aae85d55a2",
+        "t": "也门战事升级 导弹残骸落入利雅得致两名妇女死亡",
+        "says": "利雅得遭拦截导弹残骸袭击致2死24伤，胡塞武装加大了对沙特的袭击力度以回应也门战事升级。",
+        "same": [
+         "导弹残骸致2死",
+         "一埃及一叙利亚",
+         "24人受伤"
+        ],
+        "view": "看法 A"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "a4af842d",
+     "v": 2,
+     "at": "2026-12-27T19:39:17.570Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
     },
     {
      "id": "5bd2d6d3-14",
-     "t": "伊拉克武装警告美国使馆并加强安保",
+     "t": "亲伊朗民兵警告并威胁美国使馆",
      "ids": [
       "d8efb1a48ad7",
       "0310a6e58a30",
@@ -6439,6 +6715,15 @@
       "credit": "Al Jazeera",
       "kind": "A"
      }
+    },
+    {
+     "id": "5bd2d6d3-15",
+     "t": "声称袭击美军基地与油轮事件",
+     "ids": [
+      "470822877bd7",
+      "0eb32cd8f3a7",
+      "83cd70de3548"
+     ]
     }
    ],
    "minor": [
@@ -7303,13 +7588,59 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-12-27T13:09:16.000Z"
+    },
+    "25ea0df04d51": {
+     "id": "25ea0df04d51",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "zh": "黎巴嫩真主党指挥官葬礼举行，此前在以色列空袭中丧生",
+     "short": "真主党指挥官遇袭身亡",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-27T17:51:10.000Z",
+     "sum": "黎巴嫩真主党指挥官在以色列的空袭中丧生并举行了葬礼。这是近期针对真主党最具标志性的打击之一。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    },
+    "470822877bd7": {
+     "id": "470822877bd7",
+     "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "zh": "伊拉克亲伊朗民兵声称袭击科威特美军基地",
+     "short": "伊拉克民兵袭击美军基",
+     "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2026-12-26T00:34:22.000Z"
+    },
+    "0eb32cd8f3a7": {
+     "id": "0eb32cd8f3a7",
+     "title": "Iraq’s Kataeb Hezbollah claims Thursday attack on Kuwait",
+     "zh": "伊拉克真主党旅声称对科威特袭击事件负责",
+     "short": "伊拉克武装袭击科威特",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-25T21:49:59.000Z"
+    },
+    "83cd70de3548": {
+     "id": "83cd70de3548",
+     "title": "Iraqi delegation in Iran for talks on tanker attacks, armed groups",
+     "zh": "伊拉克代表团访伊拉克讨论油轮袭击与武装组织",
+     "short": "伊拉克代表团赴伊朗会谈",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-armed-groups",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-26T11:33:00.000Z"
     }
    },
-   "name": "中东冲突与胡塞武装袭击",
-   "en": "Middle East conflict Houthi missile",
-   "wiki": "Red Sea crisis",
+   "name": "伊拉克美军基地与使馆受威胁",
+   "en": "Iraq militia US embassy threat",
+   "wiki": "Islamic Resistance in Iraq",
    "cat": "world",
-   "last": "2026-12-27T14:27:29.328Z",
+   "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
    "short": "中东冲突与黎巴嫩抗议",
    "key": "中东多线战事升级，黎巴嫩爆发反政府抗议",
@@ -7344,14 +7675,250 @@
    "heat": {
     "score": 4,
     "sources": 16,
-    "stories": 73,
+    "stories": 77,
     "gdelt": null,
     "wiki": {
-     "title": "Red Sea crisis",
-     "views": 273,
-     "ratio": 0.9
+     "title": "Islamic Resistance in Iraq",
+     "views": 362,
+     "ratio": 1.5
     },
-    "at": "2026-12-27T14:31:48.924Z"
+    "at": "2026-12-27T19:42:29.695Z"
+   }
+  },
+  {
+   "id": "08136c8d",
+   "first": "2026-12-27T19:37:49.683Z",
+   "lines": [
+    {
+     "id": "08136c8d-1",
+     "t": "彭亨登嘉楼等地水灾加剧与撤离",
+     "ids": [
+      "2c7b6840933f",
+      "75410babefab",
+      "7dc620d8d5d5",
+      "11ed8b39be6c",
+      "270f536954b8",
+      "5585a056d883"
+     ],
+     "w": {
+      "short": "东海岸水灾加剧",
+      "key": "彭亨登嘉楼水灾恶化，灾民撤离人数上升。",
+      "title": "彭亨登嘉楼水灾加剧：多地撤离人数上升，气象局发布暴雨警报",
+      "summary": "彭亨与登嘉楼两地水灾情势加剧，临时疏散中心收容的灾民人数显著增加。气象局已对多州发出持续暴雨警报，提醒民众防范未然。同时，彭亨苏丹也前往关丹的临时疏散中心探视灾民。",
+      "common": [
+       {
+        "t": "登嘉楼彭亨水灾加剧",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "气象局发布暴雨预警",
+        "src": [
+         "Malay Mail",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "苏丹探视关丹灾民",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "霹雳州也面临新一波水灾",
+        "src": "Malay Mail"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "东海岸多州水灾加剧并持续撤离灾民，对当地居民生活造成严重影响。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah",
+       "Wan Rosdy Wan Ismail"
+      ],
+      "photo": "flood evacuation center",
+      "per": [
+       {
+        "id": "7dc620d8d5d5",
+        "t": "彭亨苏丹探视关丹水灾灾民",
+        "says": "彭亨苏丹前往关丹多个临时疏散中心探视灾民，慰问受灾民众并呼吁保持卫生。",
+        "same": [
+         "苏丹探视关丹灾民"
+        ],
+        "view": null
+       },
+       {
+        "id": "11ed8b39be6c",
+        "t": "水灾恶化：老人遗体乘船运送至墓地安葬",
+        "says": "",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "2c7b6840933f",
+        "t": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
+        "says": "登嘉楼和彭亨的水灾于下午恶化，撤离人数增加，霹雳州也出现新一波水灾。",
+        "same": [
+         "登嘉楼彭亨水灾加剧",
+         "气象局发布暴雨预警"
+        ],
+        "view": null
+       },
+       {
+        "id": "75410babefab",
+        "t": "关丹发布危险级别暴雨预警 多地受影响",
+        "says": "气象局对彭亨关丹及多州发出不同级别的持续暴雨警报，季风突袭预计持续至29日。",
+        "same": [
+         "气象局发布暴雨预警"
+        ],
+        "view": null
+       },
+       {
+        "id": "270f536954b8",
+        "t": "登嘉楼13个河水水位站突破警戒水平",
+        "says": "",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "5585a056d883",
+        "t": "气象局预测彭亨北根与云冰将发生水灾",
+        "says": "",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "a331a5de",
+     "v": 2,
+     "at": "2026-12-27T19:38:48.147Z",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "66c170bdb9a1",
+    "6f5aae98600d"
+   ],
+   "stories": {
+    "2c7b6840933f": {
+     "id": "2c7b6840933f",
+     "title": "More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding",
+     "zh": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
+     "short": "东海岸水灾加剧霹雳遇水灾",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/27/more-flee-rising-floodwaters-in-terengganu-and-pahang-as-perak-faces-fresh-flooding/248672",
+     "source": "Malay Mail",
+     "cat": "malaysia",
+     "published": "2026-12-27T11:01:00.000Z",
+     "sum": "马来西亚多州遭遇严重季候风水灾，登嘉楼与彭亨的灾黎持续增加被迫撤离家园，同时霹雳州也开始面对新一波的洪水侵袭。相关救援部门正全力协助安置受影响的灾民。",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    },
+    "75410babefab": {
+     "id": "75410babefab",
+     "title": "Amaran hujan tahap bahaya di Kuantan; tahap buruk di Dungun, Kemaman dan Pekan",
+     "zh": "关丹发布危险级别暴雨预警 多地受影响",
+     "short": "关丹发布暴雨预警",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/amaran-hujan-tahap-bahaya-di-kuantan-tahap-buruk-di-dungun-kemaman-dan-pekan",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T15:55:00.000Z"
+    },
+    "7dc620d8d5d5": {
+     "id": "7dc620d8d5d5",
+     "title": "Sultan Of Pahang Visits Flood Victims In Kuantan",
+     "zh": "彭亨苏丹探视关丹水灾灾民",
+     "short": "彭亨苏丹慰问灾民",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aaXplTHh5cVNfWkV5cUdZZnBxZThCd29SUVdKd0NfY2JJSVljNzIzUlVjbnJiMUNNbUJkdVNPSFZEdmp3LWRJQ2JVZWQ2Zmp4RkNmckF1ZmY5QQ?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-27T13:15:00.000Z"
+    },
+    "11ed8b39be6c": {
+     "id": "11ed8b39be6c",
+     "title": "Floods: Elderly Man's Remains Taken To Cemetery By Boat",
+     "zh": "水灾恶化：老人遗体乘船运送至墓地安葬",
+     "short": "灾情严峻遗体乘船运送",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wY0FmTU9VUTFLMkFFRDlOd2pqcHVhTDVMT3VNaHVwM00tQUNRSUQwSDZqVmxYbmZxZ19HakNRZ1dvdkNqYUpjN2d2eEZPX2ZETGlvb1IybjJhR29MRmdpTC1adGFZNmlvdGk0?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-27T13:09:00.000Z"
+    },
+    "270f536954b8": {
+     "id": "270f536954b8",
+     "title": "13 Terengganu river stations breach threshold",
+     "zh": "登嘉楼13个河水水位站突破警戒水平",
+     "short": "登州13河水位超标",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/13-terengganu-river-stations-breach-threshold",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T01:34:10.000Z"
+    },
+    "5585a056d883": {
+     "id": "5585a056d883",
+     "title": "Pekan, Rompin diramal banjir",
+     "zh": "气象局预测彭亨北根与云冰将发生水灾",
+     "short": "彭亨两县预测将迎水灾",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pekan-rompin-diramal-banjir",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T13:33:16.000Z"
+    },
+    "66c170bdb9a1": {
+     "id": "66c170bdb9a1",
+     "title": "ECRL beroperasi walau laluan ke stesen bah",
+     "zh": "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
+     "short": "东海岸铁路线照常运行",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/27/ecrl-beroperasi-walau-laluan-ke-stesen-bah",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T05:59:00.000Z"
+    },
+    "6f5aae98600d": {
+     "id": "6f5aae98600d",
+     "title": "ECRL services operating as usual amid east coast floods",
+     "zh": "东海岸水灾不阻东海岸铁路服务照常运作",
+     "short": "东铁照常运作",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/ecrl-services-operating-as-usual-amid-east-coast-floods",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T05:44:00.000Z"
+    }
+   },
+   "name": "马来西亚东海岸水灾灾情",
+   "en": "Malaysia flood Pahang Terengganu",
+   "wiki": "Malaysia floods",
+   "cat": "malaysia",
+   "last": "2026-12-27T19:37:49.683Z",
+   "hidden": false,
+   "short": "马东海岸水灾加剧",
+   "key": "彭亨登嘉楼灾情恶化撤离人数增",
+   "overview": "彭亨与登嘉楼水灾情势加剧，疏散中心灾民显著增加，气象局对多州发出暴雨警报，彭亨苏丹前往关丹探视灾民。",
+   "minorText": [
+    "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
+    "东海岸水灾不阻东海岸铁路服务照常运作"
+   ],
+   "links": [],
+   "img": {
+    "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+    "credit": "Malay Mail",
+    "kind": "A"
    }
   },
   {
@@ -7548,7 +8115,7 @@
      "views": 6161,
      "ratio": 7
     },
-    "at": "2026-12-27T14:30:42.985Z"
+    "at": "2026-12-27T19:43:17.681Z"
    }
   },
   {
@@ -8848,7 +9415,7 @@
     "stories": 38,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-27T14:31:32.420Z"
+    "at": "2026-12-27T19:44:05.013Z"
    }
   },
   {
@@ -39499,5 +40066,5 @@
    }
   }
  ],
- "updated": "2026-12-27T14:32:05.409Z"
+ "updated": "2026-12-27T19:44:05.013Z"
 }
