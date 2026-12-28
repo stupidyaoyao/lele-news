@@ -161,7 +161,7 @@
     },
     {
      "id": "57dbc409-2",
-     "t": "边境城镇与国内对立示威动荡",
+     "t": "民众聚集迎接近日对立示威",
      "ids": [
       "f956287b1661",
       "a7cf60ff6a4e",
@@ -169,16 +169,17 @@
       "4d9d48ef0f7f",
       "ed42235109f6",
       "3c64ab7aaa80",
-      "6931c4df3f2a"
+      "6931c4df3f2a",
+      "f2215a27c7c6"
      ],
      "w": {
-      "short": "哈西娜计划回国引动荡",
-      "key": "孟加拉前总理哈西娜计划回国，引发国内边境动荡与安保升级。",
-      "title": "孟加拉前总理哈西娜计划回国引发边境动荡与严密戒备",
-      "summary": "孟加拉国遭罢免并被判处死刑的前总理哈西娜计划从印度回国，导致国内局势高度紧张。支持者与反对者爆发冲突，多地道路被封锁并发生纵火事件。当局已在边境和机场大幅增兵并严阵以待，警告她一旦入境将面临立即逮捕。",
+      "short": "孟加拉前总理哈西娜将回国",
+      "key": "孟加拉流亡前总理哈西娜计划回国，引发国内安保升级与对立示威。",
+      "title": "孟加拉前总理哈西娜计划回国 引发国内紧张局势与示威",
+      "summary": "孟加拉国流亡前总理哈西娜计划结束在印度的流亡生活返回国内，引发当局高度戒备并部署大量警力。其支持者在多地封锁道路并爆发冲突，总检察长则警告她一旦入境将面临立即逮捕。",
       "common": [
        {
-        "t": "哈西娜计划从印度回国",
+        "t": "哈西娜此前因2024年镇压抗议活动而在缺席审判中被判处死刑。",
         "src": [
          "Free Malaysia Today",
          "BBC World",
@@ -187,34 +188,29 @@
         ]
        },
        {
-        "t": "她因2024年镇压抗议被缺席判处死刑",
+        "t": "哈西娜计划从印度返回孟加拉国。",
         "src": [
          "Free Malaysia Today",
-         "BBC World",
-         "The Straits Times",
          "France 24"
-        ]
-       },
-       {
-        "t": "当局在边境及相关地区加强安保并严阵以待",
-        "src": [
-         "Free Malaysia Today",
-         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "总检察长警告哈西娜若入境将被立即逮捕",
+        "t": "哈西娜的政党人民联盟宣布她将通过贝纳波尔陆路口岸回国。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "孟加拉国总检察长警告称哈西娜一旦入境将被立即逮捕。",
         "src": "The Straits Times"
        },
        {
-        "t": "支持者封锁道路导致南部多区交通中断并发生暴力冲突",
+        "t": "支持者在法里德布尔等地封锁道路并纵火，导致部分地区交通中断。",
         "src": "BBC World"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚哈西娜最终能否成功突破边境入境孟加拉国。",
+      "unknown": null,
       "impact": {
        "my": null,
        "sea": null,
@@ -237,40 +233,40 @@
        {
         "id": "a7cf60ff6a4e",
         "t": "孟加拉国收紧安保，哈西娜修改回国计划",
-        "says": "由于哈西娜修改回国计划并预计周一抵达，孟加拉国当局在边境和机场收紧了安保措施。",
+        "says": "当局在全国收紧安保，哈西娜修改回国计划，预计于周一经贝纳波尔口岸回国。",
         "same": [
-         "修改回国计划",
-         "收紧安保"
+         "死刑判决",
+         "回国计划"
         ],
         "view": null
        },
        {
         "id": "0e1456cab5c4",
         "t": "孟加拉国边境城镇因哈西娜计划回国而现动荡",
-        "says": "哈西娜计划回国导致边境城镇出现动荡，支持者封锁道路引发冲突。",
+        "says": "数千名支持者封锁道路引发动荡，多地交通切断，哈西娜称死刑令吓不倒她。",
         "same": [
-         "计划回国",
-         "边境动荡"
+         "死刑判决",
+         "回国计划"
         ],
         "view": null
        },
        {
         "id": "4d9d48ef0f7f",
         "t": "孟加拉国总检察长：遭罢免前总理哈西娜若回国将被立即逮捕",
-        "says": "总检察长警告称，哈西娜若通过边境回国将面临立即逮捕。",
+        "says": "总检察长警告哈西娜若回国将被立即逮捕，并呼吁印度引渡逃犯。",
         "same": [
-         "哈西娜若回国",
-         "将被立即逮捕"
+         "死刑判决",
+         "回国计划"
         ],
         "view": null
        },
        {
         "id": "ed42235109f6",
         "t": "前首相哈西娜将返回孟加拉国，面临逮捕风险",
-        "says": "流亡前首相哈西娜将返回孟加拉国，尽管面临死刑判决与逮捕风险。",
+        "says": "流亡前首相哈西娜计划返回孟加拉国，尽管面临逮捕风险和死刑判决。",
         "same": [
-         "将返回孟加拉国",
-         "面临逮捕风险"
+         "死刑判决",
+         "回国计划"
         ],
         "view": null
        },
@@ -279,27 +275,34 @@
         "t": "孟加拉国检察官称遭罢免前总理哈西娜若回国将面临逮捕",
         "says": "检察官表示遭罢免的前总理哈西娜若回国将面临逮捕。",
         "same": [
-         "前总理哈西娜",
-         "将面临逮捕"
+         "面临逮捕"
         ],
         "view": null
        },
        {
         "id": "6931c4df3f2a",
         "t": "孟加拉国因哈西娜计划回国爆发对立示威",
-        "says": "孟加拉国因哈西娜计划回国而爆发对立示威活动。",
+        "says": "孟加拉国因哈西娜计划回国而爆发对立示威。",
         "same": [
-         "计划回国",
-         "爆发对立示威"
+         "对立示威"
+        ],
+        "view": null
+       },
+       {
+        "id": "f2215a27c7c6",
+        "t": "数百人聚集印度城市，迎接哈西娜计划重返孟加拉国",
+        "says": "数百人在印度城市聚集，迎接哈西娜重返孟加拉国的计划。",
+        "same": [
+         "迎接回国"
         ],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "e5353aa0",
+     "loose": true,
+     "sig": "8374537f",
      "v": 2,
-     "at": "2026-12-27T19:38:24.404Z",
+     "at": "2026-12-28T06:03:32.358Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/cb610fb1-sheikh-hasina-25012026.webp",
       "credit": "Free Malaysia Today",
@@ -450,13 +453,23 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-12-27T18:46:51.000Z"
+    },
+    "f2215a27c7c6": {
+     "id": "f2215a27c7c6",
+     "title": "Hundreds gather in Indian city ahead of Hasina's planned return to Bangladesh",
+     "zh": "数百人聚集印度城市，迎接哈西娜计划重返孟加拉国",
+     "short": "支持者迎哈西娜归国",
+     "url": "https://www.channelnewsasia.com/asia/sheikh-hasina-planned-return-bangladesh-india-6738931",
+     "source": "CNA Asia",
+     "cat": "world",
+     "published": "2026-12-28T04:10:00.000Z"
     }
    },
-   "name": "孟加拉前总理哈西娜回国计划",
-   "en": "Hasina Bangladesh return arrest",
+   "name": "孟加拉前总理哈西娜回国",
+   "en": "Hasina return Bangladesh arrest warrant",
    "wiki": "Sheikh Hasina",
    "cat": "world",
-   "last": "2026-12-27T19:37:49.683Z",
+   "last": "2026-12-28T06:03:12.542Z",
    "hidden": false,
    "short": "哈西娜计划回国",
    "key": "孟加拉前总理哈西娜无视死刑判决将回国",
@@ -480,19 +493,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 5,
+    "score": 4,
     "sources": 8,
-    "stories": 14,
-    "gdelt": {
-     "ratio": 5,
-     "share": 0.1332
-    },
+    "stories": 15,
+    "gdelt": null,
     "wiki": {
      "title": "Sheikh Hasina",
-     "views": 10304,
-     "ratio": 3.3
+     "views": 15679,
+     "ratio": 3.7
     },
-    "at": "2026-12-27T23:44:47.028Z"
+    "at": "2026-12-28T06:09:00.159Z"
    }
   },
   {
@@ -1925,7 +1935,7 @@
     },
     {
      "id": "6fb186ae-13",
-     "t": "扎希德谈国阵去留与大选时间表",
+     "t": "扎希称国阵将重回政府",
      "ids": [
       "3b3cb07d1e64",
       "5e2f99832d1f",
@@ -2259,6 +2269,67 @@
      "img": {
       "src": "https://dam.mediacorp.sg/image/upload/s--TF20yr6U--/c_crop,h_883,w_1569,x_13,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2024/09/10/FDZ_9362.jpg?itok=nHVWSXNp",
       "credit": "CNA Asia",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "6fb186ae-16",
+     "t": "盟友与反对党反应",
+     "ids": [
+      "8de3d4b20200",
+      "a259b8063373"
+     ],
+     "w": {
+      "short": "政局动向与伊党反应",
+      "key": "伊党质疑安华欲拉拢巫统却排挤扎希",
+      "title": "伊党质疑安华拉拢巫统却排挤扎希，旨在分裂国阵",
+      "summary": "伊党宣传主任质疑首相安华试图争取巫统国会议员支持，却排挤党主席扎希，此举旨在分裂巫统与国阵。此前，扎希已觐见国家元首并宣布续任副首相，而安华则透露已建议元首接受扎希的辞职。",
+      "common": [],
+      "single": [
+       {
+        "t": "安华被指已建议国家元首接受扎希的副首相辞职信。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "国阵动向与政局变动牵动国内政坛稳定。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Anwar Ibrahim",
+       "Ahmad Fadhli Shaari"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "8de3d4b20200",
+        "t": "伊党宣传主任质疑安华拉拢巫统却排挤扎希",
+        "says": "伊党指责安华企图拉拢巫统议员却排挤扎希，旨在分裂巫统与国阵。",
+        "same": [
+         "拉拢巫统排挤扎希",
+         "扎希续任副首相"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "a259b8063373",
+        "t": "分析：扎希回归未必能修复巫统与安华的关系",
+        "says": "分析扎希回归内阁对巫统与安华关系的影响。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "7ab36d6a",
+     "v": 2,
+     "at": "2026-12-28T06:05:06.988Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/db4fa491-953c-4cab-b4e9-b7cfbd69eabc-Anwar-ibrahim-zahid-hamidi-fmt-211226-resize.jpg",
+      "credit": "Free Malaysia Today",
       "kind": "A"
      }
     }
@@ -3317,13 +3388,33 @@
      "source": "Free Malaysia Today",
      "cat": "malaysia",
      "published": "2026-12-27T13:24:51.000Z"
+    },
+    "8de3d4b20200": {
+     "id": "8de3d4b20200",
+     "title": "Pemimpin PAS persoal percaturan Anwar mahu Umno tapi tidak Zahid",
+     "zh": "伊党宣传主任质疑安华拉拢巫统却排挤扎希",
+     "short": "伊党质疑安华拉拢巫统",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/28/pemimpim-pas-persoal-percaturan-anwar-mahu-umno-tapi-tidak-zahid",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-28T04:59:00.000Z"
+    },
+    "a259b8063373": {
+     "id": "a259b8063373",
+     "title": "Zahid’s return unlikely to mend Umno-Anwar ties",
+     "zh": "分析：扎希回归未必能修复巫统与安华的关系",
+     "short": "扎希回归难修复巫安关系",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/zahid-s-return-unlikely-to-mend-umno-anwar-ties-says-analyst",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-28T03:32:00.000Z"
     }
    },
-   "name": "马来西亚政局与大选动向",
-   "en": "Malaysia politics Zahid election",
+   "name": "马来西亚政局与国阵动向",
+   "en": "Malaysia government politics UMNO Anwar",
    "wiki": "Politics of Malaysia",
    "cat": "malaysia",
-   "last": "2026-12-27T19:37:49.683Z",
+   "last": "2026-12-28T06:03:12.542Z",
    "hidden": false,
    "short": "马来西亚政局与大选动向",
    "key": "国阵撤回支持再重回政府，安华政权历经风波后维持稳定",
@@ -3356,14 +3447,2059 @@
    "heat": {
     "score": 4,
     "sources": 17,
-    "stories": 94,
+    "stories": 96,
     "gdelt": null,
     "wiki": {
      "title": "Politics of Malaysia",
-     "views": 63,
-     "ratio": 0.5
+     "views": 91,
+     "ratio": 0.7
     },
-    "at": "2026-12-27T23:45:20.561Z"
+    "at": "2026-12-28T06:09:16.584Z"
+   }
+  },
+  {
+   "id": "727f8669",
+   "first": "2026-12-24T10:10:30.533Z",
+   "lines": [
+    {
+     "id": "727f8669-1",
+     "t": "通胀数据支撑加息预期与金价下跌",
+     "ids": [
+      "582313ee2545",
+      "8a48eea4ab46",
+      "b1c4643f1563",
+      "0adffbccf281",
+      "5b464095a33e",
+      "52ed34a81b6f",
+      "aa6cc674c611"
+     ],
+     "w": {
+      "short": "通胀数据支撑加息与金价跌",
+      "key": "美国通胀与增长数据支撑美联储加息预期，导致国际金价受压下跌。",
+      "title": "美国通胀与经济数据支撑美联储加息预期 国际金价承压下跌",
+      "summary": "美国最新的通胀和经济增长数据推动市场对美联储进一步加息的预期增强，美元走强并带动贵金属价格受压下挫。多家媒体报道指出，通胀压力持续以及强劲的经济指标令黄金价格录得下跌或面临连续数周的跌势。投资者正密切评估高利率环境对贵金属市场带来的后续影响。",
+      "common": [
+       {
+        "t": "美国通胀数据和经济表现支撑美联储加息预期",
+        "src": [
+         "Reuters",
+         "CNA Business",
+         "Kitco",
+         "The Financial Express"
+        ]
+       },
+       {
+        "t": "美联储加息预期与美元走强导致黄金价格下跌",
+        "src": [
+         "Reuters",
+         "CNA Business",
+         "Kitco"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "三井住友经济学家表示当前股市已消化4至5次加息预期。",
+        "src": "Seeking Alpha"
+       },
+       {
+        "t": "瑞士宝盛银行预计去美元化及央行购金将成为金价潜在利好，未来三到十二个月金价看高。",
+        "src": "Kitco"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "美国加息预期和美元走强可能对外汇市场及令吉汇率产生波动压力。",
+       "sea": "东南亚区域金融市场及货币可能因美元走强和资金回流美国而面临汇率震荡。",
+       "world": "全球大宗商品与贵金属市场受美元汇率及各国央行货币政策紧缩预期的直接牵动。"
+      },
+      "people": [
+       "Karl Schamotta",
+       "Han Tan"
+      ],
+      "photo": "US dollar banknotes and gold bars",
+      "per": [
+       {
+        "id": "8a48eea4ab46",
+        "t": "美国数据支撑美联储加息预期，黄金价格下跌",
+        "says": "受美国经济数据推动加息预期增强，黄金价格承压下跌。",
+        "same": [
+         "加息预期",
+         "黄金价格下跌"
+        ],
+        "view": null
+       },
+       {
+        "id": "b1c4643f1563",
+        "t": "能源通胀担忧推高债券收益率 国际金价创三周新低",
+        "says": "能源通胀推高债券收益率，使国际金价创下三周新低。",
+        "same": [
+         "黄金价格下跌"
+        ],
+        "view": null
+       },
+       {
+        "id": "582313ee2545",
+        "t": "通胀与经济增长数据支撑美联储加息预期，美元走强",
+        "says": "美国通胀保持高位及经济强劲增长支撑美元走强，强化1月加息预期。",
+        "same": [
+         "加息预期",
+         "美元走强"
+        ],
+        "view": null
+       },
+       {
+        "id": "0adffbccf281",
+        "t": "三井住友经济学家拉沃尼亚称美股已消化4至5次加息预期",
+        "says": "当前股市已充分反映未来的多次加息空间。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "5b464095a33e",
+        "t": "美国通胀数据公布前美元走强，黄金延续跌势",
+        "says": "美元走强及加息预期在通胀数据公布前施压黄金连续三日下跌。",
+        "same": [
+         "美元走强",
+         "黄金价格下跌",
+         "加息预期"
+        ],
+        "view": null
+       },
+       {
+        "id": "52ed34a81b6f",
+        "t": "美国11月通胀率升至3.8%，核心物价创三年新高",
+        "says": "美国11月通胀率及核心价格升至三年新高，超出市场预期。",
+        "same": [
+         "通胀"
+        ],
+        "view": null
+       },
+       {
+        "id": "aa6cc674c611",
+        "t": "受美联储加息担忧影响，黄金价格面临连续第三周下跌",
+        "says": "受通胀担忧与加息预期影响，金价录得连续第三周下跌，但分析师看好中长期走势。",
+        "same": [
+         "加息预期",
+         "黄金价格下跌",
+         "通胀"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "0727614b",
+     "v": 2,
+     "at": "2026-12-25T10:16:55.532Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-2",
+     "t": "美联储加息忧虑引发全球市场波动",
+     "ids": [
+      "45d5d3da7a5b",
+      "3f2451efca72",
+      "71155f2c16b1",
+      "7a8e1e0661fe",
+      "1f00dced20ba",
+      "a7206c565984"
+     ],
+     "w": {
+      "short": "美联储加息忧虑扰动全球市场",
+      "key": "美国通胀与加息预期引发全球市场波动与股市抛售。",
+      "title": "美联储加息忧虑引发全球市场波动与资产价格调整",
+      "summary": "受美国通胀压力及美联储未来可能继续加息的忧虑影响，全球金融市场近期出现波动。华尔街股市开盘走低，印度股市也遭遇显著抛售。同时，美元涨势放缓推动现货黄金价格有所反弹，但整体市场情绪依然审慎。",
+      "common": [
+       {
+        "t": "美联储加息忧虑引发全球市场波动。",
+        "src": [
+         "联合早报",
+         "Forex.com",
+         "BBN Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "华尔街股市在最新通胀数据公布后开盘走低，人工智能板块估值担忧也继续发酵。",
+        "src": "Reuters"
+       },
+       {
+        "t": "美国12月消费者信心指数跌至92.2，低于市场预期。",
+        "src": "Kitco"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "联合早报"
+        ],
+        "t": "通胀数据未对美联储暂停加息提供足够强有力的支撑，金价仍将受到强势美元的压力。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Kitco"
+        ],
+        "t": "消费者信心下跌反映了股市损失、美联储释放的高利率信号及持续通胀等因素。"
+       }
+      ],
+      "unknown": "目前尚不确定各大央行何时会正式停止加息以及2027年下半年的具体走向。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国加息预期与通胀压力导致全球股市波动、资产价格受压及市场情绪谨慎。"
+      },
+      "people": [],
+      "photo": "stock market chart",
+      "per": [
+       {
+        "id": "3f2451efca72",
+        "t": "通胀数据公布后美股开盘低迷，人工智能忧虑犹存",
+        "says": "华尔街股市开盘走低，宏观物价压力与人工智能板块估值担忧拖累指数表现。",
+        "same": [
+         "市场波动"
+        ],
+        "view": null
+       },
+       {
+        "id": "45d5d3da7a5b",
+        "t": "美元涨势放缓致黄金反弹，但仍面临2013年以来最差年度表现",
+        "says": "现货黄金因美元涨势放缓而反弹，但通胀与加息预期令金价前景受云遮蔽。",
+        "same": [
+         "加息预期"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "71155f2c16b1",
+        "t": "2027年指数展望：加息预期、经济衰退担忧与美联储放弃第三使命",
+        "says": "2027年全球市场将面临加息风险及经济衰退担忧，美联储政策走向备受瞩目。",
+        "same": [
+         "加息预期"
+        ],
+        "view": null
+       },
+       {
+        "id": "7a8e1e0661fe",
+        "t": "美国消费者信心指数跌至92.2 现货黄金价格重回每盎司3600美元",
+        "says": "美国消费者信心指数超预期下跌，金价在数据发布后回升至3600美元水平。",
+        "same": [
+         "金价变动"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "1f00dced20ba",
+        "t": "黄金与白银从历史高位回落，2027年价格能否反弹？",
+        "says": "探讨贵金属从高位回落后的未来价格走势。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "a7206c565984",
+        "t": "美联储加息忧虑引发抛售，印度股市暴跌",
+        "says": "受潜在加息担忧拖累，印度股市遭遇显著抛售，科技与快消板块领跌。",
+        "same": [
+         "加息忧虑"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "33864b0d",
+     "v": 2,
+     "at": "2026-12-25T03:03:05.783Z",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d",
+      "credit": "联合早报",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-4",
+     "t": "通胀及经济数据支撑美联储加息预期",
+     "ids": [
+      "ddb0b0b556e3",
+      "5b9b4efa62f2"
+     ],
+     "w": {
+      "short": "美联储加息预期与市场波动",
+      "key": "通胀及经济数据支撑美联储加息预期",
+      "title": "通胀及经济数据支撑美联储加息预期：全球金融市场受关注",
+      "summary": "美国通胀与经济数据的表现持续支撑美联储的加息预期，令全球金融市场与汇市产生波动。多方分析指出，美国经济的韧性与人工智能投资周期等因素共同影响了市场情绪。美联储的货币政策走向也引发了政界与市场的不同讨论。",
+      "common": [
+       {
+        "t": "美国通胀与经济数据表现受到市场密切关注。",
+        "src": [
+         "Tempo.co English",
+         "CNA Business"
+        ]
+       },
+       {
+        "t": "相关政策预期与经济状况对金融市场走势产生了影响。",
+        "src": [
+         "Tempo.co English",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "特朗普公开将美联储称作美国面临的最大问题，引发对货币政策独立性的关注。",
+        "src": "Tempo.co English"
+       },
+       {
+        "t": "美元在关键通胀数据公布前夕小幅走低，市场正权衡明年的加息次数。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Tempo.co English"
+        ],
+        "t": "分析认为特朗普批评美联储的言论可能加剧金融市场的波动。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "分析指出美国经济延续韧性，意味着较高利率对经济活动的损害可能小于此前预期。"
+       }
+      ],
+      "unknown": "目前尚不确定美联储明年具体的加息次数以及最终的通胀走势。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美联储加息预期与美国经济韧性持续影响全球汇市和风险资产走势。"
+      },
+      "people": [
+       "Donald Trump",
+       "Leonardo Crimella"
+      ],
+      "photo": "federal reserve building",
+      "per": [
+       {
+        "id": "ddb0b0b556e3",
+        "t": "为什么特朗普称美联储是美国“最大的问题”",
+        "says": "美国当选总统特朗普公开将美联储称作美国面临的最大问题，引发市场对未来货币政策独立性的关注。",
+        "same": [
+         "美联储",
+         "市场波动"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "5b9b4efa62f2",
+        "t": "美国关键通胀数据公布前夕 美元汇率小幅走低",
+        "says": "在关键通胀数据公布前夕美元小幅走低，交易员正权衡美联储明年的加息次数。",
+        "same": [
+         "通胀数据",
+         "美联储"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "5137f4e0",
+     "v": 2,
+     "at": "2026-12-26T09:50:30.388Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--tdDTbvdT--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T134758Z_1_LYNXMPEMBL127_RTROPTP_3_VIETNAM-RATES.JPG?itok=Gdw27xQ-",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-5",
+     "t": "美联储加息忧虑与金价股市波动",
+     "ids": [
+      "ac7422882f97",
+      "9b3f833f06df",
+      "ce3fc19b27a5",
+      "cbeb2ecb8540",
+      "1e2792d1fa25"
+     ],
+     "w": {
+      "short": "美联储加息忧虑升温",
+      "key": "美联储加息忧虑压制贵金属与市场走势",
+      "title": "美联储加息忧虑与全球金融市场波动：令吉兑美元早盘走高",
+      "summary": "多家媒体报道了美联储加息预期对全球金融市场的影响。随着市场关注美国通胀及个人消费支出数据，美联储未来动向牵动金价与股市神经。同时，令吉在早盘兑美元及部分主要货币表现坚挺。",
+      "common": [
+       {
+        "t": "美联储加息预期与利率动向",
+        "src": [
+         "Free Malaysia Today",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "关注美国通胀与经济数据表现",
+        "src": [
+         "Free Malaysia Today",
+         "Kitco"
+        ]
+       },
+       {
+        "t": "全球股市与美元近期波动",
+        "src": [
+         "The Edge Malaysia",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "令吉早盘对美元及主要货币全面走高，分析师指汇率仍受美数据影响",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "黄金跌破3,580美元后反弹，市场聚焦美联储会议纪要",
+        "src": "Kitco"
+       },
+       {
+        "t": "全球股市与美元微升，因交易商等待美国通胀报告",
+        "src": "The Edge Malaysia"
+       }
+      ],
+      "views": [],
+      "unknown": "美国总统特朗普是否会签署旨在对中国芯片出口实施限制的法案尚不确定。",
+      "impact": {
+       "my": "令吉早盘走高，市场密切关注美国通胀及美联储动向。",
+       "sea": "区域货币对美元汇率互有涨跌，市场整体交投情绪谨慎。",
+       "world": "全球股市微升，但美联储加息预期与芯片出口限制引发市场对科技贸易的忧虑。"
+      },
+      "people": [
+       "Donald Trump"
+      ],
+      "photo": "stock market and gold bullion",
+      "per": [
+       {
+        "id": "ac7422882f97",
+        "t": "美元迎2022年以来最佳表现，人民币随贸易休战走强",
+        "says": "美元有望创下自2022年以来的最佳年度表现，人民币随贸易休战走强。",
+        "same": [
+         "美元走势强劲"
+        ],
+        "view": null
+       },
+       {
+        "id": "9b3f833f06df",
+        "t": "令吉对美元及主要货币早盘全面走高 分析师指汇率仍受美数据影响",
+        "says": "令吉早盘走高，市场正等待美国个人消费支出价格指数报告。",
+        "same": [
+         "关注美国数据",
+         "令吉兑美元"
+        ],
+        "view": null
+       },
+       {
+        "id": "ce3fc19b27a5",
+        "t": "在美国通胀数据公布前夕及人工智能疑虑阴影下全球股市上涨",
+        "says": "全球股市与美元微升，交易商等待美国通胀报告，科技股抛售动能减弱。",
+        "same": [
+         "全球股市上涨",
+         "等待美国通胀"
+        ],
+        "view": null
+       },
+       {
+        "id": "cbeb2ecb8540",
+        "t": "黄金关注美联储会议纪要与失业金数据",
+        "says": "金价受国债收益率与美联储加息预期压制，随后从低位反弹。",
+        "same": [
+         "美联储加息预期",
+         "黄金价格波动"
+        ],
+        "view": null
+       },
+       {
+        "id": "1e2792d1fa25",
+        "t": "全球降息恐惧加剧导致印度股市下跌",
+        "says": "全球降息恐惧加剧导致印度股市下跌。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "2a51c227",
+     "v": 2,
+     "at": "2026-12-26T02:54:38.215Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/06/37fe5996-ringgit-up-new-2024-01-fmt-260524.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-5",
+     "t": "华尔街与全球股市受科技股提振",
+     "ids": [
+      "23c733ad9f7f",
+      "d1fe951a5c08",
+      "dd481a2d106d",
+      "61edc5392f14"
+     ],
+     "w": {
+      "short": "科技股与贸易乐观情绪",
+      "key": "科技股反弹与美中贸易休展延长提振全球股市收高。",
+      "title": "科技股与贸易乐观情绪带动下全球股市走高",
+      "summary": "在美国科技股反弹以及美中贸易休战期延长的带动下，全球主要金融市场普遍录得涨幅。尽管投资者仍对美联储未来货币政策走向及人工智能相关芯片限制保持谨慎，但稳健的经济数据和企业适应能力支撑了市场情绪。",
+      "common": [
+       {
+        "t": "美中贸易休战延长",
+        "src": [
+         "CNA Business",
+         "The Economic Times"
+        ]
+       },
+       {
+        "t": "科技股与大型股上涨",
+        "src": [
+         "CNA Business",
+         "Ink.com",
+         "The Economic Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "欧洲斯托克600指数上涨1%并创下自12月9日以来最高水平",
+        "src": "Ink.com"
+       },
+       {
+        "t": "美国个人消费支出价格指数显示11月通胀放缓",
+        "src": "Ink.com"
+       },
+       {
+        "t": "韩国SK海力士承诺投入13.4万亿韩元设立人工智能与半导体投资基金",
+        "src": "The Economic Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "CNA Business"
+        ],
+        "t": "企业展现了适应能力，芯片相关的报复措施更可能带来市场波动而非改变整体方向。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Ink.com"
+        ],
+        "t": "由于投资者对人工智能公司估值更趋谨慎，欧洲市场在2027年表现可能会优于美国市场。"
+       }
+      ],
+      "unknown": "目前尚不确定美国总统唐纳德·特朗普最终是否会签署限制芯片出口中国的相关立法。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球主要金融市场普遍受到科技股反弹及美中贸易局势影响而出现上涨或波动。"
+      },
+      "people": [
+       "Donald Trump",
+       "Scott Bessent"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "23c733ad9f7f",
+        "t": "华尔街平安夜收高，受贸易乐观情绪与巨头推动",
+        "says": "美股在平安夜缩短交易时段后走高，受巨头股票提振及美中贸易休战期延长支持。",
+        "same": [
+         "贸易休战延长",
+         "大型股上涨"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "d1fe951a5c08",
+        "t": "欧洲科技股走强提振斯托克600指数上涨1%",
+        "says": "欧洲股市连续第五个交易日上涨，受油价下跌及科技板块反弹带动。",
+        "same": [
+         "科技板块反弹"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "dd481a2d106d",
+        "t": "亚洲股市受科技股反弹及贸易休战提振上涨",
+        "says": "受美股科技股大涨和贸易休战消息提振，亚洲股市开盘走高，美国经济数据也表现稳健。",
+        "same": [
+         "贸易休战延长",
+         "科技股反弹"
+        ],
+        "view": null
+       },
+       {
+        "id": "61edc5392f14",
+        "t": "贸易乐观情绪及大型科技股上涨推动美股走高",
+        "says": "（该条报道内容为空）",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "e1722aba",
+     "v": 2,
+     "at": "2026-12-26T02:55:09.302Z",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--nrXd7GGW--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T131907Z_1_LYNXMPEMBN0RO_RTROPTP_3_USA-STOCKS.JPG?itok=176NsDXV",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-6",
+     "t": "美国限制中国获取AI芯片",
+     "ids": [
+      "09cad9710d22",
+      "7657f7f4d942",
+      "644173531a5f",
+      "264e820c382a",
+      "61002b52229d"
+     ],
+     "w": {
+      "short": "美将签署芯片法案",
+      "key": "美国即将签署人工智能芯片限制法案，中国警告将采取反制措施。",
+      "title": "美国推动人工智能芯片限制法案，中国誓言坚决反制",
+      "summary": "美国国会通过了旨在收紧人工智能芯片出口管制的法案，总统表示将签署该法案。中国对此强烈反对并威胁采取反制措施，同时美中两国宣布将贸易休战协议延长六个月。",
+      "common": [
+       {
+        "t": "美国总统将签署人工智能芯片法案",
+        "src": [
+         "Reuters",
+         "Bernama",
+         "South China Morning Post",
+         "Al Jazeera",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "中国威胁将采取坚决反制措施",
+        "src": [
+         "Reuters",
+         "Bernama",
+         "South China Morning Post",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "国会以广泛支持通过该立法",
+        "src": [
+         "Bernama",
+         "Al Jazeera",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "美中两国同意延长贸易休战期",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美国加强本土半导体产业发展",
+        "src": "South China Morning Post"
+       },
+       {
+        "t": "英伟达丑闻成为国会通过法案导火索",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Bernama"
+        ],
+        "t": "该法案将严重干扰全球半导体供应链，并阻碍国际人工智能合作。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "该法案不会影响美中整体大局，两国关系进展顺利。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中美科技博弈升级并扰乱全球半导体供应链"
+      },
+      "people": [
+       "Donald Trump",
+       "Xi Jinping",
+       "Jensen Huang",
+       "Guo Jiakun"
+      ],
+      "photo": "advanced computer chip",
+      "per": [
+       {
+        "id": "09cad9710d22",
+        "t": "美国将签署法案限制中国获取人工智能芯片",
+        "says": "美国总统即将签署法案严格限制中国获取人工智能芯片，引发中方强烈不满并威胁反制。",
+        "same": [
+         "限制芯片获取",
+         "中方将反制"
+        ],
+        "view": null
+       },
+       {
+        "id": "7657f7f4d942",
+        "t": "特朗普称将签署人工智能芯片法案，中国威胁报复",
+        "says": "特朗普表示将签署涉华芯片法案，中国外交部警告将采取果断反制措施并破坏供应链。",
+        "same": [
+         "将签署法案",
+         "中国威胁反制"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "644173531a5f",
+        "t": "特朗普称将签芯片法案，中国誓言坚决反制",
+        "says": "美国将签署重磅芯片法案加强本土半导体产业，中国誓言坚决反制。",
+        "same": [
+         "将签署法案",
+         "中国反制"
+        ],
+        "view": null
+       },
+       {
+        "id": "264e820c382a",
+        "t": "美国能否阻止中国获取人工智能芯片？",
+        "says": "美国国会全票通过法案收紧对华人工智能芯片出口，中国警告可能引发供应链混乱。",
+        "same": [
+         "国会通过法案",
+         "供应链混乱"
+        ],
+        "view": null
+       },
+       {
+        "id": "61002b52229d",
+        "t": "特朗普称不会否决美国芯片出口管制法案",
+        "says": "国会两党支持通过芯片管制法案，特朗普称不会否决，中方强烈批评并指其损害双边关系。",
+        "same": [
+         "国会通过法案",
+         "中方强烈批评"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "ff301af7",
+     "v": 2,
+     "at": "2026-12-26T20:48:19.610Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-7",
+     "t": "中国采取反制与供应链警告",
+     "ids": [
+      "ce49a1f8bd8a",
+      "2d0ba32999aa",
+      "86bba5158014"
+     ],
+     "w": {
+      "short": "中美芯片战升级",
+      "key": "中国誓言对美国新芯片管制采取反制并警告供应链混乱。",
+      "title": "中国誓言反制美国芯片管制 警告将引发全球供应链混乱",
+      "summary": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制，中国商务部与外交部对此表示强烈反对并誓言采取反制措施。中国警告称，此举将对全球生产与供应链造成严重混乱。同时，消息指出北京正考虑扩大稀土出口限制以应对美国的科技打压。",
+      "common": [
+       {
+        "t": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera",
+         "The Edge Malaysia"
+        ]
+       },
+       {
+        "t": "中国警告新出口管制法案将导致全球供应链混乱。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "中国正在考虑实施广泛的稀土出口限制，包括可能的彻底禁令作为反制。",
+        "src": "The Edge Malaysia"
+       },
+       {
+        "t": "新管制法案旨在堵住漏洞，禁止中国企业通过海外数据中心远程使用美国计算能力。",
+        "src": "Al Jazeera"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不确定北京是否已决定实施稀土等反制措施，以及具体哪些市场会成为目标。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "中美芯片战升级及中国潜在的稀土限制，恐将进一步冲击全球半导体供应链与相关制造产业。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jensen Huang"
+      ],
+      "photo": "semiconductor chip",
+      "per": [
+       {
+        "id": "ce49a1f8bd8a",
+        "t": "中国誓言对美国芯片出口管制采取反制措施",
+        "says": "中国誓言对美国即将签署的芯片限制法案采取反制措施，并警告此举将导致全球供应链混乱。",
+        "same": [
+         "采取反制措施",
+         "供应链混乱"
+        ],
+        "view": null
+       },
+       {
+        "id": "2d0ba32999aa",
+        "t": "中国警告美国：出口管制法案恐致供应链混乱",
+        "says": "中国警告美国新的出口管制法案若签署成法，将给国际工业和供应链带来巨大震荡与混乱。",
+        "same": [
+         "供应链混乱"
+        ],
+        "view": null
+       },
+       {
+        "id": "86bba5158014",
+        "t": "消息称中国正考虑扩大稀土出口限制以应对美国芯片法案",
+        "says": "知情人士透露，中国正考虑实施广泛的稀土出口限制作为反制，以应对美国旨在限制先进人工智能芯片获取的法案。",
+        "same": [
+         "美国芯片法案"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "13ea153d",
+     "v": 2,
+     "at": "2026-12-27T23:42:55.591Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/d6d39464-us-china-chip.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-8",
+     "t": "美中贸易休战与市场反应",
+     "ids": [
+      "152434edb32d",
+      "3fb98112b486"
+     ],
+     "w": {
+      "short": "美中贸易休战支撑股市",
+      "key": "美中延长贸易休战提振全球股市上涨",
+      "title": "美中贸易休战与油价走软带动全球股市上涨",
+      "summary": "美中两国延长贸易休战期，加上油价走软，带动全球股市在假期前夕上涨。尽管美国收紧人工智能芯片出口管制的立法引发关注，美中仍维持沟通以避免全面贸易战。市场情绪因此受到鼓舞，表现普遍向好。",
+      "common": [
+       {
+        "t": "美中贸易休战及相关互动备受国际瞩目。",
+        "src": [
+         "Free Malaysia Today",
+         "South China Morning Post"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "华尔街股市在平安夜交投清淡中收高，道琼斯指数上涨0.9%。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "分析探讨在美中领导人任期最后阶段如何管控双边分歧并寻求合作空间。",
+        "src": "South China Morning Post"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "贸易休战延长与油价下跌有效提振了市场情绪，带动全球主要股市上涨。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "South China Morning Post"
+        ],
+        "t": "两国领导人任期最后阶段的互动与博弈直接牵动全球经济神经。"
+       }
+      ],
+      "unknown": "目前尚不确定美国收紧芯片出口管制法案的后续全面影响及美中关系的长期走向。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美中贸易休战与政策动向直接牵动全球经济神经，并带动国际股市与市场情绪波动。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jensen Huang",
+       "Gadi Eisenkot"
+      ],
+      "photo": "stock market trading floor",
+      "per": [
+       {
+        "id": "152434edb32d",
+        "t": "美中达成贸易休战且油价走软，股市上涨",
+        "says": "美中延长贸易休战期提振了市场情绪，带动全球股市在假期前夕上涨，抵消了芯片出口管制带来的担忧。",
+        "same": [
+         "贸易休战",
+         "股市上涨"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "3fb98112b486",
+        "t": "美中元首任期最后两年，双方能为彼此做些什么？",
+        "says": "分析探讨了两国在领导人任期最后阶段如何管控双边分歧并寻求合作空间，其互动备受国际瞩目。",
+        "same": [
+         "美中互动"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "c1f6a57a",
+     "v": 2,
+     "at": "2026-12-27T23:43:34.239Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "727f8669-9",
+     "t": "芯片产业与地缘政治动态",
+     "ids": [
+      "291fcbe169a8",
+      "e0ec82876ec0"
+     ],
+     "w": {
+      "short": "SK海力士量产HBM4E",
+      "key": "SK海力士开始量产新一代HBM4E芯片",
+      "title": "SK海力士抢先量产HBM4E芯片 加剧与三星竞争",
+      "summary": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固其在人工智能数据中心关键组件的供应地位。此举正值该公司面临来自三星电子日益激烈的竞争之际。行业分析指出，这批产品目前主要用于向全球多家客户提供商业样品，实际大规模出货仍取决于后续平台的时间安排。",
+      "common": [],
+      "single": [
+       {
+        "t": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固人工智能数据中心关键组件的供应。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "SK海力士面临来自三星电子日益激烈的竞争，三星的出货量预计将在明年与SK海力士不相上下。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "新一代HBM4E芯片采用更先进的第六代10纳米级动态随机存取内存技术，提供更大的内存容量。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "SK海力士量产新一代HBM4E芯片，进一步加剧了全球人工智能芯片供应链的竞争态势。"
+      },
+      "people": [
+       "Justin Kim"
+      ],
+      "photo": "semiconductor microchip",
+      "per": [
+       {
+        "id": "291fcbe169a8",
+        "t": "联合早报：芯片产业发展与地缘政治动态",
+        "says": "相关地缘政治动态与芯片产业发展受到关注。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "e0ec82876ec0",
+        "t": "SK海力士开始量产HBM4E芯片，与三星竞争加剧",
+        "says": "SK海力士宣布量产新一代HBM4E芯片，以应对来自三星电子的激烈竞争并满足人工智能市场需求。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "bfdd1b36",
+     "v": 2,
+     "at": "2026-12-27T23:43:50.977Z",
+     "img": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HP_1820-0250.jpg/960px-HP_1820-0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mister rf · Wikimedia Commons · CC BY-SA 4.0",
+      "kind": "B"
+     }
+    },
+    {
+     "id": "727f8669-10",
+     "t": "特朗普称不签署芯片限制法案",
+     "ids": [
+      "52d483ff3917",
+      "58e41a5cc044",
+      "4414fc85eee6",
+      "5ab4428f7e21"
+     ],
+     "w": {
+      "short": "特朗普不签芯片法案",
+      "key": "特朗普称将不签署收紧芯片出口限制法案但允许其自动生效。",
+      "title": "特朗普宣布不签署人工智能芯片限制法案，但法案将自动生效",
+      "summary": "美国总统特朗普表示，他将不会签署收紧人工智能芯片出口限制的法案，但会允许该法案在没有其签名的情况下成为法律。多方报道指出，此举引发了对美中关系、农业出口及全球半导体供应链影响的关注。",
+      "common": [
+       {
+        "t": "特朗普表示将不签署收紧芯片出口限制法案，但会允许其生效。",
+        "src": [
+         "Bernama",
+         "Reuters",
+         "BBC World",
+         "France 24"
+        ]
+       },
+       {
+        "t": "法案旨在收紧人工智能芯片及相关出口限制。",
+        "src": [
+         "Bernama",
+         "Reuters",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "特朗普警告此举会损害美中关系并对美国造成伤害。",
+        "src": [
+         "Bernama",
+         "BBC World",
+         "France 24"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "特朗普曾于三天前向媒体表示他打算签署该立法。",
+        "src": "Bernama"
+       },
+       {
+        "t": "中国批评该立法性质恶劣，并警告将采取反制措施。",
+        "src": "BBC World"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Bernama",
+         "BBC World"
+        ],
+        "t": "特朗普认为该法案不必要、具破坏性，且会损害美国农民与工人的利益。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World",
+         "France 24"
+        ],
+        "t": "国会 lawmakers 则认为该立法有助于保护国家安全和美国科技领域。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "相关动态可能继续影响全球半导体供应链与国际贸易关系。"
+      },
+      "people": [
+       "Donald Trump"
+      ],
+      "photo": "semiconductor microchip",
+      "per": [
+       {
+        "id": "58e41a5cc044",
+        "t": "特朗普将不签字令美国芯片出口管制法案生效",
+        "says": "特朗普在社群平台表示不签署该法案，认为其不必要且会损害美中关系及美国农民利益。",
+        "same": [
+         "不签芯片法案",
+         "允许法案生效",
+         "损害美中关系"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "5ab4428f7e21",
+        "t": "特朗普将不签署中国人工智能芯片法案但令其自动生效",
+        "says": "特朗普决定不签署针对中国的人工智能芯片法案，但法案将自动生效，此举将影响全球半导体供应链。",
+        "same": [
+         "不签芯片法案",
+         "允许法案生效"
+        ],
+        "view": null
+       },
+       {
+        "id": "52d483ff3917",
+        "t": "特朗普称不会签署限制人工智能芯片出口的法案",
+        "says": "特朗普称不会签署限制人工智能芯片出口法案并允许其通过，这与他早前的立场有所转变。",
+        "same": [
+         "不签芯片法案",
+         "允许法案生效",
+         "损害美中关系"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "4414fc85eee6",
+        "t": "特朗普称将不签署收紧人工智能芯片出口限制的法案",
+        "says": "特朗普表示允许收紧芯片出口管制的法案在没有其签名的情况下成为法律，以顾及国家安全。",
+        "same": [
+         "不签芯片法案",
+         "允许法案生效",
+         "损害美中关系"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "fac07db4",
+     "v": 2,
+     "at": "2026-12-28T06:04:22.499Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "a2ea64b69f58",
+    "e2155ac8f46f",
+    "9c96e181c491",
+    "87709830d18c"
+   ],
+   "stories": {
+    "52ed34a81b6f": {
+     "id": "52ed34a81b6f",
+     "title": "US inflation hits 3.8% in November, core prices climb to a 3-year high",
+     "zh": "美国11月通胀率升至3.8%，核心物价创三年新高",
+     "short": "美国通胀率升至3.8%",
+     "url": "https://www.financialexpress.com/market/global-markets/us-inflation-hits-3-8-in-november-core-prices-climb-to-a-3-year-high/4417977/",
+     "source": "The Financial Express",
+     "cat": "finance",
+     "published": "2026-12-23T14:53:44.000Z",
+     "sum": "美国11月通胀率上升至3.8%，核心价格更是攀升至三年来的最高水平。这一数据超出市场预期，进一步引发外界对美联储未来货币政策走向的讨论。通胀压力持续显现，直接牵动全球金融市场的神经。"
+    },
+    "582313ee2545": {
+     "id": "582313ee2545",
+     "title": "Dollar gains as inflation, growth data back Fed hike bets",
+     "zh": "通胀与经济增长数据支撑美联储加息预期，美元走强",
+     "short": "美联储加息预期升温",
+     "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-23T15:17:53.000Z",
+     "sum": "受美国近期公布的通胀与经济增长数据支撑，市场对美联储进一步加息的预期升温。美元因此受到提振并走强，非美货币及全球资本市场面临一定压力。投资者正密切关注后续货币政策走向。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "8a48eea4ab46": {
+     "id": "8a48eea4ab46",
+     "title": "Gold drops as US data bolsters case for Fed rate hikes",
+     "zh": "美国数据支撑美联储加息预期，黄金价格下跌",
+     "short": "美国数据出炉金价跌",
+     "url": "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-23T14:43:08.000Z",
+     "sum": "受美国最新经济数据推动，市场对美联储加息的预期增强，导致黄金价格承压下跌。投资者正重新评估贵金属的避险价值与收益率之间的关系。强劲的经济指标正在改变市场的短期贵金属走势。"
+    },
+    "b1c4643f1563": {
+     "id": "b1c4643f1563",
+     "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+     "zh": "能源通胀担忧推高债券收益率 国际金价创三周新低",
+     "short": "通胀疑虑推高收益率金价挫",
+     "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-22T19:42:37.000Z",
+     "sum": "受能源驱动的通胀担忧推高债券收益率影响，国际黄金价格跌至超过三周以来的最低水平。"
+    },
+    "0adffbccf281": {
+     "id": "0adffbccf281",
+     "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500)",
+     "zh": "三井住友经济学家拉沃尼亚称美股已消化4至5次加息预期",
+     "short": "分析指股市已消化数次加息",
+     "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna",
+     "source": "Seeking Alpha",
+     "cat": "finance",
+     "published": "2026-12-22T19:00:08.000Z",
+     "sum": "三井住友德思资产管理经济学家表示，当前股市价格已充分反映未来4至5次、累计达100至125个基点的加息空间。",
+     "img": {
+      "src": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2149589805/image_2149589805.jpg?io=getty-c-og",
+      "credit": "Seeking Alpha",
+      "kind": "A"
+     }
+    },
+    "5b464095a33e": {
+     "id": "5b464095a33e",
+     "title": "Gold extends losses as dollar firms ahead of US inflation data",
+     "zh": "美国通胀数据公布前美元走强，黄金延续跌势",
+     "short": "美元走强金价延续跌势",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3JFNGxtcTc0WnFicDZLSGNzR0d2ZHg1NXdZbzlMVDVkWWVMbm1LQ0xKYUx3dFZqNGZFZXUxQ1lDbFhGV0hCY1ljTlFpaEo0RVctb0l3Z19BV0w5bTVnaGllZV85eHlIZEJqaUhyb0NUdWw2all6YXdiaHV6LVZuclNuamhRUlpiX0FkZ0hRUllPcW9WbFR5bDljV2w2VDFsczlmVW5NRXlFSEE?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-22T13:40:20.000Z"
+    },
+    "45d5d3da7a5b": {
+     "id": "45d5d3da7a5b",
+     "title": "Gold rebounds as US dollar rally stalls but faces worst year since 2013 after falling over 15%",
+     "zh": "美元涨势放缓致黄金反弹，但仍面临2013年以来最差年度表现",
+     "short": "黄金反弹料迎最差年",
+     "url": "https://www.zaobao.com.sg/en/finance/world/gold-rebounds-us-dollar-rally-stalls-faces-worst-year-2013-after-falling-over-15?ref=sidebar-realtime",
+     "source": "联合早报",
+     "cat": "finance",
+     "published": "2026-12-24T08:50:20.000Z",
+     "sum": "由于美元指数涨势暂时停歇，国际黄金价格出现反弹。尽管如此，黄金全年仍录得自2013年以来的最大年度跌幅。"
+    },
+    "3f2451efca72": {
+     "id": "3f2451efca72",
+     "title": "SNAPSHOT Wall St opens subdued after inflation data; AI worries linger",
+     "zh": "通胀数据公布后美股开盘低迷，人工智能忧虑犹存",
+     "short": "美股开盘低迷受压",
+     "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-23T14:34:24.000Z",
+     "sum": "华尔街股市在最新通胀数据公布后开盘走低，整体交投情绪谨慎。除了宏观经济层面的物价压力外，市场对人工智能板块的估值担忧也继续发酵。投资者情绪趋向保守，拖累主要指数表现。"
+    },
+    "71155f2c16b1": {
+     "id": "71155f2c16b1",
+     "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
+     "zh": "2027年指数展望：加息预期、经济衰退担忧与美联储放弃第三使命",
+     "short": "2027年指数展望",
+     "url": "https://www.forex.com/en/news-and-analysis/indices-2027-outlook-rate-hikes-recession-fears-and-the-fed-s-abandon-of-the-third-mandate/",
+     "source": "Forex.com",
+     "cat": "finance",
+     "published": "2026-12-23T11:12:21.000Z",
+     "sum": "分析指出2027年全球市场将面临加息风险及经济衰退担忧，同时美联储的政策走向备受瞩目。市场正在重新评估通胀压力与货币政策的平衡点。"
+    },
+    "7a8e1e0661fe": {
+     "id": "7a8e1e0661fe",
+     "title": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
+     "zh": "美国消费者信心指数跌至92.2 现货黄金价格重回每盎司3600美元",
+     "short": "金价重回3600美元",
+     "url": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-22T15:00:35.000Z",
+     "sum": "美国最新公布的消费者信心指数下降至92.2，引发市场对经济前景的担忧。避险情绪升温推动现货黄金价格再次突破每盎司3600美元关口。贵金属市场表现强劲。",
+     "img": {
+      "src": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/57ac8bfa-5250-44b4-badd-abcc49194ebc.webp",
+      "credit": "Kitco",
+      "kind": "A"
+     }
+    },
+    "1f00dced20ba": {
+     "id": "1f00dced20ba",
+     "title": "Gold and silver fell from record highs. Will prices rebound in 2027?",
+     "zh": "黄金与白银从历史高位回落，2027年价格能否反弹？",
+     "short": "金银高位回落 未来反弹存疑",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW1pSXdpdVB5YVBPZ0NaNmlvckd5VVFIb3cwLUxtMjhMM2ZkQ0RfeUpZRkZZR3Z0QWJoYXcyTjkzYWRqX01zazBndkJyS0JUNVFEb0QzN0NYdlpBdXZvM1BySXlRQk9yMll1bnR5VHBRN1Rtai05Yjd0SWVoNUZQdFJqeHpNeEttZGdZUG5pakQzVm8tYmY0SmZaekRLb0p4?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-22T21:04:23.000Z"
+    },
+    "aa6cc674c611": {
+     "id": "aa6cc674c611",
+     "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+     "zh": "受美联储加息担忧影响，黄金价格面临连续第三周下跌",
+     "short": "美联储引发金价连跌",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-24T16:07:35.000Z",
+     "sum": "由于市场对美联储未来利率走向感到担忧，国际金价承压并录得连续第三周下跌。投资者的避险情绪因货币政策预期而有所降温。"
+    },
+    "ddb0b0b556e3": {
+     "id": "ddb0b0b556e3",
+     "title": "Why Trump Calls the Fed America's 'Biggest Problem'",
+     "zh": "为什么特朗普称美联储是美国“最大的问题”",
+     "short": "特朗普抨击美联储",
+     "url": "https://en.tempo.co/read/2126309/why-trump-calls-the-fed-americas-biggest-problem",
+     "source": "Tempo.co English",
+     "cat": "finance",
+     "published": "2026-12-24T13:28:10.000Z",
+     "sum": "美国当选总统特朗普公开将美联储称作美国面临的最大问题，引发市场对未来货币政策独立性的关注。此举凸显了白宫与美联储在利率决策上的长期紧张关系。分析认为此类言论可能加剧金融市场的波动。"
+    },
+    "5b9b4efa62f2": {
+     "id": "5b9b4efa62f2",
+     "title": "Dollar slips ahead of PCE inflation data",
+     "zh": "美国关键通胀数据公布前夕 美元汇率小幅走低",
+     "short": "关键通胀前夕美元走跌",
+     "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-22T19:49:35.000Z",
+     "_img": "https://dam.mediacorp.sg/image/upload/s--tdDTbvdT--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T134758Z_1_LYNXMPEMBL127_RTROPTP_3_VIETNAM-RATES.JPG?itok=Gdw27xQ-"
+    },
+    "a2ea64b69f58": {
+     "id": "a2ea64b69f58",
+     "title": "US new home sales hit four-year low amid mortgage rate spike",
+     "zh": "房贷利率飙升致美国新屋销量跌至四年新低",
+     "short": "美新屋销量四年最低",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "finance",
+     "published": "2026-12-23T18:53:07.000Z",
+     "sum": "受房贷利率持续飙升影响，美国新屋销售量大幅下滑，跌至四年来的最低水平。市场数据显示，美国各地房地产市场表现不一，东北部、西部和南部销量大跌，中西部则逆势上升。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0f10-1798049552.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "ac7422882f97": {
+     "id": "ac7422882f97",
+     "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
+     "zh": "美元迎2022年以来最佳表现，人民币随贸易休战走强",
+     "short": "美元迎最佳年表现",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-24T14:41:43.000Z",
+     "sum": "美元有望创下自2022年以来的最佳年度表现，展现出强劲的走势。与此同时，随着贸易局势趋向缓和，人民币汇率也随之走强。"
+    },
+    "9b3f833f06df": {
+     "id": "9b3f833f06df",
+     "title": "Ringgit opens higher against US dollar, major currencies",
+     "zh": "令吉对美元及主要货币早盘全面走高 分析师指汇率仍受美数据影响",
+     "short": "令吉对美元及主要货币走高",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/ringgit-opens-higher-against-us-dollar-major-currencies-4",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-23T00:27:00.000Z",
+     "sum": "马来西亚令吉周二开盘对美元及其他主要货币全面走强。市场分析师指出，短期内本地货币走势仍将对美国即将发布的经济数据以及国内政治与经济发展高度敏感。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/06/37fe5996-ringgit-up-new-2024-01-fmt-260524.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "a7206c565984": {
+     "id": "a7206c565984",
+     "title": "BSE SENSEX Sinks 786 Points to 82,179.20 as Fed Rate-Hike Fears Hit IT and FMCG Stocks",
+     "zh": "美联储加息忧虑引发抛售，印度股市暴跌",
+     "short": "美联储引发印股急跌",
+     "url": "https://www.bbntimes.com/financial/bse-sensex-sinks-786-points-to-82-179-20-as-fed-rate-hike-fears-hit-it-and-fmcg-stocks",
+     "source": "BBN Times",
+     "cat": "finance",
+     "published": "2026-12-24T23:12:21.000Z",
+     "sum": "受美联储潜在加息担忧拖动，印度股市遭遇显著抛售。科技股与快速消费品板块领跌，大盘指数大幅下滑。"
+    },
+    "ce3fc19b27a5": {
+     "id": "ce3fc19b27a5",
+     "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+     "zh": "在美国通胀数据公布前夕及人工智能疑虑阴影下全球股市上涨",
+     "short": "等待通胀数据全球股市涨",
+     "url": "https://theedgemalaysia.com/node/830772",
+     "source": "The Edge Malaysia",
+     "cat": "finance",
+     "published": "2026-12-25T14:23:44.000Z"
+    },
+    "cbeb2ecb8540": {
+     "id": "cbeb2ecb8540",
+     "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+     "zh": "黄金关注美联储会议纪要与失业金数据",
+     "short": "黄金等待美联储纪要",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-24T20:09:25.000Z"
+    },
+    "1e2792d1fa25": {
+     "id": "1e2792d1fa25",
+     "title": "Indian Stock Market Declines as Global Rate Fears Intensify",
+     "zh": "全球降息恐惧加剧导致印度股市下跌",
+     "short": "全球降息恐惧令印股跌",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUlLSlp6QWNYMEM2TlV6dG9JU0cwLTZidURvLTBqRzVIbEItd3pIbFY4V1FPNlBwaTdUNUwzSVBPV3QtOUZKaDZtNFBzSHdYRlYyTElNdFo2YUZXZXl0UDQtVm9INGc4QlR5aENoZzhqUHdvWHRmT1dkc25uWTJMUzFDTllvQQ?oc=5",
+     "source": "Multibagg AI",
+     "cat": "finance",
+     "published": "2026-12-24T21:54:50.000Z"
+    },
+    "23c733ad9f7f": {
+     "id": "23c733ad9f7f",
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+     "zh": "华尔街平安夜收高，受贸易乐观情绪与巨头推动",
+     "short": "华尔街平安夜收高",
+     "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-24T21:43:49.000Z",
+     "sum": "美国股市在缩短交易时间的平安夜收高，全周实现上涨。中美达成六个月贸易休战及科技巨头股价走强提振了市场情绪。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--nrXd7GGW--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T131907Z_1_LYNXMPEMBN0RO_RTROPTP_3_USA-STOCKS.JPG?itok=176NsDXV",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "d1fe951a5c08": {
+     "id": "d1fe951a5c08",
+     "title": "European markets: STOXX 600 gains 1% boosted by technology",
+     "zh": "欧洲科技股走强提振斯托克600指数上涨1%",
+     "short": "欧洲股市受科技股提振",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnlvXzdkSGhmNlFnZklVUk1qTGdmMk1IS2ZPMU9jdWRQWlpRU0NGbi0wSzZPRC1EUTV0T1dQYVVUbjI1QjNjbnlfUk5QaHkzZ0F3NmFJX3F3WWhvSnY1aDB2SXJkLTI3em9fMkIyOGdwR0dPYkE1RTFscEZXTjVoclZFTUlKVEs5cVF2S2R5UG43QQ?oc=5",
+     "source": "Ink.com",
+     "cat": "finance",
+     "published": "2026-12-24T12:06:01.000Z"
+    },
+    "dd481a2d106d": {
+     "id": "dd481a2d106d",
+     "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+     "zh": "亚洲股市受科技股反弹及贸易休战提振上涨",
+     "short": "亚洲股市全面上涨",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3lqSGJNWEZ6MGxsTW9XV09qVFJ0bnZfdGp6Q1lSMzRrR2NVYjBsZzlyVWI1Sl9JSmZwUjRXVVloQmsxcEZHcldhMnZLSE5pUm5FbTh5cEgza24tNmZjeXo0Mnl5TlZfQ19idFBJbjE5UnFrVE9oSXBYNjVvaDlNZlNUbnFuV1QxWDdMMFNWbE1CTXlhZ1Z2bE1iR1hnSmZELUswWHl4N25kcHJFTV95VHdIb0Z4MmFzb3FFSFJ1WlNxSGdVOUlwTkpKejRyT01sejN5ejBYX0dwd9IB3wFBVV95cUxNSWVsT2VZd3J0ci0tZUJtMDhpZ3hJMW1lbVdiUFlwaEVWMmZNQS1TMG5PLXdlalYtbzhVVGRKdnJRV3pVTnd2TjEwcUFlQTlXLXpoUFVmb2FLX2J4SG5XUVJKd3ZZMmR1N1U5MnhqT0ZkMmZ3ejQ2TEZTdW9ETERKbGt4SW1LaVJZbmc4bGFhcHVqSUFnREhoR2c3dGxaZ05aVUMwT3NmUnEwWkExVjZoTzNkTF85UlV4VnE2TjVWd3pBZFJuRzhRQnZ0TC1Zc1V1WUlCT0w3QWNuMTZUNWZV?oc=5",
+     "source": "The Economic Times",
+     "cat": "finance",
+     "published": "2026-12-24T00:49:50.000Z"
+    },
+    "61edc5392f14": {
+     "id": "61edc5392f14",
+     "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+     "zh": "贸易乐观情绪及大型科技股上涨推动美股走高",
+     "short": "圣诞前夕美股上涨",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTFnWkg0OV9GWXk5a2dlR0Y0Z0JibWdsS3NYQUxRaklXLUJLREdfMDBZMWlIZU5fT3dIdTcxLWxBUEEyOEhYc3lEU0swZGFFRm1WLTNSS29pczV0Q2NKUFRiT01DbVFEMWRHYkRrWTFwdmt5c0NzQnR4b3Z6X3RuZVNtOTZmWUhQOC1CMWQ4Y1BkUjlqTnFQNTF0T1NXUlp6cGtlaEZfa04teWlDdmdDaEhXNG1nTG42alVjam55QXptRmhXR2Uwa1BxOWtqNDdRSklURnRqd2hLOG8yZGfSAeMBQVVfeXFMTWczaV96NlVYOWhTQmQtTGVnUkxISUd5LTFXTGJaMUczX29vNzNyYVZUekE3eE9CSFM2SG13YjFSei1PelNRNGxnRWxjRDd5eGVCMXNKaUItb0Y5ZzhyMDExOVQ3Q1Q5a0JCVnJ0dXlNR0VBRUNqTnBqUm05ZC05OGVNVFVFd1ZkSHpGWWxaelpUMTFRQkJ1SWNtODFqLXI4clVTVEdjX3Q5a0d1eGJyNlZGb2cwY1F1Vm1sMTRFTjk1ZlBIUnY0ZWtnQ3JwVHRsWFA0RG5jZHRfR2QxSGlodGZ5N00?oc=5",
+     "source": "The Economic Times",
+     "cat": "finance",
+     "published": "2026-12-24T14:50:57.000Z"
+    },
+    "09cad9710d22": {
+     "id": "09cad9710d22",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "zh": "美国将签署法案限制中国获取人工智能芯片",
+     "short": "美国拟限购AI芯片",
+     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+     "source": "Reuters",
+     "cat": "tech",
+     "published": "2026-12-25T00:41:20.000Z",
+     "sum": "美国总统即将签署法案，严格限制中国获取人工智能芯片的渠道。此举引发中方强烈不满，北京方面随即威胁将采取反制措施。中美在科技领域的博弈进一步升级。"
+    },
+    "7657f7f4d942": {
+     "id": "7657f7f4d942",
+     "title": "China Threatens Retaliation As Trump Says He Will Sign AI Chip Bill",
+     "zh": "特朗普称将签署人工智能芯片法案，中国威胁报复",
+     "short": "美将签芯片法案",
+     "url": "https://www.bernama.com/en/world/news.php?id=2651934",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-25T11:34:51.000Z",
+     "sum": "美国总统特朗普表示将签署人工智能芯片相关法案，此举引发中方的强烈不满并威胁采取报复行动。中美在关键科技领域的博弈持续升级。"
+    },
+    "644173531a5f": {
+     "id": "644173531a5f",
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "zh": "特朗普称将签芯片法案，中国誓言坚决反制",
+     "short": "美拟签芯片法案中国反制",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+     "source": "South China Morning Post",
+     "cat": "china",
+     "published": "2026-12-24T21:07:24.000Z",
+     "sum": "美国方面表示将签署重磅芯片法案，以加强本土半导体产业发展。中国对此表态强烈，誓言采取坚决反制措施维护自身权益。"
+    },
+    "ce49a1f8bd8a": {
+     "id": "ce49a1f8bd8a",
+     "title": "China vows to retaliate against US chip export controls",
+     "zh": "中国誓言对美国芯片出口管制采取反制措施",
+     "short": "中国反制美芯片管制",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
+     "source": "Free Malaysia Today",
+     "cat": "china",
+     "published": "2026-12-25T15:46:45.000Z",
+     "sum": "中国商务部及相关部门针对美国进一步收紧半导体及芯片制造设备出口管制表达强烈不满，并誓言采取反制措施。北京警告，美方的做法将对全球生产与供应链造成重大动荡。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/d6d39464-us-china-chip.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "2d0ba32999aa": {
+     "id": "2d0ba32999aa",
+     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+     "zh": "中国警告美国：出口管制法案恐致供应链混乱",
+     "short": "中国警告美出口法",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "china",
+     "published": "2026-12-25T15:02:20.000Z",
+     "sum": "针对美国推出的最新出口管制法案，中国商务部公开发出警告，指责相关举措将严重破坏全球工业和供应链的稳定性。中美之间的科技与贸易博弈仍在持续升级。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "61002b52229d": {
+     "id": "61002b52229d",
+     "title": "Trump says will not veto US chip export control bill",
+     "zh": "特朗普称不会否决美国芯片出口管制法案",
+     "short": "特朗普不否决芯片法案",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-24T22:00:13.000Z",
+     "sum": "美国国会参众两院以广泛两党支持通过芯片出口管制法案。特朗普表示不会对该法案行使否决权。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/6c0d60e3-donald-trump-quantum-computing.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "152434edb32d": {
+     "id": "152434edb32d",
+     "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+     "zh": "美中达成贸易休战且油价走软，股市上涨",
+     "short": "美中贸易休战油价跌",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-24T22:07:30.000Z",
+     "sum": "受美中达成六个月贸易休战及美国总统特朗普表示暂无对伊朗动武计划推动，市场情绪显著提振。叠加油价走软，节前淡静交易中全球股市普遍上涨。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "86bba5158014": {
+     "id": "86bba5158014",
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "zh": "消息称中国正考虑扩大稀土出口限制以应对美国芯片法案",
+     "short": "中国考虑扩大稀土限令",
+     "url": "https://theedgemalaysia.com/node/830906",
+     "source": "The Edge Malaysia",
+     "cat": "china",
+     "published": "2026-12-25T14:23:47.000Z",
+     "sum": "知情人士透露，由于美国出台芯片相关法案，中国正考虑实施更广泛的稀土出口限制措施。此举被视为两国在科技领域的进一步博弈。",
+     "img": {
+      "src": "https://assets.theedgemarkets.com/rare_earth_08082025_reuters_12.png",
+      "credit": "The Edge Malaysia",
+      "kind": "A"
+     }
+    },
+    "264e820c382a": {
+     "id": "264e820c382a",
+     "title": "Can the US block China’s access to AI chips?",
+     "zh": "美国能否阻止中国获取人工智能芯片？",
+     "short": "美拟阻中国AI芯片",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-26T19:04:00.000Z",
+     "sum": "美国总统特朗普表示将签署法案，进一步收紧对华人工智能芯片等关键技术的出口管制。此举旨在限制中国获取先进半导体能力，加剧两国在科技领域的博弈。相关供应链和全球科技企业正密切关注政策后续落地。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "3fb98112b486": {
+     "id": "3fb98112b486",
+     "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+     "zh": "美中元首任期最后两年，双方能为彼此做些什么？",
+     "short": "美中关系未来两年走向",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+     "source": "South China Morning Post",
+     "cat": "china",
+     "published": "2026-12-26T14:00:08.000Z",
+     "sum": "分析探讨在美中领导人任期最后阶段，两国如何管控双边分歧并寻求合作空间。随着全球地缘政治格局演变，美中两国的互动直接牵动全球经济神经。双方在经贸与科技领域的博弈与妥协备受国际瞩目。"
+    },
+    "291fcbe169a8": {
+     "id": "291fcbe169a8",
+     "title": "Chip",
+     "zh": "联合早报：芯片产业发展与地缘政治动态",
+     "short": "聚焦全球芯片产业",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwRVhJLWsyNVVaT1VRREhIZHd3dVdSTWl4cWlKMjc1ZGg5dFpkOWxkT1dCenBvQXNjbGRNR1J3d3N1UjFRaWVYWFBvbnN4cUlQOVM3WGd0WWRlT3pHbUFnS0dGSFpSRkRqN1VMUVZmZWw4aVJJeDlv?oc=5",
+     "source": "联合早报",
+     "cat": "tech",
+     "published": "2026-12-26T14:25:25.000Z"
+    },
+    "e2155ac8f46f": {
+     "id": "e2155ac8f46f",
+     "title": "China-US relations",
+     "zh": "中美关系最新动态与发展",
+     "short": "中美关系持续备受关注",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00cTBNdVd3aEJ3cUVQTG5SRFVZTFZ6NktHT2loQ1hlbkRjb2dpS29KX0N0bUo3NVpmZENUS0d3YllTbDRnRzA4QmYwXzBUelVjWlN4dFdQbDJSUWJZbUlsTW01eWNCSU9SRks2OF9jd2hUQQ?oc=5",
+     "source": "联合早报",
+     "cat": "china",
+     "published": "2026-12-26T13:52:21.000Z"
+    },
+    "e0ec82876ec0": {
+     "id": "e0ec82876ec0",
+     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "zh": "SK海力士开始量产HBM4E芯片，与三星竞争加剧",
+     "short": "SK海力士量产HBM4E",
+     "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-27T00:12:14.000Z"
+    },
+    "52d483ff3917": {
+     "id": "52d483ff3917",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "zh": "特朗普称不会签署限制人工智能芯片出口的法案",
+     "short": "特朗普拒签AI芯片限令",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "tech",
+     "published": "2026-12-28T04:52:41.000Z",
+     "sum": "美国当选总统特朗普表示，他不会签署旨在严格限制人工智能芯片出口的法案。他认为该法案将损害美国与中国的双边关系，不过他也表示会允许法案在没有其签名的情况下推进。此举引发科技界对未来半导体出口管制走向的密切关注。"
+    },
+    "58e41a5cc044": {
+     "id": "58e41a5cc044",
+     "title": "Trump To Let US Chip Export Controls Bill Become Law Without His Signature",
+     "zh": "特朗普将不签字令美国芯片出口管制法案生效",
+     "short": "特朗普不签芯片法案",
+     "url": "https://www.bernama.com/en/world/news.php?id=2652469",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-28T04:38:30.000Z",
+     "sum": "美国总统特朗普决定不签署相关芯片出口管制法案，但仍将让其正式成为法律。这一举措反映出美国持续对关键技术出口实施严格管控。相关政策预计将对全球半导体供应链产生深远影响。"
+    },
+    "4414fc85eee6": {
+     "id": "4414fc85eee6",
+     "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+     "zh": "特朗普称将不签署收紧人工智能芯片出口限制的法案",
+     "short": "特朗普不签芯片法案",
+     "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+     "source": "France 24",
+     "cat": "tech",
+     "published": "2026-12-27T22:38:00.000Z",
+     "sum": "美国总统特朗普表示，他将允许收紧芯片出口管制的法案在没有其签名的情况下成为法律。他指出此举是为了国家安全，但也担忧这会损害与中国的关系。此前该法案在国会获得压倒性通过并招致北京反对。"
+    },
+    "5ab4428f7e21": {
+     "id": "5ab4428f7e21",
+     "title": "Trump will not sign China AI chip bill but will let it become law",
+     "zh": "特朗普将不签署中国人工智能芯片法案但令其自动生效",
+     "short": "美不签中AI芯片法案",
+     "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+     "source": "Reuters",
+     "cat": "tech",
+     "published": "2026-12-28T03:53:17.000Z",
+     "sum": "美国总统特朗普决定不签署针对中国的人工智能芯片法案，但该法案将自动生效。此举标志着美方对相关科技领域的政策落地。相关动态可能继续影响全球半导体供应链。"
+    },
+    "9c96e181c491": {
+     "id": "9c96e181c491",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "zh": "特朗普警告芯片法案或致台海爆发战争",
+     "short": "特朗普警告芯片法案",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch",
+     "cat": "china",
+     "published": "2026-12-27T22:15:00.000Z",
+     "sum": "美国前总统特朗普警告共和党人，新的芯片出口管制法案可能导致台海爆发严重冲突。他指出相关法案将带来巨大地缘政治风险。有关言论引起外界对中美科技与地缘关系的担忧。"
+    },
+    "87709830d18c": {
+     "id": "87709830d18c",
+     "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
+     "zh": "投资者迎战动荡的2027年，美国限制令与股价下跌刺破亚洲人工智能泡沫",
+     "short": "美限制令刺破AI泡沫",
+     "url": "https://apnews.com/article/ai-markets-stocks-asia-3e174e88e48daf3d6eea18df1e387463",
+     "source": "AP News",
+     "cat": "tech",
+     "published": "2026-12-28T04:04:00.000Z",
+     "sum": "随着美国持续的出口限制和市场股价下挫，投资者正为2027年的动荡市况做准备。分析认为亚洲的人工智能泡沫正在受到挤压。相关趋势可能重新定价区域内的科技板块。"
+    }
+   },
+   "name": "美中芯片战与特朗普表态",
+   "en": "Trump US China AI chip export",
+   "wiki": "US-China trade war",
+   "cat": "tech",
+   "last": "2026-12-28T06:03:12.542Z",
+   "hidden": false,
+   "short": "美中芯片战与特朗普表态",
+   "key": "美国收紧对华人工智能芯片出口管制，特朗普表态不签署但放行",
+   "overview": "美国国会通过新法案收紧对华人工智能芯片与设备出口管制，特朗普称不会签署但允许其自动生效，引发中国强烈反对与反制警告，同时美中贸易休战期延长六个月稳定了部分市场情绪。",
+   "minorText": [
+    "房贷利率飙升致美国新屋销量跌至四年新低",
+    "中美关系最新动态与发展",
+    "特朗普警告芯片法案或致台海爆发战争",
+    "投资者迎战动荡的2027年，美国限制令与股价下跌刺破亚洲人工智能泡沫"
+   ],
+   "links": [
+    {
+     "from": "727f8669-6",
+     "to": "727f8669-7",
+     "t": "美国收紧对华人工智能芯片出口管制法案的推进，引发中国强烈反对并誓言采取反制措施。"
+    },
+    {
+     "from": "727f8669-8",
+     "to": "727f8669-6",
+     "t": "美中延长贸易休战期提振了市场情绪，部分抵消了芯片出口管制带来的担忧。"
+    },
+    {
+     "from": "727f8669-10",
+     "to": "727f8669-6",
+     "t": "特朗普决定不签署涉华人工智能芯片法案，但允许其在没有签名的情况下自动生效。"
+    }
+   ],
+   "img": {
+    "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
+    "credit": "CNA Business",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 4,
+    "sources": 17,
+    "stories": 38,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-27T19:44:05.013Z"
+   }
+  },
+  {
+   "id": "cb01f0a3",
+   "first": "2026-12-28T06:03:12.542Z",
+   "lines": [
+    {
+     "id": "cb01f0a3-1",
+     "t": "学生阵营宣布赢得总统选举",
+     "ids": [
+      "676f46c916c8",
+      "a9c136ebb882",
+      "83dd1bd7473d",
+      "035279c36f8a"
+     ],
+     "w": {
+      "short": "塞尔维亚学生阵营宣布胜选",
+      "key": "塞尔维亚学生阵营候选人宣布赢得总统选举",
+      "title": "塞尔维亚学生阵营候选人拉多米尔宣布赢得总统选举",
+      "summary": "塞尔维亚总统选举落下帷幕，学生阵营支持的候选人拉多米尔宣布赢得大选。初步结果显示其得票率超过八成，击败了包括前内政部长在内的竞争对手。此次选举投票率有所下降，竞选期间也受到工厂爆炸事件的影响。",
+      "common": [
+       {
+        "t": "学生阵营候选人拉多米尔宣布赢得总统选举",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "初步数据显示得票率超过八成",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "投票率较之前的选举有所下降",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "候选人包括拉多米尔和伊维察等人",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "武契奇所在的政党为抗议政治迫害而未派候选人参选",
+        "src": "BBC World"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Radomir Saicic",
+       "Aleksandar Vucic"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "83dd1bd7473d",
+        "t": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
+        "says": "学生支持的候选人拉多米尔宣布在总统选举中获胜。",
+        "same": [
+         "宣布获胜"
+        ],
+        "view": null
+       },
+       {
+        "id": "676f46c916c8",
+        "t": "塞尔维亚学生阵营候选人赢得总统选举",
+        "says": "化学教授拉多米尔宣布在总统选举中获胜，初步结果显示其赢得86.6%的选票。",
+        "same": [
+         "学生阵营赢得选举",
+         "得票率过八成"
+        ],
+        "view": null
+       },
+       {
+        "id": "a9c136ebb882",
+        "t": "塞尔维亚学生运动宣布在总统选举中获胜",
+        "says": "学生阵营候选人拉多米尔赢得总统选举，民调机构公布初步得票率为83.7%，投票率跌至创纪录的33.2%。",
+        "same": [
+         "学生运动获胜",
+         "投票率下降"
+        ],
+        "view": null
+       },
+       {
+        "id": "035279c36f8a",
+        "t": "塞尔维亚学生主导运动宣布在总统选举中获胜",
+        "says": "学生主导运动宣布赢得总统选举，候选人拉多米尔获得超过80%的选票，欧盟主席对胜利表示祝贺。",
+        "same": [
+         "学生运动获胜",
+         "候选人得票超八成"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "8edde93b",
+     "v": 2,
+     "at": "2026-12-28T06:04:38.271Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "cb01f0a3-2",
+     "t": "选举投票结束与等待结果",
+     "ids": [
+      "717cdbac46fb",
+      "97d4738edc05",
+      "003735a07ed0"
+     ],
+     "w": {
+      "short": "塞尔维亚总统选举结束",
+      "key": "学生运动候选人赢得总统选举",
+      "title": "塞尔维亚总统选举投票结束并等待结果，学生运动候选人宣告胜利",
+      "summary": "塞尔维亚总统选举投票在周日晚间结束，初步数据显示学生运动候选人胜出。这次选举是在军工厂爆炸阴影及竞选活动受影响的背景下进行的。投票率创下了历史新低。",
+      "common": [
+       {
+        "t": "塞尔维亚总统选举投票在周日结束并等待结果。",
+        "src": [
+         "DW",
+         "France 24"
+        ]
+       },
+       {
+        "t": "选举背景受到军工厂爆炸事件的笼罩与影响。",
+        "src": [
+         "DW",
+         "France 24"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "学生运动候选人Radomir Saicic在初步统计中赢得83.7%的选票并宣称获胜。",
+        "src": "DW"
+       },
+       {
+        "t": "本次选举的投票率下降至33.2%的创纪录低点。",
+        "src": "DW"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Radomir Saicic",
+       "Aleksandar Vucic"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "717cdbac46fb",
+        "t": "塞尔维亚总统选举投票结束，正等待新总统产生",
+        "says": "塞尔维亚总统选举投票于周日晚上8点结束，学生运动候选人Radomir Saicic在初步数据中赢得大部分选票并发表胜选讲话。",
+        "same": [
+         "选举投票结束",
+         "等待结果产生"
+        ],
+        "view": null
+       },
+       {
+        "id": "97d4738edc05",
+        "t": "走近重塑塞尔维亚政坛的学生运动",
+        "says": "关注并探讨了重塑塞尔维亚政坛的学生运动背景。",
+        "same": [
+         "选举投票结束"
+        ],
+        "view": null
+       },
+       {
+        "id": "003735a07ed0",
+        "t": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
+        "says": "报道了塞尔维亚总统选举即将在军工厂爆炸阴影笼罩下举行的情况。",
+        "same": [
+         "军工厂爆炸阴影"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "6c811e51",
+     "v": 2,
+     "at": "2026-12-28T06:04:52.008Z",
+     "img": {
+      "src": "https://static.dw.com/image/80302217_6.jpg",
+      "credit": "DW",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "676f46c916c8": {
+     "id": "676f46c916c8",
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "zh": "塞尔维亚学生阵营候选人赢得总统选举",
+     "short": "塞尔维亚大选胜出",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-27T22:23:00.000Z"
+    },
+    "a9c136ebb882": {
+     "id": "a9c136ebb882",
+     "title": "Serbia's student movement declares victory in presidential election",
+     "zh": "塞尔维亚学生运动宣布在总统选举中获胜",
+     "short": "塞尔维亚学生运动胜选",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-27T20:31:00.000Z"
+    },
+    "83dd1bd7473d": {
+     "id": "83dd1bd7473d",
+     "title": "Serbia’s Student-Backed Candidate Radomir Saicic Declares Victory In Presidential Election",
+     "zh": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
+     "short": "塞尔维亚总统大选",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMYy1pTzFDdjQ2cVRrXzZ2WDYzRW5FM0JNSjY1cDFiMVlqT3U0ZjJlWXVBMmZtb0lUa2wwcURSaGZEanlHaHB0RnF0VDVMSU1DOS1UaktVM3RwVThYdktqX0h3?oc=5",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-28T04:34:17.000Z"
+    },
+    "035279c36f8a": {
+     "id": "035279c36f8a",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "zh": "塞尔维亚学生主导运动宣布在总统选举中获胜",
+     "short": "塞尔维亚学生派宣布胜选",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-28T03:10:33.000Z"
+    },
+    "717cdbac46fb": {
+     "id": "717cdbac46fb",
+     "title": "Serbia: Voting wraps up as country awaits new president",
+     "zh": "塞尔维亚总统选举投票结束，正等待新总统产生",
+     "short": "塞尔维亚大选投票结束",
+     "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-27T19:13:00.000Z"
+    },
+    "97d4738edc05": {
+     "id": "97d4738edc05",
+     "title": "Inside the student movement reshaping Serbia",
+     "zh": "走近重塑塞尔维亚政坛的学生运动",
+     "short": "学生运动重塑塞尔维亚",
+     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-27T19:06:15.000Z"
+    },
+    "003735a07ed0": {
+     "id": "003735a07ed0",
+     "title": "Serbia to hold presidential election",
+     "zh": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
+     "short": "塞尔维亚将选总统",
+     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-26T17:00:48.000Z"
+    }
+   },
+   "name": "塞尔维亚总统选举争议",
+   "en": "Serbia presidential election student protest",
+   "wiki": "Serbian presidential election",
+   "cat": "world",
+   "last": "2026-12-28T06:03:12.542Z",
+   "hidden": false,
+   "short": "塞尔维亚总统选举争议",
+   "key": "学生阵营候选人拉多米尔宣布赢得大选",
+   "overview": "塞尔维亚总统选举落下帷幕，学生阵营候选人拉多米尔以超八成得票率宣布获胜。本次选举投票率创历史新低，并受到军工厂爆炸事件阴影的影响。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "cb01f0a3-2",
+     "to": "cb01f0a3-1",
+     "t": "投票结束后的初步数据与学生运动候选人胜选呼应"
+    }
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
    }
   },
   {
@@ -4224,7 +6360,7 @@
     },
     {
      "id": "2984bda9-7",
-     "t": "俄袭击敖德萨货船及乌克兰指控",
+     "t": "多地遭导弹袭击",
      "ids": [
       "633f6c24d129",
       "631dae45ede5",
@@ -4239,16 +6375,17 @@
       "d4f0c66d80d1",
       "a15a23dfafb3",
       "639999ff7318",
-      "72e809ec7e99"
+      "72e809ec7e99",
+      "7f392bd15a61"
      ],
      "w": {
-      "short": "俄恢复空袭乌克兰",
-      "key": "圣诞停火结束后俄军恢复对乌克兰多地空袭",
-      "title": "圣诞停火期结束后 俄罗斯恢复对乌克兰空袭并致人死伤",
-      "summary": "在圣诞节短期停火协议结束后，俄罗斯恢复对乌克兰首都基辅等多地的导弹袭击并造成人员伤亡。乌克兰指责莫斯科破坏外交努力并警告将有更多袭击，双方未来仍计划实施新的短暂停火。",
+      "short": "俄重启空袭乌克兰",
+      "key": "圣诞停火结束后俄罗斯大规模空袭乌克兰多地",
+      "title": "圣诞停火期结束后俄罗斯恢复对乌克兰多地导弹袭击",
+      "summary": "在圣诞节短期停火协议结束后，俄罗斯对乌克兰首都基辅及多地发动了新一轮导弹袭击，造成人员伤亡并破坏了部分基础设施。乌克兰官员警告称莫斯科正准备在年底前发动更大规模的空袭。战事再度燃起凸显冲突短期内难以化解。",
       "common": [
        {
-        "t": "圣诞停火期结束后俄罗斯恢复对乌克兰导弹袭击。",
+        "t": "圣诞短期停火结束后俄罗斯恢复对乌克兰导弹袭击。",
         "src": [
          "AP News",
          "France 24",
@@ -4257,16 +6394,23 @@
         ]
        },
        {
-        "t": "首都基辅遭到袭击并造成人员伤亡。",
+        "t": "新一轮袭击造成首都基辅至少一人死亡及多人受伤。",
         "src": [
          "AP News",
-         "France 24",
+         "BBC World",
+         "Al Jazeera",
+         "France 24"
+        ]
+       },
+       {
+        "t": "乌克兰多地如斯拉维扬斯克和扎波罗热等也遭到俄军轰炸。",
+        "src": [
          "BBC World",
          "Al Jazeera"
         ]
        },
        {
-        "t": "乌克兰警告莫斯科正准备在年底前发动更大规模的袭击。",
+        "t": "乌克兰警告莫斯科正囤积武器准备在年底发动大规模空袭。",
         "src": [
          "BBC World",
          "Al Jazeera"
@@ -4275,27 +6419,23 @@
       ],
       "single": [
        {
-        "t": "乌克兰官员指控俄罗斯使用朝鲜制造的导弹袭击基辅发电厂。",
+        "t": "乌克兰官员指控俄罗斯向基辅发电厂发射了朝鲜制造的导弹。",
         "src": "Al Jazeera"
        },
        {
-        "t": "俄罗斯国防部说拦截了87架乌克兰无人机。",
-        "src": "BBC World"
-       },
-       {
-        "t": "基辅市长称袭击导致大片地区水源供应中断。",
+        "t": "袭击导致基辅第聂伯河两岸部分地区的水源供应中断。",
         "src": "BBC World"
        }
       ],
       "views": [],
-      "unknown": null,
+      "unknown": "目前尚不清楚接下来新年及东正教圣诞节期间的短期停火计划是否会因战事重燃而彻底取消。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "俄乌冲突再度升级，进一步加剧了全球地缘政治紧张局势与能源设施安全的担忧。"
+       "world": "俄罗斯恢复对乌克兰大规模空袭再次加剧了地缘政治紧张局势，并引发国际社会对乌克兰能源基础设施安全的担忧。"
       },
       "people": [
-       "Volodymyr Zelensky",
+       "Volodymyr Zelenskyy",
        "Vitali Klitschko"
       ],
       "photo": "missile strike damage",
@@ -4303,47 +6443,48 @@
        {
         "id": "633f6c24d129",
         "t": "停火结束俄罗斯导弹袭击基辅致1死，战事再起",
-        "says": "在短暂的圣诞节停火结束后，俄罗斯对基辅发动导弹袭击致1死，地缘局势再度升级。",
+        "says": "在短暂的圣诞节停火协议结束后，俄罗斯对基辅发动新一轮导弹袭击，造成至少一人死亡。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "导弹袭击",
+         "基辅1死"
         ],
         "view": null
        },
        {
         "id": "802455128ca2",
         "t": "基辅市长称圣诞停火后遭到导弹袭击",
-        "says": "基辅市长表示圣诞停火结束后遭到导弹袭击。",
+        "says": "基辅市长称圣诞停火后遭到导弹袭击。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "导弹袭击"
         ],
         "view": null
        },
        {
         "id": "631dae45ede5",
         "t": "圣诞停火期结束，乌克兰多地遭俄军导弹袭击",
-        "says": "48小时圣诞停火期结束后，基辅等地再次遭俄军弹道导弹袭击造成伤亡。",
+        "says": "在48小时圣诞停火期结束后，乌克兰首都基辅等地再次遭到俄罗斯弹道导弹袭击，造成人员伤亡。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "多地遭袭"
         ],
         "view": null
        },
        {
         "id": "b01aafcf3e3b",
         "t": "停火期结束后俄军恢复空袭乌克兰",
-        "says": "圣诞停火结束后俄军恢复空袭，基辅等地受袭致人死伤并影响基础设施。",
+        "says": "莫斯科在圣诞停火过期后恢复空袭，基辅及其他地区遭到弹道导弹袭击，造成人员伤亡及水力供应受阻。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "俄军恢复空袭"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "15ff652b47f2",
         "t": "圣诞停火协议结束，乌克兰人担忧战事再度升级",
-        "says": "圣诞停火协议结束后乌克兰人担忧战事再度升级。",
+        "says": "圣诞停火协议结束，乌克兰人担忧战事再度升级。",
         "same": [
          "停火结束"
         ],
@@ -4352,39 +6493,39 @@
        {
         "id": "914a6acc6f11",
         "t": "乌克兰指责俄罗斯向基辅发电厂发射朝鲜导弹",
-        "says": "乌克兰指责俄军在停火结束后发射朝鲜导弹袭击基辅发电厂并警告将有大规模空袭。",
+        "says": "乌克兰指责俄军使用朝鲜导弹袭击基辅发电厂，并警告莫斯科正准备年底前的大规模空袭。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "准备大规模空袭"
         ],
         "view": null
        },
        {
         "id": "5e7c7265fede",
         "t": "乌克兰基辅遭导弹袭击 致1死13伤",
-        "says": "圣诞停火到期后俄罗斯导弹袭击基辅致1死13伤。",
+        "says": "圣诞停火协议到期后俄罗斯导弹袭击基辅，造成1死13伤。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "基辅1死"
         ],
         "view": null
        },
        {
         "id": "808cd471046a",
         "t": "俄罗斯重启对乌克兰各地空袭",
-        "says": "圣诞停火结束后俄罗斯重启对基辅等地空袭导致多人死伤。",
+        "says": "圣诞停火已结束，俄军对基辅等地发动新一轮空袭造成多人死伤。",
         "same": [
          "停火结束",
-         "袭击基辅"
+         "重启空袭"
         ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "eab1e0c6",
+     "sig": "b6a51111",
      "v": 2,
-     "at": "2026-12-27T19:37:55.095Z",
+     "at": "2026-12-28T06:03:18.084Z",
      "img": {
       "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "credit": "BBC World",
@@ -4485,7 +6626,8 @@
     "054d4a077612",
     "89280d2a46ad",
     "e0fb6e0e11e8",
-    "42b187ed400b"
+    "42b187ed400b",
+    "5b48467fb036"
    ],
    "stories": {
     "5eee20d2fed9": {
@@ -5217,13 +7359,35 @@
       "credit": "Al Jazeera",
       "kind": "A"
      }
+    },
+    "7f392bd15a61": {
+     "id": "7f392bd15a61",
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "zh": "俄罗斯空袭乌克兰致至少12人死 邻国报告领空遭侵入",
+     "short": "俄空袭乌克兰12死",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-27T21:11:34.000Z",
+     "sum": "俄罗斯对乌克兰发动的大规模空袭造成至少12人死亡。与此同时，邻国摩尔多瓦和波兰也报告有无人机在其领空坠落。随着前线局势陷入僵局，双方均加大了远程空中打击力度。"
+    },
+    "5b48467fb036": {
+     "id": "5b48467fb036",
+     "title": "Russia won’t agree to a permanent ceasefire, says Lavrov",
+     "zh": "拉夫罗夫称俄罗斯不会同意永久停火",
+     "short": "俄称不同意永久停火",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/russia-won-t-agree-to-a-permanent-ceasefire-says-lavrov",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T04:24:30.000Z",
+     "sum": "俄罗斯外长拉夫罗夫明确表示，俄罗斯不会同意永久停火。此前乌克兰总统泽连斯基曾提议延长节日停火期限。该表态表明俄乌冲突短期内难以通过政治谈判彻底平息。"
     }
    },
-   "name": "俄罗斯恢复空袭乌克兰",
-   "en": "Russia missile strike Ukraine Kyiv",
+   "name": "俄罗斯大规模空袭乌克兰",
+   "en": "Russia air strike Ukraine Kyiv missile",
    "wiki": "Russian strikes on Ukraine",
    "cat": "world",
-   "last": "2026-12-27T19:37:49.683Z",
+   "last": "2026-12-28T06:03:12.541Z",
    "hidden": false,
    "short": "乌克兰战事再起与空袭",
    "key": "圣诞停火前后空袭持续，多国领空与供应链受波及",
@@ -5259,14 +7423,14 @@
    "heat": {
     "score": 4,
     "sources": 12,
-    "stories": 64,
+    "stories": 66,
     "gdelt": null,
     "wiki": {
      "title": "Russian strikes on Ukraine",
      "views": 2,
-     "ratio": 1
+     "ratio": 0.9
     },
-    "at": "2026-12-27T23:46:10.134Z"
+    "at": "2026-12-28T06:10:06.435Z"
    }
   },
   {
@@ -6657,7 +8821,7 @@
     },
     {
      "id": "5bd2d6d3-14",
-     "t": "亲伊朗民兵警告并威胁美国使馆",
+     "t": "真主党旅发出警告与戒备",
      "ids": [
       "d8efb1a48ad7",
       "0310a6e58a30",
@@ -7767,9 +9931,9 @@
      "published": "2026-12-26T11:33:00.000Z"
     }
    },
-   "name": "伊拉克美军基地与使馆受威胁",
-   "en": "Iraq militia US embassy threat",
-   "wiki": "Islamic Resistance in Iraq",
+   "name": "伊拉克民兵对美使馆威胁",
+   "en": "Iraq militia threat US embassy",
+   "wiki": "Iraq-United States relations",
    "cat": "world",
    "last": "2026-12-27T19:37:49.683Z",
    "hidden": false,
@@ -7804,16 +9968,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 4,
+    "score": 5,
     "sources": 16,
     "stories": 77,
     "gdelt": null,
     "wiki": {
-     "title": "Islamic Resistance in Iraq",
-     "views": 362,
-     "ratio": 1.5
+     "title": "Iraq-United States relations",
+     "views": 1,
+     "ratio": 2
     },
-    "at": "2026-12-27T23:46:58.597Z"
+    "at": "2026-12-28T06:10:22.946Z"
    }
   },
   {
@@ -8057,7 +10221,7 @@
     "stories": 8,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-27T23:47:47.658Z"
+    "at": "2026-12-28T06:10:39.437Z"
    }
   },
   {
@@ -8355,1533 +10519,10 @@
     "gdelt": null,
     "wiki": {
      "title": "Boko Haram",
-     "views": 6161,
-     "ratio": 7
+     "views": 3264,
+     "ratio": 2.1
     },
-    "at": "2026-12-27T23:48:04.128Z"
-   }
-  },
-  {
-   "id": "727f8669",
-   "first": "2026-12-24T10:10:30.533Z",
-   "lines": [
-    {
-     "id": "727f8669-1",
-     "t": "通胀数据支撑加息预期与金价下跌",
-     "ids": [
-      "582313ee2545",
-      "8a48eea4ab46",
-      "b1c4643f1563",
-      "0adffbccf281",
-      "5b464095a33e",
-      "52ed34a81b6f",
-      "aa6cc674c611"
-     ],
-     "w": {
-      "short": "通胀数据支撑加息与金价跌",
-      "key": "美国通胀与增长数据支撑美联储加息预期，导致国际金价受压下跌。",
-      "title": "美国通胀与经济数据支撑美联储加息预期 国际金价承压下跌",
-      "summary": "美国最新的通胀和经济增长数据推动市场对美联储进一步加息的预期增强，美元走强并带动贵金属价格受压下挫。多家媒体报道指出，通胀压力持续以及强劲的经济指标令黄金价格录得下跌或面临连续数周的跌势。投资者正密切评估高利率环境对贵金属市场带来的后续影响。",
-      "common": [
-       {
-        "t": "美国通胀数据和经济表现支撑美联储加息预期",
-        "src": [
-         "Reuters",
-         "CNA Business",
-         "Kitco",
-         "The Financial Express"
-        ]
-       },
-       {
-        "t": "美联储加息预期与美元走强导致黄金价格下跌",
-        "src": [
-         "Reuters",
-         "CNA Business",
-         "Kitco"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "三井住友经济学家表示当前股市已消化4至5次加息预期。",
-        "src": "Seeking Alpha"
-       },
-       {
-        "t": "瑞士宝盛银行预计去美元化及央行购金将成为金价潜在利好，未来三到十二个月金价看高。",
-        "src": "Kitco"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "美国加息预期和美元走强可能对外汇市场及令吉汇率产生波动压力。",
-       "sea": "东南亚区域金融市场及货币可能因美元走强和资金回流美国而面临汇率震荡。",
-       "world": "全球大宗商品与贵金属市场受美元汇率及各国央行货币政策紧缩预期的直接牵动。"
-      },
-      "people": [
-       "Karl Schamotta",
-       "Han Tan"
-      ],
-      "photo": "US dollar banknotes and gold bars",
-      "per": [
-       {
-        "id": "8a48eea4ab46",
-        "t": "美国数据支撑美联储加息预期，黄金价格下跌",
-        "says": "受美国经济数据推动加息预期增强，黄金价格承压下跌。",
-        "same": [
-         "加息预期",
-         "黄金价格下跌"
-        ],
-        "view": null
-       },
-       {
-        "id": "b1c4643f1563",
-        "t": "能源通胀担忧推高债券收益率 国际金价创三周新低",
-        "says": "能源通胀推高债券收益率，使国际金价创下三周新低。",
-        "same": [
-         "黄金价格下跌"
-        ],
-        "view": null
-       },
-       {
-        "id": "582313ee2545",
-        "t": "通胀与经济增长数据支撑美联储加息预期，美元走强",
-        "says": "美国通胀保持高位及经济强劲增长支撑美元走强，强化1月加息预期。",
-        "same": [
-         "加息预期",
-         "美元走强"
-        ],
-        "view": null
-       },
-       {
-        "id": "0adffbccf281",
-        "t": "三井住友经济学家拉沃尼亚称美股已消化4至5次加息预期",
-        "says": "当前股市已充分反映未来的多次加息空间。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "5b464095a33e",
-        "t": "美国通胀数据公布前美元走强，黄金延续跌势",
-        "says": "美元走强及加息预期在通胀数据公布前施压黄金连续三日下跌。",
-        "same": [
-         "美元走强",
-         "黄金价格下跌",
-         "加息预期"
-        ],
-        "view": null
-       },
-       {
-        "id": "52ed34a81b6f",
-        "t": "美国11月通胀率升至3.8%，核心物价创三年新高",
-        "says": "美国11月通胀率及核心价格升至三年新高，超出市场预期。",
-        "same": [
-         "通胀"
-        ],
-        "view": null
-       },
-       {
-        "id": "aa6cc674c611",
-        "t": "受美联储加息担忧影响，黄金价格面临连续第三周下跌",
-        "says": "受通胀担忧与加息预期影响，金价录得连续第三周下跌，但分析师看好中长期走势。",
-        "same": [
-         "加息预期",
-         "黄金价格下跌",
-         "通胀"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "0727614b",
-     "v": 2,
-     "at": "2026-12-25T10:16:55.532Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-2",
-     "t": "美联储加息忧虑引发全球市场波动",
-     "ids": [
-      "45d5d3da7a5b",
-      "3f2451efca72",
-      "71155f2c16b1",
-      "7a8e1e0661fe",
-      "1f00dced20ba",
-      "a7206c565984"
-     ],
-     "w": {
-      "short": "美联储加息忧虑扰动全球市场",
-      "key": "美国通胀与加息预期引发全球市场波动与股市抛售。",
-      "title": "美联储加息忧虑引发全球市场波动与资产价格调整",
-      "summary": "受美国通胀压力及美联储未来可能继续加息的忧虑影响，全球金融市场近期出现波动。华尔街股市开盘走低，印度股市也遭遇显著抛售。同时，美元涨势放缓推动现货黄金价格有所反弹，但整体市场情绪依然审慎。",
-      "common": [
-       {
-        "t": "美联储加息忧虑引发全球市场波动。",
-        "src": [
-         "联合早报",
-         "Forex.com",
-         "BBN Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "华尔街股市在最新通胀数据公布后开盘走低，人工智能板块估值担忧也继续发酵。",
-        "src": "Reuters"
-       },
-       {
-        "t": "美国12月消费者信心指数跌至92.2，低于市场预期。",
-        "src": "Kitco"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "联合早报"
-        ],
-        "t": "通胀数据未对美联储暂停加息提供足够强有力的支撑，金价仍将受到强势美元的压力。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Kitco"
-        ],
-        "t": "消费者信心下跌反映了股市损失、美联储释放的高利率信号及持续通胀等因素。"
-       }
-      ],
-      "unknown": "目前尚不确定各大央行何时会正式停止加息以及2027年下半年的具体走向。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美国加息预期与通胀压力导致全球股市波动、资产价格受压及市场情绪谨慎。"
-      },
-      "people": [],
-      "photo": "stock market chart",
-      "per": [
-       {
-        "id": "3f2451efca72",
-        "t": "通胀数据公布后美股开盘低迷，人工智能忧虑犹存",
-        "says": "华尔街股市开盘走低，宏观物价压力与人工智能板块估值担忧拖累指数表现。",
-        "same": [
-         "市场波动"
-        ],
-        "view": null
-       },
-       {
-        "id": "45d5d3da7a5b",
-        "t": "美元涨势放缓致黄金反弹，但仍面临2013年以来最差年度表现",
-        "says": "现货黄金因美元涨势放缓而反弹，但通胀与加息预期令金价前景受云遮蔽。",
-        "same": [
-         "加息预期"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "71155f2c16b1",
-        "t": "2027年指数展望：加息预期、经济衰退担忧与美联储放弃第三使命",
-        "says": "2027年全球市场将面临加息风险及经济衰退担忧，美联储政策走向备受瞩目。",
-        "same": [
-         "加息预期"
-        ],
-        "view": null
-       },
-       {
-        "id": "7a8e1e0661fe",
-        "t": "美国消费者信心指数跌至92.2 现货黄金价格重回每盎司3600美元",
-        "says": "美国消费者信心指数超预期下跌，金价在数据发布后回升至3600美元水平。",
-        "same": [
-         "金价变动"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "1f00dced20ba",
-        "t": "黄金与白银从历史高位回落，2027年价格能否反弹？",
-        "says": "探讨贵金属从高位回落后的未来价格走势。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "a7206c565984",
-        "t": "美联储加息忧虑引发抛售，印度股市暴跌",
-        "says": "受潜在加息担忧拖累，印度股市遭遇显著抛售，科技与快消板块领跌。",
-        "same": [
-         "加息忧虑"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "33864b0d",
-     "v": 2,
-     "at": "2026-12-25T03:03:05.783Z",
-     "img": {
-      "src": "https://cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d",
-      "credit": "联合早报",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-4",
-     "t": "通胀及经济数据支撑美联储加息预期",
-     "ids": [
-      "ddb0b0b556e3",
-      "5b9b4efa62f2"
-     ],
-     "w": {
-      "short": "美联储加息预期与市场波动",
-      "key": "通胀及经济数据支撑美联储加息预期",
-      "title": "通胀及经济数据支撑美联储加息预期：全球金融市场受关注",
-      "summary": "美国通胀与经济数据的表现持续支撑美联储的加息预期，令全球金融市场与汇市产生波动。多方分析指出，美国经济的韧性与人工智能投资周期等因素共同影响了市场情绪。美联储的货币政策走向也引发了政界与市场的不同讨论。",
-      "common": [
-       {
-        "t": "美国通胀与经济数据表现受到市场密切关注。",
-        "src": [
-         "Tempo.co English",
-         "CNA Business"
-        ]
-       },
-       {
-        "t": "相关政策预期与经济状况对金融市场走势产生了影响。",
-        "src": [
-         "Tempo.co English",
-         "CNA Business"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "特朗普公开将美联储称作美国面临的最大问题，引发对货币政策独立性的关注。",
-        "src": "Tempo.co English"
-       },
-       {
-        "t": "美元在关键通胀数据公布前夕小幅走低，市场正权衡明年的加息次数。",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Tempo.co English"
-        ],
-        "t": "分析认为特朗普批评美联储的言论可能加剧金融市场的波动。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "分析指出美国经济延续韧性，意味着较高利率对经济活动的损害可能小于此前预期。"
-       }
-      ],
-      "unknown": "目前尚不确定美联储明年具体的加息次数以及最终的通胀走势。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美联储加息预期与美国经济韧性持续影响全球汇市和风险资产走势。"
-      },
-      "people": [
-       "Donald Trump",
-       "Leonardo Crimella"
-      ],
-      "photo": "federal reserve building",
-      "per": [
-       {
-        "id": "ddb0b0b556e3",
-        "t": "为什么特朗普称美联储是美国“最大的问题”",
-        "says": "美国当选总统特朗普公开将美联储称作美国面临的最大问题，引发市场对未来货币政策独立性的关注。",
-        "same": [
-         "美联储",
-         "市场波动"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "5b9b4efa62f2",
-        "t": "美国关键通胀数据公布前夕 美元汇率小幅走低",
-        "says": "在关键通胀数据公布前夕美元小幅走低，交易员正权衡美联储明年的加息次数。",
-        "same": [
-         "通胀数据",
-         "美联储"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "5137f4e0",
-     "v": 2,
-     "at": "2026-12-26T09:50:30.388Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--tdDTbvdT--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T134758Z_1_LYNXMPEMBL127_RTROPTP_3_VIETNAM-RATES.JPG?itok=Gdw27xQ-",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-5",
-     "t": "美联储加息忧虑与金价股市波动",
-     "ids": [
-      "ac7422882f97",
-      "9b3f833f06df",
-      "ce3fc19b27a5",
-      "cbeb2ecb8540",
-      "1e2792d1fa25"
-     ],
-     "w": {
-      "short": "美联储加息忧虑升温",
-      "key": "美联储加息忧虑压制贵金属与市场走势",
-      "title": "美联储加息忧虑与全球金融市场波动：令吉兑美元早盘走高",
-      "summary": "多家媒体报道了美联储加息预期对全球金融市场的影响。随着市场关注美国通胀及个人消费支出数据，美联储未来动向牵动金价与股市神经。同时，令吉在早盘兑美元及部分主要货币表现坚挺。",
-      "common": [
-       {
-        "t": "美联储加息预期与利率动向",
-        "src": [
-         "Free Malaysia Today",
-         "Kitco"
-        ]
-       },
-       {
-        "t": "关注美国通胀与经济数据表现",
-        "src": [
-         "Free Malaysia Today",
-         "Kitco"
-        ]
-       },
-       {
-        "t": "全球股市与美元近期波动",
-        "src": [
-         "The Edge Malaysia",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "令吉早盘对美元及主要货币全面走高，分析师指汇率仍受美数据影响",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "黄金跌破3,580美元后反弹，市场聚焦美联储会议纪要",
-        "src": "Kitco"
-       },
-       {
-        "t": "全球股市与美元微升，因交易商等待美国通胀报告",
-        "src": "The Edge Malaysia"
-       }
-      ],
-      "views": [],
-      "unknown": "美国总统特朗普是否会签署旨在对中国芯片出口实施限制的法案尚不确定。",
-      "impact": {
-       "my": "令吉早盘走高，市场密切关注美国通胀及美联储动向。",
-       "sea": "区域货币对美元汇率互有涨跌，市场整体交投情绪谨慎。",
-       "world": "全球股市微升，但美联储加息预期与芯片出口限制引发市场对科技贸易的忧虑。"
-      },
-      "people": [
-       "Donald Trump"
-      ],
-      "photo": "stock market and gold bullion",
-      "per": [
-       {
-        "id": "ac7422882f97",
-        "t": "美元迎2022年以来最佳表现，人民币随贸易休战走强",
-        "says": "美元有望创下自2022年以来的最佳年度表现，人民币随贸易休战走强。",
-        "same": [
-         "美元走势强劲"
-        ],
-        "view": null
-       },
-       {
-        "id": "9b3f833f06df",
-        "t": "令吉对美元及主要货币早盘全面走高 分析师指汇率仍受美数据影响",
-        "says": "令吉早盘走高，市场正等待美国个人消费支出价格指数报告。",
-        "same": [
-         "关注美国数据",
-         "令吉兑美元"
-        ],
-        "view": null
-       },
-       {
-        "id": "ce3fc19b27a5",
-        "t": "在美国通胀数据公布前夕及人工智能疑虑阴影下全球股市上涨",
-        "says": "全球股市与美元微升，交易商等待美国通胀报告，科技股抛售动能减弱。",
-        "same": [
-         "全球股市上涨",
-         "等待美国通胀"
-        ],
-        "view": null
-       },
-       {
-        "id": "cbeb2ecb8540",
-        "t": "黄金关注美联储会议纪要与失业金数据",
-        "says": "金价受国债收益率与美联储加息预期压制，随后从低位反弹。",
-        "same": [
-         "美联储加息预期",
-         "黄金价格波动"
-        ],
-        "view": null
-       },
-       {
-        "id": "1e2792d1fa25",
-        "t": "全球降息恐惧加剧导致印度股市下跌",
-        "says": "全球降息恐惧加剧导致印度股市下跌。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "2a51c227",
-     "v": 2,
-     "at": "2026-12-26T02:54:38.215Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/06/37fe5996-ringgit-up-new-2024-01-fmt-260524.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-5",
-     "t": "华尔街与全球股市受科技股提振",
-     "ids": [
-      "23c733ad9f7f",
-      "d1fe951a5c08",
-      "dd481a2d106d",
-      "61edc5392f14"
-     ],
-     "w": {
-      "short": "科技股与贸易乐观情绪",
-      "key": "科技股反弹与美中贸易休展延长提振全球股市收高。",
-      "title": "科技股与贸易乐观情绪带动下全球股市走高",
-      "summary": "在美国科技股反弹以及美中贸易休战期延长的带动下，全球主要金融市场普遍录得涨幅。尽管投资者仍对美联储未来货币政策走向及人工智能相关芯片限制保持谨慎，但稳健的经济数据和企业适应能力支撑了市场情绪。",
-      "common": [
-       {
-        "t": "美中贸易休战延长",
-        "src": [
-         "CNA Business",
-         "The Economic Times"
-        ]
-       },
-       {
-        "t": "科技股与大型股上涨",
-        "src": [
-         "CNA Business",
-         "Ink.com",
-         "The Economic Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "欧洲斯托克600指数上涨1%并创下自12月9日以来最高水平",
-        "src": "Ink.com"
-       },
-       {
-        "t": "美国个人消费支出价格指数显示11月通胀放缓",
-        "src": "Ink.com"
-       },
-       {
-        "t": "韩国SK海力士承诺投入13.4万亿韩元设立人工智能与半导体投资基金",
-        "src": "The Economic Times"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "CNA Business"
-        ],
-        "t": "企业展现了适应能力，芯片相关的报复措施更可能带来市场波动而非改变整体方向。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Ink.com"
-        ],
-        "t": "由于投资者对人工智能公司估值更趋谨慎，欧洲市场在2027年表现可能会优于美国市场。"
-       }
-      ],
-      "unknown": "目前尚不确定美国总统唐纳德·特朗普最终是否会签署限制芯片出口中国的相关立法。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球主要金融市场普遍受到科技股反弹及美中贸易局势影响而出现上涨或波动。"
-      },
-      "people": [
-       "Donald Trump",
-       "Scott Bessent"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "23c733ad9f7f",
-        "t": "华尔街平安夜收高，受贸易乐观情绪与巨头推动",
-        "says": "美股在平安夜缩短交易时段后走高，受巨头股票提振及美中贸易休战期延长支持。",
-        "same": [
-         "贸易休战延长",
-         "大型股上涨"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "d1fe951a5c08",
-        "t": "欧洲科技股走强提振斯托克600指数上涨1%",
-        "says": "欧洲股市连续第五个交易日上涨，受油价下跌及科技板块反弹带动。",
-        "same": [
-         "科技板块反弹"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "dd481a2d106d",
-        "t": "亚洲股市受科技股反弹及贸易休战提振上涨",
-        "says": "受美股科技股大涨和贸易休战消息提振，亚洲股市开盘走高，美国经济数据也表现稳健。",
-        "same": [
-         "贸易休战延长",
-         "科技股反弹"
-        ],
-        "view": null
-       },
-       {
-        "id": "61edc5392f14",
-        "t": "贸易乐观情绪及大型科技股上涨推动美股走高",
-        "says": "（该条报道内容为空）",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "e1722aba",
-     "v": 2,
-     "at": "2026-12-26T02:55:09.302Z",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--nrXd7GGW--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T131907Z_1_LYNXMPEMBN0RO_RTROPTP_3_USA-STOCKS.JPG?itok=176NsDXV",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-6",
-     "t": "美国限制中国获取AI芯片",
-     "ids": [
-      "09cad9710d22",
-      "7657f7f4d942",
-      "644173531a5f",
-      "264e820c382a",
-      "61002b52229d"
-     ],
-     "w": {
-      "short": "美将签署芯片法案",
-      "key": "美国即将签署人工智能芯片限制法案，中国警告将采取反制措施。",
-      "title": "美国推动人工智能芯片限制法案，中国誓言坚决反制",
-      "summary": "美国国会通过了旨在收紧人工智能芯片出口管制的法案，总统表示将签署该法案。中国对此强烈反对并威胁采取反制措施，同时美中两国宣布将贸易休战协议延长六个月。",
-      "common": [
-       {
-        "t": "美国总统将签署人工智能芯片法案",
-        "src": [
-         "Reuters",
-         "Bernama",
-         "South China Morning Post",
-         "Al Jazeera",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "中国威胁将采取坚决反制措施",
-        "src": [
-         "Reuters",
-         "Bernama",
-         "South China Morning Post",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "国会以广泛支持通过该立法",
-        "src": [
-         "Bernama",
-         "Al Jazeera",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "美中两国同意延长贸易休战期",
-        "src": [
-         "Bernama",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "美国加强本土半导体产业发展",
-        "src": "South China Morning Post"
-       },
-       {
-        "t": "英伟达丑闻成为国会通过法案导火索",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Bernama"
-        ],
-        "t": "该法案将严重干扰全球半导体供应链，并阻碍国际人工智能合作。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "该法案不会影响美中整体大局，两国关系进展顺利。"
-       }
-      ],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中美科技博弈升级并扰乱全球半导体供应链"
-      },
-      "people": [
-       "Donald Trump",
-       "Xi Jinping",
-       "Jensen Huang",
-       "Guo Jiakun"
-      ],
-      "photo": "advanced computer chip",
-      "per": [
-       {
-        "id": "09cad9710d22",
-        "t": "美国将签署法案限制中国获取人工智能芯片",
-        "says": "美国总统即将签署法案严格限制中国获取人工智能芯片，引发中方强烈不满并威胁反制。",
-        "same": [
-         "限制芯片获取",
-         "中方将反制"
-        ],
-        "view": null
-       },
-       {
-        "id": "7657f7f4d942",
-        "t": "特朗普称将签署人工智能芯片法案，中国威胁报复",
-        "says": "特朗普表示将签署涉华芯片法案，中国外交部警告将采取果断反制措施并破坏供应链。",
-        "same": [
-         "将签署法案",
-         "中国威胁反制"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "644173531a5f",
-        "t": "特朗普称将签芯片法案，中国誓言坚决反制",
-        "says": "美国将签署重磅芯片法案加强本土半导体产业，中国誓言坚决反制。",
-        "same": [
-         "将签署法案",
-         "中国反制"
-        ],
-        "view": null
-       },
-       {
-        "id": "264e820c382a",
-        "t": "美国能否阻止中国获取人工智能芯片？",
-        "says": "美国国会全票通过法案收紧对华人工智能芯片出口，中国警告可能引发供应链混乱。",
-        "same": [
-         "国会通过法案",
-         "供应链混乱"
-        ],
-        "view": null
-       },
-       {
-        "id": "61002b52229d",
-        "t": "特朗普称不会否决美国芯片出口管制法案",
-        "says": "国会两党支持通过芯片管制法案，特朗普称不会否决，中方强烈批评并指其损害双边关系。",
-        "same": [
-         "国会通过法案",
-         "中方强烈批评"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "ff301af7",
-     "v": 2,
-     "at": "2026-12-26T20:48:19.610Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-7",
-     "t": "中国采取反制与供应链警告",
-     "ids": [
-      "ce49a1f8bd8a",
-      "2d0ba32999aa",
-      "86bba5158014"
-     ],
-     "w": {
-      "short": "中美芯片战升级",
-      "key": "中国誓言对美国新芯片管制采取反制并警告供应链混乱。",
-      "title": "中国誓言反制美国芯片管制 警告将引发全球供应链混乱",
-      "summary": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制，中国商务部与外交部对此表示强烈反对并誓言采取反制措施。中国警告称，此举将对全球生产与供应链造成严重混乱。同时，消息指出北京正考虑扩大稀土出口限制以应对美国的科技打压。",
-      "common": [
-       {
-        "t": "美国国会通过新法案收紧人工智能芯片与制造设备的出口管制。",
-        "src": [
-         "Free Malaysia Today",
-         "Al Jazeera",
-         "The Edge Malaysia"
-        ]
-       },
-       {
-        "t": "中国警告新出口管制法案将导致全球供应链混乱。",
-        "src": [
-         "Free Malaysia Today",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "中国正在考虑实施广泛的稀土出口限制，包括可能的彻底禁令作为反制。",
-        "src": "The Edge Malaysia"
-       },
-       {
-        "t": "新管制法案旨在堵住漏洞，禁止中国企业通过海外数据中心远程使用美国计算能力。",
-        "src": "Al Jazeera"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不确定北京是否已决定实施稀土等反制措施，以及具体哪些市场会成为目标。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "中美芯片战升级及中国潜在的稀土限制，恐将进一步冲击全球半导体供应链与相关制造产业。"
-      },
-      "people": [
-       "Donald Trump",
-       "Jensen Huang"
-      ],
-      "photo": "semiconductor chip",
-      "per": [
-       {
-        "id": "ce49a1f8bd8a",
-        "t": "中国誓言对美国芯片出口管制采取反制措施",
-        "says": "中国誓言对美国即将签署的芯片限制法案采取反制措施，并警告此举将导致全球供应链混乱。",
-        "same": [
-         "采取反制措施",
-         "供应链混乱"
-        ],
-        "view": null
-       },
-       {
-        "id": "2d0ba32999aa",
-        "t": "中国警告美国：出口管制法案恐致供应链混乱",
-        "says": "中国警告美国新的出口管制法案若签署成法，将给国际工业和供应链带来巨大震荡与混乱。",
-        "same": [
-         "供应链混乱"
-        ],
-        "view": null
-       },
-       {
-        "id": "86bba5158014",
-        "t": "消息称中国正考虑扩大稀土出口限制以应对美国芯片法案",
-        "says": "知情人士透露，中国正考虑实施广泛的稀土出口限制作为反制，以应对美国旨在限制先进人工智能芯片获取的法案。",
-        "same": [
-         "美国芯片法案"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "13ea153d",
-     "v": 2,
-     "at": "2026-12-27T23:42:55.591Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/d6d39464-us-china-chip.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-8",
-     "t": "美中贸易休战与市场反应",
-     "ids": [
-      "152434edb32d",
-      "3fb98112b486"
-     ],
-     "w": {
-      "short": "美中贸易休战支撑股市",
-      "key": "美中延长贸易休战提振全球股市上涨",
-      "title": "美中贸易休战与油价走软带动全球股市上涨",
-      "summary": "美中两国延长贸易休战期，加上油价走软，带动全球股市在假期前夕上涨。尽管美国收紧人工智能芯片出口管制的立法引发关注，美中仍维持沟通以避免全面贸易战。市场情绪因此受到鼓舞，表现普遍向好。",
-      "common": [
-       {
-        "t": "美中贸易休战及相关互动备受国际瞩目。",
-        "src": [
-         "Free Malaysia Today",
-         "South China Morning Post"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "华尔街股市在平安夜交投清淡中收高，道琼斯指数上涨0.9%。",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "分析探讨在美中领导人任期最后阶段如何管控双边分歧并寻求合作空间。",
-        "src": "South China Morning Post"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "贸易休战延长与油价下跌有效提振了市场情绪，带动全球主要股市上涨。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "South China Morning Post"
-        ],
-        "t": "两国领导人任期最后阶段的互动与博弈直接牵动全球经济神经。"
-       }
-      ],
-      "unknown": "目前尚不确定美国收紧芯片出口管制法案的后续全面影响及美中关系的长期走向。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美中贸易休战与政策动向直接牵动全球经济神经，并带动国际股市与市场情绪波动。"
-      },
-      "people": [
-       "Donald Trump",
-       "Jensen Huang",
-       "Gadi Eisenkot"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "152434edb32d",
-        "t": "美中达成贸易休战且油价走软，股市上涨",
-        "says": "美中延长贸易休战期提振了市场情绪，带动全球股市在假期前夕上涨，抵消了芯片出口管制带来的担忧。",
-        "same": [
-         "贸易休战",
-         "股市上涨"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "3fb98112b486",
-        "t": "美中元首任期最后两年，双方能为彼此做些什么？",
-        "says": "分析探讨了两国在领导人任期最后阶段如何管控双边分歧并寻求合作空间，其互动备受国际瞩目。",
-        "same": [
-         "美中互动"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "c1f6a57a",
-     "v": 2,
-     "at": "2026-12-27T23:43:34.239Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "727f8669-9",
-     "t": "芯片产业与地缘政治动态",
-     "ids": [
-      "291fcbe169a8",
-      "e0ec82876ec0"
-     ],
-     "w": {
-      "short": "SK海力士量产HBM4E",
-      "key": "SK海力士开始量产新一代HBM4E芯片",
-      "title": "SK海力士抢先量产HBM4E芯片 加剧与三星竞争",
-      "summary": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固其在人工智能数据中心关键组件的供应地位。此举正值该公司面临来自三星电子日益激烈的竞争之际。行业分析指出，这批产品目前主要用于向全球多家客户提供商业样品，实际大规模出货仍取决于后续平台的时间安排。",
-      "common": [],
-      "single": [
-       {
-        "t": "SK海力士宣布开始量产新一代八层HBM4E芯片，旨在巩固人工智能数据中心关键组件的供应。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "SK海力士面临来自三星电子日益激烈的竞争，三星的出货量预计将在明年与SK海力士不相上下。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "新一代HBM4E芯片采用更先进的第六代10纳米级动态随机存取内存技术，提供更大的内存容量。",
-        "src": "CNA Business"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "SK海力士量产新一代HBM4E芯片，进一步加剧了全球人工智能芯片供应链的竞争态势。"
-      },
-      "people": [
-       "Justin Kim"
-      ],
-      "photo": "semiconductor microchip",
-      "per": [
-       {
-        "id": "291fcbe169a8",
-        "t": "联合早报：芯片产业发展与地缘政治动态",
-        "says": "相关地缘政治动态与芯片产业发展受到关注。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "e0ec82876ec0",
-        "t": "SK海力士开始量产HBM4E芯片，与三星竞争加剧",
-        "says": "SK海力士宣布量产新一代HBM4E芯片，以应对来自三星电子的激烈竞争并满足人工智能市场需求。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "bfdd1b36",
-     "v": 2,
-     "at": "2026-12-27T23:43:50.977Z",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HP_1820-0250.jpg/960px-HP_1820-0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mister rf · Wikimedia Commons · CC BY-SA 4.0",
-      "kind": "B"
-     }
-    }
-   ],
-   "minor": [
-    "a2ea64b69f58",
-    "e2155ac8f46f"
-   ],
-   "stories": {
-    "52ed34a81b6f": {
-     "id": "52ed34a81b6f",
-     "title": "US inflation hits 3.8% in November, core prices climb to a 3-year high",
-     "zh": "美国11月通胀率升至3.8%，核心物价创三年新高",
-     "short": "美国通胀率升至3.8%",
-     "url": "https://www.financialexpress.com/market/global-markets/us-inflation-hits-3-8-in-november-core-prices-climb-to-a-3-year-high/4417977/",
-     "source": "The Financial Express",
-     "cat": "finance",
-     "published": "2026-12-23T14:53:44.000Z",
-     "sum": "美国11月通胀率上升至3.8%，核心价格更是攀升至三年来的最高水平。这一数据超出市场预期，进一步引发外界对美联储未来货币政策走向的讨论。通胀压力持续显现，直接牵动全球金融市场的神经。"
-    },
-    "582313ee2545": {
-     "id": "582313ee2545",
-     "title": "Dollar gains as inflation, growth data back Fed hike bets",
-     "zh": "通胀与经济增长数据支撑美联储加息预期，美元走强",
-     "short": "美联储加息预期升温",
-     "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-23T15:17:53.000Z",
-     "sum": "受美国近期公布的通胀与经济增长数据支撑，市场对美联储进一步加息的预期升温。美元因此受到提振并走强，非美货币及全球资本市场面临一定压力。投资者正密切关注后续货币政策走向。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "8a48eea4ab46": {
-     "id": "8a48eea4ab46",
-     "title": "Gold drops as US data bolsters case for Fed rate hikes",
-     "zh": "美国数据支撑美联储加息预期，黄金价格下跌",
-     "short": "美国数据出炉金价跌",
-     "url": "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-23T14:43:08.000Z",
-     "sum": "受美国最新经济数据推动，市场对美联储加息的预期增强，导致黄金价格承压下跌。投资者正重新评估贵金属的避险价值与收益率之间的关系。强劲的经济指标正在改变市场的短期贵金属走势。"
-    },
-    "b1c4643f1563": {
-     "id": "b1c4643f1563",
-     "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-     "zh": "能源通胀担忧推高债券收益率 国际金价创三周新低",
-     "short": "通胀疑虑推高收益率金价挫",
-     "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-22T19:42:37.000Z",
-     "sum": "受能源驱动的通胀担忧推高债券收益率影响，国际黄金价格跌至超过三周以来的最低水平。"
-    },
-    "0adffbccf281": {
-     "id": "0adffbccf281",
-     "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500)",
-     "zh": "三井住友经济学家拉沃尼亚称美股已消化4至5次加息预期",
-     "short": "分析指股市已消化数次加息",
-     "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna",
-     "source": "Seeking Alpha",
-     "cat": "finance",
-     "published": "2026-12-22T19:00:08.000Z",
-     "sum": "三井住友德思资产管理经济学家表示，当前股市价格已充分反映未来4至5次、累计达100至125个基点的加息空间。",
-     "img": {
-      "src": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2149589805/image_2149589805.jpg?io=getty-c-og",
-      "credit": "Seeking Alpha",
-      "kind": "A"
-     }
-    },
-    "5b464095a33e": {
-     "id": "5b464095a33e",
-     "title": "Gold extends losses as dollar firms ahead of US inflation data",
-     "zh": "美国通胀数据公布前美元走强，黄金延续跌势",
-     "short": "美元走强金价延续跌势",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3JFNGxtcTc0WnFicDZLSGNzR0d2ZHg1NXdZbzlMVDVkWWVMbm1LQ0xKYUx3dFZqNGZFZXUxQ1lDbFhGV0hCY1ljTlFpaEo0RVctb0l3Z19BV0w5bTVnaGllZV85eHlIZEJqaUhyb0NUdWw2all6YXdiaHV6LVZuclNuamhRUlpiX0FkZ0hRUllPcW9WbFR5bDljV2w2VDFsczlmVW5NRXlFSEE?oc=5",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-22T13:40:20.000Z"
-    },
-    "45d5d3da7a5b": {
-     "id": "45d5d3da7a5b",
-     "title": "Gold rebounds as US dollar rally stalls but faces worst year since 2013 after falling over 15%",
-     "zh": "美元涨势放缓致黄金反弹，但仍面临2013年以来最差年度表现",
-     "short": "黄金反弹料迎最差年",
-     "url": "https://www.zaobao.com.sg/en/finance/world/gold-rebounds-us-dollar-rally-stalls-faces-worst-year-2013-after-falling-over-15?ref=sidebar-realtime",
-     "source": "联合早报",
-     "cat": "finance",
-     "published": "2026-12-24T08:50:20.000Z",
-     "sum": "由于美元指数涨势暂时停歇，国际黄金价格出现反弹。尽管如此，黄金全年仍录得自2013年以来的最大年度跌幅。"
-    },
-    "3f2451efca72": {
-     "id": "3f2451efca72",
-     "title": "SNAPSHOT Wall St opens subdued after inflation data; AI worries linger",
-     "zh": "通胀数据公布后美股开盘低迷，人工智能忧虑犹存",
-     "short": "美股开盘低迷受压",
-     "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-23T14:34:24.000Z",
-     "sum": "华尔街股市在最新通胀数据公布后开盘走低，整体交投情绪谨慎。除了宏观经济层面的物价压力外，市场对人工智能板块的估值担忧也继续发酵。投资者情绪趋向保守，拖累主要指数表现。"
-    },
-    "71155f2c16b1": {
-     "id": "71155f2c16b1",
-     "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
-     "zh": "2027年指数展望：加息预期、经济衰退担忧与美联储放弃第三使命",
-     "short": "2027年指数展望",
-     "url": "https://www.forex.com/en/news-and-analysis/indices-2027-outlook-rate-hikes-recession-fears-and-the-fed-s-abandon-of-the-third-mandate/",
-     "source": "Forex.com",
-     "cat": "finance",
-     "published": "2026-12-23T11:12:21.000Z",
-     "sum": "分析指出2027年全球市场将面临加息风险及经济衰退担忧，同时美联储的政策走向备受瞩目。市场正在重新评估通胀压力与货币政策的平衡点。"
-    },
-    "7a8e1e0661fe": {
-     "id": "7a8e1e0661fe",
-     "title": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
-     "zh": "美国消费者信心指数跌至92.2 现货黄金价格重回每盎司3600美元",
-     "short": "金价重回3600美元",
-     "url": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-22T15:00:35.000Z",
-     "sum": "美国最新公布的消费者信心指数下降至92.2，引发市场对经济前景的担忧。避险情绪升温推动现货黄金价格再次突破每盎司3600美元关口。贵金属市场表现强劲。",
-     "img": {
-      "src": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/57ac8bfa-5250-44b4-badd-abcc49194ebc.webp",
-      "credit": "Kitco",
-      "kind": "A"
-     }
-    },
-    "1f00dced20ba": {
-     "id": "1f00dced20ba",
-     "title": "Gold and silver fell from record highs. Will prices rebound in 2027?",
-     "zh": "黄金与白银从历史高位回落，2027年价格能否反弹？",
-     "short": "金银高位回落 未来反弹存疑",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW1pSXdpdVB5YVBPZ0NaNmlvckd5VVFIb3cwLUxtMjhMM2ZkQ0RfeUpZRkZZR3Z0QWJoYXcyTjkzYWRqX01zazBndkJyS0JUNVFEb0QzN0NYdlpBdXZvM1BySXlRQk9yMll1bnR5VHBRN1Rtai05Yjd0SWVoNUZQdFJqeHpNeEttZGdZUG5pakQzVm8tYmY0SmZaekRLb0p4?oc=5",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-22T21:04:23.000Z"
-    },
-    "aa6cc674c611": {
-     "id": "aa6cc674c611",
-     "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-     "zh": "受美联储加息担忧影响，黄金价格面临连续第三周下跌",
-     "short": "美联储引发金价连跌",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-24T16:07:35.000Z",
-     "sum": "由于市场对美联储未来利率走向感到担忧，国际金价承压并录得连续第三周下跌。投资者的避险情绪因货币政策预期而有所降温。"
-    },
-    "ddb0b0b556e3": {
-     "id": "ddb0b0b556e3",
-     "title": "Why Trump Calls the Fed America's 'Biggest Problem'",
-     "zh": "为什么特朗普称美联储是美国“最大的问题”",
-     "short": "特朗普抨击美联储",
-     "url": "https://en.tempo.co/read/2126309/why-trump-calls-the-fed-americas-biggest-problem",
-     "source": "Tempo.co English",
-     "cat": "finance",
-     "published": "2026-12-24T13:28:10.000Z",
-     "sum": "美国当选总统特朗普公开将美联储称作美国面临的最大问题，引发市场对未来货币政策独立性的关注。此举凸显了白宫与美联储在利率决策上的长期紧张关系。分析认为此类言论可能加剧金融市场的波动。"
-    },
-    "5b9b4efa62f2": {
-     "id": "5b9b4efa62f2",
-     "title": "Dollar slips ahead of PCE inflation data",
-     "zh": "美国关键通胀数据公布前夕 美元汇率小幅走低",
-     "short": "关键通胀前夕美元走跌",
-     "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-22T19:49:35.000Z",
-     "_img": "https://dam.mediacorp.sg/image/upload/s--tdDTbvdT--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T134758Z_1_LYNXMPEMBL127_RTROPTP_3_VIETNAM-RATES.JPG?itok=Gdw27xQ-"
-    },
-    "a2ea64b69f58": {
-     "id": "a2ea64b69f58",
-     "title": "US new home sales hit four-year low amid mortgage rate spike",
-     "zh": "房贷利率飙升致美国新屋销量跌至四年新低",
-     "short": "美新屋销量四年最低",
-     "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "finance",
-     "published": "2026-12-23T18:53:07.000Z",
-     "sum": "受房贷利率持续飙升影响，美国新屋销售量大幅下滑，跌至四年来的最低水平。市场数据显示，美国各地房地产市场表现不一，东北部、西部和南部销量大跌，中西部则逆势上升。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0f10-1798049552.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "ac7422882f97": {
-     "id": "ac7422882f97",
-     "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
-     "zh": "美元迎2022年以来最佳表现，人民币随贸易休战走强",
-     "short": "美元迎最佳年表现",
-     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-24T14:41:43.000Z",
-     "sum": "美元有望创下自2022年以来的最佳年度表现，展现出强劲的走势。与此同时，随着贸易局势趋向缓和，人民币汇率也随之走强。"
-    },
-    "9b3f833f06df": {
-     "id": "9b3f833f06df",
-     "title": "Ringgit opens higher against US dollar, major currencies",
-     "zh": "令吉对美元及主要货币早盘全面走高 分析师指汇率仍受美数据影响",
-     "short": "令吉对美元及主要货币走高",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/ringgit-opens-higher-against-us-dollar-major-currencies-4",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-23T00:27:00.000Z",
-     "sum": "马来西亚令吉周二开盘对美元及其他主要货币全面走强。市场分析师指出，短期内本地货币走势仍将对美国即将发布的经济数据以及国内政治与经济发展高度敏感。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/06/37fe5996-ringgit-up-new-2024-01-fmt-260524.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "a7206c565984": {
-     "id": "a7206c565984",
-     "title": "BSE SENSEX Sinks 786 Points to 82,179.20 as Fed Rate-Hike Fears Hit IT and FMCG Stocks",
-     "zh": "美联储加息忧虑引发抛售，印度股市暴跌",
-     "short": "美联储引发印股急跌",
-     "url": "https://www.bbntimes.com/financial/bse-sensex-sinks-786-points-to-82-179-20-as-fed-rate-hike-fears-hit-it-and-fmcg-stocks",
-     "source": "BBN Times",
-     "cat": "finance",
-     "published": "2026-12-24T23:12:21.000Z",
-     "sum": "受美联储潜在加息担忧拖动，印度股市遭遇显著抛售。科技股与快速消费品板块领跌，大盘指数大幅下滑。"
-    },
-    "ce3fc19b27a5": {
-     "id": "ce3fc19b27a5",
-     "title": "Global shares rise ahead of US inflation data as AI doubts linger",
-     "zh": "在美国通胀数据公布前夕及人工智能疑虑阴影下全球股市上涨",
-     "short": "等待通胀数据全球股市涨",
-     "url": "https://theedgemalaysia.com/node/830772",
-     "source": "The Edge Malaysia",
-     "cat": "finance",
-     "published": "2026-12-25T14:23:44.000Z"
-    },
-    "cbeb2ecb8540": {
-     "id": "cbeb2ecb8540",
-     "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
-     "zh": "黄金关注美联储会议纪要与失业金数据",
-     "short": "黄金等待美联储纪要",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-24T20:09:25.000Z"
-    },
-    "1e2792d1fa25": {
-     "id": "1e2792d1fa25",
-     "title": "Indian Stock Market Declines as Global Rate Fears Intensify",
-     "zh": "全球降息恐惧加剧导致印度股市下跌",
-     "short": "全球降息恐惧令印股跌",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUlLSlp6QWNYMEM2TlV6dG9JU0cwLTZidURvLTBqRzVIbEItd3pIbFY4V1FPNlBwaTdUNUwzSVBPV3QtOUZKaDZtNFBzSHdYRlYyTElNdFo2YUZXZXl0UDQtVm9INGc4QlR5aENoZzhqUHdvWHRmT1dkc25uWTJMUzFDTllvQQ?oc=5",
-     "source": "Multibagg AI",
-     "cat": "finance",
-     "published": "2026-12-24T21:54:50.000Z"
-    },
-    "23c733ad9f7f": {
-     "id": "23c733ad9f7f",
-     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-     "zh": "华尔街平安夜收高，受贸易乐观情绪与巨头推动",
-     "short": "华尔街平安夜收高",
-     "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-24T21:43:49.000Z",
-     "sum": "美国股市在缩短交易时间的平安夜收高，全周实现上涨。中美达成六个月贸易休战及科技巨头股价走强提振了市场情绪。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--nrXd7GGW--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T131907Z_1_LYNXMPEMBN0RO_RTROPTP_3_USA-STOCKS.JPG?itok=176NsDXV",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "d1fe951a5c08": {
-     "id": "d1fe951a5c08",
-     "title": "European markets: STOXX 600 gains 1% boosted by technology",
-     "zh": "欧洲科技股走强提振斯托克600指数上涨1%",
-     "short": "欧洲股市受科技股提振",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnlvXzdkSGhmNlFnZklVUk1qTGdmMk1IS2ZPMU9jdWRQWlpRU0NGbi0wSzZPRC1EUTV0T1dQYVVUbjI1QjNjbnlfUk5QaHkzZ0F3NmFJX3F3WWhvSnY1aDB2SXJkLTI3em9fMkIyOGdwR0dPYkE1RTFscEZXTjVoclZFTUlKVEs5cVF2S2R5UG43QQ?oc=5",
-     "source": "Ink.com",
-     "cat": "finance",
-     "published": "2026-12-24T12:06:01.000Z"
-    },
-    "dd481a2d106d": {
-     "id": "dd481a2d106d",
-     "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-     "zh": "亚洲股市受科技股反弹及贸易休战提振上涨",
-     "short": "亚洲股市全面上涨",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3lqSGJNWEZ6MGxsTW9XV09qVFJ0bnZfdGp6Q1lSMzRrR2NVYjBsZzlyVWI1Sl9JSmZwUjRXVVloQmsxcEZHcldhMnZLSE5pUm5FbTh5cEgza24tNmZjeXo0Mnl5TlZfQ19idFBJbjE5UnFrVE9oSXBYNjVvaDlNZlNUbnFuV1QxWDdMMFNWbE1CTXlhZ1Z2bE1iR1hnSmZELUswWHl4N25kcHJFTV95VHdIb0Z4MmFzb3FFSFJ1WlNxSGdVOUlwTkpKejRyT01sejN5ejBYX0dwd9IB3wFBVV95cUxNSWVsT2VZd3J0ci0tZUJtMDhpZ3hJMW1lbVdiUFlwaEVWMmZNQS1TMG5PLXdlalYtbzhVVGRKdnJRV3pVTnd2TjEwcUFlQTlXLXpoUFVmb2FLX2J4SG5XUVJKd3ZZMmR1N1U5MnhqT0ZkMmZ3ejQ2TEZTdW9ETERKbGt4SW1LaVJZbmc4bGFhcHVqSUFnREhoR2c3dGxaZ05aVUMwT3NmUnEwWkExVjZoTzNkTF85UlV4VnE2TjVWd3pBZFJuRzhRQnZ0TC1Zc1V1WUlCT0w3QWNuMTZUNWZV?oc=5",
-     "source": "The Economic Times",
-     "cat": "finance",
-     "published": "2026-12-24T00:49:50.000Z"
-    },
-    "61edc5392f14": {
-     "id": "61edc5392f14",
-     "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
-     "zh": "贸易乐观情绪及大型科技股上涨推动美股走高",
-     "short": "圣诞前夕美股上涨",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTFnWkg0OV9GWXk5a2dlR0Y0Z0JibWdsS3NYQUxRaklXLUJLREdfMDBZMWlIZU5fT3dIdTcxLWxBUEEyOEhYc3lEU0swZGFFRm1WLTNSS29pczV0Q2NKUFRiT01DbVFEMWRHYkRrWTFwdmt5c0NzQnR4b3Z6X3RuZVNtOTZmWUhQOC1CMWQ4Y1BkUjlqTnFQNTF0T1NXUlp6cGtlaEZfa04teWlDdmdDaEhXNG1nTG42alVjam55QXptRmhXR2Uwa1BxOWtqNDdRSklURnRqd2hLOG8yZGfSAeMBQVVfeXFMTWczaV96NlVYOWhTQmQtTGVnUkxISUd5LTFXTGJaMUczX29vNzNyYVZUekE3eE9CSFM2SG13YjFSei1PelNRNGxnRWxjRDd5eGVCMXNKaUItb0Y5ZzhyMDExOVQ3Q1Q5a0JCVnJ0dXlNR0VBRUNqTnBqUm05ZC05OGVNVFVFd1ZkSHpGWWxaelpUMTFRQkJ1SWNtODFqLXI4clVTVEdjX3Q5a0d1eGJyNlZGb2cwY1F1Vm1sMTRFTjk1ZlBIUnY0ZWtnQ3JwVHRsWFA0RG5jZHRfR2QxSGlodGZ5N00?oc=5",
-     "source": "The Economic Times",
-     "cat": "finance",
-     "published": "2026-12-24T14:50:57.000Z"
-    },
-    "09cad9710d22": {
-     "id": "09cad9710d22",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "zh": "美国将签署法案限制中国获取人工智能芯片",
-     "short": "美国拟限购AI芯片",
-     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-     "source": "Reuters",
-     "cat": "tech",
-     "published": "2026-12-25T00:41:20.000Z",
-     "sum": "美国总统即将签署法案，严格限制中国获取人工智能芯片的渠道。此举引发中方强烈不满，北京方面随即威胁将采取反制措施。中美在科技领域的博弈进一步升级。"
-    },
-    "7657f7f4d942": {
-     "id": "7657f7f4d942",
-     "title": "China Threatens Retaliation As Trump Says He Will Sign AI Chip Bill",
-     "zh": "特朗普称将签署人工智能芯片法案，中国威胁报复",
-     "short": "美将签芯片法案",
-     "url": "https://www.bernama.com/en/world/news.php?id=2651934",
-     "source": "Bernama",
-     "cat": "world",
-     "published": "2026-12-25T11:34:51.000Z",
-     "sum": "美国总统特朗普表示将签署人工智能芯片相关法案，此举引发中方的强烈不满并威胁采取报复行动。中美在关键科技领域的博弈持续升级。"
-    },
-    "644173531a5f": {
-     "id": "644173531a5f",
-     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "zh": "特朗普称将签芯片法案，中国誓言坚决反制",
-     "short": "美拟签芯片法案中国反制",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
-     "source": "South China Morning Post",
-     "cat": "china",
-     "published": "2026-12-24T21:07:24.000Z",
-     "sum": "美国方面表示将签署重磅芯片法案，以加强本土半导体产业发展。中国对此表态强烈，誓言采取坚决反制措施维护自身权益。"
-    },
-    "ce49a1f8bd8a": {
-     "id": "ce49a1f8bd8a",
-     "title": "China vows to retaliate against US chip export controls",
-     "zh": "中国誓言对美国芯片出口管制采取反制措施",
-     "short": "中国反制美芯片管制",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
-     "source": "Free Malaysia Today",
-     "cat": "china",
-     "published": "2026-12-25T15:46:45.000Z",
-     "sum": "中国商务部及相关部门针对美国进一步收紧半导体及芯片制造设备出口管制表达强烈不满，并誓言采取反制措施。北京警告，美方的做法将对全球生产与供应链造成重大动荡。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/d6d39464-us-china-chip.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "2d0ba32999aa": {
-     "id": "2d0ba32999aa",
-     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-     "zh": "中国警告美国：出口管制法案恐致供应链混乱",
-     "short": "中国警告美出口法",
-     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "china",
-     "published": "2026-12-25T15:02:20.000Z",
-     "sum": "针对美国推出的最新出口管制法案，中国商务部公开发出警告，指责相关举措将严重破坏全球工业和供应链的稳定性。中美之间的科技与贸易博弈仍在持续升级。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "61002b52229d": {
-     "id": "61002b52229d",
-     "title": "Trump says will not veto US chip export control bill",
-     "zh": "特朗普称不会否决美国芯片出口管制法案",
-     "short": "特朗普不否决芯片法案",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-24T22:00:13.000Z",
-     "sum": "美国国会参众两院以广泛两党支持通过芯片出口管制法案。特朗普表示不会对该法案行使否决权。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/6c0d60e3-donald-trump-quantum-computing.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "152434edb32d": {
-     "id": "152434edb32d",
-     "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
-     "zh": "美中达成贸易休战且油价走软，股市上涨",
-     "short": "美中贸易休战油价跌",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-24T22:07:30.000Z",
-     "sum": "受美中达成六个月贸易休战及美国总统特朗普表示暂无对伊朗动武计划推动，市场情绪显著提振。叠加油价走软，节前淡静交易中全球股市普遍上涨。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/5bfb4bf8-wall-street.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "86bba5158014": {
-     "id": "86bba5158014",
-     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-     "zh": "消息称中国正考虑扩大稀土出口限制以应对美国芯片法案",
-     "short": "中国考虑扩大稀土限令",
-     "url": "https://theedgemalaysia.com/node/830906",
-     "source": "The Edge Malaysia",
-     "cat": "china",
-     "published": "2026-12-25T14:23:47.000Z",
-     "sum": "知情人士透露，由于美国出台芯片相关法案，中国正考虑实施更广泛的稀土出口限制措施。此举被视为两国在科技领域的进一步博弈。",
-     "img": {
-      "src": "https://assets.theedgemarkets.com/rare_earth_08082025_reuters_12.png",
-      "credit": "The Edge Malaysia",
-      "kind": "A"
-     }
-    },
-    "264e820c382a": {
-     "id": "264e820c382a",
-     "title": "Can the US block China’s access to AI chips?",
-     "zh": "美国能否阻止中国获取人工智能芯片？",
-     "short": "美拟阻中国AI芯片",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "tech",
-     "published": "2026-12-26T19:04:00.000Z",
-     "sum": "美国总统特朗普表示将签署法案，进一步收紧对华人工智能芯片等关键技术的出口管制。此举旨在限制中国获取先进半导体能力，加剧两国在科技领域的博弈。相关供应链和全球科技企业正密切关注政策后续落地。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "3fb98112b486": {
-     "id": "3fb98112b486",
-     "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
-     "zh": "美中元首任期最后两年，双方能为彼此做些什么？",
-     "short": "美中关系未来两年走向",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
-     "source": "South China Morning Post",
-     "cat": "china",
-     "published": "2026-12-26T14:00:08.000Z",
-     "sum": "分析探讨在美中领导人任期最后阶段，两国如何管控双边分歧并寻求合作空间。随着全球地缘政治格局演变，美中两国的互动直接牵动全球经济神经。双方在经贸与科技领域的博弈与妥协备受国际瞩目。"
-    },
-    "291fcbe169a8": {
-     "id": "291fcbe169a8",
-     "title": "Chip",
-     "zh": "联合早报：芯片产业发展与地缘政治动态",
-     "short": "聚焦全球芯片产业",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwRVhJLWsyNVVaT1VRREhIZHd3dVdSTWl4cWlKMjc1ZGg5dFpkOWxkT1dCenBvQXNjbGRNR1J3d3N1UjFRaWVYWFBvbnN4cUlQOVM3WGd0WWRlT3pHbUFnS0dGSFpSRkRqN1VMUVZmZWw4aVJJeDlv?oc=5",
-     "source": "联合早报",
-     "cat": "tech",
-     "published": "2026-12-26T14:25:25.000Z"
-    },
-    "e2155ac8f46f": {
-     "id": "e2155ac8f46f",
-     "title": "China-US relations",
-     "zh": "中美关系最新动态与发展",
-     "short": "中美关系持续备受关注",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00cTBNdVd3aEJ3cUVQTG5SRFVZTFZ6NktHT2loQ1hlbkRjb2dpS29KX0N0bUo3NVpmZENUS0d3YllTbDRnRzA4QmYwXzBUelVjWlN4dFdQbDJSUWJZbUlsTW01eWNCSU9SRks2OF9jd2hUQQ?oc=5",
-     "source": "联合早报",
-     "cat": "china",
-     "published": "2026-12-26T13:52:21.000Z"
-    },
-    "e0ec82876ec0": {
-     "id": "e0ec82876ec0",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "zh": "SK海力士开始量产HBM4E芯片，与三星竞争加剧",
-     "short": "SK海力士量产HBM4E",
-     "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-27T00:12:14.000Z"
-    }
-   },
-   "name": "美中芯片战与贸易反制",
-   "en": "US China chip export control",
-   "wiki": "US–China semiconductor trade dispute",
-   "cat": "tech",
-   "last": "2026-12-27T07:01:26.438Z",
-   "hidden": false,
-   "short": "美中芯片战与贸易反制",
-   "key": "美国收紧对华人工智能芯片管制，中国誓言采取反制措施",
-   "overview": "美国国会通过法案严格限制中国获取人工智能芯片与制造设备，引发中国强烈反对并警告将扰乱全球供应链；同时，美中宣布延长贸易休战期，令全球股市在假期前夕普遍走高。",
-   "minorText": [
-    "房贷利率飙升致美国新屋销量跌至四年新低",
-    "中美关系最新动态与发展"
-   ],
-   "links": [
-    {
-     "from": "727f8669-6",
-     "to": "727f8669-7",
-     "t": "美国收紧芯片出口管制，中国誓言反制并警告供应链混乱"
-    },
-    {
-     "from": "727f8669-8",
-     "to": "727f8669-6",
-     "t": "美中延长贸易休战期抵消了部分芯片出口管制带来的担忧"
-    }
-   ],
-   "img": {
-    "src": "https://dam.mediacorp.sg/image/upload/s--jrzF8u0c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T092217Z_2_LYNXMPEMBM03M_RTROPTP_3_GLOBAL-FOREX.JPG?itok=p1bq-rAB",
-    "credit": "CNA Business",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 4,
-    "sources": 17,
-    "stories": 38,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-27T19:44:05.013Z"
+    "at": "2026-12-28T06:10:55.921Z"
    }
   },
   {
@@ -40532,5 +41173,5 @@
    }
   }
  ],
- "updated": "2026-12-27T23:48:04.128Z"
+ "updated": "2026-12-28T06:10:55.921Z"
 }
