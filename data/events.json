@@ -161,7 +161,7 @@
     },
     {
      "id": "57dbc409-2",
-     "t": "哈西娜计划回国及面临逮捕风险",
+     "t": "印孟关系紧张与对立示威",
      "ids": [
       "f956287b1661",
       "a7cf60ff6a4e",
@@ -171,16 +171,18 @@
       "3c64ab7aaa80",
       "6931c4df3f2a",
       "f2215a27c7c6",
-      "6d966aae1844"
+      "6d966aae1844",
+      "764cd08123a1",
+      "b464829e0852"
      ],
      "w": {
-      "short": "哈西娜拟回国掀波澜",
-      "key": "孟加拉前总理哈西娜计划回国面迎逮捕风险并引发国内冲突。",
-      "title": "孟加拉前总理哈西娜计划回国，面临逮捕风险并引发国内局势动荡",
-      "summary": "孟加拉国遭罢免的前总理哈西娜计划自印度流亡归国，其政党宣布了回国行程并号召支持者聚集，引发国内多地爆发抗议、路障封锁及车辆纵火等冲突。孟加拉当局已全面收紧边境与机场安保，总检察长更明确警告她一旦入境将被立即逮捕。",
+      "short": "哈西娜计划回国引动荡",
+      "key": "孟加拉前总理哈西娜计划回国，引发国内抗议与当局严密布防。",
+      "title": "孟加拉前总理哈西娜计划回国引发抗议与安保升级",
+      "summary": "遭罢免的孟加拉国前总理哈西娜计划从印度回国，引发国内支持者示威与局势动荡。当局已在边境和机场严密布防，总检察长警告她入境后将被立即逮捕。哈西娜此前因镇压抗议活动在缺席审判中被判处死刑，但她表示自己无所畏惧。",
       "common": [
        {
-        "t": "哈西娜计划从印度流亡地返回孟加拉国。",
+        "t": "哈西娜计划从印度回国",
         "src": [
          "Free Malaysia Today",
          "BBC World",
@@ -189,7 +191,7 @@
         ]
        },
        {
-        "t": "哈西娜此前因2024年镇压抗议活动在缺席审判中被判处死刑。",
+        "t": "哈西娜此前被判处死刑",
         "src": [
          "Free Malaysia Today",
          "BBC World",
@@ -198,38 +200,29 @@
         ]
        },
        {
-        "t": "联合国估计2024年的暴力抗议造成约1400人死亡。",
+        "t": "回国计划引发国内紧张和抗议",
         "src": [
          "Free Malaysia Today",
-         "BBC World",
-         "The Straits Times"
-        ]
-       },
-       {
-        "t": "哈西娜计划通过印孟边境的贝纳波尔口岸入境。",
-        "src": [
-         "Free Malaysia Today",
-         "BBC World",
-         "The Straits Times"
+         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "哈西娜的政党发表声明称死刑令吓不倒她，并坚称不会与人民分离。",
-        "src": "BBC World"
-       },
-       {
-        "t": "孟加拉国总检察长呼吁印度政府将流亡印度的逃犯引渡回国。",
+        "t": "总检察长警告哈西娜若回国将被立即逮捕",
         "src": "The Straits Times"
        },
        {
-        "t": "孟加拉国南部和西南部有20多个地区因支持者设置路障而被切断与首都的交通。",
+        "t": "支持者封锁道路并发生纵火等冲突",
         "src": "BBC World"
+       },
+       {
+        "t": "机场部署特警及监狱车以防万一",
+        "src": "Free Malaysia Today"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚哈西娜是否最终能成功突破边境安保并实际入境孟加拉国。",
+      "unknown": "目前尚不清楚哈西娜是否最终能在边境口岸成功入境并被捕。",
       "impact": {
        "my": null,
        "sea": null,
@@ -253,79 +246,76 @@
        {
         "id": "a7cf60ff6a4e",
         "t": "孟加拉国收紧安保，哈西娜修改回国计划",
-        "says": "孟加拉国收紧安保并部署特警，哈西娜修改回国计划至周一。",
+        "says": "孟加拉国收紧安保以应对哈西娜的回国计划，其回国日期预计改至周一。",
         "same": [
-         "哈西娜计划回国",
-         "缺席审判判处死刑",
-         "联合国估计死1400人"
+         "哈西娜回国",
+         "安保升级"
         ],
         "view": null
        },
        {
         "id": "0e1456cab5c4",
         "t": "孟加拉国边境城镇因哈西娜计划回国而现动荡",
-        "says": "支持者封锁道路引发冲突，边境及多地局势紧张。",
+        "says": "哈西娜支持者封锁道路，边境城镇和多处地区发生冲突与纵火。",
         "same": [
-         "哈西娜计划回国",
-         "死刑判决",
-         "贝纳波尔口岸"
+         "哈西娜回国",
+         "抗议"
         ],
         "view": null
        },
        {
         "id": "4d9d48ef0f7f",
         "t": "孟加拉国总检察长：遭罢免前总理哈西娜若回国将被立即逮捕",
-        "says": "总检察长警告哈西娜入境将面临立即逮捕，并要求印度引渡逃犯。",
+        "says": "总检察长警告哈西娜入境将被捕，并呼吁印度将其引渡。",
         "same": [
-         "哈西娜计划回国",
-         "缺席审判死刑",
-         "贝纳波尔口岸"
+         "哈西娜回国",
+         "死刑"
         ],
         "view": null
        },
        {
         "id": "ed42235109f6",
         "t": "前首相哈西娜将返回孟加拉国，面临逮捕风险",
-        "says": "哈西娜计划自印度回国，尽管面临死刑判决及逮捕风险，其政党坚称将按计划跨越边界。",
+        "says": "哈西娜计划从印度返回孟加拉国，面临被捕风险。",
         "same": [
-         "哈西娜计划回国",
-         "缺席审判判处死刑"
+         "哈西娜回国",
+         "死刑"
         ],
         "view": null
        },
        {
         "id": "3c64ab7aaa80",
         "t": "孟加拉国检察官称遭罢免前总理哈西娜若回国将面临逮捕",
-        "says": "简要报道检察官关于哈西娜回国将面临逮捕的警告。",
+        "says": "报道了检察官关于哈西娜回国后面临逮捕的说法。",
         "same": [
-         "面临逮捕风险"
+         "面临逮捕"
         ],
         "view": null
        },
        {
         "id": "6931c4df3f2a",
         "t": "孟加拉国因哈西娜计划回国爆发对立示威",
-        "says": "报道了因哈西娜回国计划引发的对立示威活动。",
+        "says": "报道了哈西娜计划回国引发的对立示威活动。",
         "same": [
-         "哈西娜计划回国"
+         "对立示威"
         ],
         "view": null
        },
        {
         "id": "f2215a27c7c6",
         "t": "数百人聚集印度城市，迎接哈西娜计划重返孟加拉国",
-        "says": "报道支持者在印度城市聚集迎接其重返孟加拉国。",
+        "says": "数百人在印度城市聚集，迎接哈西娜重返孟加拉国的计划。",
         "same": [
-         "哈西娜计划回国"
+         "哈西娜回国"
         ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "fcb827e1",
+     "sig": "7e0d1715",
      "v": 2,
-     "at": "2026-12-29T00:59:21.166Z",
+     "at": "2026-12-29T08:08:07.105Z",
      "img": {
       "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/cb610fb1-sheikh-hasina-25012026.webp",
       "credit": "Free Malaysia Today",
@@ -414,7 +404,8 @@
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/bangladesh-tightens-security-as-hasina-revises-return-plan",
      "source": "Free Malaysia Today",
      "cat": "world",
-     "published": "2026-12-26T01:48:19.000Z"
+     "published": "2026-12-26T01:48:19.000Z",
+     "_img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/cb610fb1-sheikh-hasina-25012026.webp"
     },
     "0d181d91052c": {
      "id": "0d181d91052c",
@@ -496,28 +487,48 @@
      "source": "BBC World",
      "cat": "sea",
      "published": "2026-12-29T00:02:30.000Z"
+    },
+    "764cd08123a1": {
+     "id": "764cd08123a1",
+     "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+     "zh": "哈西娜回国未果致印孟关系紧张",
+     "short": "印孟关系因哈西娜受阻",
+     "url": "https://www.straitstimes.com/asia/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T07:42:02.000Z"
+    },
+    "b464829e0852": {
+     "id": "b464829e0852",
+     "title": "Bangladesh raises ‘concern’ over possible India role in Hasina’s return bid",
+     "zh": "孟加拉对印度涉哈西娜复归企图表关切",
+     "short": "孟加拉对印方涉哈西娜企图感关切",
+     "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T06:47:00.000Z"
     }
    },
    "name": "孟加拉前总理哈西娜回国动向",
-   "en": "Sheikh Hasina return Bangladesh arrest",
+   "en": "Hasina return Bangladesh arrest",
    "wiki": "Sheikh Hasina",
    "cat": "world",
-   "last": "2026-12-29T00:59:01.411Z",
+   "last": "2026-12-29T08:07:24.975Z",
    "hidden": false,
-   "short": "孟加拉前总理哈西娜将回国",
-   "key": "哈西娜无视风险计划回国面临逮捕",
-   "overview": "遭罢黜并流亡印度的孟加拉国前总理哈西娜计划无视死刑判决与逮捕风险返回国内，引发支持者集会与现政府的强烈反对，局势高度紧张。",
+   "short": "哈西娜计划无视风险回国",
+   "key": "哈西娜欲回国面临逮捕与死刑风险",
+   "overview": "流亡印度的孟加拉前总理哈西娜计划无视死刑判决与政府反对回国，引发国内支持者集会、道路封锁及冲突，当局已严阵以待并警告其入境即捕。",
    "minorText": [],
    "links": [
     {
      "from": "57dbc409-1",
      "to": "57dbc409-2",
-     "t": "哈西娜宣布回国计划，引发了现政府的反对、逮捕警告及国内多地的冲突示威。"
+     "t": "哈西娜计划从印度回国引发了印孟局势关注及国内的对立示威。"
     },
     {
      "from": "57dbc409-2",
      "to": "57dbc409-1",
-     "t": "孟加拉当局针对哈西娜的回国计划收紧安保，并发出入境即逮捕的警告。"
+     "t": "孟加拉国当局针对哈西娜的回国计划收紧安保并警告其入境将被捕。"
     }
    ],
    "img": {
@@ -528,14 +539,196 @@
    "heat": {
     "score": 4,
     "sources": 8,
-    "stories": 16,
+    "stories": 18,
     "gdelt": null,
     "wiki": {
      "title": "Sheikh Hasina",
-     "views": 15679,
-     "ratio": 3.4
+     "views": 76690,
+     "ratio": 12.8
     },
-    "at": "2026-12-29T01:01:50.201Z"
+    "at": "2026-12-29T08:10:28.644Z"
+   }
+  },
+  {
+   "id": "0f4497c9",
+   "first": "2026-12-29T08:07:24.975Z",
+   "lines": [
+    {
+     "id": "0f4497c9-1",
+     "t": "霍尔木兹海峡附近船只遭袭",
+     "ids": [
+      "33c4b2f8b3a0",
+      "703d2d83c961",
+      "cfd28c51a151"
+     ]
+    }
+   ],
+   "minor": [
+    "b487c151608a"
+   ],
+   "stories": {
+    "33c4b2f8b3a0": {
+     "id": "33c4b2f8b3a0",
+     "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+     "zh": "霍尔木兹海峡油轮受袭，油价上涨",
+     "short": "霍尔木兹海峡油轮遇袭",
+     "url": "https://www.nst.com.my/business/economy/2026/12/1608485/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns",
+     "source": "NST Online",
+     "cat": "finance",
+     "published": "2026-12-29T07:37:05.000Z",
+     "sum": "由于霍尔木兹海峡附近发生油轮袭击事件，市场对原油供应中断的担忧加剧，导致国际油价近期走高。航运安全风险升温也引起多个国家对该区域局势的密切关注。"
+    },
+    "703d2d83c961": {
+     "id": "703d2d83c961",
+     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+     "zh": "卡塔尔天然气运输船在霍尔木兹海峡遭袭",
+     "short": "卡塔尔气船霍尔木兹海峡遇袭",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T06:37:58.000Z",
+     "sum": "一艘卡塔尔天然气运输船在霍尔木兹海峡航行时遭不明物体袭击，目前报告显示船员无人受伤。这起事件发生在紧张的中东水域，引发外界对区域航运安全的担忧。相关方面正对袭击来源及船只受损情况展开调查。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "cfd28c51a151": {
+     "id": "cfd28c51a151",
+     "title": "Two tankers struck by projectiles near Oman while transiting Hormuz",
+     "zh": "两艘油轮在霍尔木兹海峡附近遭不明弹丸袭击",
+     "short": "中东霍尔木兹海峡油轮遇袭",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T22:18:00.000Z",
+     "sum": "两艘油轮在通过霍尔木兹海峡附近时遭到不明弹丸袭击，造成一名船员受伤，但所幸未对环境造成破坏。该事件再次敲响中东航运安全的警钟。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/57faf245-strait-of-hormuz.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "b487c151608a": {
+     "id": "b487c151608a",
+     "title": "Crisis drives energy shift",
+     "zh": "危机驱动能源转型，油价飙升冲击经济",
+     "short": "油价飙升驱动转型",
+     "url": "https://www.bangkokpost.com/business/general/3379589/crisis-drives-energy-shift",
+     "source": "Bangkok Post",
+     "cat": "world",
+     "published": "2026-12-28T23:35:00.000Z",
+     "sum": "受美国与以色列对伊朗的冲突影响，今年初以来油价持续飙升，导致全球能源供应紧张。这股危机不仅严重干扰了企业日常运营，也给民众家庭生活带来了广泛冲击，加速推动能源结构转型。",
+     "img": {
+      "src": "https://static.bangkokpost.com/media/content/20261229/c1_3379589_261229065055_700.jpg",
+      "credit": "Bangkok Post",
+      "kind": "A"
+     }
+    }
+   },
+   "name": "霍尔木兹海峡油轮与船只遭袭",
+   "en": "Strait of Hormuz tanker attack oil",
+   "wiki": "Strait of Hormuz",
+   "cat": "world",
+   "last": "2026-12-29T08:07:24.975Z",
+   "hidden": false,
+   "short": "霍尔木兹海峡油轮遭袭",
+   "key": "海峡局势紧张，油轮与船只突遭袭击",
+   "overview": "霍尔木兹海峡发生油轮与船只遭袭事件，引发国际社会对航运安全及能源供应的广泛担忧。",
+   "minorText": [
+    "危机驱动能源转型，油价飙升冲击经济"
+   ],
+   "links": [],
+   "img": null
+  },
+  {
+   "id": "f9d45cf6",
+   "first": "2026-12-29T08:07:24.975Z",
+   "lines": [
+    {
+     "id": "f9d45cf6-1",
+     "t": "苏丹宣布埃塞俄比亚为侵略国",
+     "ids": [
+      "ee6e8e564679",
+      "e575fa754afd",
+      "43e8a47252d6",
+      "33c7c6815726"
+     ]
+    }
+   ],
+   "minor": [
+    "d7905dab8740"
+   ],
+   "stories": {
+    "ee6e8e564679": {
+     "id": "ee6e8e564679",
+     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+     "zh": "苏丹指责埃塞俄比亚支持快速支援部队跨境袭击",
+     "short": "苏丹埃塞爆发跨境冲突",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T00:38:49.000Z"
+    },
+    "e575fa754afd": {
+     "id": "e575fa754afd",
+     "title": "Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting",
+     "zh": "苏丹宣布埃塞俄比亚为侵略国 边境冲突致千人逃离",
+     "short": "苏丹指责埃塞侵略",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-27T21:34:47.000Z"
+    },
+    "43e8a47252d6": {
+     "id": "43e8a47252d6",
+     "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+     "zh": "苏丹因越境攻击事件宣布埃塞俄比亚为侵略国",
+     "short": "苏丹指控埃塞俄比亚",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T19:27:35.000Z"
+    },
+    "33c7c6815726": {
+     "id": "33c7c6815726",
+     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+     "zh": "埃塞俄比亚坚称快速支援部队未从其领土发动袭击",
+     "short": "埃塞俄比亚否认越境袭击",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T18:04:36.000Z"
+    },
+    "d7905dab8740": {
+     "id": "d7905dab8740",
+     "title": "Nearly 5,000 Flee Sudanese Town On Ethiopian Border In 1 Day: UN",
+     "zh": "联合国：一天内近五千人逃离苏丹埃塞俄比亚边境城镇",
+     "short": "近五千苏丹人逃离边境",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BRkF4RmllQ0U0UWNYUTJHbVhfM0taaVJYbDJVdzVGYkpFMGtDdDRFR2t0NXZsYUpfaTEtZkhxTWpyOE1GZUducnlyWFBHem1JVmUtTGlQMFNfRFpzc1EwaEFR?oc=5",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-27T12:29:53.000Z"
+    }
+   },
+   "name": "苏丹指责埃塞俄比亚跨境侵略",
+   "en": "Sudan Ethiopia border conflict",
+   "wiki": "Sudan–Ethiopia border disputes",
+   "cat": "world",
+   "last": "2026-12-29T08:07:24.975Z",
+   "hidden": false,
+   "short": "苏丹指责埃塞跨境侵略",
+   "key": "苏丹指控埃塞俄比亚侵略其边境领土",
+   "overview": "苏丹政府公开指责埃塞俄比亚发生跨境侵略行为，引发两国边境紧张局势加剧，大量民众被迫逃离家园。",
+   "minorText": [
+    "联合国报告称一天内有近五千人逃离苏丹与埃塞俄比亚边境城镇。"
+   ],
+   "links": [],
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Oxfam_is_providing_clean_drinking_water_to_over_100%2C000_refugees_who_have_crossed_the_border_into_Ethiopia_from_South_Sudan_%2814950271748%29.jpg/960px-Oxfam_is_providing_clean_drinking_water_to_over_100%2C000_refugees_who_have_crossed_the_border_into_Ethiopia_from_South_Sudan_%2814950271748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Oxfam East Africa · Wikimedia Commons · CC BY 2.0",
+    "kind": "B"
    }
   },
   {
@@ -1968,7 +2161,7 @@
     },
     {
      "id": "6fb186ae-13",
-     "t": "国阵动向与大选时间争议",
+     "t": "扎希部门交接与后续动向",
      "ids": [
       "3b3cb07d1e64",
       "5e2f99832d1f",
@@ -1981,30 +2174,31 @@
       "131aefa89332",
       "8de3d4b20200",
       "a259b8063373",
-      "c8b690c1dd01"
+      "c8b690c1dd01",
+      "6baf2805e2ac"
      ],
      "w": {
-      "short": "国阵重返政府",
-      "key": "国阵在晋见国家元首后同意重返团结政府并保留原职。",
-      "title": "扎希：国阵重返团结政府，大选时间引争议",
-      "summary": "巫统主席阿末扎希表示，在晋见国家元首后，国阵将重返联邦政府并保留原有内阁职位。不过，他声称元首御令大选在特定时间前举行的说法引发质疑，多方指出根据联邦宪法，唯有首相拥有建议解散国会以举行大选的特权。",
+      "short": "国阵重回团结政府",
+      "key": "扎希晋见元首后宣布国阵将重回政府并保留原职。",
+      "title": "扎希晋见元首后宣布国阵续留团结政府",
+      "summary": "巫统主席阿末扎希在晋见国家元首后宣布，国阵将重回联邦政府行政团队，阁员将保留原职。此外，他也提到元首御令大选须举行，引发外界对大选发起權的讨论。",
       "common": [
        {
-        "t": "国阵重返政府",
+        "t": "国阵重回联邦政府行政",
         "src": [
          "Malay Mail",
          "CNA Asia"
         ]
        },
        {
-        "t": "阁员保留原职",
+        "t": "阁员将保留原职",
         "src": [
          "Malay Mail",
          "CNA Asia"
         ]
        },
        {
-        "t": "晋见元首",
+        "t": "晋见国家元首",
         "src": [
          "Malay Mail",
          "CNA Asia"
@@ -2013,18 +2207,18 @@
       ],
       "single": [
        {
-        "t": "扎希声称元首御令第16届大选须在2027年6月前举行。",
+        "t": "扎希声称元首御令大选须在2027年6月前举行。",
         "src": "Malay Mail"
        },
        {
-        "t": "前助理指出联邦宪法规定元首必须依首相建议行事，大选日期唯有首相能决定。",
+        "t": "土团党前助理指出联邦宪法规定只有首相能建议解散国会。",
         "src": "Malaysiakini"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚国家元首是否真正下达了关于大选日期的具体御令。",
+      "unknown": "目前尚不清楚国家元首是否曾真正下达关于大选日期的御令。",
       "impact": {
-       "my": "国阵重返联邦政府缓解了国内政治动荡，但大选主导权的争论凸显了宪法权限的分歧。",
+       "my": "国阵重回政府有助于维持大马政局稳定及团结政府运作。",
        "sea": null,
        "world": null
       },
@@ -2037,9 +2231,9 @@
        {
         "id": "3b3cb07d1e64",
         "t": "扎希：晋见元首后国阵将重回政府，大选6月前举行",
-        "says": "国阵将在元首谕令下重返联邦政府担任原职，且大选将在2027年6月前举行。",
+        "says": "国阵将在晋见元首后重回联邦政府，且元首御令大选在6月前举行。",
         "same": [
-         "重回政府",
+         "国阵重回政府",
          "晋见元首"
         ],
         "view": null
@@ -2047,27 +2241,25 @@
        {
         "id": "5e2f99832d1f",
         "t": "扎希德：国阵将续留安华团结政府，阁员将保留原职",
-        "says": "国阵将继续服务于团结政府，阁员保留原职，巫统特大将讨论大选准备工作。",
+        "says": "国阵将继续服务于团结政府，阁员保留原职。",
         "same": [
-         "重回政府",
-         "阁员保留原职"
+         "国阵重回政府",
+         "保留原职"
         ],
         "view": null
        },
        {
         "id": "9eb39d5584bc",
         "t": "以色列反政府示威爆发冲突：百人被捕数十警受伤",
-        "says": "特拉维夫爆发反政府示威并引发警民冲突，数十名警察受伤及百人被捕。",
+        "says": "特拉维夫爆发反政府示威冲突，多人被捕及受伤。",
         "same": [],
         "view": null
        },
        {
         "id": "02e14a12e03c",
         "t": "扎希德暗示第16届大选后解散国会，多方指唯有首相能发起",
-        "says": "扎希德称元首御令大选在明年6月前举行，引发外界对谁有权决定大选时间的质疑。",
-        "same": [
-         "大选时间"
-        ],
+        "says": "扎希关于大选日期的言论引发质疑，外界指唯有首相有权决定解散国会。",
+        "same": [],
         "view": null
        },
        {
@@ -2101,9 +2293,9 @@
       ]
      },
      "loose": false,
-     "sig": "4d87d994",
+     "sig": "c4e1f0f0",
      "v": 2,
-     "at": "2026-12-29T00:59:07.189Z",
+     "at": "2026-12-29T08:07:30.489Z",
      "img": {
       "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381713.webp",
       "credit": "Malay Mail",
@@ -2323,6 +2515,136 @@
      "ids": [
       "ae67ce564900"
      ]
+    },
+    {
+     "id": "6fb186ae-17",
+     "t": "安华撤除扎希副相职并改组",
+     "ids": [
+      "79e31d23b34c",
+      "27eaba3802fb"
+     ]
+    },
+    {
+     "id": "6fb186ae-18",
+     "t": "巫统内部反弹与王室谕令争议",
+     "ids": [
+      "fb2aa8f75e56",
+      "1266fd280499",
+      "1e12ddb9b5b2",
+      "fb62f9b42e89",
+      "d8b9b732c499",
+      "adf9e9e07341"
+     ],
+     "w": {
+      "short": "内阁改组王室谕令争议",
+      "key": "公正党就巫统总秘书诠释王室谕令报警",
+      "title": "公正党针对巫统总秘书诠释王室谕令报警，内阁改组引内部反弹",
+      "summary": "公正党针对巫统总秘书阿斯拉夫对王室谕令的诠释报警，指其误导公众。首相安华宣布内阁小幅改组，阿末扎希辞去副首相职务并获献议转任首相署部长，而赞比里则被除名。巫统青年团长阿克马则批评此项改组违背了维持现状的王室谕令。",
+      "common": [
+       {
+        "t": "首相安华宣布了内阁小幅改组。",
+        "src": [
+         "Malaysiakini",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "阿末扎希辞去副首相职务并被献议转任首相署部长。",
+        "src": [
+         "Malaysiakini",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "国家元首此前曾谕令联邦政府维持现状。",
+        "src": [
+         "Malaysiakini",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "公正党及非政府组织针对巫统总秘书阿斯拉夫的文告向警方报案。",
+        "src": "Malaysiakini"
+       },
+       {
+        "t": "巫统青年团长阿克马公开批评内阁改组违背维持现状的王室谕令。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "内阁改组与王室谕令诠释争议牵动国内政局及执政党内部稳定。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Asyraf Wajdi Dusuki",
+       "Akmal Saleh"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "fb2aa8f75e56",
+        "t": "公正党针对巫统总秘书诠释王室谕令报警",
+        "says": "公正党针对巫统总秘书阿斯拉夫诠释王室谕令的文告向警方报案，指其误导公众及贬损王室尊严。",
+        "same": [
+         "王室谕令维持现状",
+         "内阁小幅改组"
+        ],
+        "view": null
+       },
+       {
+        "id": "1266fd280499",
+        "t": "阿克马称内阁改组违背维持现状御令",
+        "says": "巫统青年团长阿克马指责首相安华宣布的内阁改组违背了国家元首维持现状的谕令。",
+        "same": [
+         "王室谕令维持现状",
+         "内阁小幅改组"
+        ],
+        "view": null
+       },
+       {
+        "id": "1e12ddb9b5b2",
+        "t": "拉菲兹回应革职风波称多数学者联署",
+        "says": "相关报道暂无实质内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "fb62f9b42e89",
+        "t": "国阵退出政府未必能协助公正党与诚信党吸引马来选票",
+        "says": "相关报道暂无实质内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "d8b9b732c499",
+        "t": "评论：赞比里为阿末扎希的政治博弈买单",
+        "says": "相关报道暂无实质内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "adf9e9e07341",
+        "t": "分析：赞比里成阿末扎希权斗牺牲品",
+        "says": "相关报道暂无实质内容。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "48b0e4f7",
+     "v": 2,
+     "at": "2026-12-29T08:08:31.597Z",
+     "img": {
+      "src": "https://s.malaysiakini.com/i/gcLf8YGQQhf7CeGuMllkvyK4zxw=/1200x0/filters:strip_exif()/file/attachments/orphans/SuaraKeadilan1_832673.png",
+      "credit": "Malaysiakini",
+      "kind": "A"
+     }
     }
    ],
    "minor": [
@@ -3419,17 +3741,114 @@
      "source": "Bernama",
      "cat": "malaysia",
      "published": "2026-12-27T20:51:10.000Z"
+    },
+    "79e31d23b34c": {
+     "id": "79e31d23b34c",
+     "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+     "zh": "安华撤除阿末扎希副首相职并另委新职",
+     "short": "安华撤扎希副揆职务",
+     "url": "https://www.reuters.com/world/asia-pacific/malaysias-anwar-drops-ahmad-zahid-deputy-pm-offers-him-new-role-2026-12-29/",
+     "source": "Reuters",
+     "cat": "malaysia",
+     "published": "2026-12-29T05:04:54.000Z",
+     "sum": "马来西亚首相安华宣布解除阿末扎希的副首相职务，并为其安排新职位。这一重大内阁人事变动涉及执政联盟核心领导层，引起政坛高度关注，并可能对国内政治稳定带来连锁反应。"
+    },
+    "27eaba3802fb": {
+     "id": "27eaba3802fb",
+     "title": "Cabinet reshuffle boosts Anwar, Borneo bloc",
+     "zh": "内阁改组巩固首相安华与婆罗洲阵营",
+     "short": "内阁改组巩固安华政权",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cabinet-reshuffle-boosts-anwar-borneo-bloc",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T07:00:00.000Z",
+     "sum": "马来西亚首相安华进行内阁改组，保留法迪娜作为唯一的副首相，并委任东马议员担任要职。分析认为此举进一步巩固了联邦政府与东马政治伙伴的联盟关系。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/40586773-037d-4c6f-8f8e-83cc0fc06755-zahid-hamidi-anwar-ibrahim-n-fadillah-yusof-bernama-291226.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "fb2aa8f75e56": {
+     "id": "fb2aa8f75e56",
+     "title": "PKR, group lodge reports over Umno sec-gen's interpretation of Agong's decree",
+     "zh": "公正党针对巫统总秘书诠释王室谕令报警",
+     "short": "公正党就王室谕令报警",
+     "url": "https://www.malaysiakini.com/news/917379-pkr-group-lodge-reports-over-umno-sec-gens-interpretation-of-agongs-decree",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-12-29T06:54:21.000Z"
+    },
+    "1266fd280499": {
+     "id": "1266fd280499",
+     "title": "Akmal dakwa rombakan Kabinet langgar titah kekal status quo",
+     "zh": "阿克马称内阁改组违背维持现状御令",
+     "short": "阿克马：内阁改组违抗御令",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/akmal-dakwa-rombakan-kabinet-langgar-titah-kekal-status-quo",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T06:50:21.000Z"
+    },
+    "1e12ddb9b5b2": {
+     "id": "1e12ddb9b5b2",
+     "title": "Amid dismissal row, Rafizi says 68pct of Utem academics signed petition",
+     "zh": "拉菲兹回应革职风波称多数学者联署",
+     "short": "拉菲兹回应革职风波",
+     "url": "https://www.malaysiakini.com/news/917368-amid-dismissal-row-rafizi-says-68pct-of-utem-academics-signed-petition",
+     "source": "Malaysiakini",
+     "cat": "malaysia",
+     "published": "2026-12-29T05:34:25.000Z"
+    },
+    "fb62f9b42e89": {
+     "id": "fb62f9b42e89",
+     "title": "BN keluar kerajaan belum tentu mudahkan PKR, Amanah pikat Melayu",
+     "zh": "国阵退出政府未必能协助公正党与诚信党吸引马来选票",
+     "short": "国阵退盟难吸马来票",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/28/bn-keluar-kerajaan-belum-tentu-mudahkan-pkr-amanah-pikat-melayu",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T22:30:00.000Z"
+    },
+    "d8b9b732c499": {
+     "id": "d8b9b732c499",
+     "title": "Zambry pays price for Zahid’s failed gambit",
+     "zh": "评论：赞比里为阿末扎希的政治博弈买单",
+     "short": "评论指赞比里受扎希拖累",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/zambry-pays-price-for-zahid-s-failed-gambit-says-analyst",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T06:26:00.000Z"
+    },
+    "adf9e9e07341": {
+     "id": "adf9e9e07341",
+     "title": "Zambry ‘mangsa’ percaturan Zahid, kata penganalisis",
+     "zh": "分析：赞比里成阿末扎希权斗牺牲品",
+     "short": "分析赞比里遭撤换",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/zambry-mangsa-percaturan-zahid-kata-penganalisis",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T05:48:00.000Z"
+    },
+    "6baf2805e2ac": {
+     "id": "6baf2805e2ac",
+     "title": "Saifuddin takes over Zahid’s ministry, lets clock-in speak for itself",
+     "zh": "赛夫丁接管阿末扎希的部门，低调打卡履新",
+     "short": "赛夫丁接管新部门",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/saifuddin-takes-over-zahid-s-ministry-lets-clock-in-speak-for-itself",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-28T04:17:00.000Z"
     }
    },
-   "name": "马来西亚政局与国阵动向",
-   "en": "Malaysia politics Barisan Nasional Zahid",
+   "name": "马来西亚内阁改组与政局",
+   "en": "Malaysia cabinet reshuffle Anwar",
    "wiki": "Politics of Malaysia",
    "cat": "malaysia",
-   "last": "2026-12-29T00:59:01.411Z",
+   "last": "2026-12-29T08:07:24.974Z",
    "hidden": false,
-   "short": "马来西亚政局与大选动向",
-   "key": "国阵撤回支持再重回政府，安华政权历经风波后维持稳定",
-   "overview": "国阵与巫统经历撤回对安华政府支持、阁员辞职及元首谕令留任风波后，最终宣布重回团结政府。同时，各政党正积极为未来大选布局，而全国关卡系统故障与沙巴主权问题也引发社会关注。",
+   "short": "马来西亚内阁改组风波",
+   "key": "巫统撤回支持后元首谕令留任，安华小幅改组内阁",
+   "overview": "马来西亚政坛经历巨震，国阵一度宣布退出安华领导的团结政府并引发内阁辞职潮，随后在国家元首谕令和各方协调下，国阵阁员留任并迎来内阁小幅改组，扎希卸任副首相转任部长，政局暂趋稳定。",
    "minorText": [
     "哈迪促尽早举行第16届全国大选",
     "哈迪促举行提前大选，称团结政府违背民主规范",
@@ -3442,12 +3861,17 @@
     {
      "from": "6fb186ae-7",
      "to": "6fb186ae-10",
-     "t": "国阵部长呈辞后，国家元首谕令所有阁员留任以维持政局稳定"
+     "t": "国家元首谕令所有部长留任以维稳，呼应了内阁留任风波"
+    },
+    {
+     "from": "6fb186ae-6",
+     "to": "6fb186ae-7",
+     "t": "国阵撤回对政府支持后，巫统阁员呈交辞职信"
     },
     {
      "from": "6fb186ae-13",
      "to": "6fb186ae-7",
-     "t": "扎希德宣布国阵在晋见元首后将重回团结政府并保留原职"
+     "t": "国阵在晋见元首后重回联邦政府，阁员保留原职"
     }
    ],
    "img": {
@@ -3456,16 +3880,16 @@
     "kind": "A"
    },
    "heat": {
-    "score": 4,
-    "sources": 17,
-    "stories": 98,
+    "score": 5,
+    "sources": 18,
+    "stories": 107,
     "gdelt": null,
     "wiki": {
      "title": "Politics of Malaysia",
-     "views": 91,
-     "ratio": 0.6
+     "views": 70,
+     "ratio": 0.5
     },
-    "at": "2026-12-29T01:02:06.686Z"
+    "at": "2026-12-29T08:10:45.093Z"
    }
   },
   {
@@ -4480,50 +4904,63 @@
     },
     {
      "id": "727f8669-10",
-     "t": "特朗普表态不签署芯片限制法案",
+     "t": "特朗普拒签晶片管制法案",
      "ids": [
       "52d483ff3917",
       "58e41a5cc044",
       "4414fc85eee6",
       "5ab4428f7e21",
-      "9c96e181c491"
+      "9c96e181c491",
+      "467e19ec510b"
      ],
      "w": {
-      "short": "特朗普不签署芯片法案",
-      "key": "特朗普不签署芯片法案但令其自动生效",
-      "title": "特朗普表态不签署人工智能芯片限制法案但允许其生效",
-      "summary": "美国总统特朗普表示将不签署收紧人工智能芯片出口限制的法案，但该法案将在没有其签名的情况下自动生效。多方指出此举引发了对中美关系、全球供应链及地缘政治的担忧。中国外交部也对此作出回应。",
+      "short": "特朗普拒签芯片法案",
+      "key": "美国总统特朗普宣布不会签署收紧人工智能芯片出口的法案，但该法案将自动生效成为法律。",
+      "title": "特朗普搁置人工智能芯片出口限制法案，称将让其自动生效",
+      "summary": "美国总统特朗普日前宣布，他将不会签署国会通过的收紧人工智能芯片出口管制法案，但也不会动用否决权，允许法案在没有其签名的情况下自动生效。特朗普批评该法案对中国充满敌意且没有必要，并警告此举将严重损害美中关系及美国农业利益。此举在国际社会与半导体行业引发高度关注。",
       "common": [
        {
-        "t": "特朗普表示不签署人工智能芯片出口限制法案但允许其生效",
+        "t": "特朗普宣布不签署芯片出口管制法案",
         "src": [
          "Bernama",
          "Reuters",
          "BBC World",
-         "France 24"
+         "France 24",
+         "BBC 中文"
         ]
        },
        {
-        "t": "该法案旨在收紧对中国的人工智能芯片及相关技术出口管制",
+        "t": "法案将不经总统签字而自动生效",
+        "src": [
+         "Bernama",
+         "Reuters",
+         "BBC World",
+         "France 24",
+         "TechCrunch",
+         "BBC 中文"
+        ]
+       },
+       {
+        "t": "特朗普认为该法案损害美中关系",
         "src": [
          "Bernama",
          "BBC World",
-         "TechCrunch"
+         "BBC 中文"
         ]
        }
       ],
       "single": [
        {
-        "t": "特朗普称该法案将导致美国农民受损并破坏中美关系",
+        "t": "特朗普警告新法案可能对美国农民及纳税人造成严重经济打击并导致农产品采购受阻。",
         "src": "Bernama"
        },
        {
-        "t": "中国外交部警告该法案将扰乱国际经贸秩序并冲击半导体供应链稳定",
+        "t": "中国外交部与商务部警告该法案将严重影响全球半导体供应链稳定并扰乱国际经贸秩序。",
         "src": "BBC World"
        },
        {
-        "t": "特朗普警告新法案可能导致台海爆发严重冲突或战争",
-        "src": "TechCrunch"
+        "t": "智库专家分析认为特朗普意图通过拒签向国会施压并保护更广泛的经贸利益。",
+        "src": "BBC 中文"
        }
       ],
       "views": [
@@ -4531,86 +4968,100 @@
         "label": "看法 A",
         "src": [
          "Bernama",
-         "BBC World"
+         "BBC World",
+         "BBC 中文"
         ],
-        "t": "特朗普认为该法案没有必要且对美中关系和国家安全带来严重损害与危险。"
+        "t": "认为该法案不必要且充满敌意，会严重破坏美中双边关系与农业利益。"
        },
        {
         "label": "看法 B",
         "src": [
-         "BBC World",
+         "Reuters",
          "France 24",
-         "TechCrunch"
+         "BBC 中文"
         ],
-        "t": "国会和支持者认为该法案有助于保护国家安全和美国科技行业。"
+        "t": "强调该法案旨在收紧人工智能芯片与制造设备出口，有助于保护国家安全和科技领域。"
        }
       ],
-      "unknown": null,
+      "unknown": "目前尚不清楚该法案自动生效后，具体执行力道以及中国后续的反制措施会如何全面展开。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "可能对全球半导体供应链和中美经贸关系产生深远影响。"
+       "world": "美中两国在人工智能芯片出口管制上的博弈与政策调整，将直接影响全球半导体供应链的稳定与合规成本。"
       },
       "people": [
        "Donald Trump"
       ],
-      "photo": "microchip export control",
+      "photo": "microchip semiconductor",
       "per": [
        {
-        "id": "Bernama",
+        "id": "58e41a5cc044",
         "t": "特朗普将不签字令美国芯片出口管制法案生效",
-        "says": "特朗普表示不会签署人工智能芯片出口管制法案，但会令其自动生效，并警告这会损害中美关系和美国农民利益。",
+        "says": "特朗普表示将让收紧半导体出口管制的法案在没有其签名的情况下成为法律，并警告此举将损害对华关系与美国农民利益。",
         "same": [
-         "不签署法案",
-         "人工智能芯片"
+         "不签芯片法案",
+         "自动生效",
+         "损害美中关系"
         ],
         "view": "看法 A"
        },
        {
-        "id": "Reuters",
+        "id": "5ab4428f7e21",
         "t": "特朗普将不签署中国人工智能芯片法案但令其自动生效",
-        "says": "美国总统特朗普决定不签署针对中国的人工智能芯片法案，但该法案将自动生效，影响全球半导体供应链。",
+        "says": "美国总统特朗普决定不签署针对中国的人工智能芯片法案，但该法案将自动生效，持续影响全球半导体供应链。",
         "same": [
-         "不签署法案",
-         "人工智能芯片"
+         "不签芯片法案",
+         "自动生效"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "52d483ff3917",
+        "t": "特朗普称不会签署限制人工智能芯片出口的法案",
+        "says": "特朗普称不会签署限制人工智能芯片出口的法案并允许其向前推进，国会此前全票通过该法案以保护国家安全。",
+        "same": [
+         "不签芯片法案",
+         "自动生效",
+         "损害美中关系"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "4414fc85eee6",
+        "t": "特朗普称将不签署收紧人工智能芯片出口限制的法案",
+        "says": "特朗普表示允许收紧芯片出口管制的法案在没有签名的情况下成为法律，指出此举出于国家安全但担忧损害对华关系。",
+        "same": [
+         "不签芯片法案",
+         "自动生效"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "9c96e181c491",
+        "t": "特朗普警告芯片法案或致台海爆发战争",
+        "says": "特朗普警告共和党人新的芯片出口管制措施可能带来巨大地缘政治风险并引发严重冲突，法案除非被否决将正式成为法律。",
+        "same": [
+         "自动生效"
         ],
         "view": null
        },
        {
-        "id": "BBC World",
-        "t": "特朗普称不会签署限制人工智能芯片出口的法案",
-        "says": "特朗普称不会签署收紧人工智能芯片出口的法案并允许其生效，国会则认为该法案能保护国家安全。",
+        "id": "467e19ec510b",
+        "t": "特朗普拒签晶片管制法案意欲何为？",
+        "says": "特朗普宣布不会签署晶片出口管制法案但也不动用否决权，意图让法案自动成为法律，同时兼顾美中关系与农业利益。",
         "same": [
-         "不签署法案",
-         "人工智能芯片"
+         "不签芯片法案",
+         "自动生效",
+         "损害美中关系"
         ],
         "view": "看法 A"
-       },
-       {
-        "id": "France 24",
-        "t": "特朗普称将不签署收紧人工智能芯片出口限制的法案",
-        "says": "特朗普将允许收紧芯片出口管制法案在无签名下生效，担忧损害中美关系，此前获国会通过。",
-        "same": [
-         "不签署法案",
-         "出口管制"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "TechCrunch",
-        "t": "特朗普警告芯片法案或致台海爆发战争",
-        "says": "特朗普警告参众两院全票通过的新芯片管制法案可能引发严重地缘政治冲突。",
-        "same": [
-         "出口管制"
-        ],
-        "view": "看法 B"
        }
       ]
      },
-     "loose": true,
-     "sig": "3f1973b3",
+     "loose": false,
+     "sig": "c28b4c5e",
      "v": 2,
-     "at": "2026-12-29T01:00:02.668Z",
+     "at": "2026-12-29T08:08:49.883Z",
      "img": {
       "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "credit": "BBC World",
@@ -4624,12 +5075,28 @@
       "4aeca8392534",
       "b25846b7d209"
      ]
+    },
+    {
+     "id": "727f8669-12",
+     "t": "美中芯片战与台海局势担忧",
+     "ids": [
+      "6db87710afcc",
+      "ff5dae6cb68d",
+      "ee758efc9fa3"
+     ]
+    },
+    {
+     "id": "727f8669-13",
+     "t": "亚洲AI泡沫与市场影响",
+     "ids": [
+      "94711826e19c",
+      "87709830d18c"
+     ]
     }
    ],
    "minor": [
     "a2ea64b69f58",
-    "e2155ac8f46f",
-    "87709830d18c"
+    "e2155ac8f46f"
    ],
    "stories": {
     "52ed34a81b6f": {
@@ -5186,38 +5653,91 @@
      "cat": "tech",
      "published": "2026-12-28T04:43:25.000Z",
      "sum": "新加坡执法部门率先对涉嫌走私英伟达人工智能芯片的Megaspeed公司及其前高层展开法律诉讼与审查。该公司因涉及违规转运敏感科技硬件而备受瞩目。这也是东南亚打击高科技走私的重要案件。"
+    },
+    "467e19ec510b": {
+     "id": "467e19ec510b",
+     "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+     "zh": "特朗普拒签晶片管制法案意欲何为？",
+     "short": "特朗普拒签晶片法案",
+     "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "tech",
+     "published": "2026-12-29T05:47:49.000Z",
+     "sum": "美国总统特朗普表态拒绝签署国会通过的晶片出口管制法案，但未予否决。他强调美中关系与农业利益优先，并将台湾晶片称为中国制造。此举引发外界对其是否将台湾作为美中经贸谈判筹码的猜测。"
+    },
+    "6db87710afcc": {
+     "id": "6db87710afcc",
+     "title": "US removes CXMT from Pentagon’s list of Chinese military companies",
+     "zh": "美国将长江存储从五角大楼黑名单移除",
+     "short": "美移除长江存储黑名单",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/us-removes-cxmt-from-pentagon-s-list-of-chinese-military-companies",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-29T05:18:00.000Z",
+     "sum": "美国国防部已将中国芯片制造商长江存储从涉军企业名单中移除。该公司在中国发展本土人工智能芯片供应链的科技竞争中扮演核心角色。此举被视为美中科技政策的最新动态。"
+    },
+    "ff5dae6cb68d": {
+     "id": "ff5dae6cb68d",
+     "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+     "zh": "特朗普将台湾表述为中国一部分，台湾称言论错误",
+     "short": "特朗普称台湾属中国",
+     "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "world",
+     "published": "2026-12-29T00:18:44.000Z",
+     "sum": "美国总统特朗普在谈及芯片法案时将台湾表述为中国的一部分，遭到台湾外交部驳回，称双方互不隶属。分析指出，尽管中美在科技霸权上争夺激烈，双方仍试图避免全面经济战。"
+    },
+    "ee758efc9fa3": {
+     "id": "ee758efc9fa3",
+     "title": "Trump calls Taiwan part of China in social media post",
+     "zh": "特朗普社媒发文称台湾是中国的一部分",
+     "short": "特朗普称台湾属中国",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/trump-calls-taiwan-part-of-china-in-social-media-post",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T04:44:00.000Z",
+     "sum": "美国政治人物特朗普在社交媒体发表言论时，在批评一项旨在限制中国获取先进人工智能芯片的法案期间，提及台湾属于中国的一部分。这一言论涉及敏感的地缘政治定位。相关言论引发外界对未来外交立场的揣测。"
+    },
+    "94711826e19c": {
+     "id": "94711826e19c",
+     "title": "Penang airport cargo expected to end the year over 20% higher on AI chip demand",
+     "zh": "槟城机场货运量料因人工智能芯片需求全年增长逾两成",
+     "short": "槟城机场芯片货运旺",
+     "url": "https://theedgemalaysia.com/node/831124",
+     "source": "The Edge Malaysia",
+     "cat": "malaysia",
+     "published": "2026-12-28T04:51:58.000Z",
+     "sum": "受全球人工智能芯片强劲需求的带动，槟城机场的货物运输量预计在今年底录得超过20%的显著增长。这反映了槟城作为区域半导体枢纽在电子与芯片产业链中的重要地位。相关供应链活动因此迎来显著扩张。"
     }
    },
-   "name": "美国人工智能芯片出口限制",
-   "en": "US AI chip export restriction Trump",
-   "wiki": "United States-China semiconductor dispute",
+   "name": "特朗普搁置AI芯片出口限制",
+   "en": "Trump artificial intelligence chip export",
+   "wiki": "Export controls on artificial intelligence in the United States",
    "cat": "tech",
-   "last": "2026-12-29T00:59:01.411Z",
+   "last": "2026-12-29T08:07:24.974Z",
    "hidden": false,
-   "short": "美中芯片战与特朗普表态",
-   "key": "美国收紧对华人工智能芯片出口管制，特朗普表态不签署但放行",
-   "overview": "美国国会通过新法案收紧对华人工智能芯片与设备出口管制，特朗普称不会签署但允许其自动生效，引发中国强烈反对与反制警告，同时美中贸易休战期延长六个月稳定了部分市场情绪。",
+   "short": "特朗普搁置芯片限制",
+   "key": "特朗普不签署但放任芯片法案生效",
+   "overview": "美国国会通过收紧人工智能芯片出口管制的法案，总统特朗普宣布将不予签署也不动用否决权，允许其自动生效。此举引发中国强烈反对与反制警告，同时美中贸易休战期延长及科技股反弹提振了全球市场情绪。",
    "minorText": [
     "房贷利率飙升致美国新屋销量跌至四年新低",
-    "中美关系最新动态与发展",
-    "特朗普警告芯片法案或致台海爆发战争",
-    "投资者迎战动荡的2027年，美国限制令与股价下跌刺破亚洲人工智能泡沫"
+    "中美关系最新动态与发展"
    ],
    "links": [
     {
      "from": "727f8669-6",
-     "to": "727f8669-7",
-     "t": "美国收紧对华人工智能芯片出口管制法案的推进，引发中国强烈反对并誓言采取反制措施。"
+     "to": "727f8669-10",
+     "t": "国会通过的芯片出口管制法案最终由特朗普决定不签字并让其自动生效"
+    },
+    {
+     "from": "727f8669-7",
+     "to": "727f8669-6",
+     "t": "中国针对美国即将签署的人工智能芯片法案警告将采取反制措施"
     },
     {
      "from": "727f8669-8",
-     "to": "727f8669-6",
-     "t": "美中延长贸易休战期提振了市场情绪，部分抵消了芯片出口管制带来的担忧。"
-    },
-    {
-     "from": "727f8669-10",
-     "to": "727f8669-6",
-     "t": "特朗普决定不签署涉华人工智能芯片法案，但允许其在没有签名的情况下自动生效。"
+     "to": "727f8669-5",
+     "t": "美中延长贸易休战期与科技股反弹共同带动全球股市在假期前夕上涨"
     }
    ],
    "img": {
@@ -5227,733 +5747,11 @@
    },
    "heat": {
     "score": 5,
-    "sources": 22,
-    "stories": 46,
+    "sources": 23,
+    "stories": 51,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-29T01:02:23.179Z"
-   }
-  },
-  {
-   "id": "cb01f0a3",
-   "first": "2026-12-28T06:03:12.542Z",
-   "lines": [
-    {
-     "id": "cb01f0a3-1",
-     "t": "学生运动候选人宣布赢得总统选举",
-     "ids": [
-      "676f46c916c8",
-      "a9c136ebb882",
-      "83dd1bd7473d",
-      "035279c36f8a"
-     ],
-     "w": {
-      "short": "塞尔维亚学生阵营宣布胜选",
-      "key": "塞尔维亚学生阵营候选人宣布赢得总统选举",
-      "title": "塞尔维亚学生阵营候选人拉多米尔宣布赢得总统选举",
-      "summary": "塞尔维亚总统选举落下帷幕，学生阵营支持的候选人拉多米尔宣布赢得大选。初步结果显示其得票率超过八成，击败了包括前内政部长在内的竞争对手。此次选举投票率有所下降，竞选期间也受到工厂爆炸事件的影响。",
-      "common": [
-       {
-        "t": "学生阵营候选人拉多米尔宣布赢得总统选举",
-        "src": [
-         "Bernama",
-         "Free Malaysia Today",
-         "DW",
-         "BBC World"
-        ]
-       },
-       {
-        "t": "初步数据显示得票率超过八成",
-        "src": [
-         "Free Malaysia Today",
-         "DW",
-         "BBC World"
-        ]
-       },
-       {
-        "t": "投票率较之前的选举有所下降",
-        "src": [
-         "Free Malaysia Today",
-         "DW",
-         "BBC World"
-        ]
-       },
-       {
-        "t": "候选人包括拉多米尔和伊维察等人",
-        "src": [
-         "Free Malaysia Today",
-         "DW",
-         "BBC World"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "武契奇所在的政党为抗议政治迫害而未派候选人参选",
-        "src": "BBC World"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Radomir Saicic",
-       "Aleksandar Vucic"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "83dd1bd7473d",
-        "t": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
-        "says": "学生支持的候选人拉多米尔宣布在总统选举中获胜。",
-        "same": [
-         "宣布获胜"
-        ],
-        "view": null
-       },
-       {
-        "id": "676f46c916c8",
-        "t": "塞尔维亚学生阵营候选人赢得总统选举",
-        "says": "化学教授拉多米尔宣布在总统选举中获胜，初步结果显示其赢得86.6%的选票。",
-        "same": [
-         "学生阵营赢得选举",
-         "得票率过八成"
-        ],
-        "view": null
-       },
-       {
-        "id": "a9c136ebb882",
-        "t": "塞尔维亚学生运动宣布在总统选举中获胜",
-        "says": "学生阵营候选人拉多米尔赢得总统选举，民调机构公布初步得票率为83.7%，投票率跌至创纪录的33.2%。",
-        "same": [
-         "学生运动获胜",
-         "投票率下降"
-        ],
-        "view": null
-       },
-       {
-        "id": "035279c36f8a",
-        "t": "塞尔维亚学生主导运动宣布在总统选举中获胜",
-        "says": "学生主导运动宣布赢得总统选举，候选人拉多米尔获得超过80%的选票，欧盟主席对胜利表示祝贺。",
-        "same": [
-         "学生运动获胜",
-         "候选人得票超八成"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "8edde93b",
-     "v": 2,
-     "at": "2026-12-28T06:04:38.271Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "cb01f0a3-2",
-     "t": "选举投票与开票进展",
-     "ids": [
-      "717cdbac46fb",
-      "97d4738edc05",
-      "003735a07ed0",
-      "e13b7a28d472",
-      "a029c33ed801"
-     ],
-     "w": {
-      "short": "塞尔维亚总统选举",
-      "key": "学生运动候选人赢得塞尔维亚总统选举",
-      "title": "塞尔维亚总统选举投票结束并进入开票阶段，学生运动候选人宣布胜出",
-      "summary": "塞尔维亚总统选举投票已于周日晚间结束并展开计票。根据初步民调数据，学生运动候选人取得压倒性领先并自行宣布胜出。此次选举在军工厂爆炸阴影及较低的投票率下举行。",
-      "common": [
-       {
-        "t": "塞尔维亚总统选举投票在周日结束并进行开票。",
-        "src": [
-         "DW",
-         "France 24"
-        ]
-       },
-       {
-        "t": "学生运动候选人宣称赢得总统选举。",
-        "src": [
-         "DW",
-         "France 24"
-        ]
-       },
-       {
-        "t": "此次选举背景受到军工厂爆炸事件的笼罩。",
-        "src": [
-         "DW",
-         "France 24"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "根据民调机构初步数据，学生运动候选人赢得了83.7%的选票。",
-        "src": "DW"
-       },
-       {
-        "t": "本次选举投票率跌至33.2%的创纪录低位。",
-        "src": "DW"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Radomir Saicic",
-       "Ivica Dacic"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "717cdbac46fb",
-        "t": "塞尔维亚总统选举投票结束，正等待新总统产生",
-        "says": "学生运动候选人 Radomir Saicic 在初选民调中获得大比例选票并宣布胜出，投票率跌至历史新低。",
-        "same": [
-         "总统选举投票结束",
-         "学生运动宣布胜选",
-         "军工厂爆炸阴影"
-        ],
-        "view": null
-       },
-       {
-        "id": "97d4738edc05",
-        "t": "走近重塑塞尔维亚政坛的学生运动",
-        "says": "报道聚焦于重塑塞尔维亚政坛的学生运动背景。",
-        "same": [
-         "学生运动宣布胜选"
-        ],
-        "view": null
-       },
-       {
-        "id": "003735a07ed0",
-        "t": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
-        "says": "关注塞尔维亚总统选举前夕被军工厂爆炸阴影笼罩的情况。",
-        "same": [
-         "军工厂爆炸阴影"
-        ],
-        "view": null
-       },
-       {
-        "id": "e13b7a28d472",
-        "t": "塞尔维亚总统选举正式开票",
-        "says": "报道塞尔维亚总统选举正式进入开票环节。",
-        "same": [
-         "总统选举投票结束"
-        ],
-        "view": null
-       },
-       {
-        "id": "a029c33ed801",
-        "t": "塞尔维亚举行总统选举：学生运动能否延续政治胜势",
-        "says": "探讨学生运动是否能在总统选举中延续其政治胜势。",
-        "same": [
-         "总统选举投票结束",
-         "学生运动宣布胜选"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "7b6917b9",
-     "v": 2,
-     "at": "2026-12-29T01:00:15.193Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Radomir_Sai%C4%8Di%C4%87_%282026-11%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "Portal Mašina · Wikimedia Commons · CC BY 4.0",
-        "kind": "B",
-        "person": "Radomir Saicic"
-       },
-       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ivica_Da%C4%8Di%C4%87_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "European Commission · Wikimedia Commons · CC BY 4.0",
-        "kind": "B",
-        "person": "Ivica Dacic"
-       }
-      ]
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "676f46c916c8": {
-     "id": "676f46c916c8",
-     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-     "zh": "塞尔维亚学生阵营候选人赢得总统选举",
-     "short": "塞尔维亚大选胜出",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-27T22:23:00.000Z"
-    },
-    "a9c136ebb882": {
-     "id": "a9c136ebb882",
-     "title": "Serbia's student movement declares victory in presidential election",
-     "zh": "塞尔维亚学生运动宣布在总统选举中获胜",
-     "short": "塞尔维亚学生运动胜选",
-     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-27T20:31:00.000Z"
-    },
-    "83dd1bd7473d": {
-     "id": "83dd1bd7473d",
-     "title": "Serbia’s Student-Backed Candidate Radomir Saicic Declares Victory In Presidential Election",
-     "zh": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
-     "short": "塞尔维亚总统大选",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMYy1pTzFDdjQ2cVRrXzZ2WDYzRW5FM0JNSjY1cDFiMVlqT3U0ZjJlWXVBMmZtb0lUa2wwcURSaGZEanlHaHB0RnF0VDVMSU1DOS1UaktVM3RwVThYdktqX0h3?oc=5",
-     "source": "Bernama",
-     "cat": "world",
-     "published": "2026-12-28T04:34:17.000Z"
-    },
-    "035279c36f8a": {
-     "id": "035279c36f8a",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "zh": "塞尔维亚学生主导运动宣布在总统选举中获胜",
-     "short": "塞尔维亚学生派宣布胜选",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-28T03:10:33.000Z"
-    },
-    "717cdbac46fb": {
-     "id": "717cdbac46fb",
-     "title": "Serbia: Voting wraps up as country awaits new president",
-     "zh": "塞尔维亚总统选举投票结束，正等待新总统产生",
-     "short": "塞尔维亚大选投票结束",
-     "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-27T19:13:00.000Z"
-    },
-    "97d4738edc05": {
-     "id": "97d4738edc05",
-     "title": "Inside the student movement reshaping Serbia",
-     "zh": "走近重塑塞尔维亚政坛的学生运动",
-     "short": "学生运动重塑塞尔维亚",
-     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-27T19:06:15.000Z"
-    },
-    "003735a07ed0": {
-     "id": "003735a07ed0",
-     "title": "Serbia to hold presidential election",
-     "zh": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
-     "short": "塞尔维亚将选总统",
-     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-26T17:00:48.000Z"
-    },
-    "e13b7a28d472": {
-     "id": "e13b7a28d472",
-     "title": "Voting underway in Serbia",
-     "zh": "塞尔维亚总统选举正式开票",
-     "short": "塞尔维亚大选投票",
-     "url": "https://www.france24.com/en/voting-underway-in-serbia",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-27T13:16:36.000Z"
-    },
-    "a029c33ed801": {
-     "id": "a029c33ed801",
-     "title": "Serbia to choose a president",
-     "zh": "塞尔维亚举行总统选举：学生运动能否延续政治胜势",
-     "short": "塞尔维亚迎来总统大选",
-     "url": "https://www.france24.com/en/serbia-to-choose-a-president",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-27T11:16:30.000Z"
-    }
-   },
-   "name": "塞尔维亚总统选举",
-   "en": "Serbia presidential election student movement",
-   "wiki": "Serbia presidential election",
-   "cat": "world",
-   "last": "2026-12-29T00:59:01.411Z",
-   "hidden": false,
-   "short": "塞尔维亚总统选举",
-   "key": "学生阵营候选人拉多米尔压倒性胜出",
-   "overview": "塞尔维亚总统选举落下帷幕，学生阵营候选人拉多米尔在投票率创新低及军工厂爆炸阴影下，以超过八成的得票率击败对手并宣布赢得大选。",
-   "minorText": [],
-   "links": [
-    {
-     "from": "cb01f0a3-1",
-     "to": "cb01f0a3-2",
-     "t": "选举投票结束并进入开票环节，初步结果显示学生运动候选人取得压倒性领先并宣布胜出。"
-    }
-   ],
-   "img": {
-    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
-    "credit": "Free Malaysia Today",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 2,
-    "sources": 5,
-    "stories": 9,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-29T01:02:39.672Z"
-   }
-  },
-  {
-   "id": "08136c8d",
-   "first": "2026-12-27T19:37:49.683Z",
-   "lines": [
-    {
-     "id": "08136c8d-1",
-     "t": "彭亨登嘉楼水灾加剧与救援",
-     "ids": [
-      "2c7b6840933f",
-      "75410babefab",
-      "7dc620d8d5d5",
-      "11ed8b39be6c",
-      "270f536954b8",
-      "5585a056d883"
-     ],
-     "w": {
-      "short": "东海岸水灾加剧",
-      "key": "彭亨登嘉楼水灾恶化，灾民撤离人数上升。",
-      "title": "彭亨登嘉楼水灾加剧：多地撤离人数上升，气象局发布暴雨警报",
-      "summary": "彭亨与登嘉楼两地水灾情势加剧，临时疏散中心收容的灾民人数显著增加。气象局已对多州发出持续暴雨警报，提醒民众防范未然。同时，彭亨苏丹也前往关丹的临时疏散中心探视灾民。",
-      "common": [
-       {
-        "t": "登嘉楼彭亨水灾加剧",
-        "src": [
-         "Bernama",
-         "Malay Mail"
-        ]
-       },
-       {
-        "t": "气象局发布暴雨预警",
-        "src": [
-         "Malay Mail",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "苏丹探视关丹灾民",
-        "src": [
-         "Bernama",
-         "Malay Mail"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "霹雳州也面临新一波水灾",
-        "src": "Malay Mail"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "东海岸多州水灾加剧并持续撤离灾民，对当地居民生活造成严重影响。",
-       "sea": null,
-       "world": null
-      },
-      "people": [
-       "Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah",
-       "Wan Rosdy Wan Ismail"
-      ],
-      "photo": "flood evacuation center",
-      "per": [
-       {
-        "id": "7dc620d8d5d5",
-        "t": "彭亨苏丹探视关丹水灾灾民",
-        "says": "彭亨苏丹前往关丹多个临时疏散中心探视灾民，慰问受灾民众并呼吁保持卫生。",
-        "same": [
-         "苏丹探视关丹灾民"
-        ],
-        "view": null
-       },
-       {
-        "id": "11ed8b39be6c",
-        "t": "水灾恶化：老人遗体乘船运送至墓地安葬",
-        "says": "",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "2c7b6840933f",
-        "t": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
-        "says": "登嘉楼和彭亨的水灾于下午恶化，撤离人数增加，霹雳州也出现新一波水灾。",
-        "same": [
-         "登嘉楼彭亨水灾加剧",
-         "气象局发布暴雨预警"
-        ],
-        "view": null
-       },
-       {
-        "id": "75410babefab",
-        "t": "关丹发布危险级别暴雨预警 多地受影响",
-        "says": "气象局对彭亨关丹及多州发出不同级别的持续暴雨警报，季风突袭预计持续至29日。",
-        "same": [
-         "气象局发布暴雨预警"
-        ],
-        "view": null
-       },
-       {
-        "id": "270f536954b8",
-        "t": "登嘉楼13个河水水位站突破警戒水平",
-        "says": "",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "5585a056d883",
-        "t": "气象局预测彭亨北根与云冰将发生水灾",
-        "says": "",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "a331a5de",
-     "v": 2,
-     "at": "2026-12-27T19:38:48.147Z",
-     "img": {
-      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
-      "credit": "Malay Mail",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "08136c8d-2",
-     "t": "东铁服务受水灾影响情况",
-     "ids": [
-      "2ffc226c4278",
-      "66c170bdb9a1",
-      "6f5aae98600d"
-     ],
-     "w": {
-      "short": "东铁切拉汀车站关闭",
-      "key": "水灾致东铁切拉汀车站道路受阻而临时关闭。",
-      "title": "东海岸水灾致东铁切拉汀车站临时关闭，列车服务维持运作",
-      "summary": "受连续降雨和大潮影响，东海岸铁路切拉汀车站的进出道路被水淹没而被迫临时关闭。尽管如此，东铁整体列车服务维持正常运作，并未受到水灾破坏。营运公司已为受影响乘客提供替代车站及退改票方案。",
-      "common": [
-       {
-        "t": "切拉汀车站因水灾受影响",
-        "src": [
-         "Bernama",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "东铁列车服务照常运作",
-        "src": [
-         "Bernama",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "马来西亚铁路衔接公司指出水灾未影响铁路基础设施及系统安全。",
-        "src": "Bernama"
-       },
-       {
-        "t": "东铁营运公司建议乘搭M34和M36号列车的乘客在切拉汀站前后站上下车。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": "东海岸水灾导致交通基建受阻，影响民众出行。",
-       "sea": null,
-       "world": null
-      },
-      "people": [],
-      "photo": "railway station flood",
-      "per": [
-       {
-        "id": "2ffc226c4278",
-        "t": "东海岸铁路切拉汀车站因水灾临时关闭",
-        "says": "切拉汀车站因进出道路被水淹没而临时关闭，但列车基础设施未受影响且服务照常运作，营运方提供替代车站及退改票选项。",
-        "same": [
-         "切拉汀车站关闭",
-         "列车服务照常"
-        ],
-        "view": null
-       },
-       {
-        "id": "66c170bdb9a1",
-        "t": "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
-        "says": "东铁服务照常运作，切拉汀站乘客受促使用甘孟或朱盖等替代车站，并注意安全。",
-        "same": [
-         "切拉汀车站道路受阻",
-         "列车服务照常"
-        ],
-        "view": null
-       },
-       {
-        "id": "6f5aae98600d",
-        "t": "东海岸水灾不阻东海岸铁路服务照常运作",
-        "says": "东海岸水灾并未阻碍东海岸铁路服务的日常运作。",
-        "same": [
-         "列车服务照常"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "fcfd5401",
-     "v": 2,
-     "at": "2026-12-29T01:00:22.285Z",
-     "img": null
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "2c7b6840933f": {
-     "id": "2c7b6840933f",
-     "title": "More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding",
-     "zh": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
-     "short": "东海岸水灾加剧霹雳遇水灾",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/27/more-flee-rising-floodwaters-in-terengganu-and-pahang-as-perak-faces-fresh-flooding/248672",
-     "source": "Malay Mail",
-     "cat": "malaysia",
-     "published": "2026-12-27T11:01:00.000Z",
-     "sum": "马来西亚多州遭遇严重季候风水灾，登嘉楼与彭亨的灾黎持续增加被迫撤离家园，同时霹雳州也开始面对新一波的洪水侵袭。相关救援部门正全力协助安置受影响的灾民。",
-     "img": {
-      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
-      "credit": "Malay Mail",
-      "kind": "A"
-     }
-    },
-    "75410babefab": {
-     "id": "75410babefab",
-     "title": "Amaran hujan tahap bahaya di Kuantan; tahap buruk di Dungun, Kemaman dan Pekan",
-     "zh": "关丹发布危险级别暴雨预警 多地受影响",
-     "short": "关丹发布暴雨预警",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/amaran-hujan-tahap-bahaya-di-kuantan-tahap-buruk-di-dungun-kemaman-dan-pekan",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-26T15:55:00.000Z"
-    },
-    "7dc620d8d5d5": {
-     "id": "7dc620d8d5d5",
-     "title": "Sultan Of Pahang Visits Flood Victims In Kuantan",
-     "zh": "彭亨苏丹探视关丹水灾灾民",
-     "short": "彭亨苏丹慰问灾民",
-     "url": "https://www.bernama.com/en/news.php?id=2652432",
-     "source": "Bernama",
-     "cat": "malaysia",
-     "published": "2026-12-27T13:15:00.000Z"
-    },
-    "11ed8b39be6c": {
-     "id": "11ed8b39be6c",
-     "title": "Floods: Elderly Man's Remains Taken To Cemetery By Boat",
-     "zh": "水灾恶化：老人遗体乘船运送至墓地安葬",
-     "short": "灾情严峻遗体乘船运送",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wY0FmTU9VUTFLMkFFRDlOd2pqcHVhTDVMT3VNaHVwM00tQUNRSUQwSDZqVmxYbmZxZ19HakNRZ1dvdkNqYUpjN2d2eEZPX2ZETGlvb1IybjJhR29MRmdpTC1adGFZNmlvdGk0?oc=5",
-     "source": "Bernama",
-     "cat": "malaysia",
-     "published": "2026-12-27T13:09:00.000Z"
-    },
-    "270f536954b8": {
-     "id": "270f536954b8",
-     "title": "13 Terengganu river stations breach threshold",
-     "zh": "登嘉楼13个河水水位站突破警戒水平",
-     "short": "登州13河水位超标",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/13-terengganu-river-stations-breach-threshold",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-26T01:34:10.000Z"
-    },
-    "5585a056d883": {
-     "id": "5585a056d883",
-     "title": "Pekan, Rompin diramal banjir",
-     "zh": "气象局预测彭亨北根与云冰将发生水灾",
-     "short": "彭亨两县预测将迎水灾",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pekan-rompin-diramal-banjir",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-26T13:33:16.000Z"
-    },
-    "66c170bdb9a1": {
-     "id": "66c170bdb9a1",
-     "title": "ECRL beroperasi walau laluan ke stesen bah",
-     "zh": "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
-     "short": "东海岸铁路线照常运行",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/27/ecrl-beroperasi-walau-laluan-ke-stesen-bah",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-27T05:59:00.000Z"
-    },
-    "6f5aae98600d": {
-     "id": "6f5aae98600d",
-     "title": "ECRL services operating as usual amid east coast floods",
-     "zh": "东海岸水灾不阻东海岸铁路服务照常运作",
-     "short": "东铁照常运作",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/ecrl-services-operating-as-usual-amid-east-coast-floods",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-27T05:44:00.000Z"
-    },
-    "2ffc226c4278": {
-     "id": "2ffc226c4278",
-     "title": "ECRL Cherating Station Shut Temporarily After Flooding Affects Access",
-     "zh": "东海岸铁路切拉汀车站因水灾临时关闭",
-     "short": "东铁切拉汀站水灾关闭",
-     "url": "https://www.bernama.com/en/general/news.php?id=2652455",
-     "source": "Bernama",
-     "cat": "malaysia",
-     "published": "2026-12-27T16:20:32.000Z",
-     "sum": "由于持续降雨引发水灾，东海岸铁路（东铁）切拉汀车站的通道受到影响并宣布临时关闭。相关部门正密切关注灾情以确保基建安全与施工进度。极端天气对交通基建的负面冲击再次受到关注。"
-    }
-   },
-   "name": "马来西亚东海岸水灾",
-   "en": "Malaysia East Coast flood evacuation",
-   "wiki": "Floods in Malaysia",
-   "cat": "malaysia",
-   "last": "2026-12-29T00:59:01.411Z",
-   "hidden": false,
-   "short": "马东海岸水灾加剧",
-   "key": "彭亨登嘉楼灾情恶化，东铁部分车站关闭",
-   "overview": "彭亨与登嘉楼水灾情势加剧，疏散灾民人数显著增加，气象局持续发布暴雨警报；同时，东海岸铁路切拉汀车站因道路被淹临时关闭，但整体列车服务维持正常。",
-   "minorText": [],
-   "links": [
-    {
-     "from": "08136c8d-2",
-     "to": "08136c8d-1",
-     "t": "东铁切拉汀车站因东海岸水灾导致的道路被淹而被迫临时关闭"
-    }
-   ],
-   "img": {
-    "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
-    "credit": "Malay Mail",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 1,
-    "sources": 3,
-    "stories": 8,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-28T06:10:39.437Z"
+    "at": "2026-12-29T08:11:01.582Z"
    }
   },
   {
@@ -5962,7 +5760,7 @@
    "lines": [
     {
      "id": "422f34d7-1",
-     "t": "美军空袭与古巴断交",
+     "t": "美军空袭哈瓦那造船厂",
      "ids": [
       "fcaf2414f444",
       "c416fe130172",
@@ -5971,7 +5769,7 @@
     },
     {
      "id": "422f34d7-2",
-     "t": "古巴民众游行与国际反应",
+     "t": "美国国内政治与国会警告",
      "ids": [
       "8655dfdef56d",
       "f710f0791787",
@@ -5980,16 +5778,20 @@
       "811616964591",
       "6b491bf22423",
       "49a160175a75",
-      "895e4dd86951"
+      "895e4dd86951",
+      "c40af2b43fc9",
+      "b5d7bd5da952",
+      "df507d740713",
+      "a3c4e7d8d59c"
      ],
      "w": {
-      "short": "美军空袭古巴引发局势紧张",
-      "key": "美国军事打击古巴引发国际反应与当地游行。",
-      "title": "美军袭击古巴军事设施引发抗议与国际关注",
-      "summary": "美国对古巴的军事设施进行了空袭，引发数千名古巴人在哈瓦那游行反对。澳大利亚表示不支持美国的打击行动并呼吁外交解决。同时，美军战舰被发现在古巴附近海域出现，加剧了外界对局势的担忧。",
+      "short": "美军空袭古巴与各方反应",
+      "key": "美国军事打击古巴引发国际社会强烈反响与各方不同立场。",
+      "title": "美军空袭古巴引发国际关注：各方反应与美国内警告",
+      "summary": "美国对古巴军事设施发动空袭，引发古巴民众游行抗议，并受到中国、澳大利亚等国的批评与关注。同时，美国国内国会及议员对采取进一步军事行动发出警告，局势持续紧张。",
       "common": [
        {
-        "t": "美国对古巴实施了军事打击行动。",
+        "t": "美军对古巴实施了军事打击",
         "src": [
          "The Straits Times",
          "Free Malaysia Today",
@@ -5999,16 +5801,16 @@
       ],
       "single": [
        {
-        "t": "数千名古巴人在哈瓦那游行反对美国袭击。",
-        "src": "Free Malaysia Today"
+        "t": "中国公开谴责美国对古巴的军事打击，但表示中美双边沟通与整体关系保持稳定。",
+        "src": "Reuters"
        },
        {
-        "t": "澳大利亚总理表示澳方不支持美国对古巴打击并呼吁外交解决。",
+        "t": "澳大利亚总理表示澳方不支持美方打击，并敦促华盛顿与哈瓦那通过外交途径解决。",
         "src": "The Straits Times"
        },
        {
-        "t": "美国军舰被发现在古巴附近海域航行。",
-        "src": "Al Jazeera"
+        "t": "数千名古巴人在哈瓦那美国大使馆外游行反对袭击，总统呼吁民众保持冷静并准备战斗。",
+        "src": "Free Malaysia Today"
        }
       ],
       "views": [
@@ -6017,115 +5819,266 @@
         "src": [
          "Free Malaysia Today"
         ],
-        "t": "美国总统特朗普称袭击完全摧毁了针对美国的无人机和其他武器。"
+        "t": "美国总统唐纳德·特朗普称空袭彻底摧毁了针对美国的无人机及武器。"
        },
        {
         "label": "看法 B",
         "src": [
          "Free Malaysia Today"
         ],
-        "t": "古巴哈瓦那抨击特朗普的理由是攻击这个共产主义岛屿的诽谤性借口。"
+        "t": "古巴方面斥责特朗普的理由是攻击该岛国的诽谤性借口。"
        }
       ],
-      "unknown": "目前尚不清楚未来局势是否会进一步全面升级或引发更大规模军事冲突。",
+      "unknown": "目前尚不清楚未来美军是否会进一步扩大对古巴的军事行动或引发全面冲突。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美古冲突升级加剧了国际社会对美洲地缘政治紧张局势的担忧。"
+       "world": "美古紧张局势升级引发国际社会对区域稳定与地缘冲突的广泛关注。"
       },
       "people": [
        "Donald Trump",
+       "Anthony Albanese",
        "Miguel Diaz-Canel"
       ],
-      "photo": null,
+      "photo": "US warship near Cuba",
       "per": [
+       {
+        "id": "c40af2b43fc9",
+        "t": "中国谴责美国空袭古巴但称对美关系稳定",
+        "says": "中国公开谴责美对古军事打击并呼吁维护主权，同时称中美关系保持稳定。",
+        "same": [
+         "美国军事打击古巴"
+        ],
+        "view": null
+       },
        {
         "id": "8655dfdef56d",
         "t": "澳大利亚总理：澳方不支持美国对古巴打击",
-        "says": "澳大利亚不支持美军对古巴的军事升级，并敦促华盛顿与哈瓦那之间进行外交对话。",
+        "says": "澳方表示不支持美方军事升级，敦促通过外交对话解决问题。",
         "same": [
-         "不支持美军打击"
+         "美国军事打击古巴"
         ],
         "view": null
        },
        {
         "id": "f710f0791787",
         "t": "数千名古巴人在哈瓦那游行反对美国袭击",
-        "says": "美军轰炸古巴军事设施后，数千名古巴人在哈瓦那游行抗议，谴责袭击并誓言抵抗。",
+        "says": "古巴民众游行抗议美军空袭军事设施，官方抨击美方借口。",
         "same": [
-         "古巴遭遇袭击"
+         "美国军事打击古巴"
         ],
-        "view": "看法 A"
+        "view": "看法 B"
        },
        {
         "id": "f00a4255d3f4",
         "t": "欧盟敦促各方在古巴问题上缓和局势",
-        "says": "",
+        "says": "欧盟敦促各方保持克制与缓和局势。",
         "same": [],
         "view": null
        },
        {
         "id": "663d7c884117",
         "t": "美军战争船只被发现在古巴附近海域",
-        "says": "一艘配备直升机的美国军舰出现在古巴北部海岸，加剧了对军事干预的担忧。",
+        "says": "美军战舰被发现在古巴附近海域活动，加剧了军事介入的担忧。",
         "same": [
-         "古巴附近海域"
+         "美国军事打击古巴"
         ],
         "view": null
        },
        {
         "id": "811616964591",
         "t": "加共体提议在美古关系紧张之际进行斡旋",
-        "says": "",
+        "says": "加共体提议进行斡旋以缓解美古紧张局势。",
         "same": [],
         "view": null
        },
        {
         "id": "6b491bf22423",
         "t": "专家称遭美国袭击的古巴无人机“小型且简陋”",
-        "says": "",
+        "says": "专家对遭到袭击的古巴无人机做出评估。",
         "same": [],
         "view": null
        },
        {
         "id": "49a160175a75",
         "t": "美国议员警告切勿对古巴采取军事行动",
-        "says": "",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "895e4dd86951",
-        "t": "美国议员为何就攻击古巴一事警告特朗普？",
-        "says": "",
+        "says": "美国议员就对古巴采取军事行动发出警告。",
         "same": [],
         "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "842e22ed",
+     "sig": "02612d78",
      "v": 2,
-     "at": "2026-12-29T00:59:43.998Z",
+     "at": "2026-12-29T08:07:43.505Z",
      "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/35bae86c-9edb-4375-9ee0-3783705f4a82-Cuba.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Donald Trump"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Anthony Albanese"
+       }
+      ]
      }
     },
     {
      "id": "422f34d7-3",
-     "t": "市场对古巴局势反应",
+     "t": "全球金融市场与油价震荡",
      "ids": [
       "24785be0fe64",
-      "30bb7a3218b7"
+      "30bb7a3218b7",
+      "92b2cb4cd0f4",
+      "e0ac6ffd6f03",
+      "9e25d791f80b"
+     ],
+     "w": {
+      "short": "美军空袭古巴",
+      "key": "美军空袭古巴首都引发全球金融市场震荡与美元走强。",
+      "title": "美军空袭古巴引发全球市场震荡 美元走强而亚洲股市回暖",
+      "summary": "美国总统唐纳德·特朗普证实美军战机空袭了古巴首都哈瓦那的军事设施，引发投资者对地缘政治紧张局势的关注。古巴谴责该攻击为无端侵略，而全球股市与美元走势随之波动。同时，美国限制对华人工智能芯片出口的法案也加剧了市场审慎情绪。",
+      "common": [
+       {
+        "t": "美军空袭古巴首都军事设施",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       },
+       {
+        "t": "美元在事件后走强",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "古巴谴责该攻击为违反国际法的无端侵略",
+        "src": "Awani International"
+       },
+       {
+        "t": "亚洲股市因古巴暂未报复而走高",
+        "src": "The Economic Times"
+       },
+       {
+        "t": "黄金因美元走强及美联储加息预期而下跌超过1%",
+        "src": "Awani International"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "The Economic Times"
+        ],
+        "t": "市场若仅经历单次空袭与外交破裂，注意力将迅速回归企业财报、通胀与经济增长。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Awani International"
+        ],
+        "t": "有关芯片限制立法被市场视为对中国芯片限制的全面升级及芯片制造商的重大政策瓶颈。"
+       }
+      ],
+      "unknown": "目前古巴是否会采取进一步的实质性军事报复尚不确定。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军空袭古巴及美国对华芯片出口限制法案导致全球金融市场、外汇与股市出现震荡交投。"
+      },
+      "people": [
+       "Donald Trump"
+      ],
+      "photo": "fighter jet",
+      "per": [
+       {
+        "id": "24785be0fe64",
+        "t": "市场期望古巴紧张局势短暂，亚洲股市走高",
+        "says": "美军空袭古巴首都后古巴暂未报复，亚洲股市走高，而特朗普将让限制中国人工智能芯片获取的法案生效。",
+        "same": [
+         "亚洲股市",
+         "古巴未报复"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "30bb7a3218b7",
+        "t": "美袭古巴令美元走强，黄金持稳白银下跌",
+        "says": "美军空袭古巴令美元走强，黄金持稳白银下跌。",
+        "same": [
+         "美元走强"
+        ],
+        "view": null
+       },
+       {
+        "id": "92b2cb4cd0f4",
+        "t": "美军空袭古巴后全球股市承压美元上涨",
+        "says": "美军空袭古巴令全球股市承压及美元上涨，黄金因美元走强及美联储加息预期而下跌。",
+        "same": [
+         "全球股市承压",
+         "美元上涨"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "e0ac6ffd6f03",
+        "t": "古巴打击后美元坚挺，日元跌至五个月低点",
+        "says": "提供金融网站免责声明及商业条款公告，未涉及具体突发新闻内容。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "9e25d791f80b",
+        "t": "亚洲股市上涨，因古巴未采取报复行动",
+        "says": "由于古巴暂未采取进一步报复行动，地缘政治紧张缓解，亚洲股市普遍反弹。",
+        "same": [
+         "亚洲股市",
+         "古巴未报复"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "3de82b74",
+     "v": 2,
+     "at": "2026-12-29T08:09:11.946Z",
+     "img": {
+      "src": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89494,resizemode-75,msid-137124973/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief.jpg",
+      "credit": "The Economic Times",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "422f34d7-4",
+     "t": "特朗普阐述军事打击五大要点",
+     "ids": [
+      "aafe55b71910",
+      "2ca7c1d84ad3",
+      "4bce45b53f9d"
+     ]
+    },
+    {
+     "id": "422f34d7-5",
+     "t": "古巴民众游行抗议与断交",
+     "ids": [
+      "7beb67562313",
+      "a421c5e84861"
      ]
     }
    ],
-   "minor": [
-    "aafe55b71910",
-    "2ca7c1d84ad3"
-   ],
+   "minor": [],
    "stories": {
     "fcaf2414f444": {
      "id": "fcaf2414f444",
@@ -6290,23 +6243,148 @@
      "source": "Kitco",
      "cat": "finance",
      "published": "2026-12-28T22:09:02.000Z"
+    },
+    "4bce45b53f9d": {
+     "id": "4bce45b53f9d",
+     "title": "Trump says Cuba poses a danger to vital shipping lanes, oil market barely flinches",
+     "zh": "特朗普称古巴威胁航道，油价反应平淡",
+     "short": "美指古巴威胁航道",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmJ2REs3ZWJ6dnNVY0JLYlZkbnNQMXBWbzZXQkVUVWc5T0NDeFNzd1B6cmQ4STRrTlNYeTI3VTZxTF9EZDlLMHhSMHZ0RzE1Q0F0Qi0xUkdLRzlZZ2tGQzBfLTJGUFRhYVBhTzB4ZW1HRUtOT3p6MzRzbXUzLTZpaC0yeVpFTGo5UVNfWGlhbUE2b1JfWl82MDdlY2RFa2htUUdQbVFFbW4zWUJmSC1wSkIxckY3UE1Eb1E3M0JkaVp6Z0x2OVJzUHU3cy0zSVpkYnfSAdcBQVVfeXFMUDl6T01hNV8ySmY1dW1XUmx6YUszVHB5U0FzRnhIREhxUk0tMVJTbWplYVdiVy02TGRNRExhd1lmQXlDLXRSOG9sR25KQmU2eWhoSVdfX3lzSHFaQ0Z4YXRkcHllUUh6bWVKb3RpYWV3VVJSRjJHdDB6WkxOTTZ2andZTm9Vb3hPZG9YNVNDTDVmcGJ3ZEpJS0V3a0xTZlBUbjdqTzdONURKY1FYOFNZOVVxNThJZ0pLSExMZFhuWUZ6TGg0RlF1dndyd0R3UmU5Nk91dWJSLWs?oc=5",
+     "source": "Malay Mail",
+     "cat": "world",
+     "published": "2026-12-29T05:54:52.000Z"
+    },
+    "7beb67562313": {
+     "id": "7beb67562313",
+     "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+     "zh": "全球多地爆发抗议声援古巴反对美军空袭",
+     "short": "全球抗议美空袭古巴",
+     "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T07:05:12.000Z"
+    },
+    "a421c5e84861": {
+     "id": "a421c5e84861",
+     "title": "Thousands march in Havana to condemn US military strikes",
+     "zh": "哈瓦那数千人游行谴责美国军事打击",
+     "short": "古巴民众游行抗议美",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T05:22:18.000Z"
+    },
+    "c40af2b43fc9": {
+     "id": "c40af2b43fc9",
+     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
+     "zh": "中国谴责美国空袭古巴但称对美关系稳定",
+     "short": "中国谴责美军空袭古巴",
+     "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
+     "source": "Reuters",
+     "cat": "china",
+     "published": "2026-12-29T07:21:04.000Z",
+     "sum": "针对美国对古巴的军事打击，中国公开予以谴责，呼吁维护主权。尽管如此，北京方面同时表示中美双边沟通与整体关系保持稳定。"
+    },
+    "b5d7bd5da952": {
+     "id": "b5d7bd5da952",
+     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+     "zh": "中国外长抨击美国袭击古巴，称美中关系“历史性”",
+     "short": "中国外长批美袭古巴",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "china",
+     "published": "2026-12-29T06:31:25.000Z"
+    },
+    "df507d740713": {
+     "id": "df507d740713",
+     "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
+     "zh": "越南重申支持古巴并谴责美军空袭",
+     "short": "越南声援古巴谴责美",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczlBWUhYaDN4LTIxaUZYNXN6bV85OHY5M1RqYU9tVGk4Zy1BTkRSZmN4NzllLUFVTTBKbWpJcHNZZFctams5WHJxU0gyLUpmbmZ5VVl5MFlZU3k1M0tkSHNmTHhNa2Y5MUJRc2RucVdDR0NNbTFuU0MzeFJMZm9ia3VDVE5KNEJiNGNtVjlKZXRkYnBUSHlR?oc=5",
+     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "cat": "world",
+     "published": "2026-12-29T05:37:50.000Z"
+    },
+    "92b2cb4cd0f4": {
+     "id": "92b2cb4cd0f4",
+     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+     "zh": "美军空袭古巴后全球股市承压美元上涨",
+     "short": "美军空袭古巴股市受压",
+     "url": "https://international.astroawani.com/business-news/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba",
+     "source": "Awani International",
+     "cat": "finance",
+     "published": "2026-12-29T07:33:32.000Z",
+     "sum": "美国对古巴发动军事打击后，引发全球金融市场的避险情绪，导致世界股市承压下跌。与此同时，避险资金涌入美元，推动美元汇率走强。",
+     "img": {
+      "src": "https://media.astroawani.com/awani/media/uploads/image/2026-12/TB_New%20York%20Stock%20Exchange_REUTERS.jpg?VersionId=djue8k2Y59TNJex4U3_1EZNVwBIePIfX",
+      "credit": "Awani International",
+      "kind": "A"
+     }
+    },
+    "e0ac6ffd6f03": {
+     "id": "e0ac6ffd6f03",
+     "title": "Dollar Holds Firm as Yen Nears Five-Month Low After Cuba Strikes",
+     "zh": "古巴打击后美元坚挺，日元跌至五个月低点",
+     "short": "美元坚挺，日元逼近五个月低点",
+     "url": "https://www.globalbankingandfinance.com/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-29T06:36:09.000Z",
+     "sum": "受古巴相关突发事件影响，国际汇市出现波动，美元指数保持坚挺。与此同时，日元兑美元汇率走软，逼近五个月以来的最低水平。市场正密切评估地缘政治变数对全球主要货币走势的后续冲击。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-f501e0ca-add7-4dd9-9d39-6d1460214da7/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "9e25d791f80b": {
+     "id": "9e25d791f80b",
+     "title": "Asia Shares Rise as Cuba Holds Back Retaliation | Markets",
+     "zh": "亚洲股市上涨，因古巴未采取报复行动",
+     "short": "亚股上涨，古巴未报复",
+     "url": "https://www.globalbankingandfinance.com/asia-shares-gain-hopes-cuba-tensions-brief/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-29T06:00:06.000Z",
+     "sum": "由于古巴在事件后暂未采取进一步报复行动，地缘政治紧张情绪有所缓解。受此鼓舞，亚洲股市普遍迎来反弹，投资者信心回暖。市场整体风险偏好阶段性上升。"
+    },
+    "a3c4e7d8d59c": {
+     "id": "a3c4e7d8d59c",
+     "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+     "zh": "专家析特朗普称古巴无人机武器构威胁",
+     "short": "专家析古巴威胁论",
+     "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-29T05:23:31.000Z"
     }
    },
-   "name": "美国军事打击古巴",
+   "name": "美军空袭古巴与各方反应",
    "en": "US military strike Cuba Havana",
-   "wiki": "United States-Cuba relations",
+   "wiki": "United States military action against Cuba",
    "cat": "world",
-   "last": "2026-12-29T00:59:01.411Z",
+   "last": "2026-12-29T08:07:24.974Z",
    "hidden": false,
-   "short": "美国军事打击古巴",
-   "key": "美军空袭古巴引发哈瓦那大规模抗议",
-   "overview": "美国对古巴军事设施实施空袭，引发古巴民众上街游行抗议；澳大利亚呼吁外交解决，美军战舰现身加剧局势担忧。",
-   "minorText": [
-    "特朗普发表讲话阐述对古巴军事打击五大要点",
-    "特朗普指责古巴资助美国国内抗议活动"
+   "short": "美军空袭古巴",
+   "key": "美军空袭古巴引发全球强烈反应与金融市场震荡",
+   "overview": "美军对古巴军事设施发动空袭，引发古巴民众抗议及多国谴责与关切，美国国内国会发出警告，全球金融市场与油价随之剧烈震荡。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "422f34d7-2",
+     "to": "422f34d7-3",
+     "t": "美国国内政治与国会警告提到了美军空袭古巴引发全球金融市场与油价震荡"
+    }
    ],
-   "links": [],
-   "img": null
+   "img": null,
+   "heat": {
+    "score": 4,
+    "sources": 12,
+    "stories": 25,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-29T08:12:10.415Z"
+   }
   },
   {
    "id": "2984bda9",
@@ -7166,7 +7244,7 @@
     },
     {
      "id": "2984bda9-7",
-     "t": "多地遭导弹袭击",
+     "t": "俄军空袭乌克兰致多人死伤",
      "ids": [
       "633f6c24d129",
       "631dae45ede5",
@@ -7426,6 +7504,14 @@
       "credit": "DW",
       "kind": "A"
      }
+    },
+    {
+     "id": "2984bda9-9",
+     "t": "乌克兰基础设施与领空遭侵袭",
+     "ids": [
+      "4f2f8894ffac",
+      "c4953029b7e5"
+     ]
     }
    ],
    "minor": [
@@ -8186,14 +8272,51 @@
      "source": "Free Malaysia Today",
      "cat": "world",
      "published": "2026-12-28T04:24:30.000Z",
-     "sum": "俄罗斯外长拉夫罗夫明确表示，俄罗斯不会同意永久停火。此前乌克兰总统泽连斯基曾提议延长节日停火期限。该表态表明俄乌冲突短期内难以通过政治谈判彻底平息。"
+     "sum": "俄罗斯外长拉夫罗夫明确表示，俄罗斯不会同意永久停火。此前乌克兰总统泽连斯基曾提议延长节日停火期限。该表态表明俄乌冲突短期内难以通过政治谈判彻底平息。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/09/7d0ba7c5-36a1-4446-8e09-a4f090a8bb5c-Sergei-Lavrov.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "4f2f8894ffac": {
+     "id": "4f2f8894ffac",
+     "title": "Zelensky says Russia gearing up for new attacks on infrastructure",
+     "zh": "泽连斯基称俄罗斯正为新一轮基础设施袭击做准备",
+     "short": "乌称俄准备新一轮袭击",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/zelensky-says-russia-gearing-up-for-new-attacks-on-infrastructure",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T23:00:33.000Z",
+     "sum": "乌克兰总统泽连斯基表示，俄罗斯正计划在新年假期停火前，对乌克兰关键基础设施发动新一轮的大规模袭击。这表明冲突双方在节日期间实现实质性缓和的可能性较低，战事恐持续吃紧。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/12/77f3a3b9-afp__20251224__88yc8zv__v3__midres__topshotukrainerussiaconflictwar_cropped_1.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "c4953029b7e5": {
+     "id": "c4953029b7e5",
+     "title": "Finland identifies downed object as Russian cruise missile",
+     "zh": "芬兰确认坠落物体为俄罗斯巡航导弹",
+     "short": "芬兰确认俄巡航导弹",
+     "url": "https://www3.nhk.or.jp/nhkworld/news/20261228de98724/",
+     "source": "NHKニュース",
+     "cat": "world",
+     "published": "2026-12-27T22:02:25.000Z",
+     "sum": "芬兰方面确认，早前坠落的物体是一枚俄罗斯巡航导弹。这引发了北约边境安全及区域局势的关注。相关调查仍在进行中。",
+     "img": {
+      "src": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261228de98724_E0000319233_L.jpg",
+      "credit": "NHKニュース",
+      "kind": "A"
+     }
     }
    },
    "name": "俄罗斯大规模空袭乌克兰",
-   "en": "Russia air strike Ukraine Kyiv missile",
-   "wiki": "Russian strikes on Ukraine",
+   "en": "Russia airstrike Ukraine missile",
+   "wiki": "Russian strikes during the Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2026-12-28T06:03:12.541Z",
+   "last": "2026-12-29T08:07:24.974Z",
    "hidden": false,
    "short": "乌克兰战事再起与空袭",
    "key": "圣诞停火前后空袭持续，多国领空与供应链受波及",
@@ -8237,6 +8360,736 @@
      "ratio": 0.9
     },
     "at": "2026-12-29T01:02:56.180Z"
+   }
+  },
+  {
+   "id": "cb01f0a3",
+   "first": "2026-12-28T06:03:12.542Z",
+   "lines": [
+    {
+     "id": "cb01f0a3-1",
+     "t": "学生阵营候选人宣布胜选",
+     "ids": [
+      "676f46c916c8",
+      "a9c136ebb882",
+      "83dd1bd7473d",
+      "035279c36f8a"
+     ],
+     "w": {
+      "short": "塞尔维亚学生阵营宣布胜选",
+      "key": "塞尔维亚学生阵营候选人宣布赢得总统选举",
+      "title": "塞尔维亚学生阵营候选人拉多米尔宣布赢得总统选举",
+      "summary": "塞尔维亚总统选举落下帷幕，学生阵营支持的候选人拉多米尔宣布赢得大选。初步结果显示其得票率超过八成，击败了包括前内政部长在内的竞争对手。此次选举投票率有所下降，竞选期间也受到工厂爆炸事件的影响。",
+      "common": [
+       {
+        "t": "学生阵营候选人拉多米尔宣布赢得总统选举",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "初步数据显示得票率超过八成",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "投票率较之前的选举有所下降",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "候选人包括拉多米尔和伊维察等人",
+        "src": [
+         "Free Malaysia Today",
+         "DW",
+         "BBC World"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "武契奇所在的政党为抗议政治迫害而未派候选人参选",
+        "src": "BBC World"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Radomir Saicic",
+       "Aleksandar Vucic"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "83dd1bd7473d",
+        "t": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
+        "says": "学生支持的候选人拉多米尔宣布在总统选举中获胜。",
+        "same": [
+         "宣布获胜"
+        ],
+        "view": null
+       },
+       {
+        "id": "676f46c916c8",
+        "t": "塞尔维亚学生阵营候选人赢得总统选举",
+        "says": "化学教授拉多米尔宣布在总统选举中获胜，初步结果显示其赢得86.6%的选票。",
+        "same": [
+         "学生阵营赢得选举",
+         "得票率过八成"
+        ],
+        "view": null
+       },
+       {
+        "id": "a9c136ebb882",
+        "t": "塞尔维亚学生运动宣布在总统选举中获胜",
+        "says": "学生阵营候选人拉多米尔赢得总统选举，民调机构公布初步得票率为83.7%，投票率跌至创纪录的33.2%。",
+        "same": [
+         "学生运动获胜",
+         "投票率下降"
+        ],
+        "view": null
+       },
+       {
+        "id": "035279c36f8a",
+        "t": "塞尔维亚学生主导运动宣布在总统选举中获胜",
+        "says": "学生主导运动宣布赢得总统选举，候选人拉多米尔获得超过80%的选票，欧盟主席对胜利表示祝贺。",
+        "same": [
+         "学生运动获胜",
+         "候选人得票超八成"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "8edde93b",
+     "v": 2,
+     "at": "2026-12-28T06:04:38.271Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "cb01f0a3-2",
+     "t": "投票结束与选举结果等待",
+     "ids": [
+      "717cdbac46fb",
+      "97d4738edc05",
+      "003735a07ed0",
+      "e13b7a28d472",
+      "a029c33ed801"
+     ],
+     "w": {
+      "short": "塞尔维亚总统选举",
+      "key": "学生运动候选人赢得塞尔维亚总统选举",
+      "title": "塞尔维亚总统选举投票结束并进入开票阶段，学生运动候选人宣布胜出",
+      "summary": "塞尔维亚总统选举投票已于周日晚间结束并展开计票。根据初步民调数据，学生运动候选人取得压倒性领先并自行宣布胜出。此次选举在军工厂爆炸阴影及较低的投票率下举行。",
+      "common": [
+       {
+        "t": "塞尔维亚总统选举投票在周日结束并进行开票。",
+        "src": [
+         "DW",
+         "France 24"
+        ]
+       },
+       {
+        "t": "学生运动候选人宣称赢得总统选举。",
+        "src": [
+         "DW",
+         "France 24"
+        ]
+       },
+       {
+        "t": "此次选举背景受到军工厂爆炸事件的笼罩。",
+        "src": [
+         "DW",
+         "France 24"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "根据民调机构初步数据，学生运动候选人赢得了83.7%的选票。",
+        "src": "DW"
+       },
+       {
+        "t": "本次选举投票率跌至33.2%的创纪录低位。",
+        "src": "DW"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Radomir Saicic",
+       "Ivica Dacic"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "717cdbac46fb",
+        "t": "塞尔维亚总统选举投票结束，正等待新总统产生",
+        "says": "学生运动候选人 Radomir Saicic 在初选民调中获得大比例选票并宣布胜出，投票率跌至历史新低。",
+        "same": [
+         "总统选举投票结束",
+         "学生运动宣布胜选",
+         "军工厂爆炸阴影"
+        ],
+        "view": null
+       },
+       {
+        "id": "97d4738edc05",
+        "t": "走近重塑塞尔维亚政坛的学生运动",
+        "says": "报道聚焦于重塑塞尔维亚政坛的学生运动背景。",
+        "same": [
+         "学生运动宣布胜选"
+        ],
+        "view": null
+       },
+       {
+        "id": "003735a07ed0",
+        "t": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
+        "says": "关注塞尔维亚总统选举前夕被军工厂爆炸阴影笼罩的情况。",
+        "same": [
+         "军工厂爆炸阴影"
+        ],
+        "view": null
+       },
+       {
+        "id": "e13b7a28d472",
+        "t": "塞尔维亚总统选举正式开票",
+        "says": "报道塞尔维亚总统选举正式进入开票环节。",
+        "same": [
+         "总统选举投票结束"
+        ],
+        "view": null
+       },
+       {
+        "id": "a029c33ed801",
+        "t": "塞尔维亚举行总统选举：学生运动能否延续政治胜势",
+        "says": "探讨学生运动是否能在总统选举中延续其政治胜势。",
+        "same": [
+         "总统选举投票结束",
+         "学生运动宣布胜选"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "7b6917b9",
+     "v": 2,
+     "at": "2026-12-29T01:00:15.193Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Radomir_Sai%C4%8Di%C4%87_%282026-11%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Portal Mašina · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Radomir Saicic"
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ivica_Da%C4%8Di%C4%87_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "European Commission · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Ivica Dacic"
+       }
+      ]
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "676f46c916c8": {
+     "id": "676f46c916c8",
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "zh": "塞尔维亚学生阵营候选人赢得总统选举",
+     "short": "塞尔维亚大选胜出",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-27T22:23:00.000Z"
+    },
+    "a9c136ebb882": {
+     "id": "a9c136ebb882",
+     "title": "Serbia's student movement declares victory in presidential election",
+     "zh": "塞尔维亚学生运动宣布在总统选举中获胜",
+     "short": "塞尔维亚学生运动胜选",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-27T20:31:00.000Z"
+    },
+    "83dd1bd7473d": {
+     "id": "83dd1bd7473d",
+     "title": "Serbia’s Student-Backed Candidate Radomir Saicic Declares Victory In Presidential Election",
+     "zh": "塞尔维亚学生支持的候选人拉多米尔宣布在总统选举中获胜",
+     "short": "塞尔维亚总统大选",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMYy1pTzFDdjQ2cVRrXzZ2WDYzRW5FM0JNSjY1cDFiMVlqT3U0ZjJlWXVBMmZtb0lUa2wwcURSaGZEanlHaHB0RnF0VDVMSU1DOS1UaktVM3RwVThYdktqX0h3?oc=5",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-28T04:34:17.000Z"
+    },
+    "035279c36f8a": {
+     "id": "035279c36f8a",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "zh": "塞尔维亚学生主导运动宣布在总统选举中获胜",
+     "short": "塞尔维亚学生派宣布胜选",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-28T03:10:33.000Z"
+    },
+    "717cdbac46fb": {
+     "id": "717cdbac46fb",
+     "title": "Serbia: Voting wraps up as country awaits new president",
+     "zh": "塞尔维亚总统选举投票结束，正等待新总统产生",
+     "short": "塞尔维亚大选投票结束",
+     "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-27T19:13:00.000Z"
+    },
+    "97d4738edc05": {
+     "id": "97d4738edc05",
+     "title": "Inside the student movement reshaping Serbia",
+     "zh": "走近重塑塞尔维亚政坛的学生运动",
+     "short": "学生运动重塑塞尔维亚",
+     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-27T19:06:15.000Z"
+    },
+    "003735a07ed0": {
+     "id": "003735a07ed0",
+     "title": "Serbia to hold presidential election",
+     "zh": "塞尔维亚将举行总统选举 军工厂爆炸阴影笼罩",
+     "short": "塞尔维亚将选总统",
+     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-26T17:00:48.000Z"
+    },
+    "e13b7a28d472": {
+     "id": "e13b7a28d472",
+     "title": "Voting underway in Serbia",
+     "zh": "塞尔维亚总统选举正式开票",
+     "short": "塞尔维亚大选投票",
+     "url": "https://www.france24.com/en/voting-underway-in-serbia",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-27T13:16:36.000Z"
+    },
+    "a029c33ed801": {
+     "id": "a029c33ed801",
+     "title": "Serbia to choose a president",
+     "zh": "塞尔维亚举行总统选举：学生运动能否延续政治胜势",
+     "short": "塞尔维亚迎来总统大选",
+     "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-27T11:16:30.000Z"
+    }
+   },
+   "name": "塞尔维亚总统选举",
+   "en": "Serbia presidential election",
+   "wiki": "2026 Serbian presidential election",
+   "cat": "world",
+   "last": "2026-12-29T00:59:01.411Z",
+   "hidden": false,
+   "short": "塞尔维亚总统选举",
+   "key": "学生阵营候选人拉多米尔压倒性胜出",
+   "overview": "塞尔维亚总统选举落下帷幕，学生阵营候选人拉多米尔在投票率创新低及军工厂爆炸阴影下，以超过八成的得票率击败对手并宣布赢得大选。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "cb01f0a3-1",
+     "to": "cb01f0a3-2",
+     "t": "选举投票结束并进入开票环节，初步结果显示学生运动候选人取得压倒性领先并宣布胜出。"
+    }
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/e1232c23-c8be-4e66-b0bc-c12b0e1a5872-Radomir-Saicic-Serbia-EPA-28122026-.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 5,
+    "stories": 9,
+    "gdelt": null,
+    "wiki": {
+     "title": "2026 Serbian presidential election",
+     "views": 34182,
+     "ratio": 4.2
+    },
+    "at": "2026-12-29T08:11:18.082Z"
+   }
+  },
+  {
+   "id": "08136c8d",
+   "first": "2026-12-27T19:37:49.683Z",
+   "lines": [
+    {
+     "id": "08136c8d-1",
+     "t": "彭亨登嘉楼水灾加剧与救援",
+     "ids": [
+      "2c7b6840933f",
+      "75410babefab",
+      "7dc620d8d5d5",
+      "11ed8b39be6c",
+      "270f536954b8",
+      "5585a056d883"
+     ],
+     "w": {
+      "short": "东海岸水灾加剧",
+      "key": "彭亨登嘉楼水灾恶化，灾民撤离人数上升。",
+      "title": "彭亨登嘉楼水灾加剧：多地撤离人数上升，气象局发布暴雨警报",
+      "summary": "彭亨与登嘉楼两地水灾情势加剧，临时疏散中心收容的灾民人数显著增加。气象局已对多州发出持续暴雨警报，提醒民众防范未然。同时，彭亨苏丹也前往关丹的临时疏散中心探视灾民。",
+      "common": [
+       {
+        "t": "登嘉楼彭亨水灾加剧",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       },
+       {
+        "t": "气象局发布暴雨预警",
+        "src": [
+         "Malay Mail",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "苏丹探视关丹灾民",
+        "src": [
+         "Bernama",
+         "Malay Mail"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "霹雳州也面临新一波水灾",
+        "src": "Malay Mail"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "东海岸多州水灾加剧并持续撤离灾民，对当地居民生活造成严重影响。",
+       "sea": null,
+       "world": null
+      },
+      "people": [
+       "Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah",
+       "Wan Rosdy Wan Ismail"
+      ],
+      "photo": "flood evacuation center",
+      "per": [
+       {
+        "id": "7dc620d8d5d5",
+        "t": "彭亨苏丹探视关丹水灾灾民",
+        "says": "彭亨苏丹前往关丹多个临时疏散中心探视灾民，慰问受灾民众并呼吁保持卫生。",
+        "same": [
+         "苏丹探视关丹灾民"
+        ],
+        "view": null
+       },
+       {
+        "id": "11ed8b39be6c",
+        "t": "水灾恶化：老人遗体乘船运送至墓地安葬",
+        "says": "",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "2c7b6840933f",
+        "t": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
+        "says": "登嘉楼和彭亨的水灾于下午恶化，撤离人数增加，霹雳州也出现新一波水灾。",
+        "same": [
+         "登嘉楼彭亨水灾加剧",
+         "气象局发布暴雨预警"
+        ],
+        "view": null
+       },
+       {
+        "id": "75410babefab",
+        "t": "关丹发布危险级别暴雨预警 多地受影响",
+        "says": "气象局对彭亨关丹及多州发出不同级别的持续暴雨警报，季风突袭预计持续至29日。",
+        "same": [
+         "气象局发布暴雨预警"
+        ],
+        "view": null
+       },
+       {
+        "id": "270f536954b8",
+        "t": "登嘉楼13个河水水位站突破警戒水平",
+        "says": "",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "5585a056d883",
+        "t": "气象局预测彭亨北根与云冰将发生水灾",
+        "says": "",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "a331a5de",
+     "v": 2,
+     "at": "2026-12-27T19:38:48.147Z",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "08136c8d-2",
+     "t": "东铁服务受水灾影响情况",
+     "ids": [
+      "2ffc226c4278",
+      "66c170bdb9a1",
+      "6f5aae98600d"
+     ],
+     "w": {
+      "short": "东铁切拉汀车站关闭",
+      "key": "水灾致东铁切拉汀车站道路受阻而临时关闭。",
+      "title": "东海岸水灾致东铁切拉汀车站临时关闭，列车服务维持运作",
+      "summary": "受连续降雨和大潮影响，东海岸铁路切拉汀车站的进出道路被水淹没而被迫临时关闭。尽管如此，东铁整体列车服务维持正常运作，并未受到水灾破坏。营运公司已为受影响乘客提供替代车站及退改票方案。",
+      "common": [
+       {
+        "t": "切拉汀车站因水灾受影响",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "东铁列车服务照常运作",
+        "src": [
+         "Bernama",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "马来西亚铁路衔接公司指出水灾未影响铁路基础设施及系统安全。",
+        "src": "Bernama"
+       },
+       {
+        "t": "东铁营运公司建议乘搭M34和M36号列车的乘客在切拉汀站前后站上下车。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "东海岸水灾导致交通基建受阻，影响民众出行。",
+       "sea": null,
+       "world": null
+      },
+      "people": [],
+      "photo": "railway station flood",
+      "per": [
+       {
+        "id": "2ffc226c4278",
+        "t": "东海岸铁路切拉汀车站因水灾临时关闭",
+        "says": "切拉汀车站因进出道路被水淹没而临时关闭，但列车基础设施未受影响且服务照常运作，营运方提供替代车站及退改票选项。",
+        "same": [
+         "切拉汀车站关闭",
+         "列车服务照常"
+        ],
+        "view": null
+       },
+       {
+        "id": "66c170bdb9a1",
+        "t": "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
+        "says": "东铁服务照常运作，切拉汀站乘客受促使用甘孟或朱盖等替代车站，并注意安全。",
+        "same": [
+         "切拉汀车站道路受阻",
+         "列车服务照常"
+        ],
+        "view": null
+       },
+       {
+        "id": "6f5aae98600d",
+        "t": "东海岸水灾不阻东海岸铁路服务照常运作",
+        "says": "东海岸水灾并未阻碍东海岸铁路服务的日常运作。",
+        "same": [
+         "列车服务照常"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "fcfd5401",
+     "v": 2,
+     "at": "2026-12-29T01:00:22.285Z",
+     "img": null
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "2c7b6840933f": {
+     "id": "2c7b6840933f",
+     "title": "More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding",
+     "zh": "登嘉楼彭亨洪水加剧灾民撤离，霹雳州也面临新一波水灾",
+     "short": "东海岸水灾加剧霹雳遇水灾",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/27/more-flee-rising-floodwaters-in-terengganu-and-pahang-as-perak-faces-fresh-flooding/248672",
+     "source": "Malay Mail",
+     "cat": "malaysia",
+     "published": "2026-12-27T11:01:00.000Z",
+     "sum": "马来西亚多州遭遇严重季候风水灾，登嘉楼与彭亨的灾黎持续增加被迫撤离家园，同时霹雳州也开始面对新一波的洪水侵袭。相关救援部门正全力协助安置受影响的灾民。",
+     "img": {
+      "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+      "credit": "Malay Mail",
+      "kind": "A"
+     }
+    },
+    "75410babefab": {
+     "id": "75410babefab",
+     "title": "Amaran hujan tahap bahaya di Kuantan; tahap buruk di Dungun, Kemaman dan Pekan",
+     "zh": "关丹发布危险级别暴雨预警 多地受影响",
+     "short": "关丹发布暴雨预警",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/amaran-hujan-tahap-bahaya-di-kuantan-tahap-buruk-di-dungun-kemaman-dan-pekan",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T15:55:00.000Z"
+    },
+    "7dc620d8d5d5": {
+     "id": "7dc620d8d5d5",
+     "title": "Sultan Of Pahang Visits Flood Victims In Kuantan",
+     "zh": "彭亨苏丹探视关丹水灾灾民",
+     "short": "彭亨苏丹慰问灾民",
+     "url": "https://www.bernama.com/en/news.php?id=2652432",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-27T13:15:00.000Z"
+    },
+    "11ed8b39be6c": {
+     "id": "11ed8b39be6c",
+     "title": "Floods: Elderly Man's Remains Taken To Cemetery By Boat",
+     "zh": "水灾恶化：老人遗体乘船运送至墓地安葬",
+     "short": "灾情严峻遗体乘船运送",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wY0FmTU9VUTFLMkFFRDlOd2pqcHVhTDVMT3VNaHVwM00tQUNRSUQwSDZqVmxYbmZxZ19HakNRZ1dvdkNqYUpjN2d2eEZPX2ZETGlvb1IybjJhR29MRmdpTC1adGFZNmlvdGk0?oc=5",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-27T13:09:00.000Z"
+    },
+    "270f536954b8": {
+     "id": "270f536954b8",
+     "title": "13 Terengganu river stations breach threshold",
+     "zh": "登嘉楼13个河水水位站突破警戒水平",
+     "short": "登州13河水位超标",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/13-terengganu-river-stations-breach-threshold",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T01:34:10.000Z"
+    },
+    "5585a056d883": {
+     "id": "5585a056d883",
+     "title": "Pekan, Rompin diramal banjir",
+     "zh": "气象局预测彭亨北根与云冰将发生水灾",
+     "short": "彭亨两县预测将迎水灾",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pekan-rompin-diramal-banjir",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-26T13:33:16.000Z"
+    },
+    "66c170bdb9a1": {
+     "id": "66c170bdb9a1",
+     "title": "ECRL beroperasi walau laluan ke stesen bah",
+     "zh": "尽管通往新站道路受水灾影响，东海岸铁路线仍照常运行",
+     "short": "东海岸铁路线照常运行",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/27/ecrl-beroperasi-walau-laluan-ke-stesen-bah",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T05:59:00.000Z"
+    },
+    "6f5aae98600d": {
+     "id": "6f5aae98600d",
+     "title": "ECRL services operating as usual amid east coast floods",
+     "zh": "东海岸水灾不阻东海岸铁路服务照常运作",
+     "short": "东铁照常运作",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/ecrl-services-operating-as-usual-amid-east-coast-floods",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-27T05:44:00.000Z"
+    },
+    "2ffc226c4278": {
+     "id": "2ffc226c4278",
+     "title": "ECRL Cherating Station Shut Temporarily After Flooding Affects Access",
+     "zh": "东海岸铁路切拉汀车站因水灾临时关闭",
+     "short": "东铁切拉汀站水灾关闭",
+     "url": "https://www.bernama.com/en/general/news.php?id=2652455",
+     "source": "Bernama",
+     "cat": "malaysia",
+     "published": "2026-12-27T16:20:32.000Z",
+     "sum": "由于持续降雨引发水灾，东海岸铁路（东铁）切拉汀车站的通道受到影响并宣布临时关闭。相关部门正密切关注灾情以确保基建安全与施工进度。极端天气对交通基建的负面冲击再次受到关注。"
+    }
+   },
+   "name": "马来西亚东海岸水灾",
+   "en": "Malaysia East Coast flood evacuation",
+   "wiki": "Floods in Malaysia",
+   "cat": "malaysia",
+   "last": "2026-12-29T00:59:01.411Z",
+   "hidden": false,
+   "short": "马东海岸水灾加剧",
+   "key": "彭亨登嘉楼灾情恶化，东铁部分车站关闭",
+   "overview": "彭亨与登嘉楼水灾情势加剧，疏散灾民人数显著增加，气象局持续发布暴雨警报；同时，东海岸铁路切拉汀车站因道路被淹临时关闭，但整体列车服务维持正常。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "08136c8d-2",
+     "to": "08136c8d-1",
+     "t": "东铁切拉汀车站因东海岸水灾导致的道路被淹而被迫临时关闭"
+    }
+   ],
+   "img": {
+    "src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381790.webp",
+    "credit": "Malay Mail",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 2,
+    "sources": 3,
+    "stories": 9,
+    "gdelt": null,
+    "wiki": {
+     "title": "Floods in Malaysia",
+     "views": 13,
+     "ratio": 2.3
+    },
+    "at": "2026-12-29T08:11:34.580Z"
    }
   },
   {
@@ -41724,5 +42577,5 @@
    }
   }
  ],
- "updated": "2026-12-29T01:03:12.747Z"
+ "updated": "2026-12-29T08:12:10.415Z"
 }
