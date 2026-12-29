@@ -161,7 +161,7 @@
     },
     {
      "id": "57dbc409-2",
-     "t": "印孟关系紧张与对立示威",
+     "t": "印孟两国爆发外交争执",
      "ids": [
       "f956287b1661",
       "a7cf60ff6a4e",
@@ -173,71 +173,62 @@
       "f2215a27c7c6",
       "6d966aae1844",
       "764cd08123a1",
-      "b464829e0852"
+      "b464829e0852",
+      "0bdb8974039e"
      ],
      "w": {
-      "short": "哈西娜计划回国引动荡",
-      "key": "孟加拉前总理哈西娜计划回国，引发国内抗议与当局严密布防。",
-      "title": "孟加拉前总理哈西娜计划回国引发抗议与安保升级",
-      "summary": "遭罢免的孟加拉国前总理哈西娜计划从印度回国，引发国内支持者示威与局势动荡。当局已在边境和机场严密布防，总检察长警告她入境后将被立即逮捕。哈西娜此前因镇压抗议活动在缺席审判中被判处死刑，但她表示自己无所畏惧。",
+      "short": "孟加拉前总理哈西娜将回国",
+      "key": "孟加拉前总理哈西娜计划回国引发国内骚乱与安保升级",
+      "title": "孟加拉前总理哈西娜计划回国，引发国内抗议冲突与边境高度戒备",
+      "summary": "遭罢免并流亡印度的孟加拉国前总理哈西娜计划返回国内，引发支持者与当局之间的紧张对立。孟加拉国多地爆发道路封锁和暴力冲突，当局则大幅加强边境及机场安保，并警告她回国后将面临逮捕和死刑判决。",
       "common": [
        {
-        "t": "哈西娜计划从印度回国",
+        "t": "孟加拉国前总理哈西娜计划从印度返回国内。",
         "src": [
          "Free Malaysia Today",
          "BBC World",
-         "The Straits Times",
          "France 24"
         ]
        },
        {
-        "t": "哈西娜此前被判处死刑",
+        "t": "哈西娜此前因镇压2024年起义在缺席审判中被判处死刑。",
         "src": [
          "Free Malaysia Today",
          "BBC World",
-         "The Straits Times",
          "France 24"
-        ]
-       },
-       {
-        "t": "回国计划引发国内紧张和抗议",
-        "src": [
-         "Free Malaysia Today",
-         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "总检察长警告哈西娜若回国将被立即逮捕",
-        "src": "The Straits Times"
+        "t": "哈西娜的政党表示她预计于周一通过贝纳波尔陆路口岸入境。",
+        "src": "Free Malaysia Today"
        },
        {
-        "t": "支持者封锁道路并发生纵火等冲突",
+        "t": "示威者在法里德普尔等地区封锁主要道路，并有车辆被纵火。",
         "src": "BBC World"
        },
        {
-        "t": "机场部署特警及监狱车以防万一",
-        "src": "Free Malaysia Today"
+        "t": "哈西娜表示死刑令吓不倒她，并称任何力量都无法将她与人民分开。",
+        "src": "BBC World"
        }
       ],
       "views": [],
-      "unknown": "目前尚不清楚哈西娜是否最终能在边境口岸成功入境并被捕。",
+      "unknown": "目前尚不清楚哈西娜是否会如期成功回国并被当场逮捕。",
       "impact": {
        "my": null,
        "sea": null,
        "world": null
       },
       "people": [
-       "Sheikh Hasina",
-       "Aminul Islam"
+       "Sheikh Hasina"
       ],
       "photo": null,
       "per": [
        {
         "id": "f956287b1661",
         "t": "孟加拉国汽车遭纵火，迎接被罢免的前总理哈西娜回归",
-        "says": "报道了哈西娜回归背景下的汽车纵火事件。",
+        "says": "孟加拉国发生汽车纵火，迎接被罢免的前总理回归。",
         "same": [
          "哈西娜回归"
         ],
@@ -246,65 +237,64 @@
        {
         "id": "a7cf60ff6a4e",
         "t": "孟加拉国收紧安保，哈西娜修改回国计划",
-        "says": "孟加拉国收紧安保以应对哈西娜的回国计划，其回国日期预计改至周一。",
+        "says": "孟加拉国收紧安保，哈西娜修改回国计划，预计周一回国。",
         "same": [
          "哈西娜回国",
-         "安保升级"
+         "被判死刑"
         ],
         "view": null
        },
        {
         "id": "0e1456cab5c4",
         "t": "孟加拉国边境城镇因哈西娜计划回国而现动荡",
-        "says": "哈西娜支持者封锁道路，边境城镇和多处地区发生冲突与纵火。",
+        "says": "支持者封锁道路引发冲突，边境城镇因哈西娜回国计划出现动荡。",
         "same": [
          "哈西娜回国",
-         "抗议"
+         "被判死刑"
         ],
         "view": null
        },
        {
         "id": "4d9d48ef0f7f",
         "t": "孟加拉国总检察长：遭罢免前总理哈西娜若回国将被立即逮捕",
-        "says": "总检察长警告哈西娜入境将被捕，并呼吁印度将其引渡。",
+        "says": "总检察长表示哈西娜若回国将被立即逮捕。",
         "same": [
-         "哈西娜回国",
-         "死刑"
+         "哈西娜回国"
         ],
         "view": null
        },
        {
         "id": "ed42235109f6",
         "t": "前首相哈西娜将返回孟加拉国，面临逮捕风险",
-        "says": "哈西娜计划从印度返回孟加拉国，面临被捕风险。",
+        "says": "前首相哈西娜将返回孟加拉国，面临逮捕风险。",
         "same": [
          "哈西娜回国",
-         "死刑"
+         "缺席审判被判死刑"
         ],
         "view": null
        },
        {
         "id": "3c64ab7aaa80",
         "t": "孟加拉国检察官称遭罢免前总理哈西娜若回国将面临逮捕",
-        "says": "报道了检察官关于哈西娜回国后面临逮捕的说法。",
+        "says": "检察官称哈西娜回国将面临逮捕。",
         "same": [
-         "面临逮捕"
+         "哈西娜回国"
         ],
         "view": null
        },
        {
         "id": "6931c4df3f2a",
         "t": "孟加拉国因哈西娜计划回国爆发对立示威",
-        "says": "报道了哈西娜计划回国引发的对立示威活动。",
+        "says": "孟加拉国因哈西娜计划回国爆发对立示威。",
         "same": [
-         "对立示威"
+         "哈西娜回国"
         ],
         "view": null
        },
        {
         "id": "f2215a27c7c6",
         "t": "数百人聚集印度城市，迎接哈西娜计划重返孟加拉国",
-        "says": "数百人在印度城市聚集，迎接哈西娜重返孟加拉国的计划。",
+        "says": "数百人在印度城市聚集，迎接哈西娜重返孟加拉国。",
         "same": [
          "哈西娜回国"
         ],
@@ -312,15 +302,38 @@
        }
       ]
      },
-     "loose": false,
-     "sig": "7e0d1715",
+     "loose": true,
+     "sig": "046327ed",
      "v": 2,
-     "at": "2026-12-29T08:08:07.105Z",
+     "at": "2026-12-29T22:43:35.759Z",
      "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/cb610fb1-sheikh-hasina-25012026.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg/960px-Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Press Information Department · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Sheikh Hasina"
+       }
+      ]
      }
+    },
+    {
+     "id": "57dbc409-3",
+     "t": "哈西娜谋求回国及集会动向",
+     "ids": [
+      "5cda09e84c0b",
+      "1e1e062e23a8",
+      "747c17f78d53"
+     ]
+    },
+    {
+     "id": "57dbc409-4",
+     "t": "孟加拉国内冲突升级与逮捕",
+     "ids": [
+      "4e61d7c3d5e1",
+      "f985e58c43e2"
+     ]
     }
    ],
    "minor": [],
@@ -394,7 +407,8 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
      "source": "Al Jazeera",
      "cat": "world",
-     "published": "2026-12-26T15:13:38.000Z"
+     "published": "2026-12-26T15:13:38.000Z",
+     "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?resize=1918%2C1080&quality=80"
     },
     "a7cf60ff6a4e": {
      "id": "a7cf60ff6a4e",
@@ -425,7 +439,8 @@
      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
      "source": "BBC World",
      "cat": "world",
-     "published": "2026-12-26T16:14:23.000Z"
+     "published": "2026-12-26T16:14:23.000Z",
+     "_img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"
     },
     "4d9d48ef0f7f": {
      "id": "4d9d48ef0f7f",
@@ -507,28 +522,88 @@
      "source": "The Straits Times",
      "cat": "world",
      "published": "2026-12-29T06:47:00.000Z"
+    },
+    "5cda09e84c0b": {
+     "id": "5cda09e84c0b",
+     "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+     "zh": "印度称孟加拉国被罢免前总理哈西娜希望自愿回国",
+     "short": "哈西娜欲回孟国",
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T18:51:11.000Z"
+    },
+    "1e1e062e23a8": {
+     "id": "1e1e062e23a8",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "zh": "哈西娜试图返回孟加拉国能取得什么成果？",
+     "short": "哈西娜试图重返孟加拉",
+     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-29T15:51:00.000Z"
+    },
+    "747c17f78d53": {
+     "id": "747c17f78d53",
+     "title": "Commentary: Ousted Bangladesh PM Hasina’s insistence on returning home could backfire spectacularly",
+     "zh": "评论：孟加拉国前总理哈西娜坚持回国可能产生反效果",
+     "short": "哈西娜回国意图或受挫",
+     "url": "https://www.channelnewsasia.com/commentary/bangladesh-sheikh-hasina-return-india-gamble-6741091",
+     "source": "CNA Asia",
+     "cat": "world",
+     "published": "2026-12-29T22:00:00.000Z"
+    },
+    "4e61d7c3d5e1": {
+     "id": "4e61d7c3d5e1",
+     "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer arrested",
+     "zh": "孟加拉国哈西娜动乱死亡人数升至17人，前板球运动员被捕",
+     "short": "孟加拉动乱死亡升至17人",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-arrested",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T14:14:00.000Z"
+    },
+    "f985e58c43e2": {
+     "id": "f985e58c43e2",
+     "title": "Hasina’s comeback bid pressures Bangladesh’s ruling party to contain unrest without repression",
+     "zh": "哈西娜谋求东山再起，孟加拉执政党面临遏制动乱压力",
+     "short": "哈西娜图谋东山再起",
+     "url": "https://www.straitstimes.com/asia/south-asia/hasinas-comeback-bid-pressures-bangladeshs-ruling-party-to-contain-unrest-without-repression",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T14:00:00.000Z"
+    },
+    "0bdb8974039e": {
+     "id": "0bdb8974039e",
+     "title": "India rejects Bangladesh criticism over Hasina’s border appearance",
+     "zh": "印度拒绝孟加拉国对哈西娜边境露面的批评",
+     "short": "印拒绝孟国就边境事件批评",
+     "url": "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T14:50:00.000Z"
     }
    },
-   "name": "孟加拉前总理哈西娜回国动向",
-   "en": "Hasina return Bangladesh arrest",
+   "name": "孟加拉前总理哈西娜动向",
+   "en": "Sheikh Hasina Bangladesh return",
    "wiki": "Sheikh Hasina",
    "cat": "world",
-   "last": "2026-12-29T08:07:24.975Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
-   "short": "哈西娜计划无视风险回国",
-   "key": "哈西娜欲回国面临逮捕与死刑风险",
-   "overview": "流亡印度的孟加拉前总理哈西娜计划无视死刑判决与政府反对回国，引发国内支持者集会、道路封锁及冲突，当局已严阵以待并警告其入境即捕。",
+   "short": "哈西娜计划回国",
+   "key": "哈西娜无视风险计划回国引发动荡",
+   "overview": "流亡印度的孟加拉国前总理哈西娜计划无视死刑判决与政府反对回国，引发国内支持者集会、暴力冲突及印孟两国外交争执。",
    "minorText": [],
    "links": [
     {
      "from": "57dbc409-1",
      "to": "57dbc409-2",
-     "t": "哈西娜计划从印度回国引发了印孟局势关注及国内的对立示威。"
+     "t": "哈西娜计划回国直接引发了孟加拉国多地的道路封锁、暴力冲突及当局的逮捕警告。"
     },
     {
      "from": "57dbc409-2",
      "to": "57dbc409-1",
-     "t": "孟加拉国当局针对哈西娜的回国计划收紧安保并警告其入境将被捕。"
+     "t": "孟加拉国当局针对哈西娜的回国计划加强安保，并警告其回国将面临逮捕和死刑判决。"
     }
    ],
    "img": {
@@ -539,14 +614,17 @@
    "heat": {
     "score": 4,
     "sources": 8,
-    "stories": 18,
-    "gdelt": null,
+    "stories": 24,
+    "gdelt": {
+     "ratio": 0.5,
+     "share": 0.2272
+    },
     "wiki": {
      "title": "Sheikh Hasina",
      "views": 76690,
      "ratio": 12.8
     },
-    "at": "2026-12-29T16:40:27.764Z"
+    "at": "2026-12-29T22:47:35.579Z"
    }
   },
   {
@@ -555,37 +633,32 @@
    "lines": [
     {
      "id": "0f4497c9-1",
-     "t": "霍尔木兹海峡附近船只遭袭",
+     "t": "地缘冲突引发能源供应担忧",
      "ids": [
       "33c4b2f8b3a0",
       "703d2d83c961",
-      "cfd28c51a151"
+      "cfd28c51a151",
+      "11f1f5022f5a"
      ],
      "w": {
-      "short": "霍尔木兹海峡船只遭袭",
-      "key": "霍尔木兹海峡多艘船只遭袭",
-      "title": "霍尔木兹海峡多艘油轮与天然气船遭袭引发航运与原油供应担忧",
-      "summary": "霍尔木兹海峡附近海域近日发生多起船只遭袭事件，包括油轮与卡塔尔液化天然气运输船在通过该海峡时被不明物体或弹丸击中。事件引发国际社会对原油供应中断的忧虑，并推高了国际原油价格。部分受损船只仍能自行航行，相关方面正对航运安全及潜在环境影响展开评估。",
+      "short": "霍尔木兹海峡油轮遭袭",
+      "key": "霍尔木兹海峡油轮遭袭引发能源供应担忧",
+      "title": "霍尔木兹海峡油轮遭袭：地缘冲突引发能源供应担忧",
+      "summary": "霍尔木兹海峡近期发生多起油轮及天然气运输船遭袭事件，引发市场对全球能源供应中断的担忧。虽然部分船只在袭击中受损并有船员受伤，但也有船只报告无人员伤亡。地缘政治紧张局势升温，促使各方密切关注航运安全及后续影响。",
       "common": [
        {
-        "t": "霍尔木兹海峡及周边海域发生船只遭到袭击的事件。",
+        "t": "霍尔木兹海峡发生油轮或船只遭袭事件。",
         "src": [
+         "Reuters",
          "NST Online",
          "Al Jazeera",
          "Free Malaysia Today"
         ]
        },
        {
-        "t": "受袭船只在航行通过霍尔木兹海峡期间遭到袭击。",
+        "t": "袭击事件引发市场对原油或能源供应的担忧。",
         "src": [
-         "NST Online",
-         "Al Jazeera",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "事件引发了各方对原油供应中断及航运安全风险升温的担忧与关注。",
-        "src": [
+         "Reuters",
          "NST Online",
          "Free Malaysia Today"
         ]
@@ -593,64 +666,85 @@
       ],
       "single": [
        {
-        "t": "卡塔尔天然气运输船Bu Samra遭多个不明物体击中，船员无人受伤，这是本月涉及卡塔尔天然气运输船的第四起同类事件。",
+        "t": "卡塔尔天然气运输船布萨姆拉号在霍尔木兹海峡遭多个不明物体袭击，船员无伤亡。",
         "src": "Al Jazeera"
        },
        {
-        "t": "阿曼附近有两艘油轮遭不明弹丸袭击，其中一艘有一名船员受伤但能依靠自身动力航行，另一艘船员安全且无环境影响。",
+        "t": "英国海上贸易行动署指出两艘油轮在阿曼附近遭不明弹丸袭击，其中一艘有船员受伤。",
         "src": "Free Malaysia Today"
-       },
-       {
-        "t": "霍尔木兹海峡油轮遇袭事件加剧了原油供应担忧，导致国际油价近期走高。",
-        "src": "NST Online"
        }
       ],
-      "views": [],
-      "unknown": "发动袭击的具体责任方以及袭击所使用的不明物体性质尚未完全查明。",
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Reuters"
+        ],
+        "t": "油价在袭击后整体保持稳定，但风险仍在。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "NST Online"
+        ],
+        "t": "袭击导致市场对供应中断的担忧加剧，推动国际油价走高。"
+       }
+      ],
+      "unknown": "目前袭击事件中具体的主使者和后续航运安全的走向尚不完全确定。",
       "impact": {
-       "my": "国际油价上涨可能加重马来西亚的燃油补贴负担或导致本地通胀压力上升。",
-       "sea": "本区域高度依赖中东能源进口，航道受阻或运费上涨将波及东南亚能源供应成本。",
-       "world": "作为承载全球近五分之一原油供应的关键水道，袭击事件加剧国际油价波动与全球供应链风险。"
+       "my": "能源价格波动可能通过输入性通胀对马来西亚经济造成间接影响。",
+       "sea": "东南亚国家可能面临区域能源运输成本上升及供应链的不确定性。",
+       "world": "霍尔木兹海峡作为全球关键能源咽喉受阻，加剧了全球能源供应与地缘政治担忧。"
       },
       "people": [],
-      "photo": "oil tanker Strait of Hormuz",
+      "photo": "oil tanker in strait",
       "per": [
+       {
+        "id": "11f1f5022f5a",
+        "t": "油价保持稳定，但霍尔木兹海峡油轮遭袭重燃供应担忧",
+        "says": "尽管目前油价整体保持稳定，但霍尔木兹海峡油轮再度遭遇袭击，令市场对原油供应链的安全忧虑重燃。",
+        "same": [
+         "油轮遭袭",
+         "供应担忧"
+        ],
+        "view": "看法 A"
+       },
        {
         "id": "33c4b2f8b3a0",
         "t": "霍尔木兹海峡油轮受袭，油价上涨",
-        "says": "霍尔木兹海峡油轮遇袭加剧市场对原油供应中断的忧虑，导致国际油价走高，多国正密切关注该区域航运安全风险。",
+        "says": "由于霍尔木兹海峡附近发生油轮袭击事件，市场对原油供应中断的担忧加剧，导致国际油价近期走高。",
         "same": [
-         "海峡船只遇袭",
-         "原油供应担忧"
+         "油轮遭袭",
+         "供应担忧"
         ],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "703d2d83c961",
         "t": "卡塔尔天然气运输船在霍尔木兹海峡遭袭",
-        "says": "卡塔尔液化天然气船Bu Samra在霍尔木兹海峡遭多个不明物体击中但无人受伤，这是本月第四起涉及卡塔尔天然气船的事件，此前卡塔尔曾就袭击向联合国抗议。",
+        "says": "一艘卡塔尔液化天然气运输船在霍尔木兹海峡遭多个不明物体袭击，公司称船员未受伤并正评估潜在影响。",
         "same": [
-         "海峡船只遇袭",
-         "穿行海峡遭袭"
+         "霍尔木兹海峡",
+         "船只遭袭"
         ],
         "view": null
        },
        {
         "id": "cfd28c51a151",
         "t": "两艘油轮在霍尔木兹海峡附近遭不明弹丸袭击",
-        "says": "英国海事贸易行动办公室证实两艘油轮在阿曼附近的霍尔木兹海峡水域遭不明弹丸击中，其中一艘有一人受伤，两船均无重大环境影响报告。",
+        "says": "英国海上贸易行动署表示，两艘油轮周一在阿曼附近的霍尔木兹海峡遭不明弹丸袭击，造成一人受伤。",
         "same": [
-         "海峡船只遇袭",
-         "原油供应关切"
+         "油轮遭袭",
+         "霍尔木兹海峡"
         ],
         "view": null
        }
       ]
      },
-     "loose": false,
-     "sig": "777c1789",
+     "loose": true,
+     "sig": "2cd72d8a",
      "v": 2,
-     "at": "2026-12-29T16:36:31.419Z",
+     "at": "2026-12-29T22:46:06.760Z",
      "img": {
       "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630",
       "credit": "Al Jazeera",
@@ -659,7 +753,8 @@
     }
    ],
    "minor": [
-    "b487c151608a"
+    "b487c151608a",
+    "ee37db5c803e"
    ],
    "stories": {
     "33c4b2f8b3a0": {
@@ -720,19 +815,41 @@
       "credit": "Bangkok Post",
       "kind": "A"
      }
+    },
+    "ee37db5c803e": {
+     "id": "ee37db5c803e",
+     "title": "South Korean parliament approves expanded naval mission near Hormuz",
+     "zh": "韩国国会批准扩大海峡附近海军任务",
+     "short": "韩国扩大海峡海军任务",
+     "url": "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T07:03:00.000Z"
+    },
+    "11f1f5022f5a": {
+     "id": "11f1f5022f5a",
+     "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+     "zh": "油价保持稳定，但霍尔木兹海峡油轮遭袭重燃供应担忧",
+     "short": "霍尔木兹海峡油轮遇袭",
+     "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-29T13:54:37.000Z",
+     "sum": "尽管目前油价整体保持稳定，但霍尔木兹海峡油轮再度遭遇袭击，令市场对原油供应链的安全忧虑重燃。中东航运咽喉的动荡历来是触发能源价格波动的潜在风险源。投资者正密切关注后续航运安全及产油国动向。"
     }
    },
-   "name": "霍尔木兹海峡油轮与船只遭袭",
-   "en": "Strait of Hormuz tanker attack oil",
+   "name": "霍尔木兹海峡油轮遭袭",
+   "en": "Strait Hormuz tanker attack",
    "wiki": "Strait of Hormuz",
    "cat": "world",
-   "last": "2026-12-29T08:07:24.975Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
    "short": "霍尔木兹海峡油轮遭袭",
-   "key": "海峡多艘油轮遭袭推高油价",
-   "overview": "霍尔木兹海峡近期发生多起油轮与天然气船遭袭事件，引发国际社会对原油供应中断的忧虑并推高国际油价，多国正密切评估航运安全风险。",
+   "key": "油轮海峡遭袭引发能源供应链担忧",
+   "overview": "霍尔木兹海峡近期发生多起油轮及天然气运输船遭袭事件，导致国际油价走高，市场对全球能源供应中断的担忧显著升温。",
    "minorText": [
-    "危机驱动能源转型，油价飙升冲击经济"
+    "危机驱动能源转型，油价飙升冲击经济",
+    "韩国国会批准扩大海峡附近海军任务"
    ],
    "links": [],
    "img": {
@@ -742,216 +859,15 @@
    },
    "heat": {
     "score": 2,
-    "sources": 4,
-    "stories": 4,
+    "sources": 6,
+    "stories": 6,
     "gdelt": null,
     "wiki": {
      "title": "Strait of Hormuz",
      "views": 1092,
      "ratio": 1.3
     },
-    "at": "2026-12-29T16:40:44.230Z"
-   }
-  },
-  {
-   "id": "f9d45cf6",
-   "first": "2026-12-29T08:07:24.975Z",
-   "lines": [
-    {
-     "id": "f9d45cf6-1",
-     "t": "苏丹宣布埃塞俄比亚为侵略国",
-     "ids": [
-      "ee6e8e564679",
-      "e575fa754afd",
-      "43e8a47252d6",
-      "33c7c6815726"
-     ],
-     "w": {
-      "short": "苏丹指责埃国侵略",
-      "key": "苏丹宣布埃塞俄比亚为侵略国",
-      "title": "苏丹指责埃塞俄比亚跨境侵略 宣布其为侵略国引发冲突忧虑",
-      "summary": "苏丹官方宣布埃塞俄比亚为侵略国，指责其允许快速支援部队发动跨境袭击。埃塞俄比亚对此予以否认，并承诺防止领土被用作攻击。冲突已导致大批平民逃离，引发外界对战事扩大的担忧。",
-      "common": [
-       {
-        "t": "苏丹宣布埃塞俄比亚为侵略国并指责其跨境袭击。",
-        "src": [
-         "Free Malaysia Today",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "埃塞俄比亚否认相关指控并称未涉及袭击。",
-        "src": [
-         "Free Malaysia Today",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "边境冲突已导致数千名平民逃离家园并引发避难潮。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "苏丹安全与国防委员会表示拥有充足证据证明埃塞俄比亚的侵略行为。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Al Jazeera"
-        ],
-        "t": "埃塞俄比亚坚称快速支援部队并未从其领土发动袭击。"
-       }
-      ],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "引发国际社会对苏丹战事可能开辟新战线及地区稳定的担忧。"
-      },
-      "people": [
-       "Abdel Fattah al-Burhan",
-       "Hassan Daoud Kabroun"
-      ],
-      "photo": "border clash",
-      "per": [
-       {
-        "id": "ee6e8e564679",
-        "t": "苏丹指责埃塞俄比亚支持快速支援部队跨境袭击",
-        "says": "苏丹指责埃塞俄比亚支持快速支援部队进行跨境袭击。",
-        "same": [
-         "跨境袭击"
-        ],
-        "view": null
-       },
-       {
-        "id": "e575fa754afd",
-        "t": "苏丹宣布埃塞俄比亚为侵略国 边境冲突致千人逃离",
-        "says": "苏丹宣布埃塞俄比亚为侵略国，指责其允许跨境袭击，导致边境冲突与平民逃离。",
-        "same": [
-         "侵略国",
-         "跨境袭击"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "43e8a47252d6",
-        "t": "苏丹因越境攻击事件宣布埃塞俄比亚为侵略国",
-        "says": "苏丹因越境攻击事件正式宣布埃塞俄比亚为侵略国。",
-        "same": [
-         "侵略国",
-         "越境攻击"
-        ],
-        "view": null
-       },
-       {
-        "id": "33c7c6815726",
-        "t": "埃塞俄比亚坚称快速支援部队未从其领土发动袭击",
-        "says": "埃塞俄比亚坚决否认快速支援部队从其领土发动袭击。",
-        "same": [
-         "否认袭击"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "05c2fa90",
-     "v": 2,
-     "at": "2026-12-29T16:34:15.254Z",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [
-    "d7905dab8740"
-   ],
-   "stories": {
-    "ee6e8e564679": {
-     "id": "ee6e8e564679",
-     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-     "zh": "苏丹指责埃塞俄比亚支持快速支援部队跨境袭击",
-     "short": "苏丹埃塞爆发跨境冲突",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-29T00:38:49.000Z"
-    },
-    "e575fa754afd": {
-     "id": "e575fa754afd",
-     "title": "Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting",
-     "zh": "苏丹宣布埃塞俄比亚为侵略国 边境冲突致千人逃离",
-     "short": "苏丹指责埃塞侵略",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-27T21:34:47.000Z"
-    },
-    "43e8a47252d6": {
-     "id": "43e8a47252d6",
-     "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-     "zh": "苏丹因越境攻击事件宣布埃塞俄比亚为侵略国",
-     "short": "苏丹指控埃塞俄比亚",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-27T19:27:35.000Z"
-    },
-    "33c7c6815726": {
-     "id": "33c7c6815726",
-     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-     "zh": "埃塞俄比亚坚称快速支援部队未从其领土发动袭击",
-     "short": "埃塞俄比亚否认越境袭击",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-27T18:04:36.000Z"
-    },
-    "d7905dab8740": {
-     "id": "d7905dab8740",
-     "title": "Nearly 5,000 Flee Sudanese Town On Ethiopian Border In 1 Day: UN",
-     "zh": "联合国：一天内近五千人逃离苏丹埃塞俄比亚边境城镇",
-     "short": "近五千苏丹人逃离边境",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BRkF4RmllQ0U0UWNYUTJHbVhfM0taaVJYbDJVdzVGYkpFMGtDdDRFR2t0NXZsYUpfaTEtZkhxTWpyOE1GZUducnlyWFBHem1JVmUtTGlQMFNfRFpzc1EwaEFR?oc=5",
-     "source": "Bernama",
-     "cat": "world",
-     "published": "2026-12-27T12:29:53.000Z"
-    }
-   },
-   "name": "苏丹指责埃塞俄比亚跨境侵略",
-   "en": "Sudan Ethiopia border conflict",
-   "wiki": "Sudan–Ethiopia border disputes",
-   "cat": "world",
-   "last": "2026-12-29T08:07:24.975Z",
-   "hidden": false,
-   "short": "苏丹指责埃塞侵略",
-   "key": "苏丹宣布埃塞为侵略国",
-   "overview": "苏丹正式宣布埃塞俄比亚为侵略国，指责其允许快速支援部队发动跨境袭击，埃塞对此否认，边境冲突导致大批平民逃离。",
-   "minorText": [
-    "联合国统计显示一天内近五千人逃离苏丹埃塞俄比亚边境城镇。"
-   ],
-   "links": [],
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gebel_Barkal_and_the_Sites_of_the_Napatan_Region-114694.jpg/960px-Gebel_Barkal_and_the_Sites_of_the_Napatan_Region-114694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Ron Van Oers · Wikimedia Commons · CC BY-SA 3.0 igo",
-    "kind": "B"
-   },
-   "heat": {
-    "score": 2,
-    "sources": 4,
-    "stories": 5,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-29T16:41:00.713Z"
+    "at": "2026-12-29T22:48:11.575Z"
    }
   },
   {
@@ -2741,19 +2657,24 @@
     },
     {
      "id": "6fb186ae-17",
-     "t": "安华撤除扎希副相职并改组",
+     "t": "内阁职位调整与去留风波",
      "ids": [
       "79e31d23b34c",
-      "27eaba3802fb"
+      "27eaba3802fb",
+      "1e12ddb9b5b2",
+      "d8b9b732c499",
+      "adf9e9e07341",
+      "40032656b751",
+      "0f4e36231528"
      ],
      "w": {
-      "short": "安华改组内阁撤扎希",
-      "key": "大马内阁大改组，安华撤除扎希副揆职务。",
-      "title": "安华撤除阿末扎希副相职并改组内阁，强化砂沙阵营地位",
-      "summary": "马来西亚首相安华宣布解除巫统主席阿末扎希的副首相职务并进行内阁改组。此次人事变动在国阵撤回对政府支持的背景下发生，分析认为这巩固了婆罗洲阵营的政治地位，并降低了政府对巫统的依赖。",
+      "short": "首相调整内阁人事",
+      "key": "首相安华进行内阁改组，调整部分部长与副部长职位。",
+      "title": "首相安华宣布内阁人事调整，引发政坛关注",
+      "summary": "马来西亚首相安华宣布进行内阁改组，涉及副首相职务及多个部门职位的调整。此次人事变动引发政坛关注，并被分析认为有助于巩固政府的基础及东马阵营的地位。",
       "common": [
        {
-        "t": "马来西亚首相安华宣布内阁改组及相关人事变动。",
+        "t": "首相安华宣布了内阁职位调整。",
         "src": [
          "Reuters",
          "Free Malaysia Today"
@@ -2762,14 +2683,18 @@
       ],
       "single": [
        {
-        "t": "分析认为内阁改组降低了安华对巫统支持的依赖。",
+        "t": "分析认为此次内阁改组巩固了首相安华与婆罗洲阵营的关系并降低对巫统的依赖。",
         "src": "Free Malaysia Today"
+       },
+       {
+        "t": "拉菲兹公布了马来西亚马六甲技术大学学术人员的联署请愿书以回应革职风波。",
+        "src": "Malaysiakini"
        }
       ],
       "views": [],
-      "unknown": null,
+      "unknown": "目前对于内阁改组带来的全面政治连锁反应尚无定论。",
       "impact": {
-       "my": "内阁改组减少了政府对巫统的依赖，并提升了砂沙阵营在联邦政府中的政治分量。",
+       "my": "内阁改组可能对国内政治稳定及执政联盟格局产生深远影响。",
        "sea": null,
        "world": null
       },
@@ -2782,31 +2707,50 @@
        {
         "id": "79e31d23b34c",
         "t": "安华撤除阿末扎希副首相职并另委新职",
-        "says": "马来西亚首相安华宣布解除阿末扎希的副首相职务，并为其安排新职位。",
+        "says": "马来西亚首相安华宣布解除阿末扎希的副首相职务并安排新职位，引起政坛高度关注。",
         "same": [
-         "安华宣布内阁改组"
+         "内阁人事变动"
         ],
         "view": null
        },
        {
         "id": "27eaba3802fb",
         "t": "内阁改组巩固首相安华与婆罗洲阵营",
-        "says": "在国阵撤回支持后，安华通过内阁改组巩固了婆罗洲阵营并减少对巫统的依赖。",
+        "says": "内阁改组巩固了安华与婆罗洲阵营的关系，并减少了政府对巫统支持的依赖。",
         "same": [
-         "内阁改组"
+         "巩固政府基础"
         ],
         "view": "看法 A"
+       },
+       {
+        "id": "1e12ddb9b5b2",
+        "t": "拉菲兹回应革职风波称多数学者联署",
+        "says": "拉菲兹公开联署请愿书以回应有关革职风波的质疑。",
+        "same": [],
+        "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "7d1fe27a",
+     "sig": "ff24fa64",
      "v": 2,
-     "at": "2026-12-29T16:38:30.612Z",
+     "at": "2026-12-29T22:44:21.179Z",
      "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/40586773-037d-4c6f-8f8e-83cc0fc06755-zahid-hamidi-anwar-ibrahim-n-fadillah-yusof-bernama-291226.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Cabinet Public Relations Office of the C · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Anwar Ibrahim"
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Dr_Ahmad_Zahid_Hamidi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "US Embassy KL · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Ahmad Zahid Hamidi"
+       }
+      ]
      }
     },
     {
@@ -2815,10 +2759,7 @@
      "ids": [
       "fb2aa8f75e56",
       "1266fd280499",
-      "1e12ddb9b5b2",
-      "fb62f9b42e89",
-      "d8b9b732c499",
-      "adf9e9e07341"
+      "fb62f9b42e89"
      ],
      "w": {
       "short": "内阁改组王室谕令争议",
@@ -2930,6 +2871,14 @@
       "credit": "Malaysiakini",
       "kind": "A"
      }
+    },
+    {
+     "id": "6fb186ae-19",
+     "t": "王室斡旋御令与巫统内斗",
+     "ids": [
+      "968028061567",
+      "26ae11056bdb"
+     ]
     }
    ],
    "minor": [
@@ -2938,7 +2887,9 @@
     "1026140f8abe",
     "aff6fbdb2afd",
     "90f8d9792280",
-    "01b52651c5db"
+    "01b52651c5db",
+    "83668ecbc0d1",
+    "b2d22565bf9f"
    ],
    "stories": {
     "1a1c85384d28": {
@@ -4123,13 +4074,74 @@
      "source": "Free Malaysia Today",
      "cat": "malaysia",
      "published": "2026-12-28T04:17:00.000Z"
+    },
+    "40032656b751": {
+     "id": "40032656b751",
+     "title": "Wisma Putra gains a gem, says Yeoh in farewell to deputy",
+     "zh": "杨巧双：外交部迎来一块瑰宝",
+     "short": "杨巧双赞副手获调任",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/wisma-putra-gains-a-gem-says-yeoh-in-farewell-to-deputy",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T14:53:00.000Z"
+    },
+    "0f4e36231528": {
+     "id": "0f4e36231528",
+     "title": "Push for federal UEC recognition, new minister from GPS urged",
+     "zh": "砂行动党促请新部长卢卡尼斯推动联邦承认统考文凭",
+     "short": "促砂新部长争取承认统考",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/push-for-federal-uec-recognition-new-minister-from-gps-urged",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T15:20:00.000Z"
+    },
+    "968028061567": {
+     "id": "968028061567",
+     "title": "The King’s Gambit: Advantage Anwar after Agong mediates battle with UMNO",
+     "zh": "安华在王室斡旋巫统内斗后占据优势",
+     "short": "安华稳固政治优势",
+     "url": "https://www.straitstimes.com/asia/se-asia/the-kings-gambit-advantage-anwar-after-agong-mediates-battle-with-umno",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2026-12-29T21:00:00.000Z",
+     "sum": "经过长达一周的政治对峙，在最高元首斡旋下，首相安华成功巩固政治地位并削弱了竞争对手扎希的势力。安华目前继续掌控大马未来的大选时机与政治主导权。"
+    },
+    "26ae11056bdb": {
+     "id": "26ae11056bdb",
+     "title": "Kemelut politik uji Perlembagaan Persekutuan, kata Badan Peguam",
+     "zh": "律师公会称政治纷争考验联邦宪法，未预料联合政府不稳定",
+     "short": "律师公会谈政治纷争",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/kemelut-politik-menguji-perlembagaan-persekutuan-kata-majlis-peguam",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T13:37:00.000Z"
+    },
+    "83668ecbc0d1": {
+     "id": "83668ecbc0d1",
+     "title": "Bersatu man doubts returning Umno ministers will go all out for govt",
+     "zh": "土团党领袖质疑回归的巫统部长会否全力支持政府",
+     "short": "土团党质疑巫统立场",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/bersatu-man-doubts-returning-umno-ministers-will-go-all-out-for-govt",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-29T14:03:00.000Z"
+    },
+    "b2d22565bf9f": {
+     "id": "b2d22565bf9f",
+     "title": "Pendirian Arthur berisiko jejas perpaduan BN Sabah, kata penganalisis",
+     "zh": "分析：阿瑟立场恐危及沙巴国阵团结与内部隐忧",
+     "short": "分析指沙国阵存隐忧",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/pendirian-arthur-berisiko-jejas-perpaduan-bn-sabah-kata-penganalisis",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-28T23:16:00.000Z"
     }
    },
-   "name": "马来西亚内阁改组与政局",
+   "name": "马来西亚内阁改组政局",
    "en": "Malaysia cabinet reshuffle Anwar",
    "wiki": "Politics of Malaysia",
    "cat": "malaysia",
-   "last": "2026-12-29T08:07:24.974Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
    "short": "大马政坛巨变与内阁改组",
    "key": "安华撤扎希副相职，国阵退府再回心",
@@ -4162,14 +4174,17 @@
    "heat": {
     "score": 5,
     "sources": 18,
-    "stories": 107,
-    "gdelt": null,
+    "stories": 113,
+    "gdelt": {
+     "ratio": 1.3,
+     "share": 0.0062
+    },
     "wiki": {
      "title": "Politics of Malaysia",
      "views": 70,
      "ratio": 0.5
     },
-    "at": "2026-12-29T16:41:17.226Z"
+    "at": "2026-12-29T22:49:43.086Z"
    }
   },
   {
@@ -5184,7 +5199,7 @@
     },
     {
      "id": "727f8669-10",
-     "t": "特朗普拒签晶片管制法案",
+     "t": "特朗普拒签芯片管制法案",
      "ids": [
       "52d483ff3917",
       "58e41a5cc044",
@@ -5358,11 +5373,12 @@
     },
     {
      "id": "727f8669-12",
-     "t": "美中芯片战与台海局势担忧",
+     "t": "特朗普涉台言论引发反弹",
      "ids": [
       "6db87710afcc",
       "ff5dae6cb68d",
-      "ee758efc9fa3"
+      "ee758efc9fa3",
+      "bac021b2e7ad"
      ],
      "w": {
       "short": "特朗普搁置芯片法案",
@@ -6075,13 +6091,29 @@
      "cat": "malaysia",
      "published": "2026-12-28T04:51:58.000Z",
      "sum": "受全球人工智能芯片强劲需求的带动，槟城机场的货物运输量预计在今年底录得超过20%的显著增长。这反映了槟城作为区域半导体枢纽在电子与芯片产业链中的重要地位。相关供应链活动因此迎来显著扩张。"
+    },
+    "bac021b2e7ad": {
+     "id": "bac021b2e7ad",
+     "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+     "zh": "特朗普无视人工智能芯片限制并称台湾属中国，背后意图何在？",
+     "short": "特朗普谈芯片与台湾",
+     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "china",
+     "published": "2026-12-29T13:49:17.000Z",
+     "sum": "随着新一轮美国芯片限制规则定于1月1日起施行，相关言论引发各方关注。中方已对此发出反制警告，台湾方面亦作出回应。此举凸显了地缘政治与半导体供应链博弈的复杂性。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33a91eeec2-1798547742.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
     }
    },
-   "name": "特朗普搁置AI芯片出口限制",
-   "en": "Trump artificial intelligence chip export",
+   "name": "特朗普搁置AI芯片限制",
+   "en": "Trump chips export controls",
    "wiki": "Export controls on artificial intelligence in the United States",
    "cat": "tech",
-   "last": "2026-12-29T08:07:24.974Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
    "short": "特朗普搁置芯片限制",
    "key": "特朗普不签署但放任芯片法案生效",
@@ -6115,10 +6147,10 @@
    "heat": {
     "score": 5,
     "sources": 23,
-    "stories": 51,
+    "stories": 52,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-29T16:41:33.715Z"
+    "at": "2026-12-29T22:50:19.210Z"
    }
   },
   {
@@ -6127,274 +6159,175 @@
    "lines": [
     {
      "id": "422f34d7-1",
-     "t": "美军空袭哈瓦那造船厂",
+     "t": "美军打击动机与官方辩解",
      "ids": [
       "fcaf2414f444",
       "c416fe130172",
-      "4eb7c70d9487"
+      "4eb7c70d9487",
+      "3001ad267c7b",
+      "2146d6f720e4",
+      "aafe55b71910",
+      "9e969a13ed99",
+      "a3c4e7d8d59c",
+      "6b491bf22423"
      ],
      "w": {
       "short": "美军空袭古巴造船厂",
-      "key": "美军空袭古巴哈瓦那造船厂引发断交与各方反应",
-      "title": "美军空袭古巴哈瓦那造船厂 宣布与美断交并引发各方反应",
-      "summary": "美军对古巴哈瓦那的海军造船厂及军事设施发动了精准打击，引发古巴强烈谴责并宣布与美国断交。美国总统特朗普称此举旨在消除无人机威胁，而古巴则否认拥有进攻性武器。事件发生后，国际社会与各方专家对古巴的军事抵抗能力及未来局势展开了不同评估。",
+      "key": "美军空袭古巴哈瓦那引发断交与各方反应",
+      "title": "美军空袭古巴哈瓦那海军造船厂并引发古巴宣布断交",
+      "summary": "美国对古巴哈瓦那的海军造船厂及军事设施发动了精确空袭，总统特朗普称此举旨在消除对美国本土构成威胁的无人机等武器。古巴随後宣布与美国断交，并强烈谴责美方侵犯主权。国际社会与各方专家对美军的动机及后续局势走向看法不一。",
       "common": [
        {
-        "t": "美军对古巴哈瓦那的海军造船厂等军事目标实施了空袭。",
+        "t": "美军对古巴哈瓦那的海军造船厂及军事设施发动了空袭。",
         "src": [
          "VnExpress",
          "BBC 中文",
+         "Al Jazeera",
+         "DW",
+         "France 24"
+        ]
+       },
+       {
+        "t": "古巴在遭到美军空袭後宣布与美国断交。",
+        "src": [
+         "VnExpress",
          "Al Jazeera"
         ]
        },
        {
-        "t": "古巴随后宣布与美国断绝外交关系。",
+        "t": "古巴官方否认其拥有或发展能攻击美国本土的进攻性武器。",
         "src": [
          "VnExpress",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "美国总统特朗普表示，此次空袭旨在消除古巴境内威胁美国安全的无人机项目。",
-        "src": [
-         "VnExpress",
-         "BBC 中文",
          "Al Jazeera"
         ]
        }
       ],
       "single": [
        {
-        "t": "古巴外交部长布鲁諾·罗德里格斯呼吁联合国安理会召开紧急会议，并称袭击造成一人受伤。",
+        "t": "古巴外交部长布鲁諾·羅德里格斯呼吁就此次袭击召开联合国安理会紧急会议。",
         "src": "VnExpress"
        },
        {
-        "t": "古巴总统米格尔·迪亚斯—卡内尔在社交平台上淡化空袭影响，称其为“有限的”，并敦促民众照常生活。",
-        "src": "VnExpress"
-       },
-       {
-        "t": "美国国务卿马可·卢比奧表示，古巴的变革过程需要时间与耐心，但该过程必须开始。",
-        "src": "Al Jazeera"
+        "t": "伊朗和俄罗斯公开谴责了美军对古巴的打击行动。",
+        "src": "BBC 中文"
        }
       ],
       "views": [
        {
         "label": "看法 A",
         "src": [
-         "BBC 中文"
+         "VnExpress",
+         "BBC 中文",
+         "Al Jazeera",
+         "France 24"
         ],
-        "t": "古巴军队自苏联解体以来战力大幅衰退，技术陈旧且士气低落，若尝试报复美国民用基础设施恐难以造成重大破坏。"
+        "t": "美国官方认为空袭是为了消除古巴境内对美国国家安全构成直接威胁的无人机及导弹项目。"
        },
        {
         "label": "看法 B",
         "src": [
-         "BBC 中文"
+         "DW"
         ],
-        "t": "古巴将依靠游击式抵抗传统及全民战争战略，动员整个社会应对入侵与攻击。"
+        "t": "有政治学者认为，美军有限的军事打击旨在延续经济施压策略，企图以此动摇古巴政权或挑起民众起义。"
+       },
+       {
+        "label": "看法 C",
+        "src": [
+         "DW"
+        ],
+        "t": "有历史学家及古巴专家认为，华盛顿的主主要目的是迫使古巴领导层走上谈判桌，以换取政治改革与经济开放。"
        }
       ],
-      "unknown": "目前尚不清楚古巴未来是否会针对此次军事打击采取实质性的报复行动。",
+      "unknown": "目前尚不清楚古巴未来是否会对美国采取实质性的报复行动。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美军空袭古巴加剧了加勒比海地区的紧张地缘政治局势，并引发国际社会对美古断交及后续冲突的关注。"
+       "world": "美古关系急剧恶化并引发地缘政治紧张，牵动国际社会对区域稳定的关注。"
       },
       "people": [
        "Donald Trump",
-       "Bruno Rodriguez"
+       "Marco Rubio"
       ],
       "photo": "naval shipyard",
       "per": [
        {
         "id": "fcaf2414f444",
         "t": "美国空袭哈瓦那海军造船厂后，古巴宣布与美断交",
-        "says": "美军空袭哈瓦那海军造船厂后，古巴宣布与美国断交并要求召开联合国安理会紧急会议。古巴外长否认美方关于无人机威胁的说法，并强调岛上有权自卫。",
+        "says": "美军空袭古巴海军造船厂引发广泛谴责，古巴宣布与美断交并否认拥有攻击性武器。",
         "same": [
-         "造船厂",
-         "断交",
-         "无人机"
+         "空袭造船厂",
+         "宣布断交",
+         "否认威胁"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "c416fe130172",
         "t": "美国对古巴策动精准打击后将发生什么？",
-        "says": "特朗普称对古巴实施了精确定理并摧毁军事设施，若古巴报复将严厉回击。专家对古巴军队战力及全民战争抵抗能力持有不同看法。",
+        "says": "特朗普称精准打击清除了古巴的进攻性武器，官员指目标为危险无人机项目。",
         "same": [
-         "精准打击",
-         "造船厂",
-         "无人机"
+         "精确打击",
+         "无人机项目"
         ],
         "view": "看法 A"
        },
        {
         "id": "4eb7c70d9487",
         "t": "特朗普为何此时对古巴发动打击？",
-        "says": "美国对古巴哈瓦那军事目标发动打击以消除无人机威胁，古巴随之切断外交关系并指责美国违反国际法。特朗普暗示军事行动可能并未结束。",
+        "says": "美国针对古巴发动打击以消除无人机威胁，古巴随後切断外交关系并指责其违反国际法。",
         "same": [
-         "军事目标",
-         "断交",
-         "无人机"
+         "消除威胁",
+         "宣布断交"
         ],
+        "view": "看法 A"
+       },
+       {
+        "id": "3001ad267c7b",
+        "t": "美国袭击古巴意欲何为？",
+        "says": "分析认为美军袭击意在推翻政权、迫使古巴谈判或进行政治与经济改革。",
+        "same": [
+         "政权更迭",
+         "军事袭击"
+        ],
+        "view": "看法 C"
+       },
+       {
+        "id": "2146d6f720e4",
+        "t": "France 24: 美国空袭古巴引发局势升级",
+        "says": "美国突袭古巴造船厂旨在摧毁导弹和无人机威胁，引发国际社会严重关切与呼吁克制。",
+        "same": [
+         "空袭造船厂",
+         "局势升级"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "aafe55b71910",
+        "t": "特朗普发表讲话阐述对古巴军事打击五大要点",
+        "says": "阐述打击古巴的相关要点。",
+        "same": [],
         "view": null
+       },
+       {
+        "id": "9e969a13ed99",
+        "t": "是什么驱使着美对古巴打击的幕后推手马可·卢比奥？",
+        "says": "探讨马可·卢比奥在对古巴打击中的推手作用。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "a3c4e7d8d59c",
+        "t": "专家析特朗普称古巴无人机武器构威胁",
+        "says": "专家分析特朗普关于无人机威胁的言论。",
+        "same": [],
+        "view": "看法 A"
        }
       ]
      },
      "loose": false,
-     "sig": "1502011c",
+     "sig": "b94052c4",
      "v": 2,
-     "at": "2026-12-29T16:37:47.480Z",
-     "img": {
-      "src": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=680&h=0&q=100&dpr=1&fit=crop&s=YeaTrpRPrcXl-iZZzVBHrQ",
-      "credit": "VnExpress",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "422f34d7-2",
-     "t": "美国国内政治与国会警告",
-     "ids": [
-      "8655dfdef56d",
-      "f710f0791787",
-      "f00a4255d3f4",
-      "663d7c884117",
-      "811616964591",
-      "6b491bf22423",
-      "49a160175a75",
-      "895e4dd86951",
-      "c40af2b43fc9",
-      "b5d7bd5da952",
-      "df507d740713",
-      "a3c4e7d8d59c"
-     ],
-     "w": {
-      "short": "美军空袭古巴与各方反应",
-      "key": "美国军事打击古巴引发国际社会强烈反响与各方不同立场。",
-      "title": "美军空袭古巴引发国际关注：各方反应与美国内警告",
-      "summary": "美国对古巴军事设施发动空袭，引发古巴民众游行抗议，并受到中国、澳大利亚等国的批评与关注。同时，美国国内国会及议员对采取进一步军事行动发出警告，局势持续紧张。",
-      "common": [
-       {
-        "t": "美军对古巴实施了军事打击",
-        "src": [
-         "The Straits Times",
-         "Free Malaysia Today",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "中国公开谴责美国对古巴的军事打击，但表示中美双边沟通与整体关系保持稳定。",
-        "src": "Reuters"
-       },
-       {
-        "t": "澳大利亚总理表示澳方不支持美方打击，并敦促华盛顿与哈瓦那通过外交途径解决。",
-        "src": "The Straits Times"
-       },
-       {
-        "t": "数千名古巴人在哈瓦那美国大使馆外游行反对袭击，总统呼吁民众保持冷静并准备战斗。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "美国总统唐纳德·特朗普称空袭彻底摧毁了针对美国的无人机及武器。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "古巴方面斥责特朗普的理由是攻击该岛国的诽谤性借口。"
-       }
-      ],
-      "unknown": "目前尚不清楚未来美军是否会进一步扩大对古巴的军事行动或引发全面冲突。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美古紧张局势升级引发国际社会对区域稳定与地缘冲突的广泛关注。"
-      },
-      "people": [
-       "Donald Trump",
-       "Anthony Albanese",
-       "Miguel Diaz-Canel"
-      ],
-      "photo": "US warship near Cuba",
-      "per": [
-       {
-        "id": "c40af2b43fc9",
-        "t": "中国谴责美国空袭古巴但称对美关系稳定",
-        "says": "中国公开谴责美对古军事打击并呼吁维护主权，同时称中美关系保持稳定。",
-        "same": [
-         "美国军事打击古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "8655dfdef56d",
-        "t": "澳大利亚总理：澳方不支持美国对古巴打击",
-        "says": "澳方表示不支持美方军事升级，敦促通过外交对话解决问题。",
-        "same": [
-         "美国军事打击古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "f710f0791787",
-        "t": "数千名古巴人在哈瓦那游行反对美国袭击",
-        "says": "古巴民众游行抗议美军空袭军事设施，官方抨击美方借口。",
-        "same": [
-         "美国军事打击古巴"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "f00a4255d3f4",
-        "t": "欧盟敦促各方在古巴问题上缓和局势",
-        "says": "欧盟敦促各方保持克制与缓和局势。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "663d7c884117",
-        "t": "美军战争船只被发现在古巴附近海域",
-        "says": "美军战舰被发现在古巴附近海域活动，加剧了军事介入的担忧。",
-        "same": [
-         "美国军事打击古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "811616964591",
-        "t": "加共体提议在美古关系紧张之际进行斡旋",
-        "says": "加共体提议进行斡旋以缓解美古紧张局势。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "6b491bf22423",
-        "t": "专家称遭美国袭击的古巴无人机“小型且简陋”",
-        "says": "专家对遭到袭击的古巴无人机做出评估。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "49a160175a75",
-        "t": "美国议员警告切勿对古巴采取军事行动",
-        "says": "美国议员就对古巴采取军事行动发出警告。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "02612d78",
-     "v": 2,
-     "at": "2026-12-29T08:07:43.505Z",
+     "at": "2026-12-29T22:43:56.773Z",
      "img": {
       "kind": "B",
       "people": [
@@ -6405,101 +6338,248 @@
         "person": "Donald Trump"
        },
        {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Australian Government · Wikimedia Commons · CC BY 4.0",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Official_portrait_of_Secretary_Marco_Rubio.jpg/960px-Official_portrait_of_Secretary_Marco_Rubio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "U.S. Department of State · Wikimedia Commons · Public domain",
         "kind": "B",
-        "person": "Anthony Albanese"
+        "person": "Marco Rubio"
        }
       ]
      }
     },
     {
-     "id": "422f34d7-3",
-     "t": "全球金融市场与油价震荡",
+     "id": "422f34d7-2",
+     "t": "中英澳越等国政府表态",
      "ids": [
-      "24785be0fe64",
-      "30bb7a3218b7",
-      "92b2cb4cd0f4",
-      "e0ac6ffd6f03",
-      "9e25d791f80b"
+      "8655dfdef56d",
+      "f710f0791787",
+      "f00a4255d3f4",
+      "663d7c884117",
+      "811616964591",
+      "49a160175a75",
+      "895e4dd86951",
+      "c40af2b43fc9",
+      "b5d7bd5da952",
+      "df507d740713",
+      "e54d7d456842",
+      "d31488a8d5f0",
+      "2256ddb5be8d"
      ],
      "w": {
       "short": "美军空袭古巴",
-      "key": "美军空袭古巴首都引发全球金融市场震荡与美元走强。",
-      "title": "美军空袭古巴引发全球市场震荡 美元走强而亚洲股市回暖",
-      "summary": "美国总统唐纳德·特朗普证实美军战机空袭了古巴首都哈瓦那的军事设施，引发投资者对地缘政治紧张局势的关注。古巴谴责该攻击为无端侵略，而全球股市与美元走势随之波动。同时，美国限制对华人工智能芯片出口的法案也加剧了市场审慎情绪。",
+      "key": "美军空袭古巴引发多国关注与表态",
+      "title": "美军空袭古巴引发多国反应与局势紧张",
+      "summary": "美军对古巴发动军事打击，摧毁了部分军事设施和武器，引发数千名古巴人在哈瓦那游行抗议。中国对此予以谴责，澳大利亚总理表示澳方不支持美方打击。同时，美军战舰被发现在古巴附近海域活动，各方密切关注事态发展。",
       "common": [
        {
-        "t": "美军空袭古巴首都军事设施",
+        "t": "美军对古巴发动了军事打击。",
         "src": [
-         "The Economic Times",
-         "Awani International"
+         "Reuters",
+         "Free Malaysia Today"
         ]
        },
        {
-        "t": "美元在事件后走强",
+        "t": "数千名古巴人在哈瓦那游行抗议袭击。",
         "src": [
-         "The Economic Times",
-         "Awani International"
+         "The Straits Times",
+         "Free Malaysia Today"
         ]
        }
       ],
       "single": [
        {
-        "t": "古巴谴责该攻击为违反国际法的无端侵略",
-        "src": "Awani International"
+        "t": "中国公开谴责美国对古巴的打击，但表示中美整体关系保持稳定。",
+        "src": "Reuters"
        },
        {
-        "t": "亚洲股市因古巴暂未报复而走高",
-        "src": "The Economic Times"
-       },
-       {
-        "t": "黄金因美元走强及美联储加息预期而下跌超过1%",
-        "src": "Awani International"
+        "t": "澳大利亚总理表示澳方不支持美国对古巴的打击。",
+        "src": "The Straits Times"
        }
       ],
       "views": [
        {
         "label": "看法 A",
         "src": [
-         "The Economic Times"
+         "Free Malaysia Today"
         ],
-        "t": "市场若仅经历单次空袭与外交破裂，注意力将迅速回归企业财报、通胀与经济增长。"
+        "t": "美国总统唐纳德·特朗普称空袭完全摧毁了意图攻击美国的无人机和其他武器。"
        },
        {
         "label": "看法 B",
         "src": [
-         "Awani International"
+         "Free Malaysia Today"
         ],
-        "t": "有关芯片限制立法被市场视为对中国芯片限制的全面升级及芯片制造商的重大政策瓶颈。"
+        "t": "古巴哈瓦那方面猛烈抨击特朗普的理由是攻击这个共产主义岛国的诽谤性借口。"
        }
       ],
-      "unknown": "目前古巴是否会采取进一步的实质性军事报复尚不确定。",
+      "unknown": "目前尚不清楚未来是否会发生进一步的军事入侵或更大规模的冲突升级。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美军空袭古巴及美国对华芯片出口限制法案导致全球金融市场、外汇与股市出现震荡交投。"
+       "world": "美军对古巴的军事打击加剧了美古紧张关系，并引起国际社会对区域稳定的关注。"
+      },
+      "people": [
+       "Donald Trump",
+       "Miguel Diaz-Canel"
+      ],
+      "photo": "naval shipyard",
+      "per": [
+       {
+        "id": "c40af2b43fc9",
+        "t": "中国谴责美国空袭古巴但称对美关系稳定",
+        "says": "中国公开谴责美国对古巴的军事打击，呼吁维护主权，并称中美双边沟通与整体关系保持稳定。",
+        "same": [
+         "谴责",
+         "美国空袭古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "8655dfdef56d",
+        "t": "澳大利亚总理：澳方不支持美国对古巴打击",
+        "says": "澳大利亚总理表示澳方不支持美国对古巴的打击行动。",
+        "same": [
+         "不支持打击"
+        ],
+        "view": null
+       },
+       {
+        "id": "f710f0791787",
+        "t": "数千名古巴人在哈瓦那游行反对美国袭击",
+        "says": "数千名古巴人在哈瓦那游行抗议美军空袭军事设施，领导人呼吁民众保持冷静并准备战斗。",
+        "same": [
+         "哈瓦那游行",
+         "美国袭击古巴"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "f00a4255d3f4",
+        "t": "欧盟敦促各方在古巴问题上缓和局势",
+        "says": "欧盟敦促各方在古巴问题上缓和局势。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "663d7c884117",
+        "t": "美军战争船只被发现在古巴附近海域",
+        "says": "美军战争船只被发现在古巴附近海域活动，加剧了对潜在军事干预的担忧。",
+        "same": [
+         "古巴附近海域"
+        ],
+        "view": null
+       },
+       {
+        "id": "811616964591",
+        "t": "加共体提议在美古关系紧张之际进行斡旋",
+        "says": "加共体提议在美古关系紧张之际进行斡旋。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "49a160175a75",
+        "t": "美国议员警告切勿对古巴采取军事行动",
+        "says": "美国议员警告切勿对古巴采取军事行动。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "895e4dd86951",
+        "t": "美国议员为何就攻击古巴一事警告特朗普？",
+        "says": "报道了美国议员就攻击古巴一事向特朗普发出警告的原因。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "cd91715a",
+     "v": 2,
+     "at": "2026-12-29T22:43:21.992Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/35bae86c-9edb-4375-9ee0-3783705f4a82-Cuba.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "422f34d7-3",
+     "t": "金融与大宗商品市场反应",
+     "ids": [
+      "24785be0fe64",
+      "30bb7a3218b7",
+      "92b2cb4cd0f4",
+      "e0ac6ffd6f03",
+      "9e25d791f80b",
+      "4bce45b53f9d"
+     ],
+     "w": {
+      "short": "美袭古巴金融市场反应",
+      "key": "美空袭古巴汇市股市震荡",
+      "title": "美军空袭古巴震动金融市场：美元走强股市震荡，古巴暂未报复促亚股回稳",
+      "summary": "美军战机周一凌晨空袭古巴首都哈瓦那军事设施，引发全球金融市场动荡，美元应声上涨。美股与全球主要指数受空袭及芯片法案等因素影响一度承压，但因古巴暂未展开报复行动，市场预期冲突可控，亚洲股市随后止跌回升。",
+      "common": [
+       {
+        "t": "美军战机空袭了古巴首都哈瓦那的军事设施，特朗普称行动旨在摧毁无人机等武器。",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       },
+       {
+        "t": "空袭事件发生后，避险情绪推动美元走强。",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       },
+       {
+        "t": "古巴在遭受袭击后暂未采取报复行动，促使亚洲股市出现回稳上涨。",
+        "src": [
+         "The Economic Times",
+         "Global Banking & Finance Review"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "受空袭事件及地缘紧张影响，邮轮股与航空股承压下跌，其中主要美国邮轮营运商跌幅介于2%至4%。",
+        "src": "The Economic Times"
+       },
+       {
+        "t": "黄金价格下跌超过1%，主要受到美元走强以及美联储加息预期的双重打压。",
+        "src": "Awani International"
+       }
+      ],
+      "views": [],
+      "unknown": "古巴未来是否会采取报复行动以及该事件是否仅局限于单次袭击，目前尚无法确定。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "地缘政治紧张局势推高美元并引发股市短线震荡，大宗商品与跨国旅游相关行业承压。"
       },
       "people": [
        "Donald Trump"
       ],
-      "photo": "fighter jet",
+      "photo": null,
       "per": [
        {
         "id": "24785be0fe64",
         "t": "市场期望古巴紧张局势短暂，亚洲股市走高",
-        "says": "美军空袭古巴首都后古巴暂未报复，亚洲股市走高，而特朗普将让限制中国人工智能芯片获取的法案生效。",
+        "says": "由于古巴暂未进行报复，市场寄望局势受到控制，带动亚洲股市与欧洲股指期货上涨，但邮轮和航空股因地缘风险走跌。",
         "same": [
-         "亚洲股市",
-         "古巴未报复"
+         "古巴未报复",
+         "亚股上涨",
+         "美元走强",
+         "美袭古巴"
         ],
-        "view": "看法 A"
+        "view": null
        },
        {
         "id": "30bb7a3218b7",
         "t": "美袭古巴令美元走强，黄金持稳白银下跌",
-        "says": "美军空袭古巴令美元走强，黄金持稳白银下跌。",
+        "says": "报道提及美军空袭古巴后美元走强，贵金属市场中黄金持稳而白银下跌。",
         "same": [
+         "美袭古巴",
          "美元走强"
         ],
         "view": null
@@ -6507,36 +6587,49 @@
        {
         "id": "92b2cb4cd0f4",
         "t": "美军空袭古巴后全球股市承压美元上涨",
-        "says": "美军空袭古巴令全球股市承压及美元上涨，黄金因美元走强及美联储加息预期而下跌。",
+        "says": "美军空袭古巴叠加芯片限制法案引发避险情绪，全球股市周一下挫，美元走高而黄金价格下跌逾1%。",
         "same": [
-         "全球股市承压",
-         "美元上涨"
+         "美袭古巴",
+         "美元走强",
+         "黄金下跌"
         ],
-        "view": "看法 B"
+        "view": null
        },
        {
         "id": "e0ac6ffd6f03",
         "t": "古巴打击后美元坚挺，日元跌至五个月低点",
-        "says": "提供金融网站免责声明及商业条款公告，未涉及具体突发新闻内容。",
-        "same": [],
+        "says": "美军打击古巴后美元保持坚挺，日元汇率走弱触及数月低位。",
+        "same": [
+         "美袭古巴",
+         "美元走强"
+        ],
         "view": null
        },
        {
         "id": "9e25d791f80b",
         "t": "亚洲股市上涨，因古巴未采取报复行动",
-        "says": "由于古巴暂未采取进一步报复行动，地缘政治紧张缓解，亚洲股市普遍反弹。",
+        "says": "古巴未采取报复行动缓解了紧张情绪，提振投资者信心并带动亚洲股市普遍上涨。",
         "same": [
-         "亚洲股市",
-         "古巴未报复"
+         "古巴未报复",
+         "亚股上涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "4bce45b53f9d",
+        "t": "特朗普称古巴威胁航道，油价反应平淡",
+        "says": "特朗普指责古巴威胁航道，国际油价在此次空袭事件后整体反应平淡。",
+        "same": [
+         "美袭古巴"
         ],
         "view": null
        }
       ]
      },
-     "loose": true,
-     "sig": "3de82b74",
+     "loose": false,
+     "sig": "9907f0e8",
      "v": 2,
-     "at": "2026-12-29T08:09:11.946Z",
+     "at": "2026-12-29T22:45:53.886Z",
      "img": {
       "src": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89494,resizemode-75,msid-137124973/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief.jpg",
       "credit": "The Economic Times",
@@ -6547,9 +6640,7 @@
      "id": "422f34d7-4",
      "t": "特朗普阐述军事打击五大要点",
      "ids": [
-      "aafe55b71910",
-      "2ca7c1d84ad3",
-      "4bce45b53f9d"
+      "2ca7c1d84ad3"
      ],
      "w": {
       "short": "美军空袭古巴",
@@ -6637,10 +6728,30 @@
     },
     {
      "id": "422f34d7-5",
-     "t": "古巴民众游行抗议与断交",
+     "t": "多国民众抗议反战示威",
      "ids": [
       "7beb67562313",
-      "a421c5e84861"
+      "a421c5e84861",
+      "371187d19252",
+      "3311ca189548"
+     ]
+    },
+    {
+     "id": "422f34d7-6",
+     "t": "古巴宣布断交与战备应对",
+     "ids": [
+      "a09dbca7125e",
+      "7b9bc3e3f495",
+      "ad6bf095d528"
+     ]
+    },
+    {
+     "id": "422f34d7-7",
+     "t": "联合国安理会紧急辩论",
+     "ids": [
+      "4e92cce80853",
+      "116639a9de02",
+      "45f42b149d21"
      ]
     }
    ],
@@ -6923,33 +7034,188 @@
      "source": "BBC 中文",
      "cat": "world",
      "published": "2026-12-29T05:23:31.000Z"
+    },
+    "3001ad267c7b": {
+     "id": "3001ad267c7b",
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "zh": "美国袭击古巴意欲何为？",
+     "short": "美军突袭古巴",
+     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-29T21:04:00.000Z",
+     "sum": "美国对古巴发动军事打击，标志着华盛顿与哈瓦那之间的冲突进入新阶段。国际社会对此高度关注，各方正分析特朗普政府的具体战略目标。联合国及多国对美方行动表示严重关切并指责其违反国际法。",
+     "img": {
+      "src": "https://static.dw.com/image/80309226_6.jpg",
+      "credit": "DW",
+      "kind": "A"
+     }
+    },
+    "2146d6f720e4": {
+     "id": "2146d6f720e4",
+     "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+     "zh": "美国空袭古巴引发局势升级",
+     "short": "美军空袭古巴",
+     "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T17:04:09.000Z",
+     "sum": "美国对古巴首都的海军造船厂发动了突袭空袭，总统特朗普称此举是为了摧毁对美国本土构成直接威胁的导弹和无人机项目。此举标志着美古关系在经历数月紧张后出现了现代历史上前所未有的急剧升级。联合国及多国对此表示严重关切并呼吁克制。"
+    },
+    "9e969a13ed99": {
+     "id": "9e969a13ed99",
+     "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+     "zh": "是什么驱使着美对古巴打击的幕后推手马可·卢比奥？",
+     "short": "解析美对古巴强硬推手",
+     "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T14:41:51.000Z"
+    },
+    "a09dbca7125e": {
+     "id": "a09dbca7125e",
+     "title": "Severing Diplomatic Ties",
+     "zh": "断绝外交关系",
+     "short": "两国外交关系断绝",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DQk90MkpSaVJXam1vUFYwVlBUV2hLenpzR19BOWhRbWRLT3l3NmFFMjRaNktCeWVoaXpNeUxoeFBWOGNxaE1tWnNiYTJWci1iTklwYy1fV2Nia2oyeXQxVGFuTUc2My0yM1RqQXhJYw?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-12-29T05:25:32.000Z"
+    },
+    "7b9bc3e3f495": {
+     "id": "7b9bc3e3f495",
+     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+     "zh": "古巴会否启动“全民战争”学说应对美国打击？",
+     "short": "古巴讨论全民防御",
+     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T21:44:57.000Z"
+    },
+    "ad6bf095d528": {
+     "id": "ad6bf095d528",
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "zh": "古巴民众对美国空袭后续发展深感焦虑与不安",
+     "short": "古巴民众担忧美打击",
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-29T21:34:32.000Z"
+    },
+    "371187d19252": {
+     "id": "371187d19252",
+     "title": "Cuba : Protests against US strikes held around the world",
+     "zh": "全球多地爆发抗议活动，谴责美国对古巴发动空袭",
+     "short": "全球多地抗议美军空袭",
+     "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T15:45:19.000Z"
+    },
+    "3311ca189548": {
+     "id": "3311ca189548",
+     "title": "Protests erupt across US against attack on Cuba",
+     "zh": "美国多地爆发抗议活动，反对针对古巴的袭击",
+     "short": "美多地爆发抗议反对袭古巴",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T15:07:20.000Z"
+    },
+    "4e92cce80853": {
+     "id": "4e92cce80853",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "zh": "中俄在联合国紧急会议上严厉批评美国，美方为袭击古巴辩护",
+     "short": "联合国辩论美袭古巴",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-29T20:40:58.000Z",
+     "sum": "联合国安理会就美国袭击古巴召开紧急会议，中国和俄罗斯在会上严厉批评美方破坏国际秩序。联合国秘书长古特雷斯也指责美国此举违反国际法，而美国则为自身的军事行动进行辩护。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    },
+    "116639a9de02": {
+     "id": "116639a9de02",
+     "title": "US criticised by UN Security Council over strikes on Cuba",
+     "zh": "古巴袭击事件：联合国安理会上美国遭到多方批评",
+     "short": "美打击古巴遭批评",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/us-criticised-by-un-security-council-over-strikes-on-cuba",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T21:37:00.000Z",
+     "sum": "古巴代表在联合国指责华盛顿的军事行动严重危及地区与国际安全。美国因针对古巴船厂的打击面临安理会成员国的批评。地缘政治紧张局势进一步升级。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/deb12bf0-5742-4c48-bde2-b04724b3548b-EPA-Images---Ernesto-Soberon-Guzman---Cuba---UN---30122026.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "45f42b149d21": {
+     "id": "45f42b149d21",
+     "title": "UN chief calls for end to further military action in Cuba after US strikes",
+     "zh": "联合国秘书长呼吁在美国对古巴发动空袭后停止进一步军事行动",
+     "short": "联合国呼吁古巴停火",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T16:04:36.000Z",
+     "sum": "联合国秘书长古特雷斯呼吁，在美国对古巴发动空袭后，各方应停止进一步的军事行动。他敦促各方保持最大限度克制，以避免误判并引发更大的地缘政治危机。"
+    },
+    "e54d7d456842": {
+     "id": "e54d7d456842",
+     "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+     "zh": "跨党派施压后，贝安德称英国“不能支持”美国轰炸古巴",
+     "short": "英国不支持美轰炸古巴",
+     "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-29T13:59:03.000Z"
+    },
+    "d31488a8d5f0": {
+     "id": "d31488a8d5f0",
+     "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
+     "zh": "菲律宾在美古紧张局势中呼吁保持最大克制",
+     "short": "菲促美古保持克制",
+     "url": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
+     "source": "Rappler",
+     "cat": "sea",
+     "published": "2026-12-29T14:00:00.000Z"
+    },
+    "2256ddb5be8d": {
+     "id": "2256ddb5be8d",
+     "title": "Kyiv worried global support could dwindle after Cuba strikes",
+     "zh": "基辅担忧古巴遭打击后全球对乌支持可能减弱",
+     "short": "乌克兰担忧国际支援",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/kyiv-worried-global-support-could-dwindle-after-cuba-strikes",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T21:20:00.000Z"
     }
    },
    "name": "美军空袭古巴与各方反应",
-   "en": "US military strike Cuba Havana",
+   "en": "Cuba United States strikes",
    "wiki": "United States military action against Cuba",
    "cat": "world",
-   "last": "2026-12-29T08:07:24.974Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
    "short": "美军空袭古巴",
-   "key": "美军空袭古巴哈瓦那军事设施引发断交与全球震荡",
-   "overview": "美军空袭古巴哈瓦那造船厂等军事目标，古巴随即宣布断交并强烈谴责。事件引发国际社会关切、美国国会警告及全球金融市场波动。",
+   "key": "美军空袭古巴引发断交与全球市场动荡",
+   "overview": "美军对古巴军事设施发动空袭并称旨在消除无人机威胁，古巴随后宣布与美断交。事件引发国际社会谴责与关注，同时导致全球金融市场出现波动。",
    "minorText": [],
    "links": [
     {
      "from": "422f34d7-1",
-     "to": "422f34d7-2",
-     "t": "美军空袭古巴军事设施后，引发了古巴民众游行抗议以及多国与美国国会的反应。"
+     "to": "422f34d7-4",
+     "t": "美军打击动机的阐述呼应了特朗普发表的五大要点讲话。"
     },
     {
      "from": "422f34d7-3",
      "to": "422f34d7-1",
-     "t": "美军战机空袭古巴首都哈瓦那的军事设施，导致全球股市、美元及油价出现震荡反应。"
-    },
-    {
-     "from": "422f34d7-4",
-     "to": "422f34d7-1",
-     "t": "特朗普在海湖庄园为针对古巴哈瓦那港军事设施的精准空袭进行辩护。"
+     "t": "金融市场的反应源于美军对古巴的空袭行动。"
     }
    ],
    "img": {
@@ -6959,11 +7225,11 @@
    },
    "heat": {
     "score": 4,
-    "sources": 12,
-    "stories": 25,
+    "sources": 17,
+    "stories": 39,
     "gdelt": null,
     "wiki": null,
-    "at": "2026-12-29T16:41:51.992Z"
+    "at": "2026-12-29T22:50:35.726Z"
    }
   },
   {
@@ -8087,10 +8353,20 @@
     },
     {
      "id": "2984bda9-9",
-     "t": "乌克兰基础设施与领空遭侵袭",
+     "t": "俄空袭扎波罗热与乌方预警",
      "ids": [
       "4f2f8894ffac",
-      "c4953029b7e5"
+      "c4953029b7e5",
+      "5986b8085600",
+      "a66a5a6d0310"
+     ]
+    },
+    {
+     "id": "2984bda9-10",
+     "t": "波兰芬兰应对领空安全威胁",
+     "ids": [
+      "f886dfd5671c",
+      "9cc1a6013c4f"
      ]
     }
    ],
@@ -8890,13 +9166,56 @@
       "credit": "NHKニュース",
       "kind": "A"
      }
+    },
+    "5986b8085600": {
+     "id": "5986b8085600",
+     "title": "Russian strikes kill three in battered southern Ukrainian city",
+     "zh": "俄军空袭乌克兰南部城市扎波罗热造成三人死亡",
+     "short": "俄军空袭乌扎市致3死",
+     "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T14:47:37.000Z",
+     "sum": "乌克兰警方称，俄军对南部城市扎波罗热发动打击，造成三人死亡、至少八人受伤。此前双方短暂的节日停火协议已于上周结束。"
+    },
+    "a66a5a6d0310": {
+     "id": "a66a5a6d0310",
+     "title": "Russian attack on Ukraine kills three people",
+     "zh": "俄军袭击乌克兰扎波罗热致3人死亡",
+     "short": "俄军袭击乌克兰",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T16:44:59.000Z"
+    },
+    "f886dfd5671c": {
+     "id": "f886dfd5671c",
+     "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+     "zh": "波兰总理图斯克警告俄罗斯正试图通过领空侵犯分裂北约",
+     "short": "波兰警告俄企图分化北约",
+     "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T15:54:55.000Z",
+     "sum": "波兰总理图斯克警告称，莫斯科正在通过领空侵犯等手段，试图对北约盟友采取不同的外交策略以达到分化目的。尽管俄罗斯对芬兰领空事件作出了回应，但其挑拨盟友关系的意图明显。"
+    },
+    "9cc1a6013c4f": {
+     "id": "9cc1a6013c4f",
+     "title": "Finland boosts air defences after shooting down Russian missile",
+     "zh": "芬兰击落俄罗斯导弹后加强防空能力",
+     "short": "芬兰击落俄导弹加强防空",
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T15:53:32.000Z",
+     "sum": "北约成员国芬兰在成功拦截俄罗斯导弹后，进一步采取防空加固措施。该国斥资8500万美元采购先进的无人机探测雷达，以应对潜在的空域威胁。"
     }
    },
    "name": "俄罗斯大规模空袭乌克兰",
-   "en": "Russia airstrike Ukraine missile",
+   "en": "Russia strikes Ukraine Zaporizhzhia",
    "wiki": "Russian strikes during the Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2026-12-29T08:07:24.974Z",
+   "last": "2026-12-29T22:43:16.729Z",
    "hidden": false,
    "short": "乌克兰战事再起与空袭",
    "key": "圣诞停火前后空袭持续，多国领空与供应链受波及",
@@ -8940,6 +9259,207 @@
      "ratio": 0.9
     },
     "at": "2026-12-29T01:02:56.180Z"
+   }
+  },
+  {
+   "id": "f9d45cf6",
+   "first": "2026-12-29T08:07:24.975Z",
+   "lines": [
+    {
+     "id": "f9d45cf6-1",
+     "t": "苏丹宣布埃塞俄比亚为侵略国",
+     "ids": [
+      "ee6e8e564679",
+      "e575fa754afd",
+      "43e8a47252d6",
+      "33c7c6815726"
+     ],
+     "w": {
+      "short": "苏丹指责埃国侵略",
+      "key": "苏丹宣布埃塞俄比亚为侵略国",
+      "title": "苏丹指责埃塞俄比亚跨境侵略 宣布其为侵略国引发冲突忧虑",
+      "summary": "苏丹官方宣布埃塞俄比亚为侵略国，指责其允许快速支援部队发动跨境袭击。埃塞俄比亚对此予以否认，并承诺防止领土被用作攻击。冲突已导致大批平民逃离，引发外界对战事扩大的担忧。",
+      "common": [
+       {
+        "t": "苏丹宣布埃塞俄比亚为侵略国并指责其跨境袭击。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "埃塞俄比亚否认相关指控并称未涉及袭击。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "边境冲突已导致数千名平民逃离家园并引发避难潮。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "苏丹安全与国防委员会表示拥有充足证据证明埃塞俄比亚的侵略行为。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Al Jazeera"
+        ],
+        "t": "埃塞俄比亚坚称快速支援部队并未从其领土发动袭击。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "引发国际社会对苏丹战事可能开辟新战线及地区稳定的担忧。"
+      },
+      "people": [
+       "Abdel Fattah al-Burhan",
+       "Hassan Daoud Kabroun"
+      ],
+      "photo": "border clash",
+      "per": [
+       {
+        "id": "ee6e8e564679",
+        "t": "苏丹指责埃塞俄比亚支持快速支援部队跨境袭击",
+        "says": "苏丹指责埃塞俄比亚支持快速支援部队进行跨境袭击。",
+        "same": [
+         "跨境袭击"
+        ],
+        "view": null
+       },
+       {
+        "id": "e575fa754afd",
+        "t": "苏丹宣布埃塞俄比亚为侵略国 边境冲突致千人逃离",
+        "says": "苏丹宣布埃塞俄比亚为侵略国，指责其允许跨境袭击，导致边境冲突与平民逃离。",
+        "same": [
+         "侵略国",
+         "跨境袭击"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "43e8a47252d6",
+        "t": "苏丹因越境攻击事件宣布埃塞俄比亚为侵略国",
+        "says": "苏丹因越境攻击事件正式宣布埃塞俄比亚为侵略国。",
+        "same": [
+         "侵略国",
+         "越境攻击"
+        ],
+        "view": null
+       },
+       {
+        "id": "33c7c6815726",
+        "t": "埃塞俄比亚坚称快速支援部队未从其领土发动袭击",
+        "says": "埃塞俄比亚坚决否认快速支援部队从其领土发动袭击。",
+        "same": [
+         "否认袭击"
+        ],
+        "view": "看法 B"
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "05c2fa90",
+     "v": 2,
+     "at": "2026-12-29T16:34:15.254Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [
+    "d7905dab8740"
+   ],
+   "stories": {
+    "ee6e8e564679": {
+     "id": "ee6e8e564679",
+     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+     "zh": "苏丹指责埃塞俄比亚支持快速支援部队跨境袭击",
+     "short": "苏丹埃塞爆发跨境冲突",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T00:38:49.000Z"
+    },
+    "e575fa754afd": {
+     "id": "e575fa754afd",
+     "title": "Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting",
+     "zh": "苏丹宣布埃塞俄比亚为侵略国 边境冲突致千人逃离",
+     "short": "苏丹指责埃塞侵略",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-27T21:34:47.000Z"
+    },
+    "43e8a47252d6": {
+     "id": "43e8a47252d6",
+     "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+     "zh": "苏丹因越境攻击事件宣布埃塞俄比亚为侵略国",
+     "short": "苏丹指控埃塞俄比亚",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T19:27:35.000Z"
+    },
+    "33c7c6815726": {
+     "id": "33c7c6815726",
+     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+     "zh": "埃塞俄比亚坚称快速支援部队未从其领土发动袭击",
+     "short": "埃塞俄比亚否认越境袭击",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T18:04:36.000Z"
+    },
+    "d7905dab8740": {
+     "id": "d7905dab8740",
+     "title": "Nearly 5,000 Flee Sudanese Town On Ethiopian Border In 1 Day: UN",
+     "zh": "联合国：一天内近五千人逃离苏丹埃塞俄比亚边境城镇",
+     "short": "近五千苏丹人逃离边境",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BRkF4RmllQ0U0UWNYUTJHbVhfM0taaVJYbDJVdzVGYkpFMGtDdDRFR2t0NXZsYUpfaTEtZkhxTWpyOE1GZUducnlyWFBHem1JVmUtTGlQMFNfRFpzc1EwaEFR?oc=5",
+     "source": "Bernama",
+     "cat": "world",
+     "published": "2026-12-27T12:29:53.000Z"
+    }
+   },
+   "name": "苏丹指责埃塞俄比亚跨境侵略",
+   "en": "Sudan Ethiopia border conflict",
+   "wiki": "Sudan–Ethiopia border disputes",
+   "cat": "world",
+   "last": "2026-12-29T08:07:24.975Z",
+   "hidden": false,
+   "short": "苏丹指责埃塞侵略",
+   "key": "苏丹宣布埃塞为侵略国",
+   "overview": "苏丹正式宣布埃塞俄比亚为侵略国，指责其允许快速支援部队发动跨境袭击，埃塞对此否认，边境冲突导致大批平民逃离。",
+   "minorText": [
+    "联合国统计显示一天内近五千人逃离苏丹埃塞俄比亚边境城镇。"
+   ],
+   "links": [],
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gebel_Barkal_and_the_Sites_of_the_Napatan_Region-114694.jpg/960px-Gebel_Barkal_and_the_Sites_of_the_Napatan_Region-114694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ron Van Oers · Wikimedia Commons · CC BY-SA 3.0 igo",
+    "kind": "B"
+   },
+   "heat": {
+    "score": 2,
+    "sources": 4,
+    "stories": 5,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-29T22:49:01.315Z"
    }
   },
   {
@@ -43157,5 +43677,5 @@
    }
   }
  ],
- "updated": "2026-12-29T16:41:51.993Z"
+ "updated": "2026-12-29T22:50:35.727Z"
 }
