@@ -1,12 +1,2617 @@
 {
  "events": [
   {
+   "id": "bc8134e7",
+   "first": "2026-12-30T19:25:36.565Z",
+   "lines": [
+    {
+     "id": "bc8134e7-1",
+     "t": "谷歌圣诞黑客与代码泄露",
+     "ids": [
+      "fee3010393d5",
+      "c8d580108a3f",
+      "b48af14bdcf6",
+      "a9c0cd19bda3",
+      "8a60dc40bcd9",
+      "937729507eaf"
+     ],
+     "w": {
+      "short": "谷歌遭遇黑客入侵泄露双子座代码",
+      "key": "黑客在圣诞期间利用员工凭证漏洞入侵谷歌云端测试环境，窃取了双子座人工智能模型的相关代码。",
+      "title": "谷歌证实遭黑客入侵并泄露双子座人工智能代码，为业界首次公开的人工智能技术失窃事件",
+      "summary": "谷歌证实其云端测试环境在圣诞节期间遭到黑客入侵，利用员工身份凭证漏洞窃取了两款双子座人工智能模型的代码。安全专家指出，事件的严重程度取决于被盗的是否为核心模型权重。目前执法机构与谷歌正展开调查，并强调客户与训练数据未受影响。",
+      "common": [
+       {
+        "t": "黑客在圣诞期间利用员工身份凭证漏洞入侵谷歌测试环境。",
+        "src": [
+         "CNA Business",
+         "BBC World",
+         "爱范儿"
+        ]
+       },
+       {
+        "t": "被盗的代码涉及双子座4号氢和碳两款人工智能模型。",
+        "src": [
+         "CNA Business",
+         "BBC World",
+         "爱范儿"
+        ]
+       },
+       {
+        "t": "谷歌表示暂未发现客户数据、训练数据或模型遭到篡改的迹象。",
+        "src": [
+         "CNA Business",
+         "BBC World",
+         "爱范儿"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "槟城当局证实发生数据泄露并果断关闭受影响服务器以阻止危害扩大。",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [],
+      "unknown": "目前尚不清楚黑客在窃取代码的具体过程中是否包含模型的权重数据。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "全球主要科技企业的人工智能模型安全性与知识产权保护引发高度关注。"
+      },
+      "people": [],
+      "photo": "server rack",
+      "per": [
+       {
+        "id": "fee3010393d5",
+        "t": "谷歌遭遇数据泄露，双子座人工智能模型代码被盗",
+        "says": "黑客利用员工凭证漏洞闯入云端测试环境获取双子座代码，安全专家指出严重程度取决于是否涉及模型权重。",
+        "same": [
+         "双子座模型",
+         "凭证漏洞",
+         "测试环境"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "c8d580108a3f",
+        "t": "谷歌圣诞黑客攻击事件中泄露前沿人工智能代码",
+        "says": "谷歌在圣诞期间遭遇网络入侵，正与联邦调查局合作调查首起公开的人工智能公司代码失窃事件。",
+        "same": [
+         "圣诞期间",
+         "双子座模型",
+         "员工凭证"
+        ],
+        "view": null
+       },
+       {
+        "id": "b48af14bdcf6",
+        "t": "最强双子座人工智能遭遇零元购漏洞",
+        "says": "谷歌向美国证交会提交重大安全事件文件，黑客盗走双子座模型代码，安全专家关注模型权重是否失窃。",
+        "same": [
+         "双子座模型",
+         "凭证漏洞",
+         "测试环境"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "a9c0cd19bda3",
+        "t": "消息称Anthropic遭遇黑客未遂，时间与谷歌人工智能漏洞相当",
+        "says": "相关未遂攻击时间与谷歌人工智能漏洞相当。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "8a60dc40bcd9",
+        "t": "马斯克称因被污染数据争议在SpaceX和特斯拉切断Anthropic",
+        "says": "马斯克在旗下公司切断与特定人工智能企业的联系。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "937729507eaf",
+        "t": "槟城证实发生数据泄露并关闭受影响服务器",
+        "says": "槟城当局证实发生数据泄露并关闭受影响服务器以保障个人资料安全。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "eff72c50",
+     "v": 2,
+     "at": "2026-12-31T16:18:19.994Z",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "bc8134e7-2",
+     "t": "美国国会听证会与监管动向",
+     "ids": [
+      "03a88224e864",
+      "9b88b685a1f8",
+      "7305832f22b8"
+     ]
+    },
+    {
+     "id": "bc8134e7-3",
+     "t": "英伟达芯片供应与控制力松动",
+     "ids": [
+      "fbbd12d15549",
+      "66e8954b63c3",
+      "7bb400675315",
+      "eb2d44c314cb"
+     ],
+     "w": {
+      "short": "英伟达卷入丑闻与芯片风波",
+      "key": "英伟达面临市场挑战与供应链风波",
+      "title": "英伟达涉地缘政治与供应链风波，多方视角审视其市场控制力",
+      "summary": "英伟达近期面临市场竞争加剧以及围绕人工智能芯片供应与地缘政治的巨大争议，其创始人兼总裁黄仁勋卷入与新加坡公司的复杂商业与私人关系丑闻。受此影响，英伟达的股价与市场统治地位受到波及，引发美国国会及各界对国家安全与技术出口管制的审视。同时，行业巨头间的资本运作与芯片采购也持续引发市场关注。",
+      "common": [
+       {
+        "t": "英伟达在人工智能芯片市场面临统治地位受到挑战或市场控制力松动的局面。",
+        "src": [
+         "Reuters",
+         "TechCrunch"
+        ]
+       },
+       {
+        "t": "英伟达总裁黄仁勋因商业交易与涉密指控卷入美国国会及商政界的重大丑闻与争议。",
+        "src": [
+         "纽约时报中文网",
+         "TechCrunch"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "黄仁勋协助新加坡公司Megaspeed向中国输送人工智能芯片，并与该公司女商人黄乐存在婚外情及深度的商业绑定。",
+        "src": "纽约时报中文网"
+       },
+       {
+        "t": "英伟达在2026年底股价从高峰下跌约40%，市值仍维持在大约3.4万亿美元。",
+        "src": "TechCrunch"
+       },
+       {
+        "t": "甲骨文拟向博通借贷高达157亿美元以购买OpenAI的定制芯片。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "纽约时报中文网"
+        ],
+        "t": "认为英伟达的商业野心及向海外输出芯片的行为构成了对国家安全的潜在威胁，并交织着情报风险。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "TechCrunch"
+        ],
+        "t": "认为英伟达作为人工智能行业最活跃的投资者之一，其广泛布局和高额资本投入极大地推动了全球人工智能生态与初创企业的发展。"
+       }
+      ],
+      "unknown": "目前尚不清楚英伟达在经历当前动荡后，其未来的投资策略将发生何种具体改变。",
+      "impact": {
+       "my": "东南亚地区的数据中心影子经济成为芯片流转的重要环节，马来西亚等国可能受到区域供应链调整与地缘政治审查的间接影响。",
+       "sea": "东南亚多国涌现出旨在满足中国市场需求的数据中心影子经济，成为全球芯片供应链博弈的前沿地带。",
+       "world": "英伟达作为全球人工智能芯片的核心供应商，其供应链松动与地缘政治丑闻将重塑全球芯片和人工智能产业的竞争格局。"
+      },
+      "people": [
+       "Jensen Huang",
+       "Alice Huang"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "66e8954b63c3",
+        "t": "黄仁勋麻烦不断，英伟达对人工智能市场控制力松动",
+        "says": "随着竞争加剧和外部麻烦，英伟达在人工智能芯片市场的统治地位正受到挑战，这或将重塑全球供应链格局。",
+        "same": [
+         "控制力松动",
+         "面临挑战"
+        ],
+        "view": null
+       },
+       {
+        "id": "fbbd12d15549",
+        "t": "黄仁勋协助新加坡公司向中国输送人工智能芯片",
+        "says": "英伟达总裁黄仁勋与新加坡公司女商人黄乐的复杂关系及其对中国芯片输出的协助，引发了美国商政界的重大丑闻。",
+        "same": [
+         "面临审查",
+         "地缘政治"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "7bb400675315",
+        "t": "英伟达自2023年以来对人工智能实验室和机器人的最大投资",
+        "says": "英伟达在人工智能革命中获益巨大，其股价受丑闻冲击大幅下跌，但其庞大的投资布局仍深刻影响着全球科技产业。",
+        "same": [
+         "市值庞大",
+         "股价下跌"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "eb2d44c314cb",
+        "t": "甲骨文拟借贷高达160亿美元以购买OpenAI芯片",
+        "says": "甲骨文已安排从博通借款高达15.7亿美元，用于购买OpenAI定制芯片，开创了该开发商融资的先河。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "3a12fc4d",
+     "v": 2,
+     "at": "2026-12-31T16:20:21.764Z",
+     "img": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+      "credit": "TechCrunch",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "bc8134e7-4",
+     "t": "Snap青少年成瘾诉讼达成和解",
+     "ids": [
+      "cbf318d85cea",
+      "2c5cebd3bc5e",
+      "6a9726d80a72",
+      "87d9c6503ffd"
+     ],
+     "w": {
+      "short": "Snap达成青少年成瘾诉讼和解",
+      "key": "Snap同意支付3.5亿至5亿美元解决青少年成瘾诉讼",
+      "title": "Snap同意支付高达5亿美元解决青少年成瘾诉讼并限制青少年使用时间",
+      "summary": "社交媒体公司Snap的母公司已与美国多个州达成和解协议，将支付3.5亿至5亿美元以解决关于青少年成瘾和安全的指控。根据协议，Snap将为18岁以下用户设定每日使用时间限制，并引入多项保护青少年安全的防护措施。此外，联邦法官近日也驳回了其他科技巨头阻止加州实施青少年社交媒体法的请求。",
+      "common": [
+       {
+        "t": "Snap同意支付3.5亿美元初始和解金，若更多州加入可能增至5亿美元。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "该协议对18岁以下或13至17岁的年轻用户引入了使用时间限制等保护措施。",
+        "src": [
+         "Free Malaysia Today",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "Snap在协议中未承认有任何不当行为。",
+        "src": [
+         "Al Jazeera",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "联邦法官驳回了谷歌、Meta和TikTok要求阻止加州实施青少年社交媒体法的请求。",
+        "src": "CNA Business"
+       },
+       {
+        "t": "Snap将更改阅后即焚功能，默认将青少年聊天记录保留至少七天，并自动模糊涉嫌裸露的图片。",
+        "src": "Al Jazeera"
+       },
+       {
+        "t": "调查发现Snapchat曾允许成年人轻易结交青少年并发送或接收裸照。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美国多州对社交媒体公司采取法律行动并达成巨额和解，将对全球青少年网络安全监管产生示范效应。"
+      },
+      "people": [
+       "Rob Bonta",
+       "Zachary Briers",
+       "Edward Davila",
+       "Gavin Newsom"
+      ],
+      "photo": "smartphone and teenager",
+      "per": [
+       {
+        "id": "cbf318d85cea",
+        "t": "Snap就青少年成瘾诉讼与美国各州达成3.5亿美元和解",
+        "says": "Snapchat成为最新一家与美国各州就青少年成瘾诉讼达成协议的社交媒体公司，将向参与的州支付3.5亿美元，若其他州加入可能增至5亿美元，并对18岁以下用户设定每日90分钟的使用时间上限。",
+        "same": [
+         "支付3.5亿美元",
+         "设定时间限制"
+        ],
+        "view": null
+       },
+       {
+        "id": "2c5cebd3bc5e",
+        "t": "Snap同意支付高达5亿美元以解决青少年安全和使用限制问题",
+        "says": "Snap与美国多州达成数百万美元和解，引入默认每日屏幕时间限制、夜间访问限制等新防护措施，并在证券交易委员会文件中表明公司未承认任何不当行为。",
+        "same": [
+         "未承认不当行为",
+         "引入使用限制"
+        ],
+        "view": null
+       },
+       {
+        "id": "6a9726d80a72",
+        "t": "法官驳回谷歌、元宇宙及TikTok阻止加州青少年社交媒体法请求",
+        "says": "联邦法官驳回了谷歌、Meta和TikTok阻止加州实施旨在限制儿童社交媒体成瘾新法的请求。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "87d9c6503ffd",
+        "t": "希腊将从1月1日起禁止15岁以下使用社媒",
+        "says": "",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "1ee39eb0",
+     "v": 2,
+     "at": "2026-12-31T16:20:43.774Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/a8535e53-ed50-471b-88c7-1a3a5cf7fd9e-Snapchat.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "fee3010393d5": {
+     "id": "fee3010393d5",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "zh": "谷歌遭遇数据泄露，双子座人工智能模型代码被盗",
+     "short": "谷歌遭遇数据泄露",
+     "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-29T14:21:31.000Z",
+     "sum": "谷歌证实黑客在数据泄露事件中窃取了两个双子座人工智能模型代码。这一安全漏洞引发了外界对科技巨头数据保护能力的担忧。相关调查仍在进行中，暂未公布进一步损失细节。"
+    },
+    "c8d580108a3f": {
+     "id": "c8d580108a3f",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "zh": "谷歌圣诞黑客攻击事件中泄露前沿人工智能代码",
+     "short": "谷歌AI代码被盗",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "tech",
+     "published": "2026-12-30T03:24:29.000Z"
+    },
+    "b48af14bdcf6": {
+     "id": "b48af14bdcf6",
+     "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+     "zh": "最强双子座人工智能遭遇零元购漏洞",
+     "short": "最强人工智能遭漏洞侵袭",
+     "url": "https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+     "source": "爱范儿",
+     "cat": "tech",
+     "published": "2026-12-30T01:04:43.000Z"
+    },
+    "03a88224e864": {
+     "id": "03a88224e864",
+     "title": "Zuckerberg, Musk, Altman to face US Congress AI hearing",
+     "zh": "扎克伯格、马斯克与奥尔特曼将出席美国国会人工智能听证会",
+     "short": "科技巨头将出席听证",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/zuckerberg-musk-altman-to-face-us-congress-ai-hearing",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-29T21:07:12.000Z",
+     "sum": "全球多位知名科技巨头总裁将于二月出席美国国会听证会。民主党正准备推进雄心勃勃的人工智能监管立法。此举标志着美国对人工智能行业的监管力度可能显著加强。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/169a9e64-8b30-4632-9aa6-269b34c9f272-EPA---Mark-Zuckerberg---Elon-Musk.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "9b88b685a1f8": {
+     "id": "9b88b685a1f8",
+     "title": "US House panel sets February hearing with leading AI executives",
+     "zh": "美国众议院小组委员会定于2月听取顶尖人工智能高管证词",
+     "short": "美众院将听取AI高管证词",
+     "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-29T16:16:44.000Z"
+    },
+    "a9c0cd19bda3": {
+     "id": "a9c0cd19bda3",
+     "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+     "zh": "消息称Anthropic遭遇黑客未遂，时间与谷歌人工智能漏洞相当",
+     "short": "Anthropic遭黑客未遂",
+     "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-30T18:33:52.000Z"
+    },
+    "8a60dc40bcd9": {
+     "id": "8a60dc40bcd9",
+     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+     "zh": "马斯克称因“被污染数据”争议在SpaceX和特斯拉切断Anthropic",
+     "short": "马斯克切断Anthropic",
+     "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-30T16:54:00.000Z"
+    },
+    "7305832f22b8": {
+     "id": "7305832f22b8",
+     "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+     "zh": "美国扩大对特斯拉车门把手的调查范围",
+     "short": "美扩大查特斯拉",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-29T18:48:27.000Z",
+     "sum": "美国监管机构正在对配有电子车门把手的特斯拉车型展开深入调查，受影响的车辆规模接近370万辆。此次调查扩大了对特斯拉相关安全隐患的审查范围，可能对该车企在美合规及品牌形象产生压力。"
+    },
+    "fbbd12d15549": {
+     "id": "fbbd12d15549",
+     "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+     "zh": "黄仁勋协助新加坡公司向中国输送人工智能芯片",
+     "short": "英伟达芯片输华秘道",
+     "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "tech",
+     "published": "2026-12-31T00:37:16.000Z",
+     "sum": "内部文件显示，在英伟达总裁黄仁勋等人的协助下，一家新加坡公司成为了美国人工智能芯片输往中国的重要渠道。这引发了外界对美国出口管制漏洞的关注。相关供应链或面临更严格的审查。"
+    },
+    "66e8954b63c3": {
+     "id": "66e8954b63c3",
+     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+     "zh": "黄仁勋麻烦不断，英伟达对人工智能市场控制力松动",
+     "short": "英伟达AI主导地位松动",
+     "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+     "source": "Reuters",
+     "cat": "tech",
+     "published": "2026-12-30T01:41:15.000Z",
+     "sum": "随着竞争加剧和创始人黄仁勋持续面临外部麻烦，半导体巨头英伟达在人工智能芯片市场的统治地位正受到挑战。市场分析显示，其高增长神话可能面临更多不确定性。这或将重塑全球芯片及人工智能供应链格局。"
+    },
+    "7bb400675315": {
+     "id": "7bb400675315",
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "zh": "英伟达自2023年以来对人工智能实验室和机器人的最大投资",
+     "short": "英伟达大举投资AI初创",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "source": "TechCrunch",
+     "cat": "tech",
+     "published": "2026-12-29T16:05:00.000Z"
+    },
+    "cbf318d85cea": {
+     "id": "cbf318d85cea",
+     "title": "Snapchat unveils settlement with US states in youth addiction suit",
+     "zh": "Snap就青少年成瘾诉讼与美国各州达成3.5亿美元和解",
+     "short": "Snap以3.5亿美元和解诉讼",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit",
+     "source": "Free Malaysia Today",
+     "cat": "tech",
+     "published": "2026-12-30T22:56:00.000Z",
+     "sum": "社交媒体公司Snap与美国多个州和领地就青少年社交成瘾诉讼达成和解协议。协议要求该公司向参与诉讼的州支付3.5亿美元，并对18岁以下未成年用户实施使用时间限制。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/a8535e53-ed50-471b-88c7-1a3a5cf7fd9e-Snapchat.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "2c5cebd3bc5e": {
+     "id": "2c5cebd3bc5e",
+     "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+     "zh": "Snap同意支付高达5亿美元以解决青少年安全和使用限制问题",
+     "short": "Snap赔5亿了结诉讼",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "tech",
+     "published": "2026-12-30T19:21:53.000Z"
+    },
+    "6a9726d80a72": {
+     "id": "6a9726d80a72",
+     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+     "zh": "法官驳回谷歌、元宇宙及TikTok阻止加州青少年社交媒体法请求",
+     "short": "科技巨头阻加州法案失败",
+     "url": "https://www.channelnewsasia.com/business/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-6743866",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-30T22:53:13.000Z"
+    },
+    "87d9c6503ffd": {
+     "id": "87d9c6503ffd",
+     "title": "Greece to enforce social media ban for under-15s from January 1",
+     "zh": "希腊将从1月1日起禁止15岁以下使用社媒",
+     "short": "希腊将禁15岁以下用社媒",
+     "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T20:35:04.000Z"
+    },
+    "937729507eaf": {
+     "id": "937729507eaf",
+     "title": "Penang confirms data breach, shuts down affected server",
+     "zh": "槟城证实发生数据泄露并关闭受影响服务器",
+     "short": "槟城证实发生数据泄露",
+     "url": "https://www.straitstimes.com/asia/se-asia/penang-confirms-data-breach-shuts-down-affected-server",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2026-12-30T00:38:00.000Z",
+     "sum": "槟城当局已正式证实发生数据泄露事件，并果断关闭了受影响的服务器以阻止危害扩大。此前有黑客声称已获取超过十万条国民登记局身份记录。相关单位正积极展开调查以保障民众个人资料安全。",
+     "img": {
+      "src": "https://cassette.sphdigital.com.sg/image/straitstimes/bb9b8b4a961945d5cf298a157ad9d69df290165f704c597218fadd9a003a1b77?t=og",
+      "credit": "The Straits Times",
+      "kind": "A"
+     }
+    },
+    "eb2d44c314cb": {
+     "id": "eb2d44c314cb",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+     "zh": "甲骨文拟借贷高达160亿美元以购买OpenAI芯片",
+     "short": "甲骨文巨资买芯片",
+     "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+     "source": "CNA Business",
+     "cat": "tech",
+     "published": "2026-12-30T02:52:48.000Z"
+    }
+   },
+   "name": "青少年社交媒体安全诉讼",
+   "en": "social media youth safety lawsuit settlement",
+   "wiki": "Artificial intelligence safety",
+   "cat": "tech",
+   "last": "2026-12-31T16:17:28.791Z",
+   "hidden": false,
+   "short": "青少年社交媒体诉讼",
+   "key": "Snap与美多州达成青少年成瘾诉讼和解",
+   "overview": "Snap与美国多州达成数亿美元和解以解决青少年成瘾指控，将为未成年人设定使用时间限制，同时联邦法官驳回了其他科技巨头阻止加州实施儿童社交媒体法的请求。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+    "credit": "BBC World",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 9,
+    "stories": 17,
+    "gdelt": null,
+    "wiki": {
+     "title": "Artificial intelligence safety",
+     "views": 10,
+     "ratio": 1
+    },
+    "at": "2026-12-31T16:23:46.763Z"
+   }
+  },
+  {
+   "id": "cd0d6a12",
+   "first": "2026-12-31T07:55:12.264Z",
+   "lines": [
+    {
+     "id": "cd0d6a12-1",
+     "t": "美联储会议纪要与美元走势",
+     "ids": [
+      "77eab3e1c310",
+      "cc9b3f2b2b27",
+      "b5a79313e3bd",
+      "0ce2fd88aa6e"
+     ]
+    },
+    {
+     "id": "cd0d6a12-2",
+     "t": "美股与亚洲股市受AI与收益率拖累",
+     "ids": [
+      "d0aa26b00f2b",
+      "bc26c69c6059",
+      "be82278d4146",
+      "5113f34ef731",
+      "2530b0c5b118",
+      "2a4bb0593a6d"
+     ],
+     "w": {
+      "short": "AI隐忧与美债施压全球股市",
+      "key": "AI隐忧加息预期拖累股市",
+      "title": "人工智能隐忧叠加美债收益率攀升 美股与亚洲股市普遍承压下跌",
+      "summary": "受人工智能板块前景隐忧及美债收益率持续走高的影响，全球与亚洲股市普遍收低。谷歌旗下人工智能模型代码失窃事件与监管政策的不确定性，加剧了市场对科技巨头高估值的疑虑。同时，投资者在美联储公布会议纪要前保持谨慎，加息预期推高美元并压制股市表现。",
+      "common": [
+       {
+        "t": "美债收益率攀升及加息预期令全球股市承压。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today",
+         "The Economic Times",
+         "STL.News"
+        ]
+       },
+       {
+        "t": "对人工智能行业前景与估值的担忧拖累了科技股走势。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today",
+         "The Economic Times"
+        ]
+       },
+       {
+        "t": "谷歌旗下两款人工智能模型的代码遭黑客窃取，导致母公司Alphabet股价下跌1.6%。",
+        "src": [
+         "Free Malaysia Today",
+         "The Economic Times"
+        ]
+       },
+       {
+        "t": "亚洲股市在美联储会议纪要公布前夕走低，跟随隔夜美股跌势。",
+        "src": [
+         "Free Malaysia Today",
+         "The Economic Times"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美国对古巴的军事打击导致古巴断绝与美国外交关系，地缘紧张局势加剧通胀担忧。",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "标普500指数的50天移动均线跌破200天均线，形成看跌的技术性“死亡交叉”。",
+        "src": "The Economic Times"
+       },
+       {
+        "t": "亚洲半导体需求一度强劲，台湾和日本股市在隔夜交易中录得显著涨幅。",
+        "src": "STL.News"
+       }
+      ],
+      "views": [],
+      "unknown": "美联储在即将公布的会议纪要中是否会释出进一步加息或暂停紧缩的明确信号尚不明朗。",
+      "impact": {
+       "my": "马股结束五连涨开低，跟随隔夜美股与区域市场的科技股抛售潮回调整理。",
+       "sea": "区域科技股与芯片供应链面临估值重估压力，美元走强亦令东南亚货币承压。",
+       "world": "对人工智能商业回报的质疑与美债高收益率削弱了全球风险资产的配置吸引力。"
+      },
+      "people": [
+       "Donald Trump",
+       "Jensen Huang"
+      ],
+      "photo": "stock market board",
+      "per": [
+       {
+        "id": "d0aa26b00f2b",
+        "s": "Reuters",
+        "t": "受人工智能忧虑与收益率上升影响，股市收低",
+        "says": "人工智能板块前景隐忧与美债收益率攀升促使投资者转向防御型资产，拖累全球股市走低。高估值科技股遭受广泛抛售。",
+        "same": [
+         "AI隐忧",
+         "美债上升",
+         "股市收低"
+        ],
+        "view": null
+       },
+       {
+        "id": "bc26c69c6059",
+        "s": "Free Malaysia Today",
+        "t": "美股收低：人工智能担忧加剧与收益率上升引发谨慎情绪",
+        "says": "谷歌AI模型代码遭窃导致Alphabet领跌，叠加10年期美债收益率触及5.105%以及对古巴冲突的担忧，美股三大指数全面下跌。市场质疑债务驱动的人工智能投资回报能否持久。",
+        "same": [
+         "AI隐忧",
+         "美债上升",
+         "股市收低",
+         "谷歌失窃"
+        ],
+        "view": null
+       },
+       {
+        "id": "be82278d4146",
+        "s": "Free Malaysia Today",
+        "t": "美联储会议纪要公布前亚洲股市走跌，网络攻击拖累科技股",
+        "says": "全球网络攻击事件及谷歌AI代码被窃拖累亚洲科技股，市场在美联储会议纪要出炉前普遍看涨美元并预计明年将继续加息。",
+        "same": [
+         "AI隐忧",
+         "亚股下跌",
+         "美联储纪要",
+         "谷歌失窃"
+        ],
+        "view": null
+       },
+       {
+        "id": "5113f34ef731",
+        "s": "The Economic Times",
+        "t": "亚洲股市普遍下跌，美国国债维持跌势",
+        "says": "美国对AI模型的潜在监管限制及谷歌代码被盗动摇了市场信心，亚洲股市跟随美股下滑，标普500指数出现死亡交叉技术形态。",
+        "same": [
+         "AI隐忧",
+         "亚股下跌",
+         "美债上升",
+         "谷歌失窃"
+        ],
+        "view": null
+       },
+       {
+        "id": "2530b0c5b118",
+        "s": "STL.News",
+        "t": "亚洲全球市场反弹，美国股指期货微跌",
+        "says": "在亚洲芯片需求支撑下，部分亚洲股市前期录得反弹，但美债收益率攀升及美联储加息预期让美股期货面临下行压力。",
+        "same": [
+         "美债上升"
+        ],
+        "view": null
+       },
+       {
+        "id": "2a4bb0593a6d",
+        "s": "Free Malaysia Today",
+        "t": "马股结束五连涨开低，跟随美股隔夜跌势进行套现",
+        "says": "马股跟随隔夜美股走势开低，投资者展开套现操作，终结了此前的五连涨态势。",
+        "same": [
+         "亚股下跌"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "0201ea83",
+     "v": 2,
+     "at": "2026-12-31T16:20:06.267Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "77eab3e1c310": {
+     "id": "77eab3e1c310",
+     "title": "Dollar holds gains after Fed meeting minutes",
+     "zh": "美联储会议纪要公布后美元保持涨幅",
+     "short": "美联储纪要后美元企稳",
+     "url": "https://www.channelnewsasia.com/business/dollar-fed-meeting-minutes-6743421",
+     "source": "CNA Business",
+     "cat": "finance",
+     "published": "2026-12-30T15:14:00.000Z",
+     "sum": "在美国中央银行公布会议纪要后，交易员正评估应对高通胀的未来加息路径，美元汇率保持近期涨幅。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--AygkAeJl--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T151407Z_1_LYNXMPEMBT0XU_RTROPTP_3_USA-DOLLAR-AI-OUTLOOK-ANALYSIS.JPG?itok=18gxTdm_",
+      "credit": "CNA Business",
+      "kind": "A"
+     }
+    },
+    "cc9b3f2b2b27": {
+     "id": "cc9b3f2b2b27",
+     "title": "Asian Stocks Diverge as Chip Export Curbs, Cuba Strikes and Fed Minutes Weigh on Sentiment",
+     "zh": "芯片出口限制与美联储纪要拖累亚洲股市分化",
+     "short": "亚洲股市走势分化",
+     "url": "https://finance.biggo.com/news/0f1a5d30-c84b-4558-b50c-616d22ac3adf",
+     "source": "BigGo Finance",
+     "cat": "finance",
+     "published": "2026-12-30T02:11:40.000Z",
+     "sum": "受美国芯片出口限制、古巴军事打击以及美联储会议纪要公布在即等多重因素影响，亚洲股市表现分化。投资者谨慎情绪升温，避险需求推高美元汇率。整体市场情绪承压。"
+    },
+    "b5a79313e3bd": {
+     "id": "b5a79313e3bd",
+     "title": "Dollar perched near 22-month high as traders brace for Fed minutes",
+     "zh": "美元徘徊在22个月高位附近，交易员等待美联储纪要",
+     "short": "美元逼近两年高位",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/dollar-perched-near-22-month-high-as-traders-brace-for-fed-minutes",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-30T02:10:17.000Z",
+     "sum": "由于市场预期货币政策将进一步收紧，加上股市波动引发的避险需求，美元汇率维持在近22个月的高位附近。交易员正密切关注美联储即将发布的会议纪要以寻找利率走向线索。全球外汇市场波动加剧。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/e7c9ed66-b755-4baf-bfe9-12aa9f40d972-US-dollar-EPA.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "0ce2fd88aa6e": {
+     "id": "0ce2fd88aa6e",
+     "title": "US Dollar Near 22-Month High Ahead of Fed Minutes, Yen Weakens",
+     "zh": "美联储会议纪要公布前夕，美元逼近22个月高点，日元走弱",
+     "short": "美联储纪要前美元走强",
+     "url": "https://www.globalbankingandfinance.com/dollar-perched-near-22-month-high-ahead-fed-minutes/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-30T02:06:41.000Z",
+     "sum": "在美联储公布会议纪要前夕，美元指数升至22个月以来的高位，显示市场避险情绪升温。受此影响，主要非美货币及日元纷纷走弱。投资者正密切关注会议纪要以寻找未来利率走向的线索。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-ab9405bf-ec09-4974-ac29-536343baec2e/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "d0aa26b00f2b": {
+     "id": "d0aa26b00f2b",
+     "title": "Equities end lower as AI worries, rising yields stir caution",
+     "zh": "受人工智能忧虑与收益率上升影响，股市收低",
+     "short": "人工智能忧虑致股市收低",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2026-12-30T00:36:15.000Z",
+     "sum": "由于市场对人工智能板块前景产生隐忧，加上美债收益率持续走高，全球股市在谨慎情绪主导下普遍收低。投资者对高估值科技股的抛售意愿增强，拖累整体市场表现。资金流动正转向防御型资产。"
+    },
+    "bc26c69c6059": {
+     "id": "bc26c69c6059",
+     "title": "US stocks end lower as AI worries, rising yields stir caution",
+     "zh": "美股收低：人工智能担忧加剧与收益率上升引发谨慎情绪",
+     "short": "美股因AI担忧收低",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-29T21:50:03.000Z",
+     "sum": "由于市场对人工智能支出的可持续性产生质疑，加上债券收益率上升，美股最终收跌。投资者对于债务驱动的基础设施扩张是否能带来回报保持谨慎。科技板块的波动拖累了整体市场气氛。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "be82278d4146": {
+     "id": "be82278d4146",
+     "title": "Asian shares stumble ahead of Fed minutes",
+     "zh": "美联储会议纪要公布前亚洲股市走跌，网络攻击拖累科技股",
+     "short": "亚股走跌科技股受压",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/asian-shares-stumble-ahead-of-fed-minutes",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-30T01:50:32.000Z",
+     "sum": "亚洲股市在美联储会议纪要公布前夕普遍下跌，跟随隔夜华尔街的疲弱走势。同时，全球范围内爆发的一系列网络攻击引发了市场对人工智能相关投资可持续性的担忧，导致科技股承压。投资者的盈利回吐情绪也加剧了市场调整。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/8d61bcf3-japan-market.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "5113f34ef731": {
+     "id": "5113f34ef731",
+     "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+     "zh": "亚洲股市普遍下跌，美国国债维持跌势",
+     "short": "亚洲股市与美债下跌",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/amp_articleshow/137155261.cms",
+     "source": "The Economic Times",
+     "cat": "finance",
+     "published": "2026-12-30T00:58:00.000Z"
+    },
+    "2530b0c5b118": {
+     "id": "2530b0c5b118",
+     "title": "Global Markets Rally in Asia as U.S. Futures Slip – 12.29.26",
+     "zh": "亚洲全球市场反弹，美国股指期货微跌",
+     "short": "亚洲全球市场反弹",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oLUNCY0EzTjd0clBsQk1hb3VOaGJqSEZDdnVvVFFnci1BUXN1UDkza2R2UWlqU3RqQTJ3NXJySko3em45QTdXRDRya0ZIUC1TRGhkWGs1Y2pxZmlHM25wNlRWQXdPdzZyRE5OVWFtamRjSHIxRnBkVUtsYUFXdw?oc=5",
+     "source": "STL.News",
+     "cat": "finance",
+     "published": "2026-12-29T13:31:36.000Z"
+    },
+    "2a4bb0593a6d": {
+     "id": "2a4bb0593a6d",
+     "title": "Bursa opens lower after five-day winning streak",
+     "zh": "马股结束五连涨开低，跟随美股隔夜跌势进行套现",
+     "short": "马股开低结束五连涨",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/bursa-opens-lower-after-five-day-winning-streak",
+     "source": "Free Malaysia Today",
+     "cat": "finance",
+     "published": "2026-12-30T01:20:00.000Z"
+    }
+   },
+   "name": "美联储纪要与全球金融市场",
+   "en": "Federal Reserve minutes global financial market",
+   "wiki": "Federal Reserve System",
+   "cat": "finance",
+   "last": "2026-12-31T16:17:28.791Z",
+   "hidden": false,
+   "short": "美联储纪要前夕全球股市走低",
+   "key": "美债收益率与AI隐忧拖累全球股市",
+   "overview": "受美债收益率攀升、谷歌人工智能代码失窃事件以及美联储加息预期升温的影响，全球及亚洲股市普遍收低，科技股遭遇抛售，投资者情绪转向谨慎。",
+   "minorText": [],
+   "links": [],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 3,
+    "sources": 7,
+    "stories": 10,
+    "gdelt": null,
+    "wiki": {
+     "title": "Federal Reserve System",
+     "views": 79,
+     "ratio": 0.8
+    },
+    "at": "2026-12-31T16:24:21.482Z"
+   }
+  },
+  {
+   "id": "422f34d7",
+   "first": "2026-12-29T00:59:01.410Z",
+   "lines": [
+    {
+     "id": "422f34d7-1",
+     "t": "美方行动与辩护",
+     "ids": [
+      "fcaf2414f444",
+      "c416fe130172",
+      "4eb7c70d9487",
+      "3001ad267c7b",
+      "2146d6f720e4",
+      "aafe55b71910",
+      "9e969a13ed99",
+      "a3c4e7d8d59c",
+      "6b491bf22423",
+      "b2ab5634862c",
+      "4e5d66c85795",
+      "2a4f21228957",
+      "4e92cce80853",
+      "116639a9de02",
+      "b2ca5ce9d49e"
+     ],
+     "w": {
+      "short": "美军空袭古巴",
+      "key": "美军空袭古巴海军造船厂引发断交",
+      "title": "美军空袭古巴海军造船厂，古巴宣布断绝外交关系",
+      "summary": "美国总统特朗普下令对古巴哈瓦那的海军造船厂及军事设施发动精准空袭，美方称此举旨在消除无人机与导弹威胁。古巴强烈谴责此次袭击并宣布与美国断交，呼吁联合国安理会召开紧急会议。各方对美方动机和古巴局势走向看法不一。",
+      "common": [
+       {
+        "t": "美国对古巴哈瓦那的海军造船厂和军事设施发动了空袭。",
+        "src": [
+         "VnExpress",
+         "BBC 中文",
+         "Al Jazeera",
+         "DW",
+         "France 24"
+        ]
+       },
+       {
+        "t": "古巴随后宣布与美国断绝外交关系。",
+        "src": [
+         "VnExpress",
+         "Al Jazeera"
+        ]
+       },
+       {
+        "t": "古巴官方否认该设施被用于存储或发展对美国构成威胁的进攻性武器。",
+        "src": [
+         "VnExpress",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "古巴外长呼吁就此次美军袭击事件召开联合国安理会紧急会议。",
+        "src": "VnExpress"
+       },
+       {
+        "t": "袭击发生时哈瓦那整座城市陷入黑暗，当地居民反映城市各处目前平靜而安靜。",
+        "src": "BBC 中文"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "DW"
+        ],
+        "t": "美方此举旨在通过有限的军事打击来破坏政权稳定或挑起民众起义。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "DW"
+        ],
+        "t": "华盛顿的主要目标是迫使古巴领导层重返谈判桌，逼其接受政治改革和开放经济等要求。"
+       }
+      ],
+      "unknown": "目前尚不清楚古巴是否会对此次美军空袭采取实质性的军事报复行动。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军对古巴发动军事打击导致美古关系急剧恶化，引发国际社会对地缘政治紧张局势升级的严重关切。"
+      },
+      "people": [
+       "Donald Trump",
+       "Marco Rubio"
+      ],
+      "photo": "naval shipyard",
+      "per": [
+       {
+        "id": "fcaf2414f444",
+        "t": "美国空袭哈瓦那海军造船厂后，古巴宣布与美断交",
+        "says": "美国空袭哈瓦那海军造船厂后古巴宣布断交，古巴外长否认美方关于进攻性武器的指控。",
+        "same": [
+         "空袭哈瓦那造船厂",
+         "古巴宣布断交",
+         "否认武器威胁"
+        ],
+        "view": null
+       },
+       {
+        "id": "c416fe130172",
+        "t": "美国对古巴策动精准打击后将发生什么？",
+        "says": "特朗普称精准打击消除了进攻性武器，专家对古巴军事实力和抵抗能力看法不一。",
+        "same": [
+         "精准打击设施",
+         "无人机项目威胁"
+        ],
+        "view": null
+       },
+       {
+        "id": "4eb7c70d9487",
+        "t": "特朗普为何此时对古巴发动打击？",
+        "says": "美国对古巴军事目标发动打击以消除无人机威胁，古巴切断外交关系并指责美方违反国际法。",
+        "same": [
+         "消除无人机威胁",
+         "古巴断绝外交关系"
+        ],
+        "view": null
+       },
+       {
+        "id": "3001ad267c7b",
+        "t": "美国袭击古巴意欲何为？",
+        "says": "美军袭击古巴标志着压力从经济转向军事，专家认为美方意在迫使古巴谈判或动摇政权。",
+        "same": [
+         "袭击军事设施"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "2146d6f720e4",
+        "t": "美国空袭古巴引发局势升级",
+        "says": "美国突袭古巴海军造船厂旨在摧毁导弹和无人机项目，引发国际社会严重关切并呼吁克制。",
+        "same": [
+         "空袭海军造船厂",
+         "摧毁导弹无人机"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "8e93d074",
+     "v": 2,
+     "at": "2026-12-31T16:17:37.780Z",
+     "img": {
+      "src": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=680&h=0&q=100&dpr=1&fit=crop&s=YeaTrpRPrcXl-iZZzVBHrQ",
+      "credit": "VnExpress",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "422f34d7-2",
+     "t": "中英澳越等国政府表态",
+     "ids": [
+      "8655dfdef56d",
+      "f710f0791787",
+      "f00a4255d3f4",
+      "663d7c884117",
+      "811616964591",
+      "49a160175a75",
+      "895e4dd86951",
+      "c40af2b43fc9",
+      "b5d7bd5da952",
+      "df507d740713",
+      "e54d7d456842",
+      "d31488a8d5f0",
+      "2256ddb5be8d"
+     ],
+     "w": {
+      "short": "美军空袭古巴",
+      "key": "美军空袭古巴引发多国关注与表态",
+      "title": "美军空袭古巴引发多国反应与局势紧张",
+      "summary": "美军对古巴发动军事打击，摧毁了部分军事设施和武器，引发数千名古巴人在哈瓦那游行抗议。中国对此予以谴责，澳大利亚总理表示澳方不支持美方打击。同时，美军战舰被发现在古巴附近海域活动，各方密切关注事态发展。",
+      "common": [
+       {
+        "t": "美军对古巴发动了军事打击。",
+        "src": [
+         "Reuters",
+         "Free Malaysia Today"
+        ]
+       },
+       {
+        "t": "数千名古巴人在哈瓦那游行抗议袭击。",
+        "src": [
+         "The Straits Times",
+         "Free Malaysia Today"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "中国公开谴责美国对古巴的打击，但表示中美整体关系保持稳定。",
+        "src": "Reuters"
+       },
+       {
+        "t": "澳大利亚总理表示澳方不支持美国对古巴的打击。",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "美国总统唐纳德·特朗普称空袭完全摧毁了意图攻击美国的无人机和其他武器。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Free Malaysia Today"
+        ],
+        "t": "古巴哈瓦那方面猛烈抨击特朗普的理由是攻击这个共产主义岛国的诽谤性借口。"
+       }
+      ],
+      "unknown": "目前尚不清楚未来是否会发生进一步的军事入侵或更大规模的冲突升级。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军对古巴的军事打击加剧了美古紧张关系，并引起国际社会对区域稳定的关注。"
+      },
+      "people": [
+       "Donald Trump",
+       "Miguel Diaz-Canel"
+      ],
+      "photo": "naval shipyard",
+      "per": [
+       {
+        "id": "c40af2b43fc9",
+        "t": "中国谴责美国空袭古巴但称对美关系稳定",
+        "says": "中国公开谴责美国对古巴的军事打击，呼吁维护主权，并称中美双边沟通与整体关系保持稳定。",
+        "same": [
+         "谴责",
+         "美国空袭古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "8655dfdef56d",
+        "t": "澳大利亚总理：澳方不支持美国对古巴打击",
+        "says": "澳大利亚总理表示澳方不支持美国对古巴的打击行动。",
+        "same": [
+         "不支持打击"
+        ],
+        "view": null
+       },
+       {
+        "id": "f710f0791787",
+        "t": "数千名古巴人在哈瓦那游行反对美国袭击",
+        "says": "数千名古巴人在哈瓦那游行抗议美军空袭军事设施，领导人呼吁民众保持冷静并准备战斗。",
+        "same": [
+         "哈瓦那游行",
+         "美国袭击古巴"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "f00a4255d3f4",
+        "t": "欧盟敦促各方在古巴问题上缓和局势",
+        "says": "欧盟敦促各方在古巴问题上缓和局势。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "663d7c884117",
+        "t": "美军战争船只被发现在古巴附近海域",
+        "says": "美军战争船只被发现在古巴附近海域活动，加剧了对潜在军事干预的担忧。",
+        "same": [
+         "古巴附近海域"
+        ],
+        "view": null
+       },
+       {
+        "id": "811616964591",
+        "t": "加共体提议在美古关系紧张之际进行斡旋",
+        "says": "加共体提议在美古关系紧张之际进行斡旋。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "49a160175a75",
+        "t": "美国议员警告切勿对古巴采取军事行动",
+        "says": "美国议员警告切勿对古巴采取军事行动。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "895e4dd86951",
+        "t": "美国议员为何就攻击古巴一事警告特朗普？",
+        "says": "报道了美国议员就攻击古巴一事向特朗普发出警告的原因。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "cd91715a",
+     "v": 2,
+     "at": "2026-12-29T22:43:21.992Z",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/35bae86c-9edb-4375-9ee0-3783705f4a82-Cuba.jpg",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "422f34d7-3",
+     "t": "对全球金融市场与油价的影响",
+     "ids": [
+      "24785be0fe64",
+      "30bb7a3218b7",
+      "92b2cb4cd0f4",
+      "e0ac6ffd6f03",
+      "9e25d791f80b",
+      "4bce45b53f9d",
+      "204114793743",
+      "7b9bc3e3f495"
+     ],
+     "w": {
+      "short": "美军空袭古巴",
+      "key": "美军空袭古巴引发全球金融市场震荡与各方反应。",
+      "title": "美军空袭古巴与各方反应及市场影响",
+      "summary": "美军战机对古巴首都哈瓦那的军事设施实施了空袭，总统唐纳德·特朗普称此举旨在摧毁无人机等武器并消除直接威胁。袭击引发全球股市波动、美元走强及金价下跌，古巴及多国领导人对此予以谴责。市场目前正密切关注美联储后续货币政策动向及地缘政治局势的演变。",
+      "common": [
+       {
+        "t": "美国战机轰炸了古巴首都哈瓦那的军事设施以摧毁武器。",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       },
+       {
+        "t": "受美军空袭古巴及美联储加息预期影响，美元走强而黄金价格下跌。",
+        "src": [
+         "Kitco",
+         "Awani International"
+        ]
+       },
+       {
+        "t": "美国总统唐纳德·特朗普表示古巴对美国构成了直接威胁。",
+        "src": [
+         "The Economic Times",
+         "Awani International"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "古巴谴责美国的攻击是不受正当理由的侵略，并违反了国际法。",
+        "src": "Awani International"
+       },
+       {
+        "t": "许多世界领导人对此予以谴责，一些传统美国盟友公开质疑华盛顿的袭击是否符合国际法中针对迫在眉睫威胁的门槛。",
+        "src": "Awani International"
+       },
+       {
+        "t": "由于古巴暂未采取报复行动，部分亚洲股市在短暂担忧后反而上涨。",
+        "src": "The Economic Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "The Economic Times"
+        ],
+        "t": "市场期望古巴紧张局势短暂，若事件停留于单次打击和外交决裂，注意力将迅速回归企业盈利、通胀与经济增长。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "Awani International"
+        ],
+        "t": "限制对华人工智能芯片出口的法案通过，被市场视为芯片制造商面临的全面政策瓶颈与对华芯片限制的升级步骤。"
+       }
+      ],
+      "unknown": "目前尚不清楚古巴未来是否会采取进一步的实质性军事报复或如何通过“全民战争”学说应对打击。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军空袭古巴及相关芯片出口限制法案导致全球股市承压、美元走强、金价下跌及部分交通与供应链受到关注。"
+      },
+      "people": [
+       "Donald Trump",
+       "Nigel Green"
+      ],
+      "photo": "military jet",
+      "per": [
+       {
+        "id": "24785be0fe64",
+        "t": "市场期望古巴紧张局势短暂，亚洲股市走高",
+        "says": "美军空袭古巴首都哈瓦那军事设施，因古巴暂未报复，亚洲股市走高但邮轮股受压。",
+        "same": [
+         "美轰炸古巴军事设施",
+         "古巴未采取报复"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "30bb7a3218b7",
+        "t": "美袭古巴令美元走强，黄金持稳白银下跌",
+        "says": "美军空袭古巴及美联储加息预期导致美元走强，现货黄金与白银价格显著下跌。",
+        "same": [
+         "美元走强",
+         "黄金价格下跌"
+        ],
+        "view": null
+       },
+       {
+        "id": "92b2cb4cd0f4",
+        "t": "美军空袭古巴后全球股市承压美元上涨",
+        "says": "美军空袭哈瓦那军事设施，古巴谴责其违背国际法，全球股市下跌而美元上涨、黄金走低。",
+        "same": [
+         "美轰炸古巴军事设施",
+         "美元走强",
+         "黄金价格下跌"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "e0ac6ffd6f03",
+        "t": "古巴打击后美元坚挺，日元跌至五个月低点",
+        "says": "提供金融市场新闻与免责声明，提及市场动态与风险评估。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "9e25d791f80b",
+        "t": "亚洲股市上涨，因古巴未采取报复行动",
+        "says": "古巴暂未报复缓解地缘紧张，亚洲股市普遍反弹。",
+        "same": [
+         "古巴未采取报复",
+         "亚洲股市上涨"
+        ],
+        "view": null
+       },
+       {
+        "id": "4bce45b53f9d",
+        "t": "特朗普称古巴威胁航道，油价反应平淡",
+        "says": "特朗普指出古巴威胁航道，油价反应平淡。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "204114793743",
+        "t": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班",
+        "says": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "7b9bc3e3f495",
+        "t": "古巴会否启动“全民战争”学说应对美国打击？",
+        "says": "探讨古巴是否会启动全民战争学说应对美国打击。",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "960b8d4a",
+     "v": 2,
+     "at": "2026-12-30T11:52:29.599Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Donald Trump"
+       }
+      ]
+     }
+    },
+    {
+     "id": "422f34d7-4",
+     "t": "古巴抗议与民众焦虑",
+     "ids": [
+      "2ca7c1d84ad3",
+      "458af7afe04e",
+      "5ec2c0813d27",
+      "1bc666dfb1ba",
+      "a09dbca7125e",
+      "371187d19252",
+      "3311ca189548",
+      "7beb67562313",
+      "ad6bf095d528",
+      "a421c5e84861",
+      "3d4b95c87bd9"
+     ],
+     "w": {
+      "short": "美军空袭古巴引发抗议",
+      "key": "美军空袭古巴引来全球多地爆发抗议活动。",
+      "title": "美军空袭古巴与各方反应：全球爆发抗议及航空受影响",
+      "summary": "美军对古巴发动军事打击后，引发全球多地爆发抗议活动以声援古巴并谴责袭击。同时，美国联邦航空局在打击行动后放宽了部分古巴空域限制，但商业航空仍面临航班取消和调整。各方对此次事件及后续影响反应不一。",
+      "common": [
+       {
+        "t": "全球多地爆发抗议活动谴责美军空袭古巴。",
+        "src": [
+         "France 24",
+         "Al Jazeera"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美国联邦航空局在打击行动后放宽古巴空域限制。",
+        "src": "Free Malaysia Today"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军空袭古巴导致当地空域受限并引发全球多地抗议，影响国际航空交通与区域稳定。"
+      },
+      "people": [],
+      "photo": "protest rally",
+      "per": [
+       {
+        "id": "2ca7c1d84ad3",
+        "t": "特朗普指责古巴资助美国国内抗议活动",
+        "says": "特朗普指责古巴资助美国国内的抗议活动。",
+        "same": [
+         "古巴抗议活动"
+        ],
+        "view": null
+       },
+       {
+        "id": "458af7afe04e",
+        "t": "美国联邦航空局在打击行动后放宽古巴空域限制",
+        "says": "美国联邦航空局在打击行动后放宽了古巴空域限制，但部分东部空域仍受限，商业航班面临取消或延误。",
+        "same": [
+         "美军打击古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "5ec2c0813d27",
+        "t": "消息称墨西哥将考虑为古巴官员提供庇护",
+        "says": "有消息称墨西哥将考虑为古巴官员提供庇护。",
+        "same": [
+         "古巴官员庇护"
+        ],
+        "view": null
+       },
+       {
+        "id": "1bc666dfb1ba",
+        "t": "美国袭击古巴凸显金砖国家重要性，诚信党领袖如是说",
+        "says": "美国袭击古巴凸显了金砖国家的重要性。",
+        "same": [
+         "美国袭击古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "a09dbca7125e",
+        "t": "断绝外交关系",
+        "says": "相关报道提及断绝外交关系。",
+        "same": [
+         "断绝外交关系"
+        ],
+        "view": null
+       },
+       {
+        "id": "371187d19252",
+        "t": "全球多地爆发抗议活动，谴责美国对古巴发动空袭",
+        "says": "全球多地爆发抗议活动，谴责美国对古巴发动的空袭。",
+        "same": [
+         "全球抗议空袭"
+        ],
+        "view": null
+       },
+       {
+        "id": "3311ca189548",
+        "t": "美国多地爆发抗议活动，反对针对古巴的袭击",
+        "says": "美国多地爆发抗议活动，反对针对古巴的袭击。",
+        "same": [
+         "美国爆发抗议"
+        ],
+        "view": null
+       },
+       {
+        "id": "7beb67562313",
+        "t": "全球多地爆发抗议声援古巴反对美军空袭",
+        "says": "全球多地爆发抗议声援古巴并反对美军空袭。",
+        "same": [
+         "声援古巴抗议"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "f57077ec",
+     "v": 2,
+     "at": "2026-12-31T07:55:43.891Z",
+     "img": null
+    },
+    {
+     "id": "422f34d7-7",
+     "t": "联合国安理会与国际批评",
+     "ids": [
+      "45f42b149d21",
+      "c945d649c153"
+     ],
+     "w": {
+      "short": "美空袭古巴引安理会批评",
+      "key": "联合国安理会召开紧急会议讨论美国对古巴空袭并引发各方批评与辩护",
+      "title": "美军空袭古巴招致联合国及多国谴责，美方强调存在威胁并辩护",
+      "summary": "美国日前对古巴发动军事打击，在联合国安理会紧急会议上遭到多国批评，秘书长古特雷斯谴责此举违反国际法并呼吁停止军事行动。中俄两国严厉批评美国，古巴强烈否认存在军事威胁，而美方则为袭击辩护称古巴构成进攻性军事威胁。",
+      "common": [
+       {
+        "t": "联合国安理会就美国对古巴的袭击召开紧急会议",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ]
+       },
+       {
+        "t": "联合国秘书长古特雷斯谴责袭击并呼吁停止军事行动",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ]
+       },
+       {
+        "t": "中国和俄罗斯在会议上严厉批评美国的军事行动",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ]
+       },
+       {
+        "t": "美国代表在会上为针对古巴的空袭进行辩护",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "古巴常驻联合国代表警告美国攻击可能使美国人陷入另一场毫无理智的战争",
+        "src": "Free Malaysia Today"
+       },
+       {
+        "t": "美国总统特朗普称正与古巴官员保持经常性沟通并希望看到一个自由的古巴",
+        "src": "BBC World"
+       },
+       {
+        "t": "美国常驻联合国代表使用地图解释古巴发展自杀式攻击无人机等威胁",
+        "src": "NHKニュース"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ],
+        "t": "美军空袭古巴违反国际法，属于对主权国家的侵略并加剧地区紧张局势"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "BBC World",
+         "Free Malaysia Today",
+         "NHKニュース"
+        ],
+        "t": "美国采取军事行动是为了应对古巴发展进攻性武器构成的直接军事威胁，属于自卫"
+       }
+      ],
+      "unknown": "目前尚不清楚伊朗是否向古巴提供了被美军打击的武器装备，华盛顿也面临提供更多威胁证据的压力。",
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军对古巴发动军事打击并引发联合国及大国之间的外交交锋与紧张局势升级。"
+      },
+      "people": [
+       "Donald Trump",
+       "António Guterres"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "4e92cce80853",
+        "t": "中俄在联合国紧急会议上严厉批评美国，美方为袭击古巴辩护",
+        "says": "特朗普称美方正与古巴官员定期沟通并寻求自由古巴。联合国秘书长指袭击违反国际法。",
+        "same": [
+         "紧急会议",
+         "批评美国",
+         "为袭击辩护"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "116639a9de02",
+        "t": "古巴袭击事件：联合国安理会上美国遭到多方批评",
+        "says": "联合国安理会紧急会议上美国遭到多国批评，中俄谴责美方行动，美 envoy 进行辩护。",
+        "same": [
+         "紧急会议",
+         "批评美国",
+         "古巴"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "45f42b149d21",
+        "t": "联合国秘书长呼吁在美国对古巴发动空袭后停止进一步军事行动",
+        "says": "古特雷斯呼吁各方保持最大限度克制并停止进一步军事行动，以防误判引发更大危机。",
+        "same": [
+         "联合国秘书长",
+         "停止军事行动"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "b2ca5ce9d49e",
+        "t": "美国在联合国安理会会议上就打击古巴面临批评",
+        "says": "安理会紧急会议上多国谴责袭击违反国际法，美方代表则用地图解释古巴构成的军事威胁。",
+        "same": [
+         "紧急会议",
+         "违反国际法",
+         "为袭击辩护"
+        ],
+        "view": "看法 B"
+       },
+       {
+        "id": "c945d649c153",
+        "t": "美对古巴采取军事行动，导致美国与欧洲盟友现裂痕",
+        "says": "",
+        "same": [],
+        "view": null
+       }
+      ]
+     },
+     "loose": false,
+     "sig": "d59b5d63",
+     "v": 2,
+     "at": "2026-12-31T01:08:28.665Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Donald Trump"
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "U.S. Department of State from United Sta · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "António Guterres"
+       }
+      ]
+     }
+    },
+    {
+     "id": "422f34d7-8",
+     "t": "国际社会与盟友反应",
+     "ids": [
+      "77b655d6747a",
+      "d06b94d951a7",
+      "ff5dae6cb68d",
+      "44a596cb8bc9",
+      "d85a7e4b61d7",
+      "6491b7c0e498",
+      "5a3644a553ad",
+      "c3d2380fb3c1",
+      "2375b4607ffb",
+      "b9b571732282",
+      "bac021b2e7ad",
+      "cb3ce78af33b",
+      "5cbcd1a10f5f"
+     ],
+     "w": {
+      "short": "美军空袭古巴与各方反应",
+      "key": "朝鲜谴责美军袭击古巴，中国批评美方做法并呼吁开会",
+      "title": "美军空袭古巴引发国际关注与各方反应",
+      "summary": "美国对古巴发动军事打击后，朝鲜领导人批评此举野蛮。中国强烈谴责美国任意使用武力，并与俄罗斯呼吁召开联合国安理会紧急会议。同时，分析指出美方近期针对台湾的言论及军事行动可能对地区局势产生深远影响。",
+      "common": [
+       {
+        "t": "朝鲜领导人批评美国对古巴的打击",
+        "src": [
+         "AP News",
+         "The Straits Times",
+         "CNA Asia"
+        ]
+       },
+       {
+        "t": "中国批评美国对古巴的军事打击",
+        "src": [
+         "纽约时报中文网",
+         "CNA Asia"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "中俄呼吁召开联合国安理会紧急会议",
+        "src": "纽约时报中文网"
+       },
+       {
+        "t": "朝鲜领导人表示对特朗普保持好感",
+        "src": "The Straits Times"
+       }
+      ],
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "纽约时报中文网"
+        ],
+        "t": "美国对古巴的打击及相关言论可能助推北京对台武力威慑，为中国加大施压提供更多空间。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "纽约时报中文网"
+        ],
+        "t": "中国并不会因为特朗普的涉台言论就贸然动武，且美国国内建制派并不接受该表述。"
+       }
+      ],
+      "unknown": null,
+      "impact": {
+       "my": null,
+       "sea": null,
+       "world": "美军对古巴的军事打击及大国之间的地缘政治互动，对全球安全格局与供应链稳定构成了新的考验。"
+      },
+      "people": [
+       "Donald Trump",
+       "Kim Jong Un"
+      ],
+      "photo": null,
+      "per": [
+       {
+        "id": "c3d2380fb3c1",
+        "t": "朝鲜领导人谴责美国古巴政策，称核武扩张保卫国家",
+        "says": "朝鲜领导人谴责美国对古巴政策，强调通过核武扩张保卫国家。",
+        "same": [
+         "批评美国古巴打击"
+        ],
+        "view": null
+       },
+       {
+        "id": "77b655d6747a",
+        "t": "分析：特朗普打击古巴或助推北京对台武力威慑",
+        "says": "分析认为特朗普对古巴打击及涉台言论可能助推中国对台威慑，中方批评美方行动并呼吁安理会开会。",
+        "same": [
+         "批评美打击古巴"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "d06b94d951a7",
+        "t": "伊朗外长称美对全球和平构成严重威胁",
+        "says": "报道了相关地区局势的最新动态。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "ff5dae6cb68d",
+        "t": "特朗普将台湾表述为中国一部分，台湾称言论错误",
+        "says": "台湾驳回特朗普将台湾表述为中国一部分的言论，双方在科技与经贸上持续博弈。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "44a596cb8bc9",
+        "t": "金正恩称美对古巴打击野蛮，但对特朗普保持好感",
+        "says": "朝鲜领导人称美对古巴打击野蛮，但对特朗普保持好感。",
+        "same": [
+         "批评美打击古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "d85a7e4b61d7",
+        "t": "朝鲜领导人金正恩称美袭古巴野蛮，但对特朗普有好感",
+        "says": "金正恩称美国袭击古巴野蛮，同时对特朗普有好感。",
+        "same": [
+         "批评美打击古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "6491b7c0e498",
+        "t": "美国轰炸古巴如何影响中国在拉丁美洲战略部署？",
+        "says": "探讨美国轰炸古巴对中国在拉美战略部署的影响。",
+        "same": [
+         "美国轰炸古巴"
+        ],
+        "view": null
+       },
+       {
+        "id": "5a3644a553ad",
+        "t": "中国外长称美中关系迎来历史性一年",
+        "says": "中国外长总结美中关系，同时谴责美国对古巴的军事打击。",
+        "same": [
+         "批评美国古巴打击"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "3fc39f5f",
+     "v": 2,
+     "at": "2026-12-31T16:17:54.836Z",
+     "img": {
+      "kind": "B",
+      "people": [
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
+        "kind": "B",
+        "person": "Donald Trump"
+       },
+       {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Владимир Смирнов / ТАСС · Wikimedia Commons · CC BY 4.0",
+        "kind": "B",
+        "person": "Kim Jong Un"
+       }
+      ]
+     }
+    }
+   ],
+   "minor": [],
+   "stories": {
+    "fcaf2414f444": {
+     "id": "fcaf2414f444",
+     "title": "Cuba breaks off diplomatic ties with US",
+     "zh": "美国空袭哈瓦那海军造船厂后，古巴宣布与美断交",
+     "short": "古巴宣布与美国断交",
+     "url": "https://e.vnexpress.net/news/news/cuba-breaks-off-diplomatic-ties-with-us-5161252.html",
+     "source": "VnExpress",
+     "cat": "world",
+     "published": "2026-12-28T23:16:14.000Z",
+     "sum": "在美军对哈瓦那海军造船厂发动空袭并引发国际广泛谴责后，古巴政府正式宣布与华盛顿断绝外交关系。数千名古巴民众随后走上街头游行抗议，局势面临进一步升级风险。"
+    },
+    "c416fe130172": {
+     "id": "c416fe130172",
+     "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+     "zh": "美国对古巴策动精准打击后将发生什么？",
+     "short": "美对古巴精准打击引发关注",
+     "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-29T00:26:45.000Z",
+     "sum": "美国总统特朗普在预言古巴政权垮台后，下令对哈瓦那军事基地发动袭击。此举引发国际社会对美洲地缘政治及美古关系破裂的担忧。专家正密切评估该事件对区域稳定的连锁反应。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg",
+      "credit": "BBC 中文",
+      "kind": "A"
+     }
+    },
+    "4eb7c70d9487": {
+     "id": "4eb7c70d9487",
+     "title": "Why did Trump strike Cuba now?",
+     "zh": "特朗普为何此时对古巴发动打击？",
+     "short": "美军突袭古巴引发关注",
+     "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-28T22:34:25.000Z",
+     "sum": "美国特朗普政府对古巴采取了最新军事打击行动，延续并升级了长期以来针对哈瓦那的施压竞选活动。此举引发国际社会广泛关注与抗议。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362455815280-1798483548.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "aafe55b71910": {
+     "id": "aafe55b71910",
+     "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+     "zh": "特朗普发表讲话阐述对古巴军事打击五大要点",
+     "short": "特朗普谈美袭古巴五点",
+     "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-28T21:57:04.000Z"
+    },
+    "2ca7c1d84ad3": {
+     "id": "2ca7c1d84ad3",
+     "title": "Trump blames Cuba for funding Black Lives Matter protests",
+     "zh": "特朗普指责古巴资助美国国内抗议活动",
+     "short": "特朗普指责古巴资助抗议",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T00:18:06.000Z"
+    },
+    "8655dfdef56d": {
+     "id": "8655dfdef56d",
+     "title": "Australia does not support US strikes on Cuba, PM Albanese says",
+     "zh": "澳大利亚总理：澳方不支持美国对古巴打击",
+     "short": "澳洲不支持美打击古巴",
+     "url": "https://www.straitstimes.com/asia/australia-does-not-support-us-strikes-on-cuba-pm-albanese-says",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-29T00:08:45.000Z"
+    },
+    "f710f0791787": {
+     "id": "f710f0791787",
+     "title": "Thousands of Cubans march in Havana to oppose US attack",
+     "zh": "数千名古巴人在哈瓦那游行反对美国袭击",
+     "short": "古巴人游行抗议美国",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/thousands-of-cubans-march-in-havana-to-oppose-us-attack",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T23:43:11.000Z"
+    },
+    "f00a4255d3f4": {
+     "id": "f00a4255d3f4",
+     "title": "European Union urges de-escalation on Cuba",
+     "zh": "欧盟敦促各方在古巴问题上缓和局势",
+     "short": "欧盟促古巴局势降温",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/european-union-urges-de-escalation-on-cuba",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T23:09:16.000Z"
+    },
+    "663d7c884117": {
+     "id": "663d7c884117",
+     "title": "Tracking the US warship spotted off Cuba",
+     "zh": "美军战争船只被发现在古巴附近海域",
+     "short": "美军舰现身古巴附近",
+     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T14:02:39.000Z"
+    },
+    "811616964591": {
+     "id": "811616964591",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "zh": "加共体提议在美古关系紧张之际进行斡旋",
+     "short": "加共体斡旋美古紧张局势",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T19:20:39.000Z"
+    },
+    "6b491bf22423": {
+     "id": "6b491bf22423",
+     "title": "Experts call Cuban drones targeted by US ‘small’ and ‘unsophisticated’",
+     "zh": "专家称遭美国袭击的古巴无人机“小型且简陋”",
+     "short": "专家指古巴无人机简陋",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/experts-call-cuban-drones-targeted-by-us-small-and-unsophisticated",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-28T23:23:23.000Z"
+    },
+    "49a160175a75": {
+     "id": "49a160175a75",
+     "title": "US lawmakers warn against launching Cuba military action",
+     "zh": "美国议员警告切勿对古巴采取军事行动",
+     "short": "美议员警告对古动武",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/us-lawmakers-warn-against-launching-cuba-military-action",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-27T21:47:41.000Z"
+    },
+    "895e4dd86951": {
+     "id": "895e4dd86951",
+     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "zh": "美国议员为何就攻击古巴一事警告特朗普？",
+     "short": "美议员警告特朗普古巴政策",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-27T12:13:07.000Z"
+    },
+    "24785be0fe64": {
+     "id": "24785be0fe64",
+     "title": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
+     "zh": "市场期望古巴紧张局势短暂，亚洲股市走高",
+     "short": "美古紧张暂缓，亚股上扬",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
+     "source": "The Economic Times",
+     "cat": "world",
+     "published": "2026-12-29T00:50:36.000Z",
+     "sum": "美国对古巴采取军事行动后，引发全球市场关注与外交反应。投资者普遍期望美古紧张局势能迅速缓解，带动亚洲股市回升。然而，地缘政治不确定性仍存。"
+    },
+    "30bb7a3218b7": {
+     "id": "30bb7a3218b7",
+     "title": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report",
+     "zh": "美袭古巴令美元走强，黄金持稳白银下跌",
+     "short": "美袭古巴致金银承压",
+     "url": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following",
+     "source": "Kitco",
+     "cat": "finance",
+     "published": "2026-12-28T22:09:02.000Z"
+    },
+    "4bce45b53f9d": {
+     "id": "4bce45b53f9d",
+     "title": "Trump says Cuba poses a danger to vital shipping lanes, oil market barely flinches",
+     "zh": "特朗普称古巴威胁航道，油价反应平淡",
+     "short": "美指古巴威胁航道",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmJ2REs3ZWJ6dnNVY0JLYlZkbnNQMXBWbzZXQkVUVWc5T0NDeFNzd1B6cmQ4STRrTlNYeTI3VTZxTF9EZDlLMHhSMHZ0RzE1Q0F0Qi0xUkdLRzlZZ2tGQzBfLTJGUFRhYVBhTzB4ZW1HRUtOT3p6MzRzbXUzLTZpaC0yeVpFTGo5UVNfWGlhbUE2b1JfWl82MDdlY2RFa2htUUdQbVFFbW4zWUJmSC1wSkIxckY3UE1Eb1E3M0JkaVp6Z0x2OVJzUHU3cy0zSVpkYnfSAdcBQVVfeXFMUDl6T01hNV8ySmY1dW1XUmx6YUszVHB5U0FzRnhIREhxUk0tMVJTbWplYVdiVy02TGRNRExhd1lmQXlDLXRSOG9sR25KQmU2eWhoSVdfX3lzSHFaQ0Z4YXRkcHllUUh6bWVKb3RpYWV3VVJSRjJHdDB6WkxOTTZ2andZTm9Vb3hPZG9YNVNDTDVmcGJ3ZEpJS0V3a0xTZlBUbjdqTzdONURKY1FYOFNZOVVxNThJZ0pLSExMZFhuWUZ6TGg0RlF1dndyd0R3UmU5Nk91dWJSLWs?oc=5",
+     "source": "Malay Mail",
+     "cat": "world",
+     "published": "2026-12-29T05:54:52.000Z"
+    },
+    "7beb67562313": {
+     "id": "7beb67562313",
+     "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+     "zh": "全球多地爆发抗议声援古巴反对美军空袭",
+     "short": "全球抗议美空袭古巴",
+     "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T07:05:12.000Z"
+    },
+    "a421c5e84861": {
+     "id": "a421c5e84861",
+     "title": "Thousands march in Havana to condemn US military strikes",
+     "zh": "哈瓦那数千人游行谴责美国军事打击",
+     "short": "古巴民众游行抗议美",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T05:22:18.000Z"
+    },
+    "c40af2b43fc9": {
+     "id": "c40af2b43fc9",
+     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
+     "zh": "中国谴责美国空袭古巴但称对美关系稳定",
+     "short": "中国谴责美军空袭古巴",
+     "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
+     "source": "Reuters",
+     "cat": "china",
+     "published": "2026-12-29T07:21:04.000Z",
+     "sum": "针对美国对古巴的军事打击，中国公开予以谴责，呼吁维护主权。尽管如此，北京方面同时表示中美双边沟通与整体关系保持稳定。"
+    },
+    "b5d7bd5da952": {
+     "id": "b5d7bd5da952",
+     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+     "zh": "中国外长抨击美国袭击古巴，称美中关系“历史性”",
+     "short": "中国外长批美袭古巴",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "china",
+     "published": "2026-12-29T06:31:25.000Z"
+    },
+    "df507d740713": {
+     "id": "df507d740713",
+     "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
+     "zh": "越南重申支持古巴并谴责美军空袭",
+     "short": "越南声援古巴谴责美",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczlBWUhYaDN4LTIxaUZYNXN6bV85OHY5M1RqYU9tVGk4Zy1BTkRSZmN4NzllLUFVTTBKbWpJcHNZZFctams5WHJxU0gyLUpmbmZ5VVl5MFlZU3k1M0tkSHNmTHhNa2Y5MUJRc2RucVdDR0NNbTFuU0MzeFJMZm9ia3VDVE5KNEJiNGNtVjlKZXRkYnBUSHlR?oc=5",
+     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "cat": "world",
+     "published": "2026-12-29T05:37:50.000Z"
+    },
+    "92b2cb4cd0f4": {
+     "id": "92b2cb4cd0f4",
+     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+     "zh": "美军空袭古巴后全球股市承压美元上涨",
+     "short": "美军空袭古巴股市受压",
+     "url": "https://international.astroawani.com/business-news/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba",
+     "source": "Awani International",
+     "cat": "finance",
+     "published": "2026-12-29T07:33:32.000Z",
+     "sum": "美国对古巴发动军事打击后，引发全球金融市场的避险情绪，导致世界股市承压下跌。与此同时，避险资金涌入美元，推动美元汇率走强。",
+     "img": {
+      "src": "https://media.astroawani.com/awani/media/uploads/image/2026-12/TB_New%20York%20Stock%20Exchange_REUTERS.jpg?VersionId=djue8k2Y59TNJex4U3_1EZNVwBIePIfX",
+      "credit": "Awani International",
+      "kind": "A"
+     }
+    },
+    "e0ac6ffd6f03": {
+     "id": "e0ac6ffd6f03",
+     "title": "Dollar Holds Firm as Yen Nears Five-Month Low After Cuba Strikes",
+     "zh": "古巴打击后美元坚挺，日元跌至五个月低点",
+     "short": "美元坚挺，日元逼近五个月低点",
+     "url": "https://www.globalbankingandfinance.com/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-29T06:36:09.000Z",
+     "sum": "受古巴相关突发事件影响，国际汇市出现波动，美元指数保持坚挺。与此同时，日元兑美元汇率走软，逼近五个月以来的最低水平。市场正密切评估地缘政治变数对全球主要货币走势的后续冲击。",
+     "img": {
+      "src": "https://www.globalbankingandfinance.com/i/cloud-f501e0ca-add7-4dd9-9d39-6d1460214da7/width=1200,height=630,quality=80,format=auto,fit=cover/",
+      "credit": "Global Banking & Finance Review",
+      "kind": "A"
+     }
+    },
+    "9e25d791f80b": {
+     "id": "9e25d791f80b",
+     "title": "Asia Shares Rise as Cuba Holds Back Retaliation | Markets",
+     "zh": "亚洲股市上涨，因古巴未采取报复行动",
+     "short": "亚股上涨，古巴未报复",
+     "url": "https://www.globalbankingandfinance.com/asia-shares-gain-hopes-cuba-tensions-brief/",
+     "source": "Global Banking & Finance Review",
+     "cat": "finance",
+     "published": "2026-12-29T06:00:06.000Z",
+     "sum": "由于古巴在事件后暂未采取进一步报复行动，地缘政治紧张情绪有所缓解。受此鼓舞，亚洲股市普遍迎来反弹，投资者信心回暖。市场整体风险偏好阶段性上升。"
+    },
+    "a3c4e7d8d59c": {
+     "id": "a3c4e7d8d59c",
+     "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+     "zh": "专家析特朗普称古巴无人机武器构威胁",
+     "short": "专家析古巴威胁论",
+     "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-29T05:23:31.000Z"
+    },
+    "3001ad267c7b": {
+     "id": "3001ad267c7b",
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "zh": "美国袭击古巴意欲何为？",
+     "short": "美军突袭古巴",
+     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "cat": "world",
+     "published": "2026-12-29T21:04:00.000Z",
+     "sum": "美国对古巴发动军事打击，标志着华盛顿与哈瓦那之间的冲突进入新阶段。国际社会对此高度关注，各方正分析特朗普政府的具体战略目标。联合国及多国对美方行动表示严重关切并指责其违反国际法。",
+     "img": {
+      "src": "https://static.dw.com/image/80309226_6.jpg",
+      "credit": "DW",
+      "kind": "A"
+     }
+    },
+    "2146d6f720e4": {
+     "id": "2146d6f720e4",
+     "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+     "zh": "美国空袭古巴引发局势升级",
+     "short": "美军空袭古巴",
+     "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T17:04:09.000Z",
+     "sum": "美国对古巴首都的海军造船厂发动了突袭空袭，总统特朗普称此举是为了摧毁对美国本土构成直接威胁的导弹和无人机项目。此举标志着美古关系在经历数月紧张后出现了现代历史上前所未有的急剧升级。联合国及多国对此表示严重关切并呼吁克制。"
+    },
+    "9e969a13ed99": {
+     "id": "9e969a13ed99",
+     "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+     "zh": "是什么驱使着美对古巴打击的幕后推手马可·卢比奥？",
+     "short": "解析美对古巴强硬推手",
+     "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T14:41:51.000Z"
+    },
+    "a09dbca7125e": {
+     "id": "a09dbca7125e",
+     "title": "Severing Diplomatic Ties",
+     "zh": "断绝外交关系",
+     "short": "两国外交关系断绝",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DQk90MkpSaVJXam1vUFYwVlBUV2hLenpzR19BOWhRbWRLT3l3NmFFMjRaNktCeWVoaXpNeUxoeFBWOGNxaE1tWnNiYTJWci1iTklwYy1fV2Nia2oyeXQxVGFuTUc2My0yM1RqQXhJYw?oc=5",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2026-12-29T05:25:32.000Z"
+    },
+    "7b9bc3e3f495": {
+     "id": "7b9bc3e3f495",
+     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+     "zh": "古巴会否启动“全民战争”学说应对美国打击？",
+     "short": "古巴讨论全民防御",
+     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T21:44:57.000Z"
+    },
+    "ad6bf095d528": {
+     "id": "ad6bf095d528",
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "zh": "古巴民众对美国空袭后续发展深感焦虑与不安",
+     "short": "古巴民众担忧美打击",
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-29T21:34:32.000Z"
+    },
+    "371187d19252": {
+     "id": "371187d19252",
+     "title": "Cuba : Protests against US strikes held around the world",
+     "zh": "全球多地爆发抗议活动，谴责美国对古巴发动空袭",
+     "short": "全球多地抗议美军空袭",
+     "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2026-12-29T15:45:19.000Z"
+    },
+    "3311ca189548": {
+     "id": "3311ca189548",
+     "title": "Protests erupt across US against attack on Cuba",
+     "zh": "美国多地爆发抗议活动，反对针对古巴的袭击",
+     "short": "美多地爆发抗议反对袭古巴",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T15:07:20.000Z"
+    },
+    "4e92cce80853": {
+     "id": "4e92cce80853",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "zh": "中俄在联合国紧急会议上严厉批评美国，美方为袭击古巴辩护",
+     "short": "联合国辩论美袭古巴",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-29T20:40:58.000Z",
+     "sum": "联合国安理会就美国袭击古巴召开紧急会议，中国和俄罗斯在会上严厉批评美方破坏国际秩序。联合国秘书长古特雷斯也指责美国此举违反国际法，而美国则为自身的军事行动进行辩护。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    },
+    "116639a9de02": {
+     "id": "116639a9de02",
+     "title": "US criticised by UN Security Council over strikes on Cuba",
+     "zh": "古巴袭击事件：联合国安理会上美国遭到多方批评",
+     "short": "美打击古巴遭批评",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/us-criticised-by-un-security-council-over-strikes-on-cuba",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T21:37:00.000Z",
+     "sum": "古巴代表在联合国指责华盛顿的军事行动严重危及地区与国际安全。美国因针对古巴船厂的打击面临安理会成员国的批评。地缘政治紧张局势进一步升级。",
+     "img": {
+      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/deb12bf0-5742-4c48-bde2-b04724b3548b-EPA-Images---Ernesto-Soberon-Guzman---Cuba---UN---30122026.webp",
+      "credit": "Free Malaysia Today",
+      "kind": "A"
+     }
+    },
+    "45f42b149d21": {
+     "id": "45f42b149d21",
+     "title": "UN chief calls for end to further military action in Cuba after US strikes",
+     "zh": "联合国秘书长呼吁在美国对古巴发动空袭后停止进一步军事行动",
+     "short": "联合国呼吁古巴停火",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T16:04:36.000Z",
+     "sum": "联合国秘书长古特雷斯呼吁，在美国对古巴发动空袭后，各方应停止进一步的军事行动。他敦促各方保持最大限度克制，以避免误判并引发更大的地缘政治危机。"
+    },
+    "e54d7d456842": {
+     "id": "e54d7d456842",
+     "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+     "zh": "跨党派施压后，贝安德称英国“不能支持”美国轰炸古巴",
+     "short": "英国不支持美轰炸古巴",
+     "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "world",
+     "published": "2026-12-29T13:59:03.000Z"
+    },
+    "d31488a8d5f0": {
+     "id": "d31488a8d5f0",
+     "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
+     "zh": "菲律宾在美古紧张局势中呼吁保持最大克制",
+     "short": "菲促美古保持克制",
+     "url": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
+     "source": "Rappler",
+     "cat": "sea",
+     "published": "2026-12-29T14:00:00.000Z"
+    },
+    "2256ddb5be8d": {
+     "id": "2256ddb5be8d",
+     "title": "Kyiv worried global support could dwindle after Cuba strikes",
+     "zh": "基辅担忧古巴遭打击后全球对乌支持可能减弱",
+     "short": "乌克兰担忧国际支援",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/kyiv-worried-global-support-could-dwindle-after-cuba-strikes",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-29T21:20:00.000Z"
+    },
+    "b2ab5634862c": {
+     "id": "b2ab5634862c",
+     "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+     "zh": "美国誓言驱逐共产主义，特朗普被施压为古巴袭击辩护",
+     "short": "美遭施压解释古巴袭击",
+     "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/",
+     "source": "Rappler",
+     "cat": "world",
+     "published": "2026-12-30T03:22:43.000Z",
+     "sum": "美国近期对古巴发动军事打击，引发外界对其合理性的质疑与批评。哈佛大学学者指出古巴对美国不构成军事威胁，但美方强调其反共立场。特朗普政府正面临说明该行动动机的政治压力。",
+     "img": {
+      "src": "https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg",
+      "credit": "Rappler",
+      "kind": "A"
+     }
+    },
+    "4e5d66c85795": {
+     "id": "4e5d66c85795",
+     "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+     "zh": "特朗普称卢比奥在美打击古巴后与其保持每日会谈",
+     "short": "美官员持续对话古巴",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T02:59:33.000Z"
+    },
+    "b2ca5ce9d49e": {
+     "id": "b2ca5ce9d49e",
+     "title": "US faces criticism at UNSC meeting over strikes on Cuba",
+     "zh": "美国在联合国安理会会议上就打击古巴面临批评",
+     "short": "美打击古巴遭安理会批评",
+     "url": "https://www3.nhk.or.jp/nhkworld/news/20261230de99393/",
+     "source": "NHKニュース",
+     "cat": "world",
+     "published": "2026-12-30T00:49:11.000Z"
+    },
+    "77b655d6747a": {
+     "id": "77b655d6747a",
+     "title": "特朗普打击古巴或助推北京对台湾武力威慑",
+     "zh": "分析：特朗普打击古巴或助推北京对台武力威慑",
+     "short": "美打击古巴或影响台海",
+     "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "china",
+     "published": "2026-12-30T00:40:19.000Z",
+     "sum": "分析指出，美国对古巴采取的军事打击行动，可能进一步巩固中国认为超级大国可将自身意志强加于邻国的理念。这种势力范围划分的想法，或为北京未来加大对台湾施压提供更多政治与战略空间。地缘政治格局的变化正引发国际社会高度关注。"
+    },
+    "d06b94d951a7": {
+     "id": "d06b94d951a7",
+     "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+     "zh": "伊朗外长称美对全球和平构成严重威胁",
+     "short": "伊朗批美威胁和平",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-29T05:45:00.000Z",
+     "sum": "伊朗外长阿拉格齐公开指责美国是全球和平的重大而紧迫威胁。与此同时，中东战略要道荷姆兹海峡有船只遭到袭击，令本已紧张的地区局势再度升级。地缘政治风险加剧引发国际社会对能源供应链的担忧。"
+    },
+    "ff5dae6cb68d": {
+     "id": "ff5dae6cb68d",
+     "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+     "zh": "特朗普将台湾表述为中国一部分，台湾称言论错误",
+     "short": "特朗普称台湾属中国",
+     "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+     "source": "纽约时报中文网",
+     "cat": "world",
+     "published": "2026-12-29T00:18:44.000Z",
+     "sum": "美国总统特朗普在谈及芯片法案时将台湾表述为中国的一部分，遭到台湾外交部驳回，称双方互不隶属。分析指出，尽管中美在科技霸权上争夺激烈，双方仍试图避免全面经济战。"
+    },
+    "44a596cb8bc9": {
+     "id": "44a596cb8bc9",
+     "title": "North Korea's Kim calls US Cuba strike 'barbaric' but flags 'good feelings' for Trump",
+     "zh": "金正恩称美对古巴打击野蛮，但对特朗普保持好感",
+     "short": "朝谴责美袭击古巴",
+     "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
+     "source": "The Straits Times",
+     "cat": "world",
+     "published": "2026-12-30T03:14:19.000Z"
+    },
+    "d85a7e4b61d7": {
+     "id": "d85a7e4b61d7",
+     "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
+     "zh": "朝鲜领导人金正恩称美袭古巴野蛮，但对特朗普有好感",
+     "short": "金正恩批美袭击古巴",
+     "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
+     "source": "CNA Asia",
+     "cat": "world",
+     "published": "2026-12-30T01:58:00.000Z"
+    },
+    "6491b7c0e498": {
+     "id": "6491b7c0e498",
+     "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+     "zh": "美国轰炸古巴如何影响中国在拉丁美洲战略部署？",
+     "short": "美轰炸古巴影响中国拉美",
+     "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC 中文",
+     "cat": "china",
+     "published": "2026-12-30T01:53:25.000Z"
+    },
+    "c945d649c153": {
+     "id": "c945d649c153",
+     "title": "Cuba backlash puts distance between US and European allies",
+     "zh": "美对古巴采取军事行动，导致美国与欧洲盟友现裂痕",
+     "short": "美欧因古巴问题生隙",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-30T01:33:11.000Z"
+    },
+    "204114793743": {
+     "id": "204114793743",
+     "title": "Cancelled flights leave Havana travellers stranded",
+     "zh": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班",
+     "short": "美古航班取消滞留旅客",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/cancelled-flights-leave-havana-travellers-stranded",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-30T01:09:34.000Z"
+    },
+    "458af7afe04e": {
+     "id": "458af7afe04e",
+     "title": "FAA eases Cuba airspace restrictions for US airlines after strikes",
+     "zh": "美国联邦航空局在打击行动后放宽古巴空域限制",
+     "short": "美国放宽古巴空域限制",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-strikes",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-30T00:51:25.000Z"
+    },
+    "5ec2c0813d27": {
+     "id": "5ec2c0813d27",
+     "title": "Mexico would consider refuge for Cuban officials, sources say",
+     "zh": "消息称墨西哥将考虑为古巴官员提供庇护",
+     "short": "墨西哥考虑庇护古立方",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/mexico-would-consider-refuge-for-cuban-officials-sources-say",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2026-12-30T00:41:44.000Z"
+    },
+    "1bc666dfb1ba": {
+     "id": "1bc666dfb1ba",
+     "title": "Serangan AS ke atas Cuba tingkat kepentingan BRICS, kata pemimpin Amanah",
+     "zh": "美国袭击古巴凸显金砖国家重要性，诚信党领袖如是说",
+     "short": "美袭古巴凸显金砖重要性",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/serangan-as-ke-atas-cuba-tingkat-kepentingan-brics-kata-pemimpin-amanah",
+     "source": "Free Malaysia Today",
+     "cat": "malaysia",
+     "published": "2026-12-30T02:05:09.000Z"
+    },
+    "5a3644a553ad": {
+     "id": "5a3644a553ad",
+     "title": "Chinese foreign minister hails 'historic' year in US ties",
+     "zh": "中国外长称美中关系迎来历史性一年",
+     "short": "中外长称美中关系历史性",
+     "url": "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846",
+     "source": "CNA Asia",
+     "cat": "china",
+     "published": "2026-12-29T05:58:00.000Z",
+     "sum": "中国外长形容美中关系经历了具有历史意义的一年。两国作为全球前两大经济体，在特朗普开启第二任期后，持续维持贸易战后的脆弱休战状态。双方在经贸和外交领域的互动备受国际社会关注。",
+     "img": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--n8fG0pNt--/c_crop,h_675,w_1200,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/29/afp-20261215-e2le4k9-v1-midres-776603215.jpg?itok=pM8rEqGB",
+      "credit": "CNA Asia",
+      "kind": "A"
+     }
+    },
+    "c3d2380fb3c1": {
+     "id": "c3d2380fb3c1",
+     "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
+     "zh": "朝鲜领导人谴责美国古巴政策，称核武扩张保卫国家",
+     "short": "朝鲜谴责美打击古巴",
+     "url": "https://apnews.com/article/north-korea-kim-us-nuclear-cuba-a9685f15332f37317ac92d8c564b2bd1",
+     "source": "AP News",
+     "cat": "world",
+     "published": "2026-12-30T00:45:00.000Z"
+    },
+    "3d4b95c87bd9": {
+     "id": "3d4b95c87bd9",
+     "title": "How are Cubans reacting to the US attack on Havana?",
+     "zh": "古巴民众与领导层抗议美国空袭哈瓦那，首都前途未明",
+     "short": "古巴抗议美国空袭首都",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T22:42:02.000Z",
+     "sum": "古巴领导层强烈谴责并抗议美国对哈瓦那发动的袭击，呼吁全国团结应对危机。尽管局势面临高度不确定性，古巴民众与官方在袭击发生后纷纷表达抗议。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35751cf1bc-1798665501.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "2375b4607ffb": {
+     "id": "2375b4607ffb",
+     "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+     "zh": "美对古巴打击会否助长中国对台主权诉求？",
+     "short": "美对古巴行动受关注",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T21:00:10.000Z"
+    },
+    "b9b571732282": {
+     "id": "b9b571732282",
+     "title": "Air China cancels flight to Cuba over airspace safety risks",
+     "zh": "中国国际航空基于空域安全风险取消飞往古巴航班",
+     "short": "国航取消飞古巴航班",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnA5dkVXeFZqYktOTjdlQmt5N1I1ZUtzdzhvWmU2TzdweS1fakJybEs5N3FWdnRQbzVkOTJWaVdPX0VSRGFHTDVoZTlpX0tjVmlHMzA5SGtEaHNxUkxzNVRTTDF0OUY5MG1saVU1X3psUnh5MURLUVZnRW84aXBLNk9NY24zM3ZURzBkOEphWk5vOWhZY3FGR0dIQXp3aEhZ?oc=5",
+     "source": "联合早报",
+     "cat": "china",
+     "published": "2026-12-30T01:32:48.000Z"
+    },
+    "2a4f21228957": {
+     "id": "2a4f21228957",
+     "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+     "zh": "特朗普称美国在委内瑞拉获利巨额，古巴会是下一个吗？",
+     "short": "美关注委内瑞拉后看古巴",
+     "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T18:56:01.000Z"
+    },
+    "5cbcd1a10f5f": {
+     "id": "5cbcd1a10f5f",
+     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+     "zh": "分析：万斯和鲁比奥在古巴打击后走钢丝",
+     "short": "美政坛2步之遥平衡博弈",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-30T18:49:24.000Z"
+    },
+    "bac021b2e7ad": {
+     "id": "bac021b2e7ad",
+     "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+     "zh": "特朗普无视人工智能芯片限制并称台湾属中国，背后意图何在？",
+     "short": "特朗普谈芯片与台湾",
+     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "china",
+     "published": "2026-12-29T13:49:17.000Z",
+     "sum": "随着新一轮美国芯片限制规则定于1月1日起施行，相关言论引发各方关注。中方已对此发出反制警告，台湾方面亦作出回应。此举凸显了地缘政治与半导体供应链博弈的复杂性。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33a91eeec2-1798547742.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "cb3ce78af33b": {
+     "id": "cb3ce78af33b",
+     "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+     "zh": "内塔尼亚胡否认知悉以色列在古巴向美分享伊朗无人机情报",
+     "short": "以总理否认涉古巴情报",
+     "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2026-12-30T19:08:05.000Z"
+    }
+   },
+   "name": "美军空袭古巴与各方反应",
+   "en": "US airstrike Cuba Havana reactions",
+   "wiki": "2025 US strike on Cuba",
+   "cat": "world",
+   "last": "2026-12-31T16:17:28.790Z",
+   "hidden": false,
+   "short": "美军空袭古巴",
+   "key": "美军空袭古巴哈瓦那引发断交及全球谴责",
+   "overview": "美军对古巴发动军事打击摧毁部分设施，古巴宣布断交并引发抗议；联合国安理会召开紧急会议，中俄等多国谴责美方，国际金融市场与航运受到波及。",
+   "minorText": [],
+   "links": [
+    {
+     "from": "422f34d7-1",
+     "to": "422f34d7-7",
+     "t": "美方行动后古巴呼吁联合国安理会召开紧急会议"
+    }
+   ],
+   "img": {
+    "src": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=680&h=0&q=100&dpr=1&fit=crop&s=YeaTrpRPrcXl-iZZzVBHrQ",
+    "credit": "VnExpress",
+    "kind": "A"
+   },
+   "heat": {
+    "score": 5,
+    "sources": 21,
+    "stories": 62,
+    "gdelt": null,
+    "wiki": null,
+    "at": "2026-12-31T16:22:56.730Z"
+   }
+  },
+  {
    "id": "0f4497c9",
    "first": "2026-12-29T08:07:24.975Z",
    "lines": [
     {
      "id": "0f4497c9-1",
-     "t": "胡塞武装袭击沙特能源设施",
+     "t": "也门胡塞武装袭击沙特能源设施",
      "ids": [
       "33c4b2f8b3a0",
       "703d2d83c961",
@@ -323,9 +2928,9 @@
      }
     }
    },
-   "name": "霍尔木兹海峡油轮遭袭",
-   "en": "Strait of Hormuz tanker attack oil",
-   "wiki": "Strait of Hormuz tanker incidents",
+   "name": "霍尔木兹海峡油轮遭袭与中东局",
+   "en": "Strait of Hormuz tanker attack Middle East tension",
+   "wiki": "Strait of Hormuz",
    "cat": "sea",
    "last": "2026-12-31T07:55:12.265Z",
    "hidden": false,
@@ -346,8 +2951,12 @@
     "sources": 9,
     "stories": 11,
     "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-31T08:00:56.198Z"
+    "wiki": {
+     "title": "Strait of Hormuz",
+     "views": 1072,
+     "ratio": 1.3
+    },
+    "at": "2026-12-31T16:21:58.474Z"
    }
   },
   {
@@ -2535,2366 +5144,17 @@
    "heat": {
     "score": 4,
     "sources": 12,
-    "stories": 72,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-30T19:38:28.885Z"
-   }
-  },
-  {
-   "id": "422f34d7",
-   "first": "2026-12-29T00:59:01.410Z",
-   "lines": [
-    {
-     "id": "422f34d7-1",
-     "t": "美军军事行动与官员言论",
-     "ids": [
-      "fcaf2414f444",
-      "c416fe130172",
-      "4eb7c70d9487",
-      "3001ad267c7b",
-      "2146d6f720e4",
-      "aafe55b71910",
-      "9e969a13ed99",
-      "a3c4e7d8d59c",
-      "6b491bf22423",
-      "b2ab5634862c",
-      "4e5d66c85795",
-      "2a4f21228957"
-     ],
-     "w": {
-      "short": "美军空袭古巴造船厂",
-      "key": "美军空袭古巴哈瓦那海军造船厂并摧毁军事设施，古巴随即宣布与美国断交。",
-      "title": "美军空袭古巴哈瓦那海军造船厂 各方反应与局势升级",
-      "summary": "美国总统特朗普下令对古巴哈瓦那的海军造船厂及军事设施发动精准空袭，美方称此举旨在消除无人机等安全威胁。古巴强烈谴责此次军事行动并宣布与美国断交，同时呼吁召开联合国安理会紧急会议。多国与联合国对局势急剧升级表示关注，各方对美方动机及古巴后续反应看法不一。",
-      "common": [
-       {
-        "t": "美军对古巴哈瓦那的海军造船厂实施了空袭。",
-        "src": [
-         "VnExpress",
-         "BBC 中文",
-         "Al Jazeera",
-         "DW",
-         "France 24"
-        ]
-       },
-       {
-        "t": "古巴在遭到美军空袭后宣布与美国断绝外交关系。",
-        "src": [
-         "VnExpress",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "美国总统特朗普表示空袭旨在摧毁构成威胁的无人机项目。",
-        "src": [
-         "BBC 中文",
-         "Al Jazeera",
-         "France 24"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "古巴外长布鲁诺·罗德里格斯表示空袭造成一人受伤，并否认古巴拥有攻击美国的武器或曾与美方进行会谈。",
-        "src": "VnExpress"
-       },
-       {
-        "t": "CBS报道称美国防长皮特·海格塞斯和参谋長聯席會議主席丹·凱恩在海湖莊園参与了下达攻击指令。",
-        "src": "BBC 中文"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "DW"
-        ],
-        "t": "政治学者Günther Maihold认为，美军有限的军事打击意在动摇古巴政权或挑起民众起义。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "DW"
-        ],
-        "t": "历史学家Michael Bustamante认为，华盛顿的主要目标是通过军事施压迫使古巴领导层坐到谈判桌前，迫使其进行政治改革并开放经济。"
-       }
-      ],
-      "unknown": "目前尚不清楚古巴是否会对美军的军事打击采取进一步的实质性报复行动。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军对古巴发动数十年来的直接军事打击导致美古断交并引发区域局势急剧升级，引起国际社会对地缘政治紧张的广泛关注。"
-      },
-      "people": [
-       "Donald Trump",
-       "Marco Rubio"
-      ],
-      "photo": "naval shipyard",
-      "per": [
-       {
-        "id": "fcaf2414f444",
-        "t": "美国空袭哈瓦那海军造船厂后，古巴宣布与美断交",
-        "says": "古巴宣布与美国断交并要求召开安理会紧急会议，外长否认美方关于武器和会谈的指控。",
-        "same": [
-         "造船厂空袭",
-         "断交"
-        ],
-        "view": null
-       },
-       {
-        "id": "c416fe130172",
-        "t": "美国对古巴策动精准打击后将发生什么？",
-        "says": "特朗普称精准打击消除了进攻性武器，专家对古巴军事抵抗能力与政权反应持有不同看法。",
-        "same": [
-         "精准打击",
-         "无人机项目"
-        ],
-        "view": null
-       },
-       {
-        "id": "4eb7c70d9487",
-        "t": "特朗普为何此时对古巴发动打击？",
-        "says": "美方称空袭旨在消除无人机威胁，古巴则谴责美国违反国际法并切断外交关系。",
-        "same": [
-         "无人机威胁",
-         "断交"
-        ],
-        "view": null
-       },
-       {
-        "id": "3001ad267c7b",
-        "t": "美国袭击古巴意欲何为？",
-        "says": "专家分析美国意在通过军事施压迫使古巴政权谈判或促使其发生政权更迭。",
-        "same": [
-         "政权施压"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "2146d6f720e4",
-        "t": "美国空袭古巴引发局势升级",
-        "says": "美军突袭古巴造船厂引发局势急剧升级，联合国及多国对此表示严重关切。",
-        "same": [
-         "空袭造船厂",
-         "局势升级"
-        ],
-        "view": null
-       },
-       {
-        "id": "aafe55b71910",
-        "t": "特朗普发表讲话阐述对古巴军事打击五大要点",
-        "says": "阐述了对古巴军事打击的相关要点。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "9e969a13ed99",
-        "t": "是什么驱使着美对古巴打击的幕后推手马可·卢比奥？",
-        "says": "探讨了马可·卢比奥在对古巴打击中的角色。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "a3c4e7d8d59c",
-        "t": "专家析特朗普称古巴无人机武器构威胁",
-        "says": "专家分析特朗普关于古巴无人机威胁的言论。",
-        "same": [
-         "无人机威胁"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "358a1363",
-     "v": 2,
-     "at": "2026-12-31T07:55:25.153Z",
-     "img": {
-      "src": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=680&h=0&q=100&dpr=1&fit=crop&s=YeaTrpRPrcXl-iZZzVBHrQ",
-      "credit": "VnExpress",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "422f34d7-2",
-     "t": "中英澳越等国政府表态",
-     "ids": [
-      "8655dfdef56d",
-      "f710f0791787",
-      "f00a4255d3f4",
-      "663d7c884117",
-      "811616964591",
-      "49a160175a75",
-      "895e4dd86951",
-      "c40af2b43fc9",
-      "b5d7bd5da952",
-      "df507d740713",
-      "e54d7d456842",
-      "d31488a8d5f0",
-      "2256ddb5be8d"
-     ],
-     "w": {
-      "short": "美军空袭古巴",
-      "key": "美军空袭古巴引发多国关注与表态",
-      "title": "美军空袭古巴引发多国反应与局势紧张",
-      "summary": "美军对古巴发动军事打击，摧毁了部分军事设施和武器，引发数千名古巴人在哈瓦那游行抗议。中国对此予以谴责，澳大利亚总理表示澳方不支持美方打击。同时，美军战舰被发现在古巴附近海域活动，各方密切关注事态发展。",
-      "common": [
-       {
-        "t": "美军对古巴发动了军事打击。",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "数千名古巴人在哈瓦那游行抗议袭击。",
-        "src": [
-         "The Straits Times",
-         "Free Malaysia Today"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "中国公开谴责美国对古巴的打击，但表示中美整体关系保持稳定。",
-        "src": "Reuters"
-       },
-       {
-        "t": "澳大利亚总理表示澳方不支持美国对古巴的打击。",
-        "src": "The Straits Times"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "美国总统唐纳德·特朗普称空袭完全摧毁了意图攻击美国的无人机和其他武器。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Free Malaysia Today"
-        ],
-        "t": "古巴哈瓦那方面猛烈抨击特朗普的理由是攻击这个共产主义岛国的诽谤性借口。"
-       }
-      ],
-      "unknown": "目前尚不清楚未来是否会发生进一步的军事入侵或更大规模的冲突升级。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军对古巴的军事打击加剧了美古紧张关系，并引起国际社会对区域稳定的关注。"
-      },
-      "people": [
-       "Donald Trump",
-       "Miguel Diaz-Canel"
-      ],
-      "photo": "naval shipyard",
-      "per": [
-       {
-        "id": "c40af2b43fc9",
-        "t": "中国谴责美国空袭古巴但称对美关系稳定",
-        "says": "中国公开谴责美国对古巴的军事打击，呼吁维护主权，并称中美双边沟通与整体关系保持稳定。",
-        "same": [
-         "谴责",
-         "美国空袭古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "8655dfdef56d",
-        "t": "澳大利亚总理：澳方不支持美国对古巴打击",
-        "says": "澳大利亚总理表示澳方不支持美国对古巴的打击行动。",
-        "same": [
-         "不支持打击"
-        ],
-        "view": null
-       },
-       {
-        "id": "f710f0791787",
-        "t": "数千名古巴人在哈瓦那游行反对美国袭击",
-        "says": "数千名古巴人在哈瓦那游行抗议美军空袭军事设施，领导人呼吁民众保持冷静并准备战斗。",
-        "same": [
-         "哈瓦那游行",
-         "美国袭击古巴"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "f00a4255d3f4",
-        "t": "欧盟敦促各方在古巴问题上缓和局势",
-        "says": "欧盟敦促各方在古巴问题上缓和局势。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "663d7c884117",
-        "t": "美军战争船只被发现在古巴附近海域",
-        "says": "美军战争船只被发现在古巴附近海域活动，加剧了对潜在军事干预的担忧。",
-        "same": [
-         "古巴附近海域"
-        ],
-        "view": null
-       },
-       {
-        "id": "811616964591",
-        "t": "加共体提议在美古关系紧张之际进行斡旋",
-        "says": "加共体提议在美古关系紧张之际进行斡旋。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "49a160175a75",
-        "t": "美国议员警告切勿对古巴采取军事行动",
-        "says": "美国议员警告切勿对古巴采取军事行动。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "895e4dd86951",
-        "t": "美国议员为何就攻击古巴一事警告特朗普？",
-        "says": "报道了美国议员就攻击古巴一事向特朗普发出警告的原因。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "cd91715a",
-     "v": 2,
-     "at": "2026-12-29T22:43:21.992Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/35bae86c-9edb-4375-9ee0-3783705f4a82-Cuba.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "422f34d7-3",
-     "t": "对全球金融市场与油价的影响",
-     "ids": [
-      "24785be0fe64",
-      "30bb7a3218b7",
-      "92b2cb4cd0f4",
-      "e0ac6ffd6f03",
-      "9e25d791f80b",
-      "4bce45b53f9d",
-      "204114793743",
-      "7b9bc3e3f495"
-     ],
-     "w": {
-      "short": "美军空袭古巴",
-      "key": "美军空袭古巴引发全球金融市场震荡与各方反应。",
-      "title": "美军空袭古巴与各方反应及市场影响",
-      "summary": "美军战机对古巴首都哈瓦那的军事设施实施了空袭，总统唐纳德·特朗普称此举旨在摧毁无人机等武器并消除直接威胁。袭击引发全球股市波动、美元走强及金价下跌，古巴及多国领导人对此予以谴责。市场目前正密切关注美联储后续货币政策动向及地缘政治局势的演变。",
-      "common": [
-       {
-        "t": "美国战机轰炸了古巴首都哈瓦那的军事设施以摧毁武器。",
-        "src": [
-         "The Economic Times",
-         "Awani International"
-        ]
-       },
-       {
-        "t": "受美军空袭古巴及美联储加息预期影响，美元走强而黄金价格下跌。",
-        "src": [
-         "Kitco",
-         "Awani International"
-        ]
-       },
-       {
-        "t": "美国总统唐纳德·特朗普表示古巴对美国构成了直接威胁。",
-        "src": [
-         "The Economic Times",
-         "Awani International"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "古巴谴责美国的攻击是不受正当理由的侵略，并违反了国际法。",
-        "src": "Awani International"
-       },
-       {
-        "t": "许多世界领导人对此予以谴责，一些传统美国盟友公开质疑华盛顿的袭击是否符合国际法中针对迫在眉睫威胁的门槛。",
-        "src": "Awani International"
-       },
-       {
-        "t": "由于古巴暂未采取报复行动，部分亚洲股市在短暂担忧后反而上涨。",
-        "src": "The Economic Times"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "The Economic Times"
-        ],
-        "t": "市场期望古巴紧张局势短暂，若事件停留于单次打击和外交决裂，注意力将迅速回归企业盈利、通胀与经济增长。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "Awani International"
-        ],
-        "t": "限制对华人工智能芯片出口的法案通过，被市场视为芯片制造商面临的全面政策瓶颈与对华芯片限制的升级步骤。"
-       }
-      ],
-      "unknown": "目前尚不清楚古巴未来是否会采取进一步的实质性军事报复或如何通过“全民战争”学说应对打击。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军空袭古巴及相关芯片出口限制法案导致全球股市承压、美元走强、金价下跌及部分交通与供应链受到关注。"
-      },
-      "people": [
-       "Donald Trump",
-       "Nigel Green"
-      ],
-      "photo": "military jet",
-      "per": [
-       {
-        "id": "24785be0fe64",
-        "t": "市场期望古巴紧张局势短暂，亚洲股市走高",
-        "says": "美军空袭古巴首都哈瓦那军事设施，因古巴暂未报复，亚洲股市走高但邮轮股受压。",
-        "same": [
-         "美轰炸古巴军事设施",
-         "古巴未采取报复"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "30bb7a3218b7",
-        "t": "美袭古巴令美元走强，黄金持稳白银下跌",
-        "says": "美军空袭古巴及美联储加息预期导致美元走强，现货黄金与白银价格显著下跌。",
-        "same": [
-         "美元走强",
-         "黄金价格下跌"
-        ],
-        "view": null
-       },
-       {
-        "id": "92b2cb4cd0f4",
-        "t": "美军空袭古巴后全球股市承压美元上涨",
-        "says": "美军空袭哈瓦那军事设施，古巴谴责其违背国际法，全球股市下跌而美元上涨、黄金走低。",
-        "same": [
-         "美轰炸古巴军事设施",
-         "美元走强",
-         "黄金价格下跌"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "e0ac6ffd6f03",
-        "t": "古巴打击后美元坚挺，日元跌至五个月低点",
-        "says": "提供金融市场新闻与免责声明，提及市场动态与风险评估。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "9e25d791f80b",
-        "t": "亚洲股市上涨，因古巴未采取报复行动",
-        "says": "古巴暂未报复缓解地缘紧张，亚洲股市普遍反弹。",
-        "same": [
-         "古巴未采取报复",
-         "亚洲股市上涨"
-        ],
-        "view": null
-       },
-       {
-        "id": "4bce45b53f9d",
-        "t": "特朗普称古巴威胁航道，油价反应平淡",
-        "says": "特朗普指出古巴威胁航道，油价反应平淡。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "204114793743",
-        "t": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班",
-        "says": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "7b9bc3e3f495",
-        "t": "古巴会否启动“全民战争”学说应对美国打击？",
-        "says": "探讨古巴是否会启动全民战争学说应对美国打击。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "960b8d4a",
-     "v": 2,
-     "at": "2026-12-30T11:52:29.599Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Donald Trump"
-       }
-      ]
-     }
-    },
-    {
-     "id": "422f34d7-4",
-     "t": "古巴国内反应与抗议活动",
-     "ids": [
-      "2ca7c1d84ad3",
-      "458af7afe04e",
-      "5ec2c0813d27",
-      "1bc666dfb1ba",
-      "a09dbca7125e",
-      "371187d19252",
-      "3311ca189548",
-      "7beb67562313",
-      "ad6bf095d528",
-      "a421c5e84861",
-      "3d4b95c87bd9"
-     ],
-     "w": {
-      "short": "美军空袭古巴引发抗议",
-      "key": "美军空袭古巴引来全球多地爆发抗议活动。",
-      "title": "美军空袭古巴与各方反应：全球爆发抗议及航空受影响",
-      "summary": "美军对古巴发动军事打击后，引发全球多地爆发抗议活动以声援古巴并谴责袭击。同时，美国联邦航空局在打击行动后放宽了部分古巴空域限制，但商业航空仍面临航班取消和调整。各方对此次事件及后续影响反应不一。",
-      "common": [
-       {
-        "t": "全球多地爆发抗议活动谴责美军空袭古巴。",
-        "src": [
-         "France 24",
-         "Al Jazeera"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "美国联邦航空局在打击行动后放宽古巴空域限制。",
-        "src": "Free Malaysia Today"
-       }
-      ],
-      "views": [],
-      "unknown": null,
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军空袭古巴导致当地空域受限并引发全球多地抗议，影响国际航空交通与区域稳定。"
-      },
-      "people": [],
-      "photo": "protest rally",
-      "per": [
-       {
-        "id": "2ca7c1d84ad3",
-        "t": "特朗普指责古巴资助美国国内抗议活动",
-        "says": "特朗普指责古巴资助美国国内的抗议活动。",
-        "same": [
-         "古巴抗议活动"
-        ],
-        "view": null
-       },
-       {
-        "id": "458af7afe04e",
-        "t": "美国联邦航空局在打击行动后放宽古巴空域限制",
-        "says": "美国联邦航空局在打击行动后放宽了古巴空域限制，但部分东部空域仍受限，商业航班面临取消或延误。",
-        "same": [
-         "美军打击古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "5ec2c0813d27",
-        "t": "消息称墨西哥将考虑为古巴官员提供庇护",
-        "says": "有消息称墨西哥将考虑为古巴官员提供庇护。",
-        "same": [
-         "古巴官员庇护"
-        ],
-        "view": null
-       },
-       {
-        "id": "1bc666dfb1ba",
-        "t": "美国袭击古巴凸显金砖国家重要性，诚信党领袖如是说",
-        "says": "美国袭击古巴凸显了金砖国家的重要性。",
-        "same": [
-         "美国袭击古巴"
-        ],
-        "view": null
-       },
-       {
-        "id": "a09dbca7125e",
-        "t": "断绝外交关系",
-        "says": "相关报道提及断绝外交关系。",
-        "same": [
-         "断绝外交关系"
-        ],
-        "view": null
-       },
-       {
-        "id": "371187d19252",
-        "t": "全球多地爆发抗议活动，谴责美国对古巴发动空袭",
-        "says": "全球多地爆发抗议活动，谴责美国对古巴发动的空袭。",
-        "same": [
-         "全球抗议空袭"
-        ],
-        "view": null
-       },
-       {
-        "id": "3311ca189548",
-        "t": "美国多地爆发抗议活动，反对针对古巴的袭击",
-        "says": "美国多地爆发抗议活动，反对针对古巴的袭击。",
-        "same": [
-         "美国爆发抗议"
-        ],
-        "view": null
-       },
-       {
-        "id": "7beb67562313",
-        "t": "全球多地爆发抗议声援古巴反对美军空袭",
-        "says": "全球多地爆发抗议声援古巴并反对美军空袭。",
-        "same": [
-         "声援古巴抗议"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "f57077ec",
-     "v": 2,
-     "at": "2026-12-31T07:55:43.891Z",
-     "img": null
-    },
-    {
-     "id": "422f34d7-7",
-     "t": "联合国安理会与国际批评",
-     "ids": [
-      "4e92cce80853",
-      "116639a9de02",
-      "45f42b149d21",
-      "b2ca5ce9d49e",
-      "c945d649c153"
-     ],
-     "w": {
-      "short": "美空袭古巴引安理会批评",
-      "key": "联合国安理会召开紧急会议讨论美国对古巴空袭并引发各方批评与辩护",
-      "title": "美军空袭古巴招致联合国及多国谴责，美方强调存在威胁并辩护",
-      "summary": "美国日前对古巴发动军事打击，在联合国安理会紧急会议上遭到多国批评，秘书长古特雷斯谴责此举违反国际法并呼吁停止军事行动。中俄两国严厉批评美国，古巴强烈否认存在军事威胁，而美方则为袭击辩护称古巴构成进攻性军事威胁。",
-      "common": [
-       {
-        "t": "联合国安理会就美国对古巴的袭击召开紧急会议",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ]
-       },
-       {
-        "t": "联合国秘书长古特雷斯谴责袭击并呼吁停止军事行动",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ]
-       },
-       {
-        "t": "中国和俄罗斯在会议上严厉批评美国的军事行动",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ]
-       },
-       {
-        "t": "美国代表在会上为针对古巴的空袭进行辩护",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "古巴常驻联合国代表警告美国攻击可能使美国人陷入另一场毫无理智的战争",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "美国总统特朗普称正与古巴官员保持经常性沟通并希望看到一个自由的古巴",
-        "src": "BBC World"
-       },
-       {
-        "t": "美国常驻联合国代表使用地图解释古巴发展自杀式攻击无人机等威胁",
-        "src": "NHKニュース"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ],
-        "t": "美军空袭古巴违反国际法，属于对主权国家的侵略并加剧地区紧张局势"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "BBC World",
-         "Free Malaysia Today",
-         "NHKニュース"
-        ],
-        "t": "美国采取军事行动是为了应对古巴发展进攻性武器构成的直接军事威胁，属于自卫"
-       }
-      ],
-      "unknown": "目前尚不清楚伊朗是否向古巴提供了被美军打击的武器装备，华盛顿也面临提供更多威胁证据的压力。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军对古巴发动军事打击并引发联合国及大国之间的外交交锋与紧张局势升级。"
-      },
-      "people": [
-       "Donald Trump",
-       "António Guterres"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "4e92cce80853",
-        "t": "中俄在联合国紧急会议上严厉批评美国，美方为袭击古巴辩护",
-        "says": "特朗普称美方正与古巴官员定期沟通并寻求自由古巴。联合国秘书长指袭击违反国际法。",
-        "same": [
-         "紧急会议",
-         "批评美国",
-         "为袭击辩护"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "116639a9de02",
-        "t": "古巴袭击事件：联合国安理会上美国遭到多方批评",
-        "says": "联合国安理会紧急会议上美国遭到多国批评，中俄谴责美方行动，美 envoy 进行辩护。",
-        "same": [
-         "紧急会议",
-         "批评美国",
-         "古巴"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "45f42b149d21",
-        "t": "联合国秘书长呼吁在美国对古巴发动空袭后停止进一步军事行动",
-        "says": "古特雷斯呼吁各方保持最大限度克制并停止进一步军事行动，以防误判引发更大危机。",
-        "same": [
-         "联合国秘书长",
-         "停止军事行动"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "b2ca5ce9d49e",
-        "t": "美国在联合国安理会会议上就打击古巴面临批评",
-        "says": "安理会紧急会议上多国谴责袭击违反国际法，美方代表则用地图解释古巴构成的军事威胁。",
-        "same": [
-         "紧急会议",
-         "违反国际法",
-         "为袭击辩护"
-        ],
-        "view": "看法 B"
-       },
-       {
-        "id": "c945d649c153",
-        "t": "美对古巴采取军事行动，导致美国与欧洲盟友现裂痕",
-        "says": "",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "d59b5d63",
-     "v": 2,
-     "at": "2026-12-31T01:08:28.665Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Donald Trump"
-       },
-       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "U.S. Department of State from United Sta · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "António Guterres"
-       }
-      ]
-     }
-    },
-    {
-     "id": "422f34d7-8",
-     "t": "对中美关系及地缘政治影响",
-     "ids": [
-      "77b655d6747a",
-      "d06b94d951a7",
-      "ff5dae6cb68d",
-      "44a596cb8bc9",
-      "d85a7e4b61d7",
-      "6491b7c0e498",
-      "5a3644a553ad",
-      "c3d2380fb3c1",
-      "2375b4607ffb",
-      "b9b571732282",
-      "bac021b2e7ad"
-     ],
-     "w": {
-      "short": "美军空袭古巴与各方反应",
-      "key": "美军空袭古巴引发朝鲜强烈谴责，并牵动中美关系及地缘政治格局。",
-      "title": "美军空袭古巴引发各方反应，对中美关系与地缘政治产生深远影响",
-      "summary": "美国对古巴发动军事打击后，朝鲜领导人批评此举野蛮，而中国也对此表示强烈谴责并反对美方强权。与此同时，特朗普近期关于台湾的表述及对华政策动向，引发了外界对中美关系及台海局势走向的密切关注。台湾方面则强调两岸互不隶属，并重申半导体产业对全球的重要性。",
-      "common": [
-       {
-        "t": "朝鲜谴责美军对古巴的打击",
-        "src": [
-         "AP News",
-         "The Straits Times",
-         "CNA Asia"
-        ]
-       },
-       {
-        "t": "中国批评美国对古巴使用武力",
-        "src": [
-         "纽约时报中文网",
-         "CNA Asia"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "伊朗外长称美对全球和平构成严重威胁",
-        "src": "Al Jazeera"
-       },
-       {
-        "t": "中国外长形容美中关系经历了具有历史意义的一年",
-        "src": "CNA Asia"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "纽约时报中文网"
-        ],
-        "t": "美国打击古巴可能助推北京对台武力威慑，因为这强化了大国可将意志强加于邻国的理念，且特朗普的“唐罗主义”及涉台言论可能为中国施压台湾提供空间。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "纽约时报中文网"
-        ],
-        "t": "中国学者认为北京对美国政治有足够了解，不会认为特朗普关于台湾的看法代表美国政策转变，且大陆清楚美国建制派不接受‘台湾是中国的’这一表述，不会贸然动武。"
-       }
-      ],
-      "unknown": "目前尚不清楚特朗普是否会最终批准等待中的对台军售案，以及其涉台言论是否会实质性改变美国长期的对台政策。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "美军对古巴的军事打击及大国之间的地缘政治博弈，加剧了国际社会对全球安全、区域稳定及供应链走向的担忧。"
-      },
-      "people": [
-       "Donald Trump",
-       "Xi Jinping"
-      ],
-      "photo": null,
-      "per": [
-       {
-        "id": "c3d2380fb3c1",
-        "t": "朝鲜领导人谴责美国古巴政策，称核武扩张保卫国家",
-        "says": "朝鲜领导人谴责美方政策，强调通过核武扩张来保卫国家。",
-        "same": [
-         "谴责美对古巴政策"
-        ],
-        "view": null
-       },
-       {
-        "id": "77b655d6747a",
-        "t": "分析：特朗普打击古巴或助推北京对台武力威慑",
-        "says": "分析指出特朗普打击古巴可能助推北京对台威慑，同时探讨了中美地缘政治与台湾应对之策。",
-        "same": [
-         "批评美对古巴打击",
-         "涉台言论与影响"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "d06b94d951a7",
-        "t": "伊朗外长称美对全球和平构成严重威胁",
-        "says": "伊朗官员指出美国对全球和平构成了严重威胁。",
-        "same": null,
-        "view": null
-       },
-       {
-        "id": "ff5dae6cb68d",
-        "t": "特朗普将台湾表述为中国一部分，台湾称言论错误",
-        "says": "特朗普涉台言论遭台湾驳回，双方在科技与经贸摩擦中试图避免全面经济战。",
-        "same": [
-         "涉台言论"
-        ],
-        "view": null
-       },
-       {
-        "id": "44a596cb8bc9",
-        "t": "金正恩称美对古巴打击野蛮，但对特朗普保持好感",
-        "says": "朝鲜领导人称美军打击古巴野蛮，但对美国总统保持好感。",
-        "same": [
-         "谴责美对古巴打击"
-        ],
-        "view": null
-       },
-       {
-        "id": "d85a7e4b61d7",
-        "t": "朝鲜领导人金正恩称美袭古巴野蛮，但对特朗普有好感",
-        "says": "金正恩形容美军袭击古巴野蛮，同时对特朗普存有好感。",
-        "same": [
-         "谴责美对古巴打击"
-        ],
-        "view": null
-       },
-       {
-        "id": "6491b7c0e498",
-        "t": "美国轰炸古巴如何影响中国在拉丁美洲战略部署？",
-        "says": "探讨美国轰炸古巴对中国在拉美战略部署所产生的影响。",
-        "same": [
-         "轰炸古巴影响"
-        ],
-        "view": null
-       },
-       {
-        "id": "5a3644a553ad",
-        "t": "中国外长称美中关系迎来历史性一年",
-        "says": "中国外长发表年终演讲，形容今年是美中关系具有历史意义的一年，并提及双边经贸与地缘摩擦。",
-        "same": [
-         "美中关系"
-        ],
-        "view": null
-       }
-      ]
-     },
-     "loose": true,
-     "sig": "c8ad967c",
-     "v": 2,
-     "at": "2026-12-31T07:56:06.099Z",
-     "img": {
-      "kind": "B",
-      "people": [
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Daniel Torok · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Donald Trump"
-       },
-       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg/960px-Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Presidencia de la República del Ecuador · Wikimedia Commons · Public domain",
-        "kind": "B",
-        "person": "Xi Jinping"
-       }
-      ]
-     }
-    },
-    {
-     "id": "422f34d7-8",
-     "t": "盟友及其他国家立场",
-     "ids": [
-      "5cbcd1a10f5f"
-     ]
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "fcaf2414f444": {
-     "id": "fcaf2414f444",
-     "title": "Cuba breaks off diplomatic ties with US",
-     "zh": "美国空袭哈瓦那海军造船厂后，古巴宣布与美断交",
-     "short": "古巴宣布与美国断交",
-     "url": "https://e.vnexpress.net/news/news/cuba-breaks-off-diplomatic-ties-with-us-5161252.html",
-     "source": "VnExpress",
-     "cat": "world",
-     "published": "2026-12-28T23:16:14.000Z",
-     "sum": "在美军对哈瓦那海军造船厂发动空袭并引发国际广泛谴责后，古巴政府正式宣布与华盛顿断绝外交关系。数千名古巴民众随后走上街头游行抗议，局势面临进一步升级风险。"
-    },
-    "c416fe130172": {
-     "id": "c416fe130172",
-     "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
-     "zh": "美国对古巴策动精准打击后将发生什么？",
-     "short": "美对古巴精准打击引发关注",
-     "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-12-29T00:26:45.000Z",
-     "sum": "美国总统特朗普在预言古巴政权垮台后，下令对哈瓦那军事基地发动袭击。此举引发国际社会对美洲地缘政治及美古关系破裂的担忧。专家正密切评估该事件对区域稳定的连锁反应。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg",
-      "credit": "BBC 中文",
-      "kind": "A"
-     }
-    },
-    "4eb7c70d9487": {
-     "id": "4eb7c70d9487",
-     "title": "Why did Trump strike Cuba now?",
-     "zh": "特朗普为何此时对古巴发动打击？",
-     "short": "美军突袭古巴引发关注",
-     "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-28T22:34:25.000Z",
-     "sum": "美国特朗普政府对古巴采取了最新军事打击行动，延续并升级了长期以来针对哈瓦那的施压竞选活动。此举引发国际社会广泛关注与抗议。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362455815280-1798483548.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "aafe55b71910": {
-     "id": "aafe55b71910",
-     "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-     "zh": "特朗普发表讲话阐述对古巴军事打击五大要点",
-     "short": "特朗普谈美袭古巴五点",
-     "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-28T21:57:04.000Z"
-    },
-    "2ca7c1d84ad3": {
-     "id": "2ca7c1d84ad3",
-     "title": "Trump blames Cuba for funding Black Lives Matter protests",
-     "zh": "特朗普指责古巴资助美国国内抗议活动",
-     "short": "特朗普指责古巴资助抗议",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T00:18:06.000Z"
-    },
-    "8655dfdef56d": {
-     "id": "8655dfdef56d",
-     "title": "Australia does not support US strikes on Cuba, PM Albanese says",
-     "zh": "澳大利亚总理：澳方不支持美国对古巴打击",
-     "short": "澳洲不支持美打击古巴",
-     "url": "https://www.straitstimes.com/asia/australia-does-not-support-us-strikes-on-cuba-pm-albanese-says",
-     "source": "The Straits Times",
-     "cat": "world",
-     "published": "2026-12-29T00:08:45.000Z"
-    },
-    "f710f0791787": {
-     "id": "f710f0791787",
-     "title": "Thousands of Cubans march in Havana to oppose US attack",
-     "zh": "数千名古巴人在哈瓦那游行反对美国袭击",
-     "short": "古巴人游行抗议美国",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/thousands-of-cubans-march-in-havana-to-oppose-us-attack",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-28T23:43:11.000Z"
-    },
-    "f00a4255d3f4": {
-     "id": "f00a4255d3f4",
-     "title": "European Union urges de-escalation on Cuba",
-     "zh": "欧盟敦促各方在古巴问题上缓和局势",
-     "short": "欧盟促古巴局势降温",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/european-union-urges-de-escalation-on-cuba",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-28T23:09:16.000Z"
-    },
-    "663d7c884117": {
-     "id": "663d7c884117",
-     "title": "Tracking the US warship spotted off Cuba",
-     "zh": "美军战争船只被发现在古巴附近海域",
-     "short": "美军舰现身古巴附近",
-     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-27T14:02:39.000Z"
-    },
-    "811616964591": {
-     "id": "811616964591",
-     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-     "zh": "加共体提议在美古关系紧张之际进行斡旋",
-     "short": "加共体斡旋美古紧张局势",
-     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-27T19:20:39.000Z"
-    },
-    "6b491bf22423": {
-     "id": "6b491bf22423",
-     "title": "Experts call Cuban drones targeted by US ‘small’ and ‘unsophisticated’",
-     "zh": "专家称遭美国袭击的古巴无人机“小型且简陋”",
-     "short": "专家指古巴无人机简陋",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/experts-call-cuban-drones-targeted-by-us-small-and-unsophisticated",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-28T23:23:23.000Z"
-    },
-    "49a160175a75": {
-     "id": "49a160175a75",
-     "title": "US lawmakers warn against launching Cuba military action",
-     "zh": "美国议员警告切勿对古巴采取军事行动",
-     "short": "美议员警告对古动武",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/us-lawmakers-warn-against-launching-cuba-military-action",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-27T21:47:41.000Z"
-    },
-    "895e4dd86951": {
-     "id": "895e4dd86951",
-     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-     "zh": "美国议员为何就攻击古巴一事警告特朗普？",
-     "short": "美议员警告特朗普古巴政策",
-     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-27T12:13:07.000Z"
-    },
-    "24785be0fe64": {
-     "id": "24785be0fe64",
-     "title": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
-     "zh": "市场期望古巴紧张局势短暂，亚洲股市走高",
-     "short": "美古紧张暂缓，亚股上扬",
-     "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
-     "source": "The Economic Times",
-     "cat": "world",
-     "published": "2026-12-29T00:50:36.000Z",
-     "sum": "美国对古巴采取军事行动后，引发全球市场关注与外交反应。投资者普遍期望美古紧张局势能迅速缓解，带动亚洲股市回升。然而，地缘政治不确定性仍存。"
-    },
-    "30bb7a3218b7": {
-     "id": "30bb7a3218b7",
-     "title": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report",
-     "zh": "美袭古巴令美元走强，黄金持稳白银下跌",
-     "short": "美袭古巴致金银承压",
-     "url": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following",
-     "source": "Kitco",
-     "cat": "finance",
-     "published": "2026-12-28T22:09:02.000Z"
-    },
-    "4bce45b53f9d": {
-     "id": "4bce45b53f9d",
-     "title": "Trump says Cuba poses a danger to vital shipping lanes, oil market barely flinches",
-     "zh": "特朗普称古巴威胁航道，油价反应平淡",
-     "short": "美指古巴威胁航道",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmJ2REs3ZWJ6dnNVY0JLYlZkbnNQMXBWbzZXQkVUVWc5T0NDeFNzd1B6cmQ4STRrTlNYeTI3VTZxTF9EZDlLMHhSMHZ0RzE1Q0F0Qi0xUkdLRzlZZ2tGQzBfLTJGUFRhYVBhTzB4ZW1HRUtOT3p6MzRzbXUzLTZpaC0yeVpFTGo5UVNfWGlhbUE2b1JfWl82MDdlY2RFa2htUUdQbVFFbW4zWUJmSC1wSkIxckY3UE1Eb1E3M0JkaVp6Z0x2OVJzUHU3cy0zSVpkYnfSAdcBQVVfeXFMUDl6T01hNV8ySmY1dW1XUmx6YUszVHB5U0FzRnhIREhxUk0tMVJTbWplYVdiVy02TGRNRExhd1lmQXlDLXRSOG9sR25KQmU2eWhoSVdfX3lzSHFaQ0Z4YXRkcHllUUh6bWVKb3RpYWV3VVJSRjJHdDB6WkxOTTZ2andZTm9Vb3hPZG9YNVNDTDVmcGJ3ZEpJS0V3a0xTZlBUbjdqTzdONURKY1FYOFNZOVVxNThJZ0pLSExMZFhuWUZ6TGg0RlF1dndyd0R3UmU5Nk91dWJSLWs?oc=5",
-     "source": "Malay Mail",
-     "cat": "world",
-     "published": "2026-12-29T05:54:52.000Z"
-    },
-    "7beb67562313": {
-     "id": "7beb67562313",
-     "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-     "zh": "全球多地爆发抗议声援古巴反对美军空袭",
-     "short": "全球抗议美空袭古巴",
-     "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T07:05:12.000Z"
-    },
-    "a421c5e84861": {
-     "id": "a421c5e84861",
-     "title": "Thousands march in Havana to condemn US military strikes",
-     "zh": "哈瓦那数千人游行谴责美国军事打击",
-     "short": "古巴民众游行抗议美",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T05:22:18.000Z"
-    },
-    "c40af2b43fc9": {
-     "id": "c40af2b43fc9",
-     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-     "zh": "中国谴责美国空袭古巴但称对美关系稳定",
-     "short": "中国谴责美军空袭古巴",
-     "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
-     "source": "Reuters",
-     "cat": "china",
-     "published": "2026-12-29T07:21:04.000Z",
-     "sum": "针对美国对古巴的军事打击，中国公开予以谴责，呼吁维护主权。尽管如此，北京方面同时表示中美双边沟通与整体关系保持稳定。"
-    },
-    "b5d7bd5da952": {
-     "id": "b5d7bd5da952",
-     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-     "zh": "中国外长抨击美国袭击古巴，称美中关系“历史性”",
-     "short": "中国外长批美袭古巴",
-     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "china",
-     "published": "2026-12-29T06:31:25.000Z"
-    },
-    "df507d740713": {
-     "id": "df507d740713",
-     "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
-     "zh": "越南重申支持古巴并谴责美军空袭",
-     "short": "越南声援古巴谴责美",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczlBWUhYaDN4LTIxaUZYNXN6bV85OHY5M1RqYU9tVGk4Zy1BTkRSZmN4NzllLUFVTTBKbWpJcHNZZFctams5WHJxU0gyLUpmbmZ5VVl5MFlZU3k1M0tkSHNmTHhNa2Y5MUJRc2RucVdDR0NNbTFuU0MzeFJMZm9ia3VDVE5KNEJiNGNtVjlKZXRkYnBUSHlR?oc=5",
-     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-     "cat": "world",
-     "published": "2026-12-29T05:37:50.000Z"
-    },
-    "92b2cb4cd0f4": {
-     "id": "92b2cb4cd0f4",
-     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-     "zh": "美军空袭古巴后全球股市承压美元上涨",
-     "short": "美军空袭古巴股市受压",
-     "url": "https://international.astroawani.com/business-news/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba",
-     "source": "Awani International",
-     "cat": "finance",
-     "published": "2026-12-29T07:33:32.000Z",
-     "sum": "美国对古巴发动军事打击后，引发全球金融市场的避险情绪，导致世界股市承压下跌。与此同时，避险资金涌入美元，推动美元汇率走强。",
-     "img": {
-      "src": "https://media.astroawani.com/awani/media/uploads/image/2026-12/TB_New%20York%20Stock%20Exchange_REUTERS.jpg?VersionId=djue8k2Y59TNJex4U3_1EZNVwBIePIfX",
-      "credit": "Awani International",
-      "kind": "A"
-     }
-    },
-    "e0ac6ffd6f03": {
-     "id": "e0ac6ffd6f03",
-     "title": "Dollar Holds Firm as Yen Nears Five-Month Low After Cuba Strikes",
-     "zh": "古巴打击后美元坚挺，日元跌至五个月低点",
-     "short": "美元坚挺，日元逼近五个月低点",
-     "url": "https://www.globalbankingandfinance.com/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-29T06:36:09.000Z",
-     "sum": "受古巴相关突发事件影响，国际汇市出现波动，美元指数保持坚挺。与此同时，日元兑美元汇率走软，逼近五个月以来的最低水平。市场正密切评估地缘政治变数对全球主要货币走势的后续冲击。",
-     "img": {
-      "src": "https://www.globalbankingandfinance.com/i/cloud-f501e0ca-add7-4dd9-9d39-6d1460214da7/width=1200,height=630,quality=80,format=auto,fit=cover/",
-      "credit": "Global Banking & Finance Review",
-      "kind": "A"
-     }
-    },
-    "9e25d791f80b": {
-     "id": "9e25d791f80b",
-     "title": "Asia Shares Rise as Cuba Holds Back Retaliation | Markets",
-     "zh": "亚洲股市上涨，因古巴未采取报复行动",
-     "short": "亚股上涨，古巴未报复",
-     "url": "https://www.globalbankingandfinance.com/asia-shares-gain-hopes-cuba-tensions-brief/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-29T06:00:06.000Z",
-     "sum": "由于古巴在事件后暂未采取进一步报复行动，地缘政治紧张情绪有所缓解。受此鼓舞，亚洲股市普遍迎来反弹，投资者信心回暖。市场整体风险偏好阶段性上升。"
-    },
-    "a3c4e7d8d59c": {
-     "id": "a3c4e7d8d59c",
-     "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
-     "zh": "专家析特朗普称古巴无人机武器构威胁",
-     "short": "专家析古巴威胁论",
-     "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-12-29T05:23:31.000Z"
-    },
-    "3001ad267c7b": {
-     "id": "3001ad267c7b",
-     "title": "By attacking Cuba, what is Trump trying to achieve?",
-     "zh": "美国袭击古巴意欲何为？",
-     "short": "美军突袭古巴",
-     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "cat": "world",
-     "published": "2026-12-29T21:04:00.000Z",
-     "sum": "美国对古巴发动军事打击，标志着华盛顿与哈瓦那之间的冲突进入新阶段。国际社会对此高度关注，各方正分析特朗普政府的具体战略目标。联合国及多国对美方行动表示严重关切并指责其违反国际法。",
-     "img": {
-      "src": "https://static.dw.com/image/80309226_6.jpg",
-      "credit": "DW",
-      "kind": "A"
-     }
-    },
-    "2146d6f720e4": {
-     "id": "2146d6f720e4",
-     "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-     "zh": "美国空袭古巴引发局势升级",
-     "short": "美军空袭古巴",
-     "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-29T17:04:09.000Z",
-     "sum": "美国对古巴首都的海军造船厂发动了突袭空袭，总统特朗普称此举是为了摧毁对美国本土构成直接威胁的导弹和无人机项目。此举标志着美古关系在经历数月紧张后出现了现代历史上前所未有的急剧升级。联合国及多国对此表示严重关切并呼吁克制。"
-    },
-    "9e969a13ed99": {
-     "id": "9e969a13ed99",
-     "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-     "zh": "是什么驱使着美对古巴打击的幕后推手马可·卢比奥？",
-     "short": "解析美对古巴强硬推手",
-     "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T14:41:51.000Z"
-    },
-    "a09dbca7125e": {
-     "id": "a09dbca7125e",
-     "title": "Severing Diplomatic Ties",
-     "zh": "断绝外交关系",
-     "short": "两国外交关系断绝",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DQk90MkpSaVJXam1vUFYwVlBUV2hLenpzR19BOWhRbWRLT3l3NmFFMjRaNktCeWVoaXpNeUxoeFBWOGNxaE1tWnNiYTJWci1iTklwYy1fV2Nia2oyeXQxVGFuTUc2My0yM1RqQXhJYw?oc=5",
-     "source": "联合早报",
-     "cat": "world",
-     "published": "2026-12-29T05:25:32.000Z"
-    },
-    "7b9bc3e3f495": {
-     "id": "7b9bc3e3f495",
-     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-     "zh": "古巴会否启动“全民战争”学说应对美国打击？",
-     "short": "古巴讨论全民防御",
-     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T21:44:57.000Z"
-    },
-    "ad6bf095d528": {
-     "id": "ad6bf095d528",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "zh": "古巴民众对美国空袭后续发展深感焦虑与不安",
-     "short": "古巴民众担忧美打击",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-29T21:34:32.000Z"
-    },
-    "371187d19252": {
-     "id": "371187d19252",
-     "title": "Cuba : Protests against US strikes held around the world",
-     "zh": "全球多地爆发抗议活动，谴责美国对古巴发动空袭",
-     "short": "全球多地抗议美军空袭",
-     "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-     "source": "France 24",
-     "cat": "world",
-     "published": "2026-12-29T15:45:19.000Z"
-    },
-    "3311ca189548": {
-     "id": "3311ca189548",
-     "title": "Protests erupt across US against attack on Cuba",
-     "zh": "美国多地爆发抗议活动，反对针对古巴的袭击",
-     "short": "美多地爆发抗议反对袭古巴",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T15:07:20.000Z"
-    },
-    "4e92cce80853": {
-     "id": "4e92cce80853",
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "zh": "中俄在联合国紧急会议上严厉批评美国，美方为袭击古巴辩护",
-     "short": "联合国辩论美袭古巴",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-29T20:40:58.000Z",
-     "sum": "联合国安理会就美国袭击古巴召开紧急会议，中国和俄罗斯在会上严厉批评美方破坏国际秩序。联合国秘书长古特雷斯也指责美国此举违反国际法，而美国则为自身的军事行动进行辩护。",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "credit": "BBC World",
-      "kind": "A"
-     }
-    },
-    "116639a9de02": {
-     "id": "116639a9de02",
-     "title": "US criticised by UN Security Council over strikes on Cuba",
-     "zh": "古巴袭击事件：联合国安理会上美国遭到多方批评",
-     "short": "美打击古巴遭批评",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/us-criticised-by-un-security-council-over-strikes-on-cuba",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-29T21:37:00.000Z",
-     "sum": "古巴代表在联合国指责华盛顿的军事行动严重危及地区与国际安全。美国因针对古巴船厂的打击面临安理会成员国的批评。地缘政治紧张局势进一步升级。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/deb12bf0-5742-4c48-bde2-b04724b3548b-EPA-Images---Ernesto-Soberon-Guzman---Cuba---UN---30122026.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "45f42b149d21": {
-     "id": "45f42b149d21",
-     "title": "UN chief calls for end to further military action in Cuba after US strikes",
-     "zh": "联合国秘书长呼吁在美国对古巴发动空袭后停止进一步军事行动",
-     "short": "联合国呼吁古巴停火",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-29T16:04:36.000Z",
-     "sum": "联合国秘书长古特雷斯呼吁，在美国对古巴发动空袭后，各方应停止进一步的军事行动。他敦促各方保持最大限度克制，以避免误判并引发更大的地缘政治危机。"
-    },
-    "e54d7d456842": {
-     "id": "e54d7d456842",
-     "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
-     "zh": "跨党派施压后，贝安德称英国“不能支持”美国轰炸古巴",
-     "short": "英国不支持美轰炸古巴",
-     "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "world",
-     "published": "2026-12-29T13:59:03.000Z"
-    },
-    "d31488a8d5f0": {
-     "id": "d31488a8d5f0",
-     "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
-     "zh": "菲律宾在美古紧张局势中呼吁保持最大克制",
-     "short": "菲促美古保持克制",
-     "url": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
-     "source": "Rappler",
-     "cat": "sea",
-     "published": "2026-12-29T14:00:00.000Z"
-    },
-    "2256ddb5be8d": {
-     "id": "2256ddb5be8d",
-     "title": "Kyiv worried global support could dwindle after Cuba strikes",
-     "zh": "基辅担忧古巴遭打击后全球对乌支持可能减弱",
-     "short": "乌克兰担忧国际支援",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/kyiv-worried-global-support-could-dwindle-after-cuba-strikes",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-29T21:20:00.000Z"
-    },
-    "b2ab5634862c": {
-     "id": "b2ab5634862c",
-     "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
-     "zh": "美国誓言驱逐共产主义，特朗普被施压为古巴袭击辩护",
-     "short": "美遭施压解释古巴袭击",
-     "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/",
-     "source": "Rappler",
-     "cat": "world",
-     "published": "2026-12-30T03:22:43.000Z",
-     "sum": "美国近期对古巴发动军事打击，引发外界对其合理性的质疑与批评。哈佛大学学者指出古巴对美国不构成军事威胁，但美方强调其反共立场。特朗普政府正面临说明该行动动机的政治压力。",
-     "img": {
-      "src": "https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg",
-      "credit": "Rappler",
-      "kind": "A"
-     }
-    },
-    "4e5d66c85795": {
-     "id": "4e5d66c85795",
-     "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-     "zh": "特朗普称卢比奥在美打击古巴后与其保持每日会谈",
-     "short": "美官员持续对话古巴",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-30T02:59:33.000Z"
-    },
-    "b2ca5ce9d49e": {
-     "id": "b2ca5ce9d49e",
-     "title": "US faces criticism at UNSC meeting over strikes on Cuba",
-     "zh": "美国在联合国安理会会议上就打击古巴面临批评",
-     "short": "美打击古巴遭安理会批评",
-     "url": "https://www3.nhk.or.jp/nhkworld/news/20261230de99393/",
-     "source": "NHKニュース",
-     "cat": "world",
-     "published": "2026-12-30T00:49:11.000Z"
-    },
-    "77b655d6747a": {
-     "id": "77b655d6747a",
-     "title": "特朗普打击古巴或助推北京对台湾武力威慑",
-     "zh": "分析：特朗普打击古巴或助推北京对台武力威慑",
-     "short": "美打击古巴或影响台海",
-     "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS",
-     "source": "纽约时报中文网",
-     "cat": "china",
-     "published": "2026-12-30T00:40:19.000Z",
-     "sum": "分析指出，美国对古巴采取的军事打击行动，可能进一步巩固中国认为超级大国可将自身意志强加于邻国的理念。这种势力范围划分的想法，或为北京未来加大对台湾施压提供更多政治与战略空间。地缘政治格局的变化正引发国际社会高度关注。"
-    },
-    "d06b94d951a7": {
-     "id": "d06b94d951a7",
-     "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-     "zh": "伊朗外长称美对全球和平构成严重威胁",
-     "short": "伊朗批美威胁和平",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-29T05:45:00.000Z",
-     "sum": "伊朗外长阿拉格齐公开指责美国是全球和平的重大而紧迫威胁。与此同时，中东战略要道荷姆兹海峡有船只遭到袭击，令本已紧张的地区局势再度升级。地缘政治风险加剧引发国际社会对能源供应链的担忧。"
-    },
-    "ff5dae6cb68d": {
-     "id": "ff5dae6cb68d",
-     "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
-     "zh": "特朗普将台湾表述为中国一部分，台湾称言论错误",
-     "short": "特朗普称台湾属中国",
-     "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
-     "source": "纽约时报中文网",
-     "cat": "world",
-     "published": "2026-12-29T00:18:44.000Z",
-     "sum": "美国总统特朗普在谈及芯片法案时将台湾表述为中国的一部分，遭到台湾外交部驳回，称双方互不隶属。分析指出，尽管中美在科技霸权上争夺激烈，双方仍试图避免全面经济战。"
-    },
-    "44a596cb8bc9": {
-     "id": "44a596cb8bc9",
-     "title": "North Korea's Kim calls US Cuba strike 'barbaric' but flags 'good feelings' for Trump",
-     "zh": "金正恩称美对古巴打击野蛮，但对特朗普保持好感",
-     "short": "朝谴责美袭击古巴",
-     "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
-     "source": "The Straits Times",
-     "cat": "world",
-     "published": "2026-12-30T03:14:19.000Z"
-    },
-    "d85a7e4b61d7": {
-     "id": "d85a7e4b61d7",
-     "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
-     "zh": "朝鲜领导人金正恩称美袭古巴野蛮，但对特朗普有好感",
-     "short": "金正恩批美袭击古巴",
-     "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
-     "source": "CNA Asia",
-     "cat": "world",
-     "published": "2026-12-30T01:58:00.000Z"
-    },
-    "6491b7c0e498": {
-     "id": "6491b7c0e498",
-     "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
-     "zh": "美国轰炸古巴如何影响中国在拉丁美洲战略部署？",
-     "short": "美轰炸古巴影响中国拉美",
-     "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC 中文",
-     "cat": "china",
-     "published": "2026-12-30T01:53:25.000Z"
-    },
-    "c945d649c153": {
-     "id": "c945d649c153",
-     "title": "Cuba backlash puts distance between US and European allies",
-     "zh": "美对古巴采取军事行动，导致美国与欧洲盟友现裂痕",
-     "short": "美欧因古巴问题生隙",
-     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-30T01:33:11.000Z"
-    },
-    "204114793743": {
-     "id": "204114793743",
-     "title": "Cancelled flights leave Havana travellers stranded",
-     "zh": "航班取消导致哈瓦那旅客滞留，多国暂停美古航班",
-     "short": "美古航班取消滞留旅客",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/cancelled-flights-leave-havana-travellers-stranded",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-30T01:09:34.000Z"
-    },
-    "458af7afe04e": {
-     "id": "458af7afe04e",
-     "title": "FAA eases Cuba airspace restrictions for US airlines after strikes",
-     "zh": "美国联邦航空局在打击行动后放宽古巴空域限制",
-     "short": "美国放宽古巴空域限制",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-strikes",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-30T00:51:25.000Z"
-    },
-    "5ec2c0813d27": {
-     "id": "5ec2c0813d27",
-     "title": "Mexico would consider refuge for Cuban officials, sources say",
-     "zh": "消息称墨西哥将考虑为古巴官员提供庇护",
-     "short": "墨西哥考虑庇护古立方",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/mexico-would-consider-refuge-for-cuban-officials-sources-say",
-     "source": "Free Malaysia Today",
-     "cat": "world",
-     "published": "2026-12-30T00:41:44.000Z"
-    },
-    "1bc666dfb1ba": {
-     "id": "1bc666dfb1ba",
-     "title": "Serangan AS ke atas Cuba tingkat kepentingan BRICS, kata pemimpin Amanah",
-     "zh": "美国袭击古巴凸显金砖国家重要性，诚信党领袖如是说",
-     "short": "美袭古巴凸显金砖重要性",
-     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/serangan-as-ke-atas-cuba-tingkat-kepentingan-brics-kata-pemimpin-amanah",
-     "source": "Free Malaysia Today",
-     "cat": "malaysia",
-     "published": "2026-12-30T02:05:09.000Z"
-    },
-    "5a3644a553ad": {
-     "id": "5a3644a553ad",
-     "title": "Chinese foreign minister hails 'historic' year in US ties",
-     "zh": "中国外长称美中关系迎来历史性一年",
-     "short": "中外长称美中关系历史性",
-     "url": "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846",
-     "source": "CNA Asia",
-     "cat": "china",
-     "published": "2026-12-29T05:58:00.000Z",
-     "sum": "中国外长形容美中关系经历了具有历史意义的一年。两国作为全球前两大经济体，在特朗普开启第二任期后，持续维持贸易战后的脆弱休战状态。双方在经贸和外交领域的互动备受国际社会关注。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--n8fG0pNt--/c_crop,h_675,w_1200,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/29/afp-20261215-e2le4k9-v1-midres-776603215.jpg?itok=pM8rEqGB",
-      "credit": "CNA Asia",
-      "kind": "A"
-     }
-    },
-    "c3d2380fb3c1": {
-     "id": "c3d2380fb3c1",
-     "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
-     "zh": "朝鲜领导人谴责美国古巴政策，称核武扩张保卫国家",
-     "short": "朝鲜谴责美打击古巴",
-     "url": "https://apnews.com/article/north-korea-kim-us-nuclear-cuba-a9685f15332f37317ac92d8c564b2bd1",
-     "source": "AP News",
-     "cat": "world",
-     "published": "2026-12-30T00:45:00.000Z"
-    },
-    "3d4b95c87bd9": {
-     "id": "3d4b95c87bd9",
-     "title": "How are Cubans reacting to the US attack on Havana?",
-     "zh": "古巴民众与领导层抗议美国空袭哈瓦那，首都前途未明",
-     "short": "古巴抗议美国空袭首都",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-30T22:42:02.000Z",
-     "sum": "古巴领导层强烈谴责并抗议美国对哈瓦那发动的袭击，呼吁全国团结应对危机。尽管局势面临高度不确定性，古巴民众与官方在袭击发生后纷纷表达抗议。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35751cf1bc-1798665501.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    },
-    "2375b4607ffb": {
-     "id": "2375b4607ffb",
-     "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-     "zh": "美对古巴打击会否助长中国对台主权诉求？",
-     "short": "美对古巴行动受关注",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-30T21:00:10.000Z"
-    },
-    "b9b571732282": {
-     "id": "b9b571732282",
-     "title": "Air China cancels flight to Cuba over airspace safety risks",
-     "zh": "中国国际航空基于空域安全风险取消飞往古巴航班",
-     "short": "国航取消飞古巴航班",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnA5dkVXeFZqYktOTjdlQmt5N1I1ZUtzdzhvWmU2TzdweS1fakJybEs5N3FWdnRQbzVkOTJWaVdPX0VSRGFHTDVoZTlpX0tjVmlHMzA5SGtEaHNxUkxzNVRTTDF0OUY5MG1saVU1X3psUnh5MURLUVZnRW84aXBLNk9NY24zM3ZURzBkOEphWk5vOWhZY3FGR0dIQXp3aEhZ?oc=5",
-     "source": "联合早报",
-     "cat": "china",
-     "published": "2026-12-30T01:32:48.000Z"
-    },
-    "2a4f21228957": {
-     "id": "2a4f21228957",
-     "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-     "zh": "特朗普称美国在委内瑞拉获利巨额，古巴会是下一个吗？",
-     "short": "美关注委内瑞拉后看古巴",
-     "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-30T18:56:01.000Z"
-    },
-    "5cbcd1a10f5f": {
-     "id": "5cbcd1a10f5f",
-     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-     "zh": "分析：万斯和鲁比奥在古巴打击后走钢丝",
-     "short": "美政坛2步之遥平衡博弈",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "world",
-     "published": "2026-12-30T18:49:24.000Z"
-    },
-    "bac021b2e7ad": {
-     "id": "bac021b2e7ad",
-     "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-     "zh": "特朗普无视人工智能芯片限制并称台湾属中国，背后意图何在？",
-     "short": "特朗普谈芯片与台湾",
-     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "china",
-     "published": "2026-12-29T13:49:17.000Z",
-     "sum": "随着新一轮美国芯片限制规则定于1月1日起施行，相关言论引发各方关注。中方已对此发出反制警告，台湾方面亦作出回应。此举凸显了地缘政治与半导体供应链博弈的复杂性。",
-     "img": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33a91eeec2-1798547742.jpg?resize=1920%2C1440",
-      "credit": "Al Jazeera",
-      "kind": "A"
-     }
-    }
-   },
-   "name": "美军空袭古巴与各方反应",
-   "en": "US airstrike Cuba Havana reactions",
-   "wiki": "2026 US airstrikes on Cuba",
-   "cat": "world",
-   "last": "2026-12-31T07:55:12.264Z",
-   "hidden": false,
-   "short": "美军空袭古巴",
-   "key": "美军空袭古巴引发断交与全球强烈反应",
-   "overview": "美军对古巴发动精准空袭摧毁部分军事设施，古巴宣布断交并要求联合国安理会召开紧急会议，中俄澳等国及国际社会纷纷表态谴责，引发全球金融市场波动与多地抗议。",
-   "minorText": [],
-   "links": [
-    {
-     "from": "422f34d7-2",
-     "to": "422f34d7-1",
-     "t": "澳大利亚及中国等国针对美军对古巴的军事打击表态反对或谴责。"
-    },
-    {
-     "from": "422f34d7-3",
-     "to": "422f34d7-1",
-     "t": "美军对古巴首都哈瓦那军事设施的空袭直接引发了全球金融市场的波动。"
-    }
-   ],
-   "img": {
-    "src": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=680&h=0&q=100&dpr=1&fit=crop&s=YeaTrpRPrcXl-iZZzVBHrQ",
-    "credit": "VnExpress",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 5,
-    "sources": 21,
-    "stories": 61,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-31T08:00:23.176Z"
-   }
-  },
-  {
-   "id": "bc8134e7",
-   "first": "2026-12-30T19:25:36.565Z",
-   "lines": [
-    {
-     "id": "bc8134e7-1",
-     "t": "谷歌与双子座模型数据泄露",
-     "ids": [
-      "fee3010393d5",
-      "c8d580108a3f",
-      "b48af14bdcf6",
-      "a9c0cd19bda3",
-      "8a60dc40bcd9"
-     ],
-     "w": {
-      "short": "谷歌人工智能遭黑客入侵",
-      "key": "黑客利用员工凭证漏洞窃取谷歌两款双子座模型代码，暂无证据显示客户数据泄露。",
-      "title": "黑客利用凭证漏洞窃取谷歌双子座人工智能模型代码",
-      "summary": "谷歌证实其云端测试环境在圣诞节期间遭遇黑客入侵，双子座 4 Hydrogen 和 Carbon 两款人工智能模型的代码被盗。谷歌已向美国证券交易委员会提交报告并同执法部门合作调查，目前强调客户及训练数据未受影响。",
-      "common": [
-       {
-        "t": "黑客利用员工凭证漏洞入侵谷歌测试环境",
-        "src": [
-         "CNA Business",
-         "BBC World",
-         "爱范儿"
-        ]
-       },
-       {
-        "t": "失窃代码涉及双子座 4 Hydrogen 和 Carbon 两款人工智能模型",
-        "src": [
-         "CNA Business",
-         "BBC World",
-         "爱范儿"
-        ]
-       },
-       {
-        "t": "谷歌证实没有客户数据或模型遭到篡改的迹象",
-        "src": [
-         "CNA Business",
-         "BBC World",
-         "爱范儿"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "谷歌正与美国联邦调查局合作调查该事件并确认攻击者身份。",
-        "src": "BBC World"
-       },
-       {
-        "t": "母公司 Alphabet 股价在消息传出后曾下跌近 2%，随后收窄跌幅。",
-        "src": "CNA Business"
-       },
-       {
-        "t": "谷歌未在公告中明确说明失窃的代码是否包含核心的模型权重。",
-        "src": "爱范儿"
-       }
-      ],
-      "views": [],
-      "unknown": "目前尚不清楚失窃的代码中是否包含模型的具体权重参数。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "引发全球科技界对人工智能巨头资产安全及防范技术窃密能力的高度关注。"
-      },
-      "people": [
-       "Juan Andres Guerrero-Saade",
-       "Paul Spain"
-      ],
-      "photo": "cloud server security",
-      "per": [
-       {
-        "id": "fee3010393d5",
-        "t": "谷歌遭遇数据泄露，双子座人工智能模型代码被盗",
-        "says": "黑客利用员工凭证漏洞入侵云端测试环境，窃取了双子座人工智能模型的代码。专家指出事件严重性取决于失窃的是否为模型权重。",
-        "same": [
-         "凭证漏洞入侵",
-         "双子座模型",
-         "数据未受影响"
-        ],
-        "view": null
-       },
-       {
-        "id": "c8d580108a3f",
-        "t": "谷歌圣诞黑客攻击事件中泄露前沿人工智能代码",
-        "says": "谷歌确认在圣诞期间遭到网络入侵，正与联邦调查局合作展开调查，强调产品及业务持续正常运作。",
-        "same": [
-         "凭证漏洞入侵",
-         "双子座模型",
-         "数据未受影响"
-        ],
-        "view": null
-       },
-       {
-        "id": "b48af14bdcf6",
-        "t": "最强双子座人工智能遭遇零元购漏洞",
-        "says": "黑客在圣诞节期间通过员工凭证漏洞窃取了两款双子座模型的代码副本，谷歌已向美国证券交易委员会提交重大安全事件报告。",
-        "same": [
-         "凭证漏洞入侵",
-         "双子座模型",
-         "数据未受影响"
-        ],
-        "view": null
-       },
-       {
-        "id": "a9c0cd19bda3",
-        "t": "消息称Anthropic遭遇黑客未遂，时间与谷歌人工智能漏洞相当",
-        "says": "无实质内容。",
-        "same": [],
-        "view": null
-       },
-       {
-        "id": "8a60dc40bcd9",
-        "t": "马斯克称因“被污染数据”争议在SpaceX和特斯拉切断Anthropic",
-        "says": "无实质内容。",
-        "same": [],
-        "view": null
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "400040f3",
-     "v": 2,
-     "at": "2026-12-31T01:08:57.215Z",
-     "img": {
-      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "credit": "BBC World",
-      "kind": "A"
-     }
-    },
-    {
-     "id": "bc8134e7-2",
-     "t": "美国国会听证会与监管动向",
-     "ids": [
-      "03a88224e864",
-      "9b88b685a1f8",
-      "7305832f22b8"
-     ]
-    },
-    {
-     "id": "bc8134e7-3",
-     "t": "英伟达市场控制力与高管动态",
-     "ids": [
-      "fbbd12d15549",
-      "66e8954b63c3",
-      "7bb400675315"
-     ]
-    },
-    {
-     "id": "bc8134e7-4",
-     "t": "青少年社交媒体诉讼与和解",
-     "ids": [
-      "cbf318d85cea",
-      "2c5cebd3bc5e",
-      "6a9726d80a72",
-      "87d9c6503ffd"
-     ]
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "fee3010393d5": {
-     "id": "fee3010393d5",
-     "title": "Google says hacker stole code of two Gemini AI models in data breach",
-     "zh": "谷歌遭遇数据泄露，双子座人工智能模型代码被盗",
-     "short": "谷歌遭遇数据泄露",
-     "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-29T14:21:31.000Z",
-     "sum": "谷歌证实黑客在数据泄露事件中窃取了两个双子座人工智能模型代码。这一安全漏洞引发了外界对科技巨头数据保护能力的担忧。相关调查仍在进行中，暂未公布进一步损失细节。"
-    },
-    "c8d580108a3f": {
-     "id": "c8d580108a3f",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "zh": "谷歌圣诞黑客攻击事件中泄露前沿人工智能代码",
-     "short": "谷歌AI代码被盗",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss",
-     "source": "BBC World",
-     "cat": "tech",
-     "published": "2026-12-30T03:24:29.000Z"
-    },
-    "b48af14bdcf6": {
-     "id": "b48af14bdcf6",
-     "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
-     "zh": "最强双子座人工智能遭遇零元购漏洞",
-     "short": "最强人工智能遭漏洞侵袭",
-     "url": "https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-     "source": "爱范儿",
-     "cat": "tech",
-     "published": "2026-12-30T01:04:43.000Z"
-    },
-    "03a88224e864": {
-     "id": "03a88224e864",
-     "title": "Zuckerberg, Musk, Altman to face US Congress AI hearing",
-     "zh": "扎克伯格、马斯克与奥尔特曼将出席美国国会人工智能听证会",
-     "short": "科技巨头将出席听证",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/zuckerberg-musk-altman-to-face-us-congress-ai-hearing",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-29T21:07:12.000Z",
-     "sum": "全球多位知名科技巨头总裁将于二月出席美国国会听证会。民主党正准备推进雄心勃勃的人工智能监管立法。此举标志着美国对人工智能行业的监管力度可能显著加强。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/169a9e64-8b30-4632-9aa6-269b34c9f272-EPA---Mark-Zuckerberg---Elon-Musk.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "9b88b685a1f8": {
-     "id": "9b88b685a1f8",
-     "title": "US House panel sets February hearing with leading AI executives",
-     "zh": "美国众议院小组委员会定于2月听取顶尖人工智能高管证词",
-     "short": "美众院将听取AI高管证词",
-     "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-29T16:16:44.000Z"
-    },
-    "a9c0cd19bda3": {
-     "id": "a9c0cd19bda3",
-     "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-     "zh": "消息称Anthropic遭遇黑客未遂，时间与谷歌人工智能漏洞相当",
-     "short": "Anthropic遭黑客未遂",
-     "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-30T18:33:52.000Z"
-    },
-    "8a60dc40bcd9": {
-     "id": "8a60dc40bcd9",
-     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-     "zh": "马斯克称因“被污染数据”争议在SpaceX和特斯拉切断Anthropic",
-     "short": "马斯克切断Anthropic",
-     "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-30T16:54:00.000Z"
-    },
-    "7305832f22b8": {
-     "id": "7305832f22b8",
-     "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-     "zh": "美国扩大对特斯拉车门把手的调查范围",
-     "short": "美扩大查特斯拉",
-     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "tech",
-     "published": "2026-12-29T18:48:27.000Z",
-     "sum": "美国监管机构正在对配有电子车门把手的特斯拉车型展开深入调查，受影响的车辆规模接近370万辆。此次调查扩大了对特斯拉相关安全隐患的审查范围，可能对该车企在美合规及品牌形象产生压力。"
-    },
-    "fbbd12d15549": {
-     "id": "fbbd12d15549",
-     "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
-     "zh": "黄仁勋协助新加坡公司向中国输送人工智能芯片",
-     "short": "英伟达芯片输华秘道",
-     "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS",
-     "source": "纽约时报中文网",
-     "cat": "tech",
-     "published": "2026-12-31T00:37:16.000Z",
-     "sum": "内部文件显示，在英伟达总裁黄仁勋等人的协助下，一家新加坡公司成为了美国人工智能芯片输往中国的重要渠道。这引发了外界对美国出口管制漏洞的关注。相关供应链或面临更严格的审查。"
-    },
-    "66e8954b63c3": {
-     "id": "66e8954b63c3",
-     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-     "zh": "黄仁勋麻烦不断，英伟达对人工智能市场控制力松动",
-     "short": "英伟达AI主导地位松动",
-     "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-     "source": "Reuters",
-     "cat": "tech",
-     "published": "2026-12-30T01:41:15.000Z",
-     "sum": "随着竞争加剧和创始人黄仁勋持续面临外部麻烦，半导体巨头英伟达在人工智能芯片市场的统治地位正受到挑战。市场分析显示，其高增长神话可能面临更多不确定性。这或将重塑全球芯片及人工智能供应链格局。"
-    },
-    "7bb400675315": {
-     "id": "7bb400675315",
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "zh": "英伟达自2023年以来对人工智能实验室和机器人的最大投资",
-     "short": "英伟达大举投资AI初创",
-     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-     "source": "TechCrunch",
-     "cat": "tech",
-     "published": "2026-12-29T16:05:00.000Z"
-    },
-    "cbf318d85cea": {
-     "id": "cbf318d85cea",
-     "title": "Snapchat unveils settlement with US states in youth addiction suit",
-     "zh": "Snap就青少年成瘾诉讼与美国各州达成3.5亿美元和解",
-     "short": "Snap以3.5亿美元和解诉讼",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit",
-     "source": "Free Malaysia Today",
-     "cat": "tech",
-     "published": "2026-12-30T22:56:00.000Z",
-     "sum": "社交媒体公司Snap与美国多个州和领地就青少年社交成瘾诉讼达成和解协议。协议要求该公司向参与诉讼的州支付3.5亿美元，并对18岁以下未成年用户实施使用时间限制。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/a8535e53-ed50-471b-88c7-1a3a5cf7fd9e-Snapchat.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "2c5cebd3bc5e": {
-     "id": "2c5cebd3bc5e",
-     "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-     "zh": "Snap同意支付高达5亿美元以解决青少年安全和使用限制问题",
-     "short": "Snap赔5亿了结诉讼",
-     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "tech",
-     "published": "2026-12-30T19:21:53.000Z"
-    },
-    "6a9726d80a72": {
-     "id": "6a9726d80a72",
-     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-     "zh": "法官驳回谷歌、元宇宙及TikTok阻止加州青少年社交媒体法请求",
-     "short": "科技巨头阻加州法案失败",
-     "url": "https://www.channelnewsasia.com/business/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-6743866",
-     "source": "CNA Business",
-     "cat": "tech",
-     "published": "2026-12-30T22:53:13.000Z"
-    },
-    "87d9c6503ffd": {
-     "id": "87d9c6503ffd",
-     "title": "Greece to enforce social media ban for under-15s from January 1",
-     "zh": "希腊将从1月1日起禁止15岁以下使用社媒",
-     "short": "希腊将禁15岁以下用社媒",
-     "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-     "source": "Al Jazeera",
-     "cat": "world",
-     "published": "2026-12-30T20:35:04.000Z"
-    }
-   },
-   "name": "科技巨头AI安全与数据泄漏",
-   "en": "Google Anthropic AI data leak security",
-   "wiki": "2026 Google data breach",
-   "cat": "tech",
-   "last": "2026-12-31T07:55:12.264Z",
-   "hidden": false,
-   "short": "谷歌云端遭遇黑客入侵",
-   "key": "双子座人工智能模型代码被盗",
-   "overview": "谷歌证实云端测试环境在圣诞节期间遭遇黑客入侵，两款双子座人工智能模型的代码被盗，目前已向美国证券交易委员会报告并配合执法部门调查。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-    "credit": "BBC World",
-    "kind": "A"
-   },
-   "heat": {
-    "score": 3,
-    "sources": 8,
-    "stories": 15,
-    "gdelt": null,
-    "wiki": null,
-    "at": "2026-12-31T08:00:39.660Z"
-   }
-  },
-  {
-   "id": "cd0d6a12",
-   "first": "2026-12-31T07:55:12.264Z",
-   "lines": [
-    {
-     "id": "cd0d6a12-1",
-     "t": "美联储会议纪要与美元走势",
-     "ids": [
-      "77eab3e1c310",
-      "cc9b3f2b2b27",
-      "b5a79313e3bd",
-      "0ce2fd88aa6e"
-     ]
-    },
-    {
-     "id": "cd0d6a12-2",
-     "t": "全球股市下跌与收益率上升",
-     "ids": [
-      "d0aa26b00f2b",
-      "bc26c69c6059",
-      "be82278d4146",
-      "5113f34ef731",
-      "2530b0c5b118"
-     ],
-     "w": {
-      "short": "全球股市与美联储纪要",
-      "key": "美联储会议纪要公布前夕，全球市场受人工智能忧虑与美债收益率上升拖累表现谨慎。",
-      "title": "美联储会议纪要前夕：人工智能担忧与收益率上升拖累全球股市",
-      "summary": "在美联储公布会议纪要前夕，市场受到人工智能板块忧虑、黑客入侵事件以及美债收益率上升的影响，多地股市走势谨慎。分析指出，投资者正密切关注央行货币政策走向以及人工智能行业的监管动态。同时，地缘政治局势也为市场增添了不确定性。",
-      "common": [
-       {
-        "t": "美债收益率上升",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today",
-         "The Economic Times",
-         "STL.News"
-        ]
-       },
-       {
-        "t": "人工智能忧虑拖累科技股",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today",
-         "The Economic Times"
-        ]
-       },
-       {
-        "t": "市场等待美联储会议纪要",
-        "src": [
-         "Free Malaysia Today",
-         "The Economic Times"
-        ]
-       }
-      ],
-      "single": [
-       {
-        "t": "谷歌两款人工智能模型遭到黑客入侵并被窃取代码，导致母公司Alphabet股价下跌1.6%。",
-        "src": "Free Malaysia Today"
-       },
-       {
-        "t": "美国对古巴的军事打击引发了通胀担忧，并推高了政府开支预期。",
-        "src": "The Economic Times"
-       },
-       {
-        "t": "亚洲部分股票市场在夜盘交易中录得上涨，其中台湾、韩国和日本表现居前。",
-        "src": "STL.News"
-       }
-      ],
-      "views": [
-       {
-        "label": "看法 A",
-        "src": [
-         "Reuters",
-         "Free Malaysia Today",
-         "The Economic Times"
-        ],
-        "t": "人工智能板块前景面临隐忧，受监管收紧、基础设施债务融资及网络安全风险影响，市场对高估值科技股的抛售意愿增强。"
-       },
-       {
-        "label": "看法 B",
-        "src": [
-         "STL.News"
-        ],
-        "t": "亚洲股票市场整体获得强劲的半导体需求支撑，在夜盘交易中录得反弹与上涨。"
-       }
-      ],
-      "unknown": "目前尚不确定美联储是否会在下个月的会议上再次加息以遏制顽固通胀。",
-      "impact": {
-       "my": null,
-       "sea": null,
-       "world": "全球金融市场因美联储政策预期、美债收益率上升及人工智能行业监管动态而出现波动与谨慎情绪。"
-      },
-      "people": [
-       "Donald Trump",
-       "Jensen Huang"
-      ],
-      "photo": "stock market trading floor",
-      "per": [
-       {
-        "id": "d0aa26b00f2b",
-        "t": "受人工智能忧虑与收益率上升影响，股市收低",
-        "says": "由于市场对人工智能板块前景产生隐忧，加上美债收益率持续走高，全球股市在谨慎情绪主导下普遍收低。",
-        "same": [
-         "人工智能忧虑",
-         "收益率上升"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "bc26c69c6059",
-        "t": "美股收低：人工智能担忧加剧与收益率上升引发谨慎情绪",
-        "says": "美国股市周二收低，人工智能相关担忧拖累科技巨头，同时国债收益率上升对股市构成压力。",
-        "same": [
-         "人工智能忧虑",
-         "收益率上升",
-         "美联储"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "be82278d4146",
-        "t": "美联储会议纪要公布前亚洲股市走跌，网络攻击拖累科技股",
-        "says": "亚洲股市在美联储会议纪要公布前夕普遍下跌，网络攻击引发了对人工智能投资可持续性的担忧。",
-        "same": [
-         "美联储",
-         "人工智能忧虑"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "5113f34ef731",
-        "t": "亚洲股市普遍下跌，美国国债维持跌势",
-        "says": "亚洲股市下跌，追踪华尔街跌势，投资者正等待美联储会议纪要并关注人工智能监管风险。",
-        "same": [
-         "美联储",
-         "人工智能忧虑"
-        ],
-        "view": "看法 A"
-       },
-       {
-        "id": "2530b0c5b118",
-        "t": "亚洲全球市场反弹，美国股指期货微跌",
-        "says": "全球股市在夜盘交易中呈现分化，亚洲股市录得显着涨幅，同时收益率上升和利率担忧持续存在。",
-        "same": [
-         "收益率上升"
-        ],
-        "view": "看法 B"
-       }
-      ]
-     },
-     "loose": false,
-     "sig": "27f5cd45",
-     "v": 2,
-     "at": "2026-12-31T07:57:01.814Z",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    }
-   ],
-   "minor": [],
-   "stories": {
-    "77eab3e1c310": {
-     "id": "77eab3e1c310",
-     "title": "Dollar holds gains after Fed meeting minutes",
-     "zh": "美联储会议纪要公布后美元保持涨幅",
-     "short": "美联储纪要后美元企稳",
-     "url": "https://www.channelnewsasia.com/business/dollar-fed-meeting-minutes-6743421",
-     "source": "CNA Business",
-     "cat": "finance",
-     "published": "2026-12-30T15:14:00.000Z",
-     "sum": "在美国中央银行公布会议纪要后，交易员正评估应对高通胀的未来加息路径，美元汇率保持近期涨幅。",
-     "img": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--AygkAeJl--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T151407Z_1_LYNXMPEMBT0XU_RTROPTP_3_USA-DOLLAR-AI-OUTLOOK-ANALYSIS.JPG?itok=18gxTdm_",
-      "credit": "CNA Business",
-      "kind": "A"
-     }
-    },
-    "cc9b3f2b2b27": {
-     "id": "cc9b3f2b2b27",
-     "title": "Asian Stocks Diverge as Chip Export Curbs, Cuba Strikes and Fed Minutes Weigh on Sentiment",
-     "zh": "芯片出口限制与美联储纪要拖累亚洲股市分化",
-     "short": "亚洲股市走势分化",
-     "url": "https://finance.biggo.com/news/0f1a5d30-c84b-4558-b50c-616d22ac3adf",
-     "source": "BigGo Finance",
-     "cat": "finance",
-     "published": "2026-12-30T02:11:40.000Z",
-     "sum": "受美国芯片出口限制、古巴军事打击以及美联储会议纪要公布在即等多重因素影响，亚洲股市表现分化。投资者谨慎情绪升温，避险需求推高美元汇率。整体市场情绪承压。"
-    },
-    "b5a79313e3bd": {
-     "id": "b5a79313e3bd",
-     "title": "Dollar perched near 22-month high as traders brace for Fed minutes",
-     "zh": "美元徘徊在22个月高位附近，交易员等待美联储纪要",
-     "short": "美元逼近两年高位",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/dollar-perched-near-22-month-high-as-traders-brace-for-fed-minutes",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-30T02:10:17.000Z",
-     "sum": "由于市场预期货币政策将进一步收紧，加上股市波动引发的避险需求，美元汇率维持在近22个月的高位附近。交易员正密切关注美联储即将发布的会议纪要以寻找利率走向线索。全球外汇市场波动加剧。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/e7c9ed66-b755-4baf-bfe9-12aa9f40d972-US-dollar-EPA.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "0ce2fd88aa6e": {
-     "id": "0ce2fd88aa6e",
-     "title": "US Dollar Near 22-Month High Ahead of Fed Minutes, Yen Weakens",
-     "zh": "美联储会议纪要公布前夕，美元逼近22个月高点，日元走弱",
-     "short": "美联储纪要前美元走强",
-     "url": "https://www.globalbankingandfinance.com/dollar-perched-near-22-month-high-ahead-fed-minutes/",
-     "source": "Global Banking & Finance Review",
-     "cat": "finance",
-     "published": "2026-12-30T02:06:41.000Z",
-     "sum": "在美联储公布会议纪要前夕，美元指数升至22个月以来的高位，显示市场避险情绪升温。受此影响，主要非美货币及日元纷纷走弱。投资者正密切关注会议纪要以寻找未来利率走向的线索。",
-     "img": {
-      "src": "https://www.globalbankingandfinance.com/i/cloud-ab9405bf-ec09-4974-ac29-536343baec2e/width=1200,height=630,quality=80,format=auto,fit=cover/",
-      "credit": "Global Banking & Finance Review",
-      "kind": "A"
-     }
-    },
-    "d0aa26b00f2b": {
-     "id": "d0aa26b00f2b",
-     "title": "Equities end lower as AI worries, rising yields stir caution",
-     "zh": "受人工智能忧虑与收益率上升影响，股市收低",
-     "short": "人工智能忧虑致股市收低",
-     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-     "source": "Reuters",
-     "cat": "finance",
-     "published": "2026-12-30T00:36:15.000Z",
-     "sum": "由于市场对人工智能板块前景产生隐忧，加上美债收益率持续走高，全球股市在谨慎情绪主导下普遍收低。投资者对高估值科技股的抛售意愿增强，拖累整体市场表现。资金流动正转向防御型资产。"
-    },
-    "bc26c69c6059": {
-     "id": "bc26c69c6059",
-     "title": "US stocks end lower as AI worries, rising yields stir caution",
-     "zh": "美股收低：人工智能担忧加剧与收益率上升引发谨慎情绪",
-     "short": "美股因AI担忧收低",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-29T21:50:03.000Z",
-     "sum": "由于市场对人工智能支出的可持续性产生质疑，加上债券收益率上升，美股最终收跌。投资者对于债务驱动的基础设施扩张是否能带来回报保持谨慎。科技板块的波动拖累了整体市场气氛。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "be82278d4146": {
-     "id": "be82278d4146",
-     "title": "Asian shares stumble ahead of Fed minutes",
-     "zh": "美联储会议纪要公布前亚洲股市走跌，网络攻击拖累科技股",
-     "short": "亚股走跌科技股受压",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/asian-shares-stumble-ahead-of-fed-minutes",
-     "source": "Free Malaysia Today",
-     "cat": "finance",
-     "published": "2026-12-30T01:50:32.000Z",
-     "sum": "亚洲股市在美联储会议纪要公布前夕普遍下跌，跟随隔夜华尔街的疲弱走势。同时，全球范围内爆发的一系列网络攻击引发了市场对人工智能相关投资可持续性的担忧，导致科技股承压。投资者的盈利回吐情绪也加剧了市场调整。",
-     "img": {
-      "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/8d61bcf3-japan-market.jpg",
-      "credit": "Free Malaysia Today",
-      "kind": "A"
-     }
-    },
-    "5113f34ef731": {
-     "id": "5113f34ef731",
-     "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
-     "zh": "亚洲股市普遍下跌，美国国债维持跌势",
-     "short": "亚洲股市与美债下跌",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXNaRVpqWFQ2OVFxSmkxUE9ZY19LMWtobVprVERLb191SWRVVWRBZWQtMkZuZWdtTWVOMDBiLXFmdksyYzNPd3FPN1FvM2dtTjBsLUVOajN1WDJLbzBibFV1dC1feERBTzE5ZGJCNTBSOWJiNGNJWVZXNVdXUEJGZGxsaDVxMXhNS0xndTFjZjd2alRMQ3hJX0l4a2JvN2pmNkp6N3VWYkJ3UU05TnpXTUMtVWZMNE56RkZkVHBWZlNKVFZ1eEszUWh0U1R2Yl96NTBOVlNtbE5kSTRGNzRV0gHfAUFVX3lxTE5Vc1pFWmpYVDY5UXFKaTFQT1ljX0sxa2htWmtUREtvX3VJZFVVZEFlZC0yRm5lZ21NZU4wMGItcWZ2SzJjM093cU83UW8zZ21OMGwtRU5qM3VYMktvMGJsVXV0LV94REFPMTlkYkI1MFI5YmI0Y0lZVlc1V1dQQkZkbGxoNXExeE1LTGd1MWNmN3ZqVExDeElfSXhrYm83amY2Sno3dVZiQndRTTlOeldNQy1VZkw0TnpGRmRUcFZmU0pUVnV4SzNRaHRTVHZiX3o1ME5WU21sTmRJNEY3NFU?oc=5",
-     "source": "The Economic Times",
-     "cat": "finance",
-     "published": "2026-12-30T00:58:00.000Z"
-    },
-    "2530b0c5b118": {
-     "id": "2530b0c5b118",
-     "title": "Global Markets Rally in Asia as U.S. Futures Slip – 12.29.26",
-     "zh": "亚洲全球市场反弹，美国股指期货微跌",
-     "short": "亚洲全球市场反弹",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oLUNCY0EzTjd0clBsQk1hb3VOaGJqSEZDdnVvVFFnci1BUXN1UDkza2R2UWlqU3RqQTJ3NXJySko3em45QTdXRDRya0ZIUC1TRGhkWGs1Y2pxZmlHM25wNlRWQXdPdzZyRE5OVWFtamRjSHIxRnBkVUtsYUFXdw?oc=5",
-     "source": "STL.News",
-     "cat": "finance",
-     "published": "2026-12-29T13:31:36.000Z"
-    }
-   },
-   "name": "美联储纪要与全球金融市场",
-   "en": "Federal Reserve minutes global stock market",
-   "wiki": "US Federal Reserve monetary policy",
-   "cat": "finance",
-   "last": "2026-12-31T07:55:12.264Z",
-   "hidden": false,
-   "short": "美联储纪要前市场谨慎",
-   "key": "美联储纪要前夕全球股市走低",
-   "overview": "在美联储公布会议纪要前夕，受人工智能板块忧虑、黑客入侵及美债收益率上升影响，全球股市谨慎走低。",
-   "minorText": [],
-   "links": [],
-   "img": {
-    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
-    "credit": "Free Malaysia Today",
-    "kind": "A"
+    "stories": 76,
+    "gdelt": {
+     "ratio": 1.3,
+     "share": 0.0031
+    },
+    "wiki": {
+     "title": "Russian strikes on Ukraine",
+     "views": 3,
+     "ratio": 1.1
+    },
+    "at": "2026-12-31T16:22:20.689Z"
    }
   },
   {
@@ -8309,13 +8569,16 @@
     "score": 5,
     "sources": 18,
     "stories": 120,
-    "gdelt": null,
+    "gdelt": {
+     "ratio": 2.3,
+     "share": 0.0017
+    },
     "wiki": {
      "title": "Politics of Malaysia",
      "views": 69,
      "ratio": 0.6
     },
-    "at": "2026-12-31T07:59:31.494Z"
+    "at": "2026-12-31T16:24:42.861Z"
    }
   },
   {
@@ -45501,5 +45764,5 @@
    }
   }
  ],
- "updated": "2026-12-31T08:01:12.656Z"
+ "updated": "2026-12-31T16:24:42.861Z"
 }
