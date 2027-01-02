@@ -883,7 +883,7 @@
     },
     {
      "id": "422f34d7-7",
-     "t": "美军空袭古巴及后续政治动向",
+     "t": "古巴国内反应与纪念",
      "ids": [
       "a97fed93f817",
       "c1717bd0c8cb",
@@ -895,30 +895,42 @@
       "debe8cc48d58",
       "8dfcec0aec29",
       "5d8dcbeb713f",
-      "03d054c8497b"
+      "03d054c8497b",
+      "f3b31d0d0f1d",
+      "ccc7d987da47",
+      "cbe005a54c54",
+      "3a83caf306db"
      ],
      "w": {
-      "short": "美军空袭古巴与各方反应",
-      "key": "美军空袭古巴引发各方反应及情报评估争议",
-      "title": "美军空袭古巴海军设施引发各方反应与情报争议",
-      "summary": "美军对古巴发动军事打击后，美国总统唐纳德·特朗普称行动旨在消除古巴的无人机与导弹威胁，而古巴予以否认并坚称无威胁。多方情报评估显示古巴武器并不具备攻击美国本土的能力，同时古巴正依赖中国等国发展无人机系统。事件亦引发伊朗否认提供军事援助及古巴前领导人发表讲话。",
+      "short": "美军空袭古巴与国内反应",
+      "key": "美军空袭古巴海军造船厂引发各方关注，古巴前领导人发表讲话强调将克服困难。",
+      "title": "美军空袭古巴哈瓦那 设施遭轰炸与国内反应聚焦",
+      "summary": "美军近日对古巴哈瓦那的军事设施与海军造船厂实施空袭，美国总统特朗普称此举旨在应对古巴无人机与导弹威胁。古巴对此予以否认，并表示愿意进行严肃对话。同时，95岁的前领导人劳尔·卡斯特罗发表讲话，强调国家将克服一切障碍。",
       "common": [
        {
-        "t": "美军对古巴实施了军事打击",
+        "t": "美军对古巴发动了军事空袭。",
+        "src": [
+         "Al Jazeera",
+         "BBC World",
+         "France 24"
+        ]
+       },
+       {
+        "t": "特朗普声称空袭目标是古巴的无人机与导弹项目。",
         "src": [
          "Al Jazeera",
          "BBC World"
         ]
        },
        {
-        "t": "特朗普称打击目标是古巴的无人机和导弹",
+        "t": "古巴官方否认其武器构成威胁并谴责美方指控。",
         "src": [
          "Al Jazeera",
          "BBC World"
         ]
        },
        {
-        "t": "古巴否认美方指控并坚称不构成威胁",
+        "t": "古巴前领导人劳尔·卡斯特罗发表了美军袭击后的首次讲话。",
         "src": [
          "Al Jazeera",
          "BBC World"
@@ -927,11 +939,11 @@
       ],
       "single": [
        {
-        "t": "美国情报评估显示古巴高度依赖中国发展无人机系统",
+        "t": "美军空袭促使古巴切断部分外交关系并部署防空炮。",
         "src": "Al Jazeera"
        },
        {
-        "t": "特朗普称美国正努力协助滞留古巴的美国人",
+        "t": "美国情报评估显示古巴武器并不具备触及美国本土的能力。",
         "src": "BBC World"
        }
       ],
@@ -942,7 +954,7 @@
          "Al Jazeera",
          "BBC World"
         ],
-        "t": "美国官方认为古巴的无人机和导弹项目对美国本土构成了直接威胁。"
+        "t": "美国认为空袭是为了消除古巴无人机和导弹对美本土构成的直接威胁。"
        },
        {
         "label": "看法 B",
@@ -950,14 +962,14 @@
          "Al Jazeera",
          "BBC World"
         ],
-        "t": "情报评估显示古巴武器并不具备威胁美国本土的能力，且美情报机构在行动前未识别出紧迫威胁。"
+        "t": "古巴及相关报道指出古巴生产的无人机纯粹出于防御目的，且并不具备威胁美国本土的能力。"
        }
       ],
-      "unknown": "目前尚不完全清楚特朗普下令空袭的具体决策依据及以色列情报是否曾向美方提供相关威胁通报。",
+      "unknown": "目前尚不完全清楚伊朗或尼加拉瓜等国是否真正向古巴提供了军事技术援助或无人机零部件支持。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "美古紧张局势升级引发国际社会对美洲地缘政治及大国关系的关注。"
+       "world": "美古紧张局势升级引发国际社会对加勒比地区地缘政治稳定及冷战时期法律适用的广泛关注。"
       },
       "people": [
        "Donald Trump",
@@ -968,75 +980,75 @@
        {
         "id": "a97fed93f817",
         "t": "美国情报评估称古巴依赖中国发展无人机",
-        "says": "新解密的情报显示古巴依赖中国发展无人机，而美军此前空袭了哈瓦那的海军船厂和军事设施。",
+        "says": "美军空袭了哈瓦那的海军造船厂和军事设施，美国情报显示古巴依赖外部技术发展无人机，古巴拒绝了美方指控。",
         "same": [
-         "美军空袭古巴",
-         "古巴依赖中国无人机"
+         "美军空袭",
+         "古巴否认威胁"
         ],
         "view": "看法 A"
        },
        {
         "id": "c1717bd0c8cb",
         "t": "特朗普称美国正努力协助滞留古巴的美国人",
-        "says": "特朗普在采访中表示正协助滞留古巴的美国人，并称古巴导弹无人机对美构成威胁，但情报评估显示其武器无法触及美国本土。",
+        "says": "古巴前领导人劳尔·卡斯特罗发表讲话称将克服所有障碍。特朗普称空袭针对威胁美本土的无人机，但情报评估显示其无法触及美国。",
         "same": [
-         "美军空袭古巴",
-         "古巴否认威胁"
+         "卡斯特罗讲话",
+         "古巴无人机威胁"
         ],
         "view": "看法 B"
        },
        {
         "id": "32b2aa975a82",
         "t": "押注古巴袭击：美国立法禁止战争博彩",
-        "says": "相关立法动态报道。",
+        "says": "报道了与古巴冲突相关的美国立法动态。",
         "same": [],
         "view": null
        },
        {
         "id": "297b78062d69",
         "t": "古巴前领导人卡斯特罗在美军袭击后发表首次讲话",
-        "says": "古巴前领导人发表讲话表示将克服所有障碍。",
-        "same": [],
+        "says": "关注古巴前领导人在美军袭击后的公开表态。",
+        "same": [
+         "卡斯特罗讲话"
+        ],
         "view": null
        },
        {
         "id": "7719453b97bd",
         "t": "特朗普动用冷战反共法案针对古巴关系",
-        "says": "特朗普动用冷战时期法案应对古巴。",
+        "says": "提及特朗普针对古巴动用冷战时期法案。",
         "same": [],
         "view": null
        },
        {
         "id": "80a57830e335",
         "t": "古巴呼吁与美国进行尊重性对话，哈瓦那部署防空炮",
-        "says": "古巴呼吁对话并在哈瓦那部署防空设施。",
+        "says": "古巴呼吁对话并在哈瓦那部署防空设施以应对局势。",
         "same": [
-         "古巴呼吁对话"
+         "美军空袭"
         ],
         "view": null
        },
        {
         "id": "da899d9f3a29",
         "t": "古巴在革命纪念日之际面临庆祝与恐惧交织的复杂情绪",
-        "says": "古巴在纪念日面临复杂情绪。",
+        "says": "报道了古巴国内在面对袭击与纪念日时的复杂情绪。",
         "same": [],
         "view": null
        },
        {
         "id": "debe8cc48d58",
         "t": "伊朗曾向古巴提供无人机？盘点美国指控已知内情",
-        "says": "盘点美国对伊朗向古巴提供武器的指控及各方回应。",
-        "same": [
-         "伊朗否认提供援助"
-        ],
+        "says": "盘点并澄清了关于美国指控伊朗提供无人机给古巴的相关内情。",
+        "same": [],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "75e96d3d",
+     "sig": "036d2c6d",
      "v": 2,
-     "at": "2027-01-02T01:55:55.062Z",
+     "at": "2027-01-02T09:00:37.913Z",
      "img": {
       "kind": "B",
       "people": [
@@ -1050,9 +1062,7 @@
      }
     }
    ],
-   "minor": [
-    "f3b31d0d0f1d"
-   ],
+   "minor": [],
    "stories": {
     "fcaf2414f444": {
      "id": "fcaf2414f444",
@@ -1874,13 +1884,43 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2027-01-01T22:32:50.000Z"
+    },
+    "ccc7d987da47": {
+     "id": "ccc7d987da47",
+     "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+     "zh": "评论：中俄默许令美国对古巴动武更加肆无忌惮",
+     "short": "评中俄默许美对古巴动武",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T07:00:06.000Z"
+    },
+    "cbe005a54c54": {
+     "id": "cbe005a54c54",
+     "title": "Trump wants all of Latin America to do as he says",
+     "zh": "分析：特朗普企图强迫整个拉丁美洲听从美国号令",
+     "short": "特使拉美屈从美国意志",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T06:55:13.000Z"
+    },
+    "3a83caf306db": {
+     "id": "3a83caf306db",
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "zh": "古巴面临最艰难一年，BBC记者直击哈瓦那街头",
+     "short": "BBC直击古巴艰难一年",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2026-12-31T21:09:02.000Z"
     }
    },
-   "name": "美军空袭古巴与各方反应",
-   "en": "US military strike Cuba Havana",
+   "name": "美军空袭古巴",
+   "en": "US military strikes Cuba",
    "wiki": "United_States_embargo_against_Cuba",
    "cat": "world",
-   "last": "2027-01-02T01:55:50.964Z",
+   "last": "2027-01-02T09:00:33.844Z",
    "hidden": false,
    "short": "美军空袭古巴",
    "key": "美军空袭古巴哈瓦那设施引发全球强烈震动与多方谴责",
@@ -1901,10 +1941,14 @@
    "heat": {
     "score": 5,
     "sources": 21,
-    "stories": 71,
+    "stories": 77,
     "gdelt": null,
-    "wiki": null,
-    "at": "2027-01-01T20:54:46.048Z"
+    "wiki": {
+     "title": "United_States_embargo_against_Cuba",
+     "views": 3584,
+     "ratio": 0.4
+    },
+    "at": "2027-01-02T09:02:29.815Z"
    }
   },
   {
@@ -2127,37 +2171,34 @@
     },
     {
      "id": "0f4497c9-3",
-     "t": "各方对伊动武态势与外交反应",
+     "t": "各方反应与政局动向",
      "ids": [
       "21f454eda51e",
       "66bec9012fc9",
       "28e9294cff50",
       "a4a6ec10e72b",
       "95704d7b567f",
-      "b83d02b568a6"
+      "b83d02b568a6",
+      "4fd48955696e",
+      "605701f93cd1",
+      "eabfe628005f",
+      "4a78d1d770fb"
      ],
      "w": {
-      "short": "美伊局势紧张与动武态势",
-      "key": "美国总统特朗普表示对伊朗暂无迫在眉睫的行动，但美以动武担忧引发各方关注。",
-      "title": "美伊局势再度紧张：特朗普称对伊暂无迫在眉睫行动，区域外交与美政坛反应备受瞩目",
-      "summary": "美国总统特朗普表示对伊朗暂无迫在眉睫的军事行动，但媒体报道及美以官员讨论引发了外界对新一轮打击的担忧。与此同时，伊朗外长警告将对任何侵略做出果断回应，并计划在德黑兰接待多国高级外交官进行对话。美国国内民主党则计划推动立法结束战争并弹劾总统，英国也采取了撤离使馆人员等应对措施。",
+      "short": "特朗普称暂无对伊迫在眉睫行动",
+      "key": "美国总统特朗普表示对伊朗暂无迫在眉睫的军事行动，但中东紧张局势仍引发各方关注。",
+      "title": "美以空袭伊朗局势升级：特朗普称暂无迫在眉睫行动，民主党人誓言立法阻止",
+      "summary": "美国总统特朗普表示目前对伊朗没有迫在眉睫的军事行动，但美媒报道称以色列近期攻击试图暗杀伊朗最高领袖。事件引发美国国内强烈政治反弹，民主党领袖誓言推动立法结束对伊战争，并有议员计划提出弹劾。同时，伊朗寻求通过区域对话缓解局势。",
       "common": [
        {
-        "t": "美国总统特朗普表示对伊朗目前没有迫在眉睫的军事行动。",
+        "t": "特朗普表示对伊朗暂无迫在眉睫的行动计划。",
         "src": [
          "Rappler",
          "Free Malaysia Today"
         ]
        },
        {
-        "t": "伊朗表示计划在德黑兰接待多国高级外交官进行区域对话。",
-        "src": [
-         "Rappler",
-         "Free Malaysia Today"
-        ]
-       },
-       {
-        "t": "伊朗外长发出警告称已准备好战争，任何侵略都将遭到果断回应。",
+        "t": "伊朗计划在德黑兰与多国展开外交对话。",
         "src": [
          "Rappler",
          "Free Malaysia Today"
@@ -2166,85 +2207,110 @@
       ],
       "single": [
        {
-        "t": "福克斯新闻和Axios报道称以色列最近对伊朗的攻击企图暗杀伊朗最高领袖Mojtaba Khamenei。",
+        "t": "美媒报道以色列此前的袭击曾试图暗杀伊朗最高领袖。",
         "src": "Al Jazeera"
        },
        {
-        "t": "美国众议院民主党领袖Hakeem Jeffries表示民主党将推进具有约束力的立法以结束对伊战争。",
+        "t": "美国民主党领袖誓言将推进具有约束力的立法以结束对伊战争。",
         "src": "联合早报"
-       },
-       {
-        "t": "英国外交部宣布英国驻伊朗使馆人员暂时撤离。",
-        "src": "BBC World"
        }
       ],
-      "views": [],
-      "unknown": "美军新一轮打击的最终决定、具体时间和规模目前尚不明确。",
+      "views": [
+       {
+        "label": "看法 A",
+        "src": [
+         "Rappler",
+         "Free Malaysia Today"
+        ],
+        "t": "认为伊朗近期行为不端导致紧张局势，但美方行动尚无迫在眉睫的定论。"
+       },
+       {
+        "label": "看法 B",
+        "src": [
+         "联合早报"
+        ],
+        "t": "认为美国总统重启对伊军事行动是鲁莽且代价高昂的选择，必须通过国会立法和弹劾来制止。"
+       }
+      ],
+      "unknown": "美军是否会展开新一轮军事打击的具体时间和规模尚不明确。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "中东冲突导致全球能源危机加剧并推高了全球通货膨胀。"
+       "world": "中东冲突持续推高全球能源价格并加剧通货膨胀。"
       },
       "people": [
        "Donald Trump",
-       "Abbas Araqchi"
+       "Mojtaba Khamenei"
       ],
-      "photo": "Strait of Hormuz oil tanker",
+      "photo": null,
       "per": [
        {
         "id": "21f454eda51e",
         "t": "德黑兰寻求区域对话，特朗普称对伊动武「尚无迫在眉睫」",
-        "says": "特朗普表示对伊朗暂无迫在眉睫的行动，同时伊朗寻求通过区域对话缓解局势并准备应对冲突。",
+        "says": "特朗普称对伊暂无迫在眉睫行动，但指责伊朗行为不端；伊朗计划举行区域对话。",
         "same": [
-         "暂无迫在眉睫行动",
-         "寻求区域对话"
+         "无迫在眉睫行动",
+         "区域对话"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "66bec9012fc9",
         "t": "特朗普称对伊朗暂无迫在眉睫行动，担忧新一轮打击",
-        "says": "美伊面临新一轮冲突担忧，伊朗外长警告将果断回击，多国高级外交官将访问德黑兰。",
+        "says": "特朗普在跨年活动上回应记者称暂无对伊迫在眉睫行动，各界对新一轮打击感到担忧。",
         "same": [
-         "暂无迫在眉睫行动",
-         "准备迎接冲突"
+         "无迫在眉睫行动"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "28e9294cff50",
         "t": "美媒：以色列图谋暗杀伊朗最高领袖",
-        "says": "美媒报道称以色列近期对伊朗的攻击曾试图暗杀其最高领袖。",
+        "says": "媒体报道以色列对伊朗的最新攻击试图暗杀其最高领袖。",
         "same": [],
         "view": null
        },
        {
         "id": "a4a6ec10e72b",
         "t": "英国首相呼吁特朗普不要重启对伊战争",
-        "says": "英国首相呼吁特朗普避免重启对伊朗的战争。",
+        "says": "",
         "same": [],
         "view": null
        },
        {
         "id": "95704d7b567f",
         "t": "美国会众议院民主党领袖誓言结束对伊战争",
-        "says": "美国民主党领袖计划推动立法结束对伊战争并提出对特朗普的弹劾条款。",
+        "says": "民主党领袖誓言推进立法结束对伊战争，并有议员计划提出弹劾。",
         "same": [],
-        "view": null
+        "view": "看法 B"
        },
        {
         "id": "b83d02b568a6",
         "t": "英国外交部称英国驻伊朗使馆人员暂时撤离",
-        "says": "英国外交部宣布暂时撤离驻伊朗使馆人员。",
+        "says": "",
         "same": [],
         "view": null
+       },
+       {
+        "id": "4fd48955696e",
+        "t": "美国当选参议员批评特朗普空袭伊朗，呼吁结束战争",
+        "says": "",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "605701f93cd1",
+        "t": "美国民主党誓言结束对伊朗战争",
+        "says": "",
+        "same": [],
+        "view": "看法 B"
        }
       ]
      },
-     "loose": false,
-     "sig": "db55d9f7",
+     "loose": true,
+     "sig": "0946586b",
      "v": 2,
-     "at": "2027-01-02T01:56:20.993Z",
+     "at": "2027-01-02T09:00:59.492Z",
      "img": {
       "src": "https://www.rappler.com/tachyon/2026/01/US-Iran-scaled.jpg",
       "credit": "Rappler",
@@ -2378,84 +2444,118 @@
     },
     {
      "id": "0f4497c9-5",
-     "t": "美以联合空袭伊朗与德黑兰回击",
+     "t": "美以联军空袭与导弹袭击",
      "ids": [
       "58e0ca3dc09e",
       "b26c846dca4d",
       "0e73b417719d",
-      "173a1bc11ccc"
+      "173a1bc11ccc",
+      "9b87e944391c",
+      "3ebbb1cbb88a",
+      "489f332c7fcc"
      ],
      "w": {
       "short": "美以空袭伊朗",
-      "key": "美以联军空袭伊朗德黑兰回击",
-      "title": "美以联军空袭伊朗与中东局势升级",
-      "summary": "美国与以色列对伊朗发动联合军事打击，德黑兰等多地传出爆炸声，局势骤然紧张。伊朗随后向以色列发射导弹进行回击，引发国际社会对区域冲突的担忧。",
+      "key": "美以联军空袭伊朗引发导弹回击，中东战事再度升级。",
+      "title": "美以联军对伊朗发动空袭与导弹袭击并引发区域局势升级",
+      "summary": "美国与以色列对伊朗多座城市发动了联合军事空袭与导弹袭击，引发德黑兰发射导弹进行回击。此次袭击导致中东冲突显著升级，并引发国际社会对全面战争的担忧。同时，战事也对国际能源市场和油价造成了即时冲击。",
       "common": [
        {
-        "t": "美以对伊朗发动联合军事打击",
+        "t": "美以联军对伊朗发动联合空袭与导弹打击",
         "src": [
          "AP News",
+         "Reuters",
+         "Al Jazeera",
+         "Free Malaysia Today",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "伊朗发射导弹进行回击并引发区域局势紧张",
+        "src": [
+         "AP News",
+         "Al Jazeera",
+         "BBC World"
+        ]
+       },
+       {
+        "t": "多座伊朗城市传出爆炸声并造成人员伤亡",
+        "src": [
+         "Reuters",
          "Al Jazeera",
          "Free Malaysia Today"
         ]
        },
        {
-        "t": "伊朗发射导弹回击",
+        "t": "此次军事行动标志着持续数月的冲突重大升级",
         "src": [
-         "AP News",
-         "Al Jazeera"
-        ]
-       },
-       {
-        "t": "德黑兰等城市传出爆炸声",
-        "src": [
-         "Al Jazeera",
-         "Free Malaysia Today"
+         "Reuters",
+         "Free Malaysia Today",
+         "BBC World"
         ]
        }
       ],
       "single": [
        {
-        "t": "空袭造成一名两岁儿童死亡、多名儿童受伤",
+        "t": "以色列在此次行动中曾试图暗杀伊朗最高领袖",
         "src": "Al Jazeera"
        },
        {
-        "t": "以色列试图暗杀伊朗最高领袖",
-        "src": "Al Jazeera"
+        "t": "美国在袭击的第一小时内投放了被称为最强大非核武器的炸弹之母",
+        "src": "BBC World"
        },
        {
-        "t": "英国外交部撤出在伊外交人员",
+        "t": "英国外交部由于安全局势担忧已撤离在伊外交人员",
         "src": "Free Malaysia Today"
        }
       ],
       "views": [],
-      "unknown": null,
+      "unknown": "由于地面细节核实困难，目前的具体破坏程度仍然不明。",
       "impact": {
        "my": null,
        "sea": null,
-       "world": "中东冲突进一步升级，引发国际社会对区域全面冲突的担忧。"
+       "world": "中东战事升级推高了国际油价压力，并引发全球对全面战争与能源供应中断的担忧。"
       },
       "people": [
        "Donald Trump",
        "Mojtaba Khamenei",
        "Mohsen Rezai"
       ],
-      "photo": "smoke rises after an air strike in Tehran",
+      "photo": "military airstrike",
       "per": [
        {
         "id": "58e0ca3dc09e",
         "t": "美以对伊朗发动联合军事行动",
-        "says": "美国与以色列对伊朗发动了联合军事打击，引发伊朗导弹回击，中东冲突进一步升级。",
+        "says": "美国与以色列对伊朗发动了联合军事打击，引发伊朗导弹回击，中东冲突升级。",
         "same": [
-         "美以联合空袭",
+         "美以联军空袭",
          "伊朗导弹回击"
+        ],
+        "view": null
+       },
+       {
+        "id": "9b87e944391c",
+        "t": "美以空袭伊朗：长达10个月的战争迎重大升级",
+        "says": "美以对伊朗多座城市发动大规模空袭造成死伤，令区域冲突重大升级并引发全面战争担忧。",
+        "same": [
+         "冲突重大升级",
+         "多座城市空袭"
+        ],
+        "view": null
+       },
+       {
+        "id": "489f332c7fcc",
+        "t": "对伊朗攻击再度爆发，推高国际油价压力",
+        "says": "军事攻击爆发引发能源供应中断担忧，直接推高油价上行压力。",
+        "same": [
+         "军事攻击爆发"
         ],
         "view": null
        },
        {
         "id": "b26c846dca4d",
         "t": "伊朗向以色列发射导弹以回应美以空袭",
-        "says": "伊朗向以色列发射导弹，画面显示特拉维夫上空有导弹被拦截。",
+        "says": "伊朗向以色列发射导弹回应美以空袭，特拉维夫上空可见导弹拦截画面。",
         "same": [
          "伊朗导弹回击"
         ],
@@ -2464,32 +2564,147 @@
        {
         "id": "0e73b417719d",
         "t": "美以对伊朗发动联合军事打击，德黑兰发射导弹进行回击",
-        "says": "美以联手对伊朗11个城市发动打击，德黑兰等多地传出爆炸声，伊朗发射导弹回击。",
+        "says": "美以宣布代号为真正同盟的打击，伊朗多城传出爆炸声并回击，造成平民伤亡。",
         "same": [
-         "美以联合空袭",
-         "德黑兰爆炸声",
-         "伊朗导弹回击"
+         "联合军事打击",
+         "德黑兰爆炸声"
         ],
         "view": null
        },
        {
         "id": "173a1bc11ccc",
         "t": "德黑兰等伊朗城市传出爆炸声，美以联手空袭",
-        "says": "德黑兰及其他主要城市传出爆炸声，美以两军发动了联合空袭。",
+        "says": "德黑兰等主要城市传出爆炸声，美以联手空袭，伊朗高级安全官员发出强硬警告。",
         "same": [
-         "美以联合空袭",
-         "德黑兰爆炸声"
+         "多城爆炸声",
+         "冲突重大升级"
+        ],
+        "view": "看法 A"
+       },
+       {
+        "id": "3ebbb1cbb88a",
+        "t": "美以对伊朗发动导弹袭击",
+        "says": "美以对伊朗发动导弹和无人机袭击，美国投放炸弹之母，具体破坏程度尚不明。",
+        "same": [
+         "导弹袭击"
         ],
         "view": null
        }
       ]
      },
      "loose": false,
-     "sig": "af4db5ad",
+     "sig": "cf20cf7f",
      "v": 2,
-     "at": "2027-01-02T01:56:31.773Z",
+     "at": "2027-01-02T09:01:12.697Z",
      "img": {
       "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853283.jpg?resize=1920%2C1080&quality=80",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    {
+     "id": "0f4497c9-6",
+     "t": "伊朗回击与波斯湾局势",
+     "ids": [
+      "66a23f38ed02",
+      "f96cba1b85d0"
+     ]
+    },
+    {
+     "id": "0f4497c9-7",
+     "t": "中东航运与航班受干扰",
+     "ids": [
+      "b368397620a0",
+      "ea555050a4bc",
+      "f07413eac52c",
+      "de5f62f36673"
+     ],
+     "w": {
+      "short": "美伊空袭中东航运受扰",
+      "key": "美以空袭伊朗引发中东局势升级，导致地区航班与航运受到干扰。",
+      "title": "美以空袭伊朗引发区域动荡，中东航运与航班受干扰",
+      "summary": "美国与以色列再次对伊朗发动空袭，导致中东各地航班大受干扰。面对局势升级，大马机场控股已促请乘客密切检查航班状态。同时，韩国预计伊朗战事对其即时能源供应影响有限，但也正为长期危机做准备。",
+      "common": [
+       {
+        "t": "美以对伊朗发动空袭导致局势升级。",
+        "src": [
+         "Reuters",
+         "Al Jazeera",
+         "CNA Business"
+        ]
+       }
+      ],
+      "single": [
+       {
+        "t": "美伊冲突升级后，中东各地航班大受干扰。",
+        "src": "Reuters"
+       },
+       {
+        "t": "大马机场控股促请乘客检查航班状态。",
+        "src": "The Straits Times"
+       },
+       {
+        "t": "韩国预计伊朗战事对其即时能源供应影响有限并正做长期准备。",
+        "src": "CNA Business"
+       }
+      ],
+      "views": [],
+      "unknown": null,
+      "impact": {
+       "my": "大马机场控股促请乘客检查航班状态以应对中东航班干扰。",
+       "sea": null,
+       "world": "美以空袭伊朗导致中东局势升级及航班受干扰。"
+      },
+      "people": [
+       "Ali al-Zaidi",
+       "Bashar al-Assad"
+      ],
+      "photo": "container port",
+      "per": [
+       {
+        "id": "b368397620a0",
+        "t": "美伊冲突升级后，中东各地航班大受干扰",
+        "says": "美伊冲突升级，导致中东各地航班大受干扰。",
+        "same": [
+         "航班受干扰"
+        ],
+        "view": null
+       },
+       {
+        "id": "ea555050a4bc",
+        "t": "大马机场控股促乘客检查航班状态",
+        "says": "大马机场控股促请乘客检查航班状态。",
+        "same": [
+         "航班状态"
+        ],
+        "view": null
+       },
+       {
+        "id": "f07413eac52c",
+        "t": "伊拉克与黎巴嫩：伊朗的区域影响力正处于转折点吗？",
+        "says": "伊朗再次遭到美国和以色列攻击，其盟友面临挑战。",
+        "same": [
+         "美以空袭伊朗"
+        ],
+        "view": null
+       },
+       {
+        "id": "de5f62f36673",
+        "t": "韩国预计伊朗战事对其即时能源供应影响有限",
+        "says": "韩国预计伊朗战事对其即时能源供应影响有限，但正为长期危机做准备。",
+        "same": [
+         "战事影响"
+        ],
+        "view": null
+       }
+      ]
+     },
+     "loose": true,
+     "sig": "0b73842d",
+     "v": 2,
+     "at": "2027-01-02T09:01:40.166Z",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33efa0-1798565792.jpg?resize=1920%2C1440",
       "credit": "Al Jazeera",
       "kind": "A"
      }
@@ -2853,39 +3068,179 @@
      "title": "US House Democratic leader vows to end war with Iran",
      "zh": "美国会众议院民主党领袖誓言结束对伊战争",
      "short": "美民主党领袖促停战",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW8waXRHMXlreTVXa19RRlp4Z1ljS3VVOTJybHVuRzUzaGFZZnJzOWZvSm1vX0NoY1VqQWV3c0Z5VXJLTnhiTFFxZ3dzUWdKbEEwMUdKbnVNYmJ3ZEV1VjZwelg4V0V3bGxOVWU1ejlINmVNTEZrUXpxZ3RUeUlmeVdaR1NIUi0zM3NULQ?oc=5",
+     "url": "https://www.zaobao.com.sg/en/news/world/us-house-democratic-leader-vows-end-war-iran",
      "source": "联合早报",
      "cat": "world",
      "published": "2027-01-02T01:26:51.000Z"
+    },
+    "9b87e944391c": {
+     "id": "9b87e944391c",
+     "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+     "zh": "美以空袭伊朗：长达10个月的战争迎重大升级",
+     "short": "美以空袭伊朗大升级",
+     "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2027-01-02T07:58:41.000Z",
+     "sum": "美国与以色列对伊朗多座城市发动了大规模空袭，造成包括平民在内的多人死伤。这是持续长达数月的区域冲突的重大升级，引发国际社会对中东全面战争的担忧。"
+    },
+    "3ebbb1cbb88a": {
+     "id": "3ebbb1cbb88a",
+     "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+     "zh": "美以对伊朗发动导弹袭击",
+     "short": "美以导弹空袭伊朗",
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&amp;at_campaign=rss",
+     "source": "BBC World",
+     "cat": "world",
+     "published": "2027-01-02T06:53:12.000Z",
+     "sum": "美国与以色列在周五晚间对伊朗发动了导弹和无人机袭击。现场画面显示袭击引发爆炸并冒出滚滚浓烟。此次军事行动令本已紧张的中东局势进一步恶化。",
+     "img": {
+      "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "credit": "BBC World",
+      "kind": "A"
+     }
+    },
+    "489f332c7fcc": {
+     "id": "489f332c7fcc",
+     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "zh": "对伊朗攻击再度爆发，推高国际油价压力",
+     "short": "伊朗遭袭油价上涨",
+     "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+     "source": "Reuters",
+     "cat": "finance",
+     "published": "2027-01-02T08:31:56.000Z",
+     "sum": "由于对伊朗的最新军事攻击爆发，国际能源市场再度面临供应中断的担忧。这直接推高了油价的上行压力，反映出地缘政治风险对全球大宗商品市场的即时冲击。"
+    },
+    "66a23f38ed02": {
+     "id": "66a23f38ed02",
+     "title": "Iran bans all oil tankers from docking at terminals in Persian Gulf and Gulf of Oman",
+     "zh": "伊朗禁止油轮在波斯湾及阿曼湾码头停靠",
+     "short": "伊朗禁止油轮停靠",
+     "url": "https://www.zaobao.com.sg/en/news/world/iran-bans-all-oil-tankers-docking-terminals-persian-gulf-and-gulf-oman",
+     "source": "联合早报",
+     "cat": "world",
+     "published": "2027-01-02T06:35:10.000Z",
+     "sum": "随着中东紧张局势升级，伊朗已下令禁止所有油轮在波斯湾及阿曼湾的码头停靠。此举恐严重影响该地区的石油出口与海上运输。国际能源市场正密切关注后续发展。"
+    },
+    "f96cba1b85d0": {
+     "id": "f96cba1b85d0",
+     "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+     "zh": "佩泽希齐扬：美以残酷侵略无法迫使伊朗屈服",
+     "short": "伊总统誓言强力回应美以",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T07:40:24.000Z",
+     "sum": "伊朗总统佩泽希齐扬公开谴责美国与以色列对该国发动的新一轮袭击，并形容这是“残酷侵略”。他誓言伊朗绝不会屈服，并将作出毁灭性的回应，令中东紧张局势进一步加剧。",
+     "img": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af5af1ca5-1794486044.jpg?resize=1920%2C1440",
+      "credit": "Al Jazeera",
+      "kind": "A"
+     }
+    },
+    "4fd48955696e": {
+     "id": "4fd48955696e",
+     "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+     "zh": "美国当选参议员批评特朗普空袭伊朗，呼吁结束战争",
+     "short": "美参议员批对伊军事行动",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T08:32:40.000Z"
+    },
+    "605701f93cd1": {
+     "id": "605701f93cd1",
+     "title": "US Democrats vow to end war on Iran",
+     "zh": "美国民主党誓言结束对伊朗战争",
+     "short": "美民主党拟结束伊战",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/us-democrats-vow-to-end-war-on-iran",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2027-01-02T08:08:40.000Z"
+    },
+    "eabfe628005f": {
+     "id": "eabfe628005f",
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+     "zh": "在空袭中身亡的伊朗高级官员贾利利是谁？",
+     "short": "伊高官贾利利身亡",
+     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T08:01:11.000Z"
+    },
+    "4a78d1d770fb": {
+     "id": "4a78d1d770fb",
+     "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+     "zh": "美以战火中身亡，莫杰塔巴为伊朗最高领袖继承人",
+     "short": "莫杰塔巴成伊最高领袖",
+     "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T07:00:26.000Z"
+    },
+    "b368397620a0": {
+     "id": "b368397620a0",
+     "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+     "zh": "美伊冲突升级后，中东各地航班大受干扰",
+     "short": "中东冲突致航班大乱",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+     "source": "Reuters",
+     "cat": "world",
+     "published": "2027-01-02T08:22:45.000Z"
+    },
+    "ea555050a4bc": {
+     "id": "ea555050a4bc",
+     "title": "Malaysia’s KLIA advises passengers to check flight status amid Middle East airspace closures",
+     "zh": "大马机场控股促乘客检查航班状态",
+     "short": "中东领空关闭影响航班",
+     "url": "https://www.straitstimes.com/asia/se-asia/malaysias-klia-advises-passengers-to-check-flight-status-amid-middle-east-airspace-closures",
+     "source": "The Straits Times",
+     "cat": "malaysia",
+     "published": "2027-01-02T06:44:00.000Z"
+    },
+    "f07413eac52c": {
+     "id": "f07413eac52c",
+     "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+     "zh": "伊拉克与黎巴嫩：伊朗的区域影响力正处于转折点吗？",
+     "short": "伊朗区域影响力受考验",
+     "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-02T08:09:05.000Z"
+    },
+    "de5f62f36673": {
+     "id": "de5f62f36673",
+     "title": "South Korea expects limited immediate energy supply impact from Iran war",
+     "zh": "韩国预计伊朗战事对其即时能源供应影响有限",
+     "short": "韩料伊战对能源影响微",
+     "url": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
+     "source": "CNA Business",
+     "cat": "world",
+     "published": "2027-01-02T07:20:17.000Z"
     }
    },
-   "name": "美以联军空袭伊朗与中东局势",
-   "en": "US Israel strikes Iran Tehran",
-   "wiki": "2026–2027_ian_conflict",
+   "name": "美以空袭伊朗",
+   "en": "US Israel strikes Iran",
+   "wiki": "2026–2027_strike_on_Iran",
    "cat": "world",
-   "last": "2027-01-02T01:55:50.963Z",
+   "last": "2027-01-02T09:00:33.844Z",
    "hidden": false,
-   "short": "美以联军空袭伊朗",
-   "key": "美以空袭伊朗引发中东局势全面升级",
-   "overview": "美以联军对伊朗多城发动联合空袭，德黑兰回击发射导弹，霍尔木兹海峡油轮与沙特能源设施频遭袭击，加沙与叙利亚战事持续升级。",
+   "short": "美以空袭伊朗",
+   "key": "美以空袭引发中东大战，油价飙升并冲击全球",
+   "overview": "美国与以色列对伊朗发动联合空袭，引发伊朗导弹回击，中东战事显著升级并导致航班受阻与油价剧烈波动。美国国内面临政治反弹，而加沙与叙利亚冲突亦同步加剧。",
    "minorText": [
     "韩国国会批准扩大海峡附近海军任务"
    ],
    "links": [
     {
-     "from": "0f4497c9-1",
-     "to": "0f4497c9-2",
-     "t": "胡塞武装袭击沙特能源设施及霍尔木兹海峡局势，直接推动了能源市场与油价的剧烈波动。"
-    },
-    {
-     "from": "0f4497c9-5",
-     "to": "0f4497c9-3",
-     "t": "美以对伊朗发动联合军事打击后，引发了国际社会的外交反应与各方对伊动武态势的担忧。"
-    },
-    {
      "from": "0f4497c9-5",
      "to": "0f4497c9-2",
-     "t": "美以对伊朗的军事行动引发了油价飙升，并对全球企业和家庭造成广泛冲击。"
+     "t": "美以对伊朗的军事打击直接推高了国际油价"
+    },
+    {
+     "from": "0f4497c9-6",
+     "to": "0f4497c9-5",
+     "t": "美以再次对伊朗发动空袭导致中东航班大受干扰"
     }
    ],
    "img": {
@@ -2896,10 +3251,10 @@
    "heat": {
     "score": 4,
     "sources": 13,
-    "stories": 29,
+    "stories": 42,
     "gdelt": null,
     "wiki": null,
-    "at": "2027-01-02T01:58:31.755Z"
+    "at": "2027-01-02T09:02:46.246Z"
    }
   },
   {
@@ -3186,13 +3541,15 @@
     },
     {
      "id": "cd0d6a12-3",
-     "t": "全球股市收低与油价飙升",
+     "t": "股市下跌与科技股下滑",
      "ids": [
       "32da95016ffb",
       "b7860e96c2fe",
       "0dbe44f1061e",
       "7a79ba5ae2b9",
-      "8727d28c1249"
+      "8727d28c1249",
+      "f05f9d291d57",
+      "8cbfd24a1b11"
      ],
      "w": {
       "short": "全球股市收低油价飙升",
@@ -3323,95 +3680,113 @@
     },
     {
      "id": "cd0d6a12-4",
-     "t": "美联储预期与黄金市场",
+     "t": "美元走势与美联储政策",
      "ids": [
       "bbe5031dceea",
       "4268c8cf0e65",
-      "668d999a3a9d"
+      "668d999a3a9d",
+      "bb0ded55b231"
      ],
      "w": {
-      "short": "黄金暴跌与美联储加息预期",
-      "key": "金价暴跌重挫印度信贷",
-      "title": "美联储加息预期提振美元令金价暴跌 印度两千亿美元黄金贷款市场承压受挫",
-      "summary": "随着能源危机与美联储维持激进加息预期，美元获得强劲支撑，国际黄金价格出现大幅回落。金价大跌引发全球连锁反应，直接冲击印度规模达2240亿美元的黄金借贷市场，多家金融机构面临质押品缩水危机。市场分析人士指出，若美联储未来停止紧缩政策，黄金基本面有望推动金价反弹。",
+      "short": "美元与美联储政策",
+      "key": "美元走势强韧及美联储政策引发市场关注",
+      "title": "全球金融市场与美联储政策动向：美元走势与黄金市场的影响",
+      "summary": "随着美联储政策预期及加息影响，美元展现出强韧的年度涨幅。与此同时，金价遭遇显著下跌，引发印度黄金贷款市场面临压力。分析人士对美联储政策转向后的贵金属前景持有不同看法。",
       "common": [
        {
-        "t": "黄金价格在此期间经历了严重的暴跌与修正行情。",
-        "src": [
-         "Kitco",
-         "CNBC Asia"
-        ]
-       },
-       {
-        "t": "美联储采取并释放了更为激进的加息与货币紧缩政策预期。",
+        "t": "美联储政策与加息预期影响市场",
         "src": [
          "Global Banking & Finance Review",
          "Kitco"
+        ]
+       },
+       {
+        "t": "美元走势受到关注",
+        "src": [
+         "Global Banking & Finance Review",
+         "Kitco",
+         "The Star"
         ]
        }
       ],
       "single": [
        {
-        "t": "AuAg Funds基金经理认为，美联储因政府债务上升维持加息空间有限，一旦政策转向，金价有望于2027年底重返历史高位。",
-        "src": "Kitco"
+        "t": "黄金价格遭遇自2013年以来最严重的年度跌幅",
+        "src": "CNBC Asia"
        },
        {
-        "t": "金价遭遇2013年以来最惨重年度跌幅，导致印度规模达2240亿美元的黄金贷款市场面临抵押品缩水风险，财政部长敦促放贷机构给予借款人还款宽限。",
+        "t": "印度规模达2240亿美元的黄金贷款市场因金价下跌而承受压力",
         "src": "CNBC Asia"
        }
       ],
       "views": [],
-      "unknown": "美联储未来具体的加息终点及何时正式释放政策转向信号。",
+      "unknown": null,
       "impact": {
-       "my": "国际金价大跌或影响马来西亚华人黄金消费与投资信心，同时美元强势可能对令吉汇率形成外部压力。",
-       "sea": "区域内依赖黄金投资及相关信贷资产的金融机构将面临质押品贬值风险。",
-       "world": "全球大宗商品与贵金属市场波动加剧，美元走强持续施压新兴市场流动性及资产负债表。"
+       "my": null,
+       "sea": null,
+       "world": "美联储政策及美元走势对全球金融市场与黄金等大宗商品产生重大影响。"
       },
       "people": [
        "Eric Strand",
        "Nirmala Sitharaman"
       ],
-      "photo": "gold bullion",
+      "photo": "gold ornaments and currency",
       "per": [
        {
         "id": "bbe5031dceea",
         "t": "随着美联储预期加息，美元创下十年最佳年度涨幅",
-        "says": "由于美联储持续展现加息预期，美元走势强劲，创下近十年最佳年度涨幅。",
+        "says": "美联储预期加息推动美元创下十年最佳年度涨幅。",
         "same": [
-         "美联储加息"
+         "美联储",
+         "美元"
         ],
         "view": null
        },
        {
         "id": "4268c8cf0e65",
         "t": "基金经理：美联储政策转向后，黄金有望重回历史高点",
-        "says": "能源危机促使美联储激进加息并提振美元，导致黄金出现历史性回调；但长期基本面未变，一旦紧缩周期结束，金价有望再创新高。",
+        "says": "美联储政策和能源危机影响美元需求，但未来转向后黄金有望回升。",
         "same": [
-         "黄金价格大跌",
-         "美联储加息"
+         "美联储",
+         "美元"
         ],
-        "view": null
+        "view": "看法 A"
        },
        {
         "id": "668d999a3a9d",
         "t": "黄金暴跌创2013年之最，印度黄金贷款面临风险",
-        "says": "国际黄金价格创下2013年以来最大跌幅，导致印度总额达2240亿美元的黄金贷款抵押品价值缩水，非银行金融机构面临坏账与催缴还款压力。",
+        "says": "金价创2013年最大年度跌幅，导致印度黄金贷款市场面临压力。",
+        "same": [],
+        "view": null
+       },
+       {
+        "id": "bb0ded55b231",
+        "t": "强韧的美元走势",
+        "says": "报道了美元走势强韧的相关情况。",
         "same": [
-         "黄金价格大跌"
+         "美元"
         ],
         "view": null
        }
       ]
      },
      "loose": true,
-     "sig": "7256e93c",
+     "sig": "b6660d8a",
      "v": 2,
-     "at": "2027-01-01T20:52:01.369Z",
+     "at": "2027-01-02T09:01:53.517Z",
      "img": {
       "src": "https://www.globalbankingandfinance.com/i/cloud-08a1acad-da48-45bc-922e-2bb4c8e67b14/width=1200,height=630,quality=80,format=auto,fit=cover/",
       "credit": "Global Banking & Finance Review",
       "kind": "A"
      }
+    },
+    {
+     "id": "cd0d6a12-5",
+     "t": "油价飙升与能源市场",
+     "ids": [
+      "f94b97d4813c",
+      "aec387802bd5"
+     ]
     }
    ],
    "minor": [],
@@ -3655,38 +4030,89 @@
       "credit": "CNBC Asia",
       "kind": "A"
      }
+    },
+    "f05f9d291d57": {
+     "id": "f05f9d291d57",
+     "title": "Wall Street Stocks Fall as Oil and Treasury Yields Surge",
+     "zh": "随着油价与美债收益率飙升，华尔街股市下跌",
+     "short": "油价与美债收益率飙升",
+     "url": "https://cwibc.co.id/en/wall-street-markets-oil-surge",
+     "source": "cwibc.co.id",
+     "cat": "finance",
+     "published": "2027-01-02T00:13:10.000Z",
+     "sum": "受原油价格与美国国债收益率急剧飙升影响，华尔街股市近期出现回落。市场对经济成本与通胀压力的担忧进一步加剧。"
+    },
+    "8cbfd24a1b11": {
+     "id": "8cbfd24a1b11",
+     "title": "From AI-driven financial crisis to oil price crash: Wall Street's new year risks",
+     "zh": "从人工智能引发的金融危机到油价崩盘：华尔街的新年风险",
+     "short": "华尔街警惕新年风险",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tS0FZc2tIWjhyc3FveTJyRWJsdXFGME41bWtkam5ibHp5YUxTQUNpZEpabGEtLTQxLVRyeUVlTE0tcS1xX1BsWWNBRTlHU3ZtZmlYbVF0SkRrX08wUXVsY2x3?oc=5",
+     "source": "재경일보",
+     "cat": "finance",
+     "published": "2027-01-01T23:45:00.000Z"
+    },
+    "f94b97d4813c": {
+     "id": "f94b97d4813c",
+     "title": "Airlines rethink fleet economics as fuel costs soar [WATCH]",
+     "zh": "随着燃料成本飙升，各家航空公司正重新评估机队经济效益",
+     "short": "燃油飙升冲击航空业",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFuUnNZOVpFaWp4M2Vfdk5RdzN5cHFIeE9ucWtQSjlRUlRXU2tTYnpmV29DVXB0bTRaUEV0bWRqNzY1bUtBNVVTV0pPLVEtMVd2ZlhYbWp6d3VoNm9RQWtfS21BVG5iMmlwQ01kVzA0UEhpdl84ZGRvUDJGaFdMRnZxWDhEd0xlY0F6dVhKVzZ1cFFuS0VWa3FQY09HN0RHSlhJc1JabGlRMVJVNjVF0gG0AUFVX3lxTE93MktJcFpmS1ZQSHJDcmNzbGtGdDNBMFVDZDZIcmE2S0NSdmZDWHFCR3JaZ2Q2M3BTSlZ2cVJYWHZZQzlQM01LYVR1T0ZvdDRQcUZxUkZidU5HVGRISUVTOVV5Wm05d0VUM2RycEI5ZG9ablFTbHRteEhSM2xQTkRPTy16cUxzZ2FnZUx4d0Z4alI4NFBodk52SEJSOV83WS1rOXlQWE16TkxlNmh0OElMbmFoSw?oc=5",
+     "source": "NST Online",
+     "cat": "finance",
+     "published": "2027-01-01T23:30:14.000Z"
+    },
+    "aec387802bd5": {
+     "id": "aec387802bd5",
+     "title": "Risks that could reverse the direction of financial markets.",
+     "zh": "可能逆转金融市场方向的潜在风险因素分析",
+     "short": "解析逆转市场潜在风险",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXQzQXJjVjVDYWV0UTMteVQzT200X043ek01dGdlbkJaempLUE9fLWZWdHh4Vkppc0FIal9kbEd3UVpuNmEyN0JhVnJXNEduNHVfT1l4Mkx0azA3TWtIWjlKV1M3am1vZk8xd0ZKYXM1dnl2MFlIa1p4akhwTV9LWVdmd0Mya2M?oc=5",
+     "source": "Vietnam.vn",
+     "cat": "finance",
+     "published": "2027-01-01T15:55:53.000Z"
+    },
+    "bb0ded55b231": {
+     "id": "bb0ded55b231",
+     "title": "The durable dollar",
+     "zh": "强韧的美元走势",
+     "short": "美元汇率保持强韧",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYjdFYWdORUxSeXA2aHl4WkJFRUx0SXlpcE1yMUVqa0wtNFdWdVdLUERZV2I4QXNnSjB0dlBxRGV0Y2NpOTFJdTZla2xrSEtLMnNBMS1LSU5FdlZMMm0xTmJVb0wyNDZOV2I1TG43bFJjZEgyc1Y5OXRBandoVGhwQmdfUmZRUQ?oc=5",
+     "source": "The Star",
+     "cat": "finance",
+     "published": "2027-01-01T23:56:12.000Z"
     }
    },
-   "name": "全球金融市场与油价波动",
-   "en": "global stock market oil price 2026",
-   "wiki": "2026 in economic history",
+   "name": "全球金融市场与油价",
+   "en": "global stock market oil prices",
+   "wiki": "2026_stock_market_drop",
    "cat": "finance",
-   "last": "2027-01-01T20:49:03.533Z",
+   "last": "2027-01-02T09:00:33.844Z",
    "hidden": false,
-   "short": "全球金融与油价波动",
-   "key": "美联储加息预期与中东局势推高美元油价",
-   "overview": "受美联储继续加息预期及中东紧张局势影响，美元逼近高位，国际油价飙升，而人工智能板块隐忧与美债收益率攀升则拖累全球股市走低，金价与科技股同步承压。",
+   "short": "美联储加息与全球股市大跌",
+   "key": "美联储暗示继续加息，全球股市与科技股承压下跌",
+   "overview": "美联储会议纪要暗示未来将继续加息以应对通胀，推动美元走强并逼近22个月高位；受人工智能板块隐忧、美债收益率攀升及中东地缘政治紧张局势拖累，全球股市与美股在年末双双收低，国际油价则显著飙升。",
    "minorText": [],
    "links": [
     {
      "from": "cd0d6a12-1",
      "to": "cd0d6a12-2",
-     "t": "美联储加息预期和美元走势在多条报道中被提及，压制了全球与亚洲股市表现。"
+     "t": "美联储加息预期推高美元并压制了股市表现"
     },
     {
      "from": "cd0d6a12-2",
      "to": "cd0d6a12-3",
-     "t": "人工智能板块的不确定性与美股下跌在多条分线中均对科技股造成下行压力。"
+     "t": "人工智能板块的不确定性与美联储加息忧虑共同施压科技股与全球股市"
     },
     {
      "from": "cd0d6a12-3",
      "to": "cd0d6a12-1",
-     "t": "中东紧张局势与美联储加息担忧共同影响了跨市场资产价格的波动。"
+     "t": "中东紧张局势与地缘政治风险对股市及油价造成干扰"
     },
     {
      "from": "cd0d6a12-4",
      "to": "cd0d6a12-1",
-     "t": "美联储维持激进加息预期提振了美元，进而直接导致国际黄金价格出现大幅回落。"
+     "t": "美联储加息预期推动美元走势强韧并创下年度涨幅"
     }
    ],
    "img": {
@@ -3696,11 +4122,14 @@
    },
    "heat": {
     "score": 4,
-    "sources": 13,
-    "stories": 18,
-    "gdelt": null,
+    "sources": 17,
+    "stories": 23,
+    "gdelt": {
+     "ratio": 0.8,
+     "share": 0.0692
+    },
     "wiki": null,
-    "at": "2027-01-02T01:58:14.943Z"
+    "at": "2027-01-02T09:03:29.508Z"
    }
   },
   {
@@ -5144,10 +5573,12 @@
     },
     {
      "id": "2984bda9-12",
-     "t": "乌克兰难民保护身份延期",
+     "t": "战俘交换与前线动态",
      "ids": [
       "9f44da4fdfea",
-      "34c030b3d1b9"
+      "34c030b3d1b9",
+      "3b4e45555fa3",
+      "f679b557b035"
      ],
      "w": {
       "short": "乌克兰难民身份延期",
@@ -5210,6 +5641,14 @@
       "credit": "Al Jazeera",
       "kind": "A"
      }
+    },
+    {
+     "id": "2984bda9-13",
+     "t": "新年停火破裂与互指违反",
+     "ids": [
+      "b08372690d51",
+      "f2224ab3d192"
+     ]
     }
    ],
    "minor": [
@@ -5217,8 +5656,7 @@
     "89280d2a46ad",
     "e0fb6e0e11e8",
     "42b187ed400b",
-    "5b48467fb036",
-    "3b4e45555fa3"
+    "5b48467fb036"
    ],
    "stories": {
     "5eee20d2fed9": {
@@ -6153,13 +6591,44 @@
      "source": "Al Jazeera",
      "cat": "world",
      "published": "2026-12-31T19:18:22.000Z"
+    },
+    "b08372690d51": {
+     "id": "b08372690d51",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "zh": "俄乌新年短暂停火结束，双方互相指责对方违反协议",
+     "short": "俄乌新年停火告吹",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "source": "France 24",
+     "cat": "world",
+     "published": "2027-01-01T21:59:01.000Z",
+     "sum": "乌克兰与俄罗斯在为期48岁的新年停火期结束后，互相指责对方数千次违反停火协议，发动无人机袭击和炮击。尽管如此，期间未有重大空袭报告，整体停火大致维持。随着协议到期，两国冲突再度紧绷。"
+    },
+    "f2224ab3d192": {
+     "id": "f2224ab3d192",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "zh": "新年停火协议破裂后，乌克兰各地发布导弹警报",
+     "short": "乌克兰多地导弹警报",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "source": "Al Jazeera",
+     "cat": "world",
+     "published": "2027-01-01T23:37:25.000Z"
+    },
+    "f679b557b035": {
+     "id": "f679b557b035",
+     "title": "Amidst war, culture, coffee and hope endure in Lviv",
+     "zh": "战火中的利沃夫：文化与希望延续",
+     "short": "乌克兰利沃夫现希望",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/amidst-war-culture-coffee-and-hope-endure-in-lviv",
+     "source": "Free Malaysia Today",
+     "cat": "world",
+     "published": "2027-01-02T01:00:00.000Z"
     }
    },
    "name": "俄乌冲突与停火协议",
-   "en": "Russia Ukraine war ceasefire prisoner exchange",
+   "en": "Russia Ukraine war ceasefire",
    "wiki": "Russian invasion of Ukraine",
    "cat": "world",
-   "last": "2027-01-01T20:49:03.533Z",
+   "last": "2027-01-02T09:00:33.844Z",
    "hidden": false,
    "short": "俄罗斯大规模空袭乌克兰",
    "key": "圣诞停火前后俄军密集轰炸乌克兰多地",
@@ -6196,14 +6665,17 @@
    "heat": {
     "score": 4,
     "sources": 13,
-    "stories": 80,
-    "gdelt": null,
+    "stories": 83,
+    "gdelt": {
+     "ratio": 0.8,
+     "share": 0.229
+    },
     "wiki": {
      "title": "Russian invasion of Ukraine",
-     "views": 850,
-     "ratio": 1
+     "views": 804,
+     "ratio": 0.9
     },
-    "at": "2027-01-02T01:59:17.769Z"
+    "at": "2027-01-02T09:03:50.255Z"
    }
   },
   {
@@ -8307,7 +8779,7 @@
     },
     {
      "id": "70789a2f-20",
-     "t": "特朗普宣布对加拿大汽车加征关税",
+     "t": "特朗普加征汽车关税",
      "ids": [
       "04ac605e9586",
       "6d8e75f7a182",
@@ -9568,9 +10040,9 @@
      "sum": "美国白宫宣布对进口铜征收15%的关税，该政策将于周五正式生效，并计划在2028年1月进一步翻倍至30%。此举旨在通过贸易壁垒保护美国本土金属产业。"
     }
    },
-   "name": "美加贸易战与关税升级",
-   "en": "Trump Canada auto tariffs trade war",
-   "wiki": "Canada_United_States_relations",
+   "name": "美加贸易战与关税",
+   "en": "US Canada tariffs trade war",
+   "wiki": "Canada–United States trade relations",
    "cat": "finance",
    "last": "2027-01-01T20:49:03.533Z",
    "hidden": false,
@@ -9613,12 +10085,13 @@
     "score": 5,
     "sources": 31,
     "stories": 93,
-    "gdelt": {
-     "ratio": 5.5,
-     "share": 0.0843
+    "gdelt": null,
+    "wiki": {
+     "title": "Canada–United States trade relations",
+     "views": 59,
+     "ratio": 3.7
     },
-    "wiki": null,
-    "at": "2027-01-02T01:59:34.027Z"
+    "at": "2027-01-02T09:04:06.741Z"
    }
   },
   {
@@ -9627,7 +10100,7 @@
    "lines": [
     {
      "id": "1f7ac07a-1",
-     "t": "克什米尔喜马拉雅雪崩造成严重伤亡",
+     "t": "雪崩灾难伤亡与搜救",
      "ids": [
       "eff78115a143",
       "cd0f202a7ce2",
@@ -9797,9 +10270,9 @@
      "published": "2027-01-01T02:36:29.000Z"
     }
    },
-   "name": "印控克什米尔雪崩灾难",
+   "name": "印控克什米尔雪崩",
    "en": "Kashmir avalanche disaster",
-   "wiki": "Avalanche",
+   "wiki": "2027_Kashmir_avalanche",
    "cat": "world",
    "last": "2027-01-01T20:49:03.533Z",
    "hidden": false,
@@ -9814,16 +10287,12 @@
     "kind": "A"
    },
    "heat": {
-    "score": 3,
+    "score": 2,
     "sources": 4,
     "stories": 4,
     "gdelt": null,
-    "wiki": {
-     "title": "Avalanche",
-     "views": 1060,
-     "ratio": 2.8
-    },
-    "at": "2027-01-02T02:00:19.083Z"
+    "wiki": null,
+    "at": "2027-01-02T09:04:23.236Z"
    }
   },
   {
@@ -48408,5 +48877,5 @@
    }
   }
  ],
- "updated": "2027-01-02T02:00:35.579Z"
+ "updated": "2027-01-02T09:04:23.237Z"
 }
