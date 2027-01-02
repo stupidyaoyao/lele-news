@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-02T16:22:28.937Z",
+ "updated": "2027-01-02T21:40:43.642Z",
  "ai": "gemini",
  "aiStatus": "ok",
  "feeds": [
   "OK   南洋商报: 3",
-  "OK   南洋商报·新闻: 0",
-  "OK   星洲日报: 1",
-  "OK   东方日报: 11",
-  "OK   中国报: 4",
+  "FAIL 南洋商报·新闻: HTTP 429",
+  "FAIL 星洲日报: HTTP 429",
+  "OK   东方日报: 12",
+  "FAIL 中国报: HTTP 429",
   "OK   马来西亚财经: 0",
   "OK   联合早报: 20",
   "OK   联合早报·财经: 0",
   "OK   BBC 中文: 20",
-  "FAIL 纽约时报中文网: The operation was aborted due to timeout",
+  "OK   纽约时报中文网: 20",
   "OK   The Star Business: 20",
   "OK   Free Malaysia Today: 20",
   "OK   Malaysiakini: 10",
   "OK   The Edge Malaysia: 20",
   "OK   CNA Asia: 9",
-  "OK   CNA Business: 14",
+  "OK   CNA Business: 9",
   "OK   SEA news: 20",
   "FAIL The Guardian World: HTTP 403",
   "FAIL The Guardian Business: HTTP 403",
@@ -29,12 +29,12 @@
   "OK   星洲日报·财经: 10",
   "OK   Bernama: 12",
   "OK   Malay Mail: 10",
-  "OK   NST Business: 10",
+  "FAIL NST Business: HTTP 429",
   "OK   Berita Harian: 8",
-  "OK   Reuters Markets: 12",
+  "FAIL Reuters Markets: HTTP 429",
   "OK   Reuters World: 12",
   "OK   AP News: 10",
-  "OK   华尔街见闻: 10",
+  "FAIL 华尔街见闻: HTTP 429",
   "OK   Kitco: 3",
   "OK   CNBC Asia: 10",
   "OK   The Straits Times: 10",
@@ -48,14 +48,948 @@
   "OK   France 24: 8",
   "OK   NHK World: 8",
   "OK   SCMP China: 10",
-  "OK   Caixin Global: 8",
-  "OK   36氪: 10",
+  "FAIL Caixin Global: HTTP 429",
+  "FAIL 36氪: HTTP 429",
   "OK   爱范儿: 8",
   "OK   TechCrunch: 8",
   "OK   The Verge: 8",
   "OK   Rest of World: 6"
  ],
  "items": [
+  {
+   "id": "f40bb5dd1829",
+   "title": "Tesla’s Optimus soccer demo is so lifelike nobody believes it",
+   "url": "https://www.theverge.com/transportation/1064266/teslas-optimus-soccer-demo-is-so-lifelike-nobody-believes-it",
+   "source": "The Verge",
+   "feed": "The Verge",
+   "cat": "tech",
+   "published": "2027-01-02T21:21:19.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特斯拉擎天柱机器人踢足球视频过于逼真，引全网质疑真人扮演",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "特斯拉人形机器人踢足球引质疑",
+   "key": "动作逼真被疑真人扮演",
+   "score": 3
+  },
+  {
+   "id": "f6a58d5f2a15",
+   "title": "Why is Iraq caught in the crossfire of renewed US-Israel war on Iran?",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/2/why-is-iraq-caught-in-the-crossfire-of-renewed-us-israel-war-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T21:17:39.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美以对伊战火重燃伊拉克遭殃，伊拉克总理谴责主权遭侵犯",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "伊拉克谴责美以侵犯主权",
+   "key": "美以对伊动武波及伊拉克",
+   "score": 3
+  },
+  {
+   "id": "285f03f55370",
+   "title": "Family mourns infant killed in US strikes on Bandar Abbas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/family-mourns-infant-killed-in-us-strikes-on-bandar-abbas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T21:14:37.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美军空袭伊朗阿巴斯港致婴儿遇难，遇难者家属悲痛悼念",
+   "tags": [
+    "中东",
+    "战争冲突"
+   ],
+   "short": "美军空袭伊朗致婴儿身亡",
+   "key": "空袭阿巴斯港引发平民伤亡",
+   "score": 2
+  },
+  {
+   "id": "ad63a8dde40b",
+   "title": "CIA accuses Iran of preparing biological weapons, assassination plots",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/03/cia-accuses-iran-of-preparing-biological-weapons-assassination-plots",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2027-01-02T21:06:23.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美国中情局指控伊朗加速研发化学武器弹头并策划暗杀阴谋",
+   "tags": [
+    "中东",
+    "国际政治",
+    "战争冲突"
+   ],
+   "short": "中情局指控伊朗加速研发生化武器",
+   "key": "称伊密谋袭击美军及平民",
+   "score": 4,
+   "sum": "美国中央情报局局长约翰·拉特克利夫表示，伊朗在过去两个月加速研发填充化学武器的弹头，意图针对中东地区的美军和平民。美方同时指控德黑兰策划多起暗杀阴谋。",
+   "impact": {
+    "my": "中东局势骤紧可能推升避险情绪并影响国际油价，进而间接牵动令吉走势与通胀压力。",
+    "sea": null,
+    "world": "美伊矛盾进一步升级可能加剧波斯湾安全风险并扰乱国际能源市场供应预期。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美国中央情报局局长约翰·拉特克利夫指控，伊朗在过去两个月加速研发含有卡芬太尼等致命合成阿片类药物的化学武器弹头，企图在中东制造大规模伤亡。",
+    "白宫解密的情报报告显示，伊朗及其代理人曾策划针对美国官员、盟友及多国（包括以色列特拉维夫）的袭击阴谋，并计划在未来几周内拥有足够的材料组装导弹。",
+    "美国总统特朗普指责德黑兰积极策划暗杀美国政府高级官员（包括他本人），并试图袭击去年的土耳其北约峰会和佛罗里达州二十国集团峰会。",
+    "伊朗外长阿格赫奇强烈否认相关指控，斥责中情局在地区事务中炮制虚假大规模杀伤性武器情报的历史悠久。",
+    "解密文件指出，伊朗的袭击阴谋旨在为前最高领袖阿里·哈梅内伊在去年的美以袭击中身亡“复仇”，并阻吓美国未来的军事打击。",
+    "在美国民主党即将于周日从共和党手中接管国会控制权之际，特朗普重新点燃与伊朗战事的决定迅速遭到美国民主党领导层的强烈批评。"
+   ],
+   "imgTried": true
+  },
+  {
+   "id": "58d56f46dfd1",
+   "title": "Trump says Iran's supreme leader was killed in new strikes that marked a return to major operations",
+   "url": "https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876",
+   "source": "AP News",
+   "feed": "AP News",
+   "cat": "world",
+   "published": "2027-01-02T21:01:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普称美以重启重大军事行动，伊朗最高领袖在空袭中身亡",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "特朗普称伊朗最高领袖被击毙",
+   "key": "美以重启大规模对伊打击",
+   "score": 5,
+   "sum": "美国前总统特朗普称，美以重返大规模军事打击行动，伊朗最高领袖在最新一轮空袭中身亡。该消息引发中东局势剧烈震荡。",
+   "impact": {
+    "my": "中东战火激化可能推升国际原油价格，短期内或对马股油气板块有利，但也将加重燃油补贴及输入型通胀压力。",
+    "sea": "区域能源进口国或面临通胀抬头风险，资本市场短期可能出现避险波动。",
+    "world": "中东重要政权首脑更替危机可能引发全面报复行动，严重冲击全球航运、供应链及能源供应稳定。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "2626cf9aa9f7",
+   "title": "Who says bird’s nest is only for old folk? In Indonesia, younger consumers are warming to it",
+   "url": "https://www.straitstimes.com/asia/se-asia/who-says-birds-nest-is-only-for-old-folks-in-indonesia-younger-consumers-are-warming-to-it",
+   "source": "The Straits Times",
+   "feed": "The Straits Times",
+   "cat": "sea",
+   "published": "2027-01-02T21:00:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "燕窝不再是长辈专利，印尼本土年轻家庭掀起燕窝滋补热潮",
+   "tags": [
+    "印尼",
+    "东盟",
+    "健康"
+   ],
+   "short": "印尼年轻人爱上燕窝消费",
+   "key": "年轻家庭成为需求新主力",
+   "score": 2
+  },
+  {
+   "id": "c8f474fde725",
+   "title": "Mojtaba Khamenei, Iran’s unseen leader overshadowed by late father",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/03/mojtaba-khamenei-iran-s-unseen-leader-overshadowed-by-late-father",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2027-01-02T20:54:24.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "深居简出的穆杰塔巴·哈梅内伊：笼罩在父亲阴影下的伊朗继任者",
+   "tags": [
+    "中东",
+    "国际政治"
+   ],
+   "short": "伊朗最高领袖穆杰塔巴生平透视",
+   "key": "低调接棒父亲哈梅内伊掌权",
+   "score": 3
+  },
+  {
+   "id": "907c4992682d",
+   "title": "Cyprus says ‘not involved’ in war on Iran as UK bases face threats",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/cyprus-says-not-involved-in-war-on-iran-as-uk-bases-face-threats?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T20:50:03.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "英国驻塞浦路斯基地面临威胁，塞浦路斯重申未卷入对伊战事",
+   "tags": [
+    "中东",
+    "国际政治",
+    "战争冲突"
+   ],
+   "short": "塞浦路斯澄清未参与对伊战事",
+   "key": "境内英国军事基地受威胁",
+   "score": 3
+  },
+  {
+   "id": "0b3e4c9b7faa",
+   "title": "Iran hit with new strikes as Israel PM says wants ‘better regime’ in Tehran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-hit-with-new-strikes-as-israel-pm-says-wants-better-regime-in-tehran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T20:39:22.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "以总理称寻求德黑兰政权更迭，美以一日空袭致伊朗216死逾千伤",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "以总理寻求德黑兰政权更迭",
+   "key": "空袭造成超千人伤亡",
+   "score": 4,
+   "sum": "伊朗卫生部表示，美以新一轮袭击已造成216人死亡、1029人受伤。以色列总理表示希望德黑兰出现“更好的政权”，显示出对伊行动旨在实现政治与政权更迭。",
+   "impact": {
+    "my": "中东全面冲突升级可能加剧全球地缘风险，拖累外围市场情绪并波及马股表现。",
+    "sea": null,
+    "world": "公开寻求政权更迭可能导致冲突向长期化与区域全面战争演变，重创全球经贸与海运要道安全。"
+   },
+   "detailTried": true,
+   "detail": [
+    "伊朗卫生部门表示，在美以两国重启冲突的一天内，已造成216人死亡、1029人受伤。",
+    "以色列军方在Telegram上宣布，过去24小时在“真正盟友行动”下对伊朗境内450个目标投掷了1000枚弹药，打击范围涵盖导弹发射器、防空系统和指挥中心等。",
+    "德黑兰、胡齐斯坦省阿瓦兹及西北部大不里士等地传出强烈爆炸声，伊朗伊斯兰革命卫队则向以色列重要军事目标发射了第七波导弹。",
+    "伊朗发誓进行报复，并对沙特阿拉伯、巴林、卡塔尔、阿曼、约旦、库威特和阿联酋等邻国的美国基地和大使馆发动了袭击。",
+    "以色列总理加迪·艾森科特表示，推翻伊朗政权并非此役目标，但希望促成一个不以消灭以色列为宗旨的更好政府，并透露伊朗最高领袖穆杰塔巴·哈梅内伊已在首轮打击中身亡。",
+    "美国总统特朗普在佛罗里达州表示，针对伊朗的军事行动将持续至取得“全面胜利”，而德黑兰目前尚未对最高领袖的死讯作出评论。"
+   ],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b395536-1798919478.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "06f16eaaf937",
+   "title": "Here’s where things stand as US vows to ‘negotiate with bombs’ against Iran",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+   "source": "AP News",
+   "feed": "AP News",
+   "cat": "world",
+   "published": "2027-01-02T20:21:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美方扬言“用炸弹谈判”，美以重燃对伊朗战火局势全景梳理",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "美扬言用炸弹对伊谈判",
+   "key": "美以升级军事打击逼迫妥协",
+   "score": 3
+  },
+  {
+   "id": "16443fa25e13",
+   "title": "NIFTY 50 - NSE India slips 0.14% as Brent rises above $90",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VNzF6eXR0SklxMGpMcFRyTG5zTXdmRXQ1MF84YmYxRlQwNW1zRF94bDcwSGlVZFBSOWRWbWVWTXhtMDI2ZHJseDVYT21wMlNmakdfaFFyY2dOSVhTc3RRdkVzTnNfWGh0NHdRQTFyalZfRUdfZEV1elQwZDlCb3M?oc=5",
+   "source": "Multibagg AI",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T20:10:27.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "布伦特原油突破90美元，印度NSE Nifty指数微跌0.14%",
+   "tags": [
+    "油价",
+    "股市",
+    "能源"
+   ],
+   "short": "布油破90美元印度股市微跌",
+   "key": "高油价施压新兴市场股市",
+   "score": 3
+  },
+  {
+   "id": "83e0f7d7e6e1",
+   "title": "Iranians take to streets after Trump says Mojtaba Khamenei is dead",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-iranians-rally-tehran-trump-mojtaba-khamenei-death?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T19:41:30.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普宣布穆杰塔巴身亡后，伊朗德黑兰民众走上街头聚集",
+   "tags": [
+    "中东",
+    "国际政治"
+   ],
+   "short": "德黑兰民众在领导人死讯后上街",
+   "key": "首都局势动荡民情汹涌",
+   "score": 3
+  },
+  {
+   "id": "b5780ea1cefa",
+   "title": "Oil prices are said to hit $100 a barrel amid renewed Middle East tensions",
+   "url": "https://seekingalpha.com/news/4687986-oil-prices-to-hit-100-barrel-amid-new-middle-east-tensions",
+   "source": "Seeking Alpha",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T19:39:25.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "中东紧张局势再骤紧，市场预计国际原油价格或重返每桶100美元",
+   "tags": [
+    "油价",
+    "能源",
+    "通胀"
+   ],
+   "short": "中东战火料推油价逼近100美元",
+   "key": "原油供应链风险急剧升温",
+   "score": 5,
+   "sum": "随着中东美伊冲突再度激化，国际原油供应面临中断风险，市场分析人士预计国际油价可能迅速冲上每桶100美元大关。",
+   "impact": {
+    "my": "高油价可能改善马来西亚石油出口收入，但同时可能推升国内燃油补贴负担及输入型物价通胀，令吉汇率面临双向波动。",
+    "sea": "印尼、泰国、菲律宾等东南亚石油纯进口国可能面临更严峻的经常账户赤字与通胀上行压力。",
+    "world": "油价若破百美元可能延缓美欧央行降息进程，加剧全球抗通胀难度并抑制全球经济复苏动力。"
+   },
+   "detailTried": true,
+   "img": {
+    "src": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2265600335/image_2265600335.jpg?io=getty-c-og",
+    "credit": "Seeking Alpha",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "7fd5f9ef0399",
+   "title": "Qatar condemns Iranian drone attack on Doha school",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T19:34:03.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "卡塔尔强烈谴责伊朗无人机袭击多哈奥赛奇学院学校事件",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "卡塔尔谴责伊朗无人机袭校",
+   "key": "多哈教育设施遭无人机打击",
+   "score": 3
+  },
+  {
+   "id": "3254dc6637a5",
+   "title": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T19:17:28.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "以色列外长称军方不求开战，但因“确凿”伊朗威胁情报必须反击",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "以宣称因确凿威胁发动空袭",
+   "key": "强调不求战但需先发制人",
+   "score": 3
+  },
+  {
+   "id": "cffcff518fe8",
+   "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T19:01:11.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美以重启空袭行动，伊朗最高领袖曾下达军令“绝不停火”",
+   "tags": [
+    "中东",
+    "战争冲突",
+    "国际政治"
+   ],
+   "short": "伊朗最高领袖曾下令绝不停火",
+   "key": "要求全军继续战斗抵抗美以",
+   "score": 4,
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-Zolfaghari-0201-1798916361.png?resize=1920%2C1080&quality=80",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "bfa659b06239",
+   "title": "分析：成功的戰爭都有明確戰略目標，但這場伊朗戰爭沒有",
+   "url": "https://www.bbc.com/zhongwen/articles/cq5yyknk7227o/trad?at_medium=RSS&amp;at_campaign=rss",
+   "source": "BBC 中文",
+   "feed": "BBC 中文",
+   "cat": "world",
+   "published": "2027-01-02T18:55:11.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "BBC分析：成功的战争皆有明确目标，但美以重启伊战战略模糊",
+   "tags": [
+    "中东",
+    "国际政治",
+    "战争冲突"
+   ],
+   "short": "分析指美以对伊战争缺乏战略目标",
+   "key": "重开战火战略终局仍未明朗",
+   "score": 3
+  },
+  {
+   "id": "ad55d0856461",
+   "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+   "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+   "source": "TechCrunch",
+   "feed": "TechCrunch",
+   "cat": "tech",
+   "published": "2027-01-02T18:53:25.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "Xbox新任总裁称2027年将成为游戏推动超级人工智能发展之年",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "微软高管看好游戏推动超级AI",
+   "key": "预计2027年实现技术关键突破",
+   "score": 2
+  },
+  {
+   "id": "85ebf644c833",
+   "title": "Why Iran is targeting Gulf economies and civilians",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T18:41:42.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "专家剖析：伊朗为何在此轮冲突中瞄准海湾多国经济与平民目标",
+   "tags": [
+    "中东",
+    "经济",
+    "战争冲突"
+   ],
+   "short": "分析称伊朗借袭击海湾施压",
+   "key": "波及邻国经济以求打破封锁",
+   "score": 3
+  },
+  {
+   "id": "6c933577265a",
+   "title": "「炸彈之母」是什麼？這種美國武器的威力有多大？",
+   "url": "https://www.bbc.com/zhongwen/articles/ckeqqg85vwq8o/trad?at_medium=RSS&amp;at_campaign=rss",
+   "source": "BBC 中文",
+   "feed": "BBC 中文",
+   "cat": "world",
+   "published": "2027-01-02T18:29:08.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "什么是“炸弹之母”？这种美国武器威力有多大？",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美军动用炸弹之母",
+   "key": "美国对伊朗动用巨型非核炸弹",
+   "score": 4,
+   "sum": "美军首度对伊朗动用了被称为“炸弹之母”的巨型炸弹。这款非核武器威力巨大，引发外界对其战略意图的关注。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "中东紧张局势可能进一步升级，引发国际社会对区域冲突扩大的担忧。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美军在新一轮针对伊朗的军事行动中，动用了被誉为美军武器库中威力最大非核武器之一的“炸弹之母”（GBU-43大型空爆炸弹）。",
+    "美军于本周末将这款重达2万1600磅、长30英尺的巨型炸弹投向波斯湾偏远的伊朗法西岛，这是该武器继2017年打击阿富汗极端组织后第二次在实战中使用。",
+    "“炸弹之母”主要依靠1万8000磅的TNT炸药产生巨大爆炸衝击波，其爆炸威力曾被特朗普比作小型核武器，测试时在20英里外仍可看见蘑菇雲。",
+    "美国中央司令部和国防部长皮特·赫格塞斯表示，此次轰炸旨在针对伊斯兰革命卫队在法西岛的海军总部及导弹发射装置，以遏制其对霍尔木兹海峡商船的威胁。",
+    "法西岛位于波斯湾中央，自1980年代中期以来一直是伊斯兰革命卫队的重要前线基地，常年限制外人进入，具有极高的战略价值。",
+    "军事分析人士指出，对面积狭小的法西岛动用“炸弹之母”纯粹是为了展示武力并产生震撼的视觉效果，对整体军事行动的实际用处有限。"
+   ],
+   "_img": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
+  },
+  {
+   "id": "4e1e92385f39",
+   "title": "Insurance coverage when water recedes",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDU2VVRmLVdVRXpMN2RkRUNYRXV3RUVCSDNLWnR6Vm5KTFZIWkhzZmFtRmV1QzZIaFpQSUh0QW1kOTVZVE53cXYtMWRWRDBtYVRqMWdzd01HZ3VxaC1rOTJ3ZE5JU0ZlQnJVYVMtR0xwM29aclk2N0NJeGEzT0lKYU1DZnppTmh1YlRXejNzRWEyTklyZ2V4WEpVbUJaQTg?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "malaysia",
+   "published": "2027-01-02T18:24:06.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "积水退去后的保险理赔范围",
+   "tags": [
+    "马来西亚",
+    "经济"
+   ],
+   "short": "水退后保险理赔",
+   "key": "探讨灾后保险索赔相关保障",
+   "score": 1
+  },
+  {
+   "id": "fcdd4948d62c",
+   "title": "A bad week for Anthropic and privacy",
+   "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "source": "TechCrunch",
+   "feed": "TechCrunch",
+   "cat": "tech",
+   "published": "2027-01-02T18:12:30.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "对人工智能公司Anthropic与隐私而言糟糕的一周",
+   "tags": [
+    "人工智能",
+    "科技公司"
+   ],
+   "short": "隐私风波袭扰AI企业",
+   "key": "Anthropic面临隐私挑战",
+   "score": 2
+  },
+  {
+   "id": "e781401d2347",
+   "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:55:42.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普称伊朗最高领袖莫杰塔巴在空袭中身亡",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美称伊朗最高领袖身亡",
+   "key": "美以空袭后伊朗领袖生死未卜",
+   "score": 5,
+   "sum": "美国总统特朗普宣称伊朗最高领袖莫杰塔巴在空袭中丧生。伊朗方面目前尚未证实该消息。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "中东冲突可能全面恶化，对全球能源供应与地缘政治格局造成重大冲击。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美国总统特朗普宣称，伊朗最高领袖莫杰塔巴·哈梅内伊在美以最新一轮空袭中丧生。",
+    "特朗普在社交平台发文称，这是战争中最重要且规模最大的时刻，并指责对方长期资助恐怖主义及企图研发核武。",
+    "以色列总理办公室表示，以方总理已在电话中向特朗普告知莫杰塔巴身亡的消息，并感谢美国的支持。",
+    "不过，伊朗官方尚未证实莫杰塔巴的死讯，伊朗外长阿拉格齐也在受访时否认他已被消灭。",
+    "根据伊朗紧急服务部门统计，美以袭击已造成全国31个省份中的28省至少161人死亡、765人受伤。",
+    "莫杰塔巴是在今年3月接替其父出任最高领袖，其父此前在2月28日美以开战首日的空袭中丧生。",
+    "特朗普在佛罗里达州记者会上强调，伊朗将资源用于资助哈马斯和真主党等武装组织，跨越了不可接受的红线。",
+    "美国官员警告称，针对伊朗的军事打击将继续进行，局势预计将进一步升级。"
+   ],
+   "img": {
+    "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3939ec85c78-1798912492.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "a268b769a161",
+   "title": "What the new Congress means for Donald Trump",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:49:02.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "新一届美国国会对特朗普意味着什么",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "新国会考验特朗普",
+   "key": "美国新国会将重塑政治格局",
+   "score": 3
+  },
+  {
+   "id": "f9ee97cbb0e7",
+   "title": "98.36 Pct Of Kayu Madang Landfill Fire Extinguished",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9palk1RDZNclNvV09FLUtIRHgzallhbmZrRHJXNjRtMHVtSGNrMFFsZ04yc2EwR1pydVhIcE9MdHpkRUR4Z2FqbEpEazM0dDY0WW1UTFB5ZjRtN0hHZkFaaE80Zw?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T17:41:28.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "卡尤马当垃圾填埋场火灾98.36%已扑灭",
+   "tags": [
+    "马来西亚",
+    "气候"
+   ],
+   "short": "垃圾场大火近扑灭",
+   "key": "卡尤马当火灾受控",
+   "score": 1
+  },
+  {
+   "id": "d8ae0b095de1",
+   "title": "Visit Truly Terengganu 2027 Carnival Targets 150,000 Visitors",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWENyQ1dEd1lRWjJXWmh3ZEcwWUFNQjVwYmdaVHRmN1hHLS1TWTFaZEcxMjJJaENqRlpFY2Jib1hrSERLNkUwSmpUQjQwb3RFM1J2YUloSkczQQ?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T17:37:18.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "2027登嘉楼旅游狂欢节目标吸引15万游客",
+   "tags": [
+    "马来西亚",
+    "经济"
+   ],
+   "short": "登州放眼15万游客",
+   "key": "2027登嘉楼旅游年蓄势待发",
+   "score": 1
+  },
+  {
+   "id": "1d2888b38c06",
+   "title": "Trump’s strategy for the third phase of the Iran war",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:28:48.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普对伊朗战争第三阶段的战略",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美对伊战争第三阶段",
+   "key": "美总统寻求彻底结束对伊战事",
+   "score": 4,
+   "sum": "美国总统正推进对伊朗的军事战略，试图彻底瓦解对手。面对民主党的阻挠，白宫仍在坚持其军事打击步伐。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "美伊战事可能长期化并扩大，对全球能源价格及地缘安全产生深远影响。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美国总统特朗普认为重启对伊朗的军事打击是为了保障国家安全并应对全球竞争，尽管这在国内并不受欢迎且是去年中期选举民主党大胜的原因之一。",
+    "面对伊朗拒绝通过和平谈判解决冲突，特朗普选择采取先发制人的军事手段，试图在国会民主党人出手干预前彻底解决伊朗问题。",
+    "虽然美国宪法规定国会有权宣战和决定联邦拨款，但二战以来的传统是总统往往先发动武装冲突再通知国会，无需国会正式宣战。",
+    "新国会中占多数的民主党计划在1月通过战争权力决议案以限制总统权力，特朗普预计将行使否决权，而共和党议员极有可能在国会支持维持该否决。",
+    "真正的政坛决战预计将在3月19日政府拨款到期时上演，届时民主党可能通过切断战争资金来逼迫政府停火，但这将面临切断军队薪资和物资供应的政治风险。",
+    "分析认为，民主党内部对全球冲突态度不一，其反对伊朗战争的立场更多是针对特朗普个人，而特朗普则在赌自己能在3月截止日前完成对伊朗的军事任务。"
+   ],
+   "_img": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?resize=1200%2C630&quality=80"
+  },
+  {
+   "id": "08488b5e7aef",
+   "title": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:24:46.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "白宫反驳古巴对美国构成“微小”威胁的说法",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "白宫回应古巴威胁",
+   "key": "美方称古巴构成实质海空威胁",
+   "score": 2
+  },
+  {
+   "id": "fc33e28a3333",
+   "title": "US embassy in Cyprus orders staff to shelter amid ‘regional hostilities’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-embassy-in-cyprus-orders-staff-to-shelter-amid-regional?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:21:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "受区域敌对局势影响，美国驻塞浦路斯大使馆下令员工就地避难",
+   "tags": [
+    "中东",
+    "战争冲突"
+   ],
+   "short": "美使馆令员工避难",
+   "key": "塞浦路斯美使馆因区域冲突戒备",
+   "score": 3
+  },
+  {
+   "id": "36c9bda0ce31",
+   "title": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
+   "url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:11:44.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "流亡前总理哈西娜回国未果，孟加拉国冲突致9人死亡",
+   "tags": [
+    "国际政治",
+    "战争冲突"
+   ],
+   "short": "孟加拉冲突酿9死",
+   "key": "哈西娜支持者与当局爆发冲突",
+   "score": 3
+  },
+  {
+   "id": "3379ee14bd28",
+   "title": "Woman rescued after six days under snow in Indian-administered Kashmir",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-woman-rescued-alive-six-days-after-gurez-avalanche?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T17:10:05.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "印度控制克什米尔地区一女子被困雪中六天后获救",
+   "tags": [
+    "气候"
+   ],
+   "short": "雪崩被困六天获救",
+   "key": "克什米尔女子奇迹生还",
+   "score": 1
+  },
+  {
+   "id": "a295ef7d5f31",
+   "title": "When rail gains become private pains",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWW1VLXpuMmxPLVlpZTJKakdHYUNQcEkwUXNHcjFsVjdmMlBBQVluM0QyZk1MV1RPMHZwaEloN3F1c21vSVJBNDFUMFk5WXNrRExsd01mX0hqeTRWRHA3OEhTeEE2X3lLRlFXTk92UlF0c1BybEF3d1Nabm9kcDVJY0ZzMHBvQ2JDUGpVaWxkdjdZVGdjZzVyeFNFT3VyZw?oc=5",
+   "source": "The Star",
+   "feed": "The Star Business",
+   "cat": "malaysia",
+   "published": "2027-01-02T17:04:40.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "当铁路收益变成私人痛点",
+   "tags": [
+    "马来西亚",
+    "交通"
+   ],
+   "short": "铁路发展与私人痛点",
+   "key": "探讨铁路建设带来的社会影响",
+   "score": 1
+  },
+  {
+   "id": "dfd7ca0ae577",
+   "title": "Iran conflict raises market risks as investors turn to gold and bonds amid Trump uncertainty | Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/iran-conflict-raises-market-risks-as-investors-turn-to-gold-and-bonds-amid-trump-uncertainty-101798907740558.html",
+   "source": "Hindustan Times",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T16:59:12.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "伊朗冲突加剧市场风险，特朗普不确定性下投资者转向黄金和债券",
+   "tags": [
+    "黄金",
+    "经济",
+    "股市"
+   ],
+   "short": "避险情绪推高金价",
+   "key": "伊拉克冲突促使资金涌入金市",
+   "score": 4,
+   "sum": "随着伊朗冲突升级以及特朗普政策的不确定性增加，市场风险显著上升。投资者纷纷将资金转向黄金和债券等避险资产。",
+   "impact": {
+    "my": "令吉及马股可能因全球避险情绪升温而面临资金外流压力，但黄金表现可能受到支撑。",
+    "sea": "东南亚区域股市可能受全球风险偏好减弱拖累，避险资产则受到投资者青睐。",
+    "world": "全球资本市场波动可能加剧，股市承压而黄金与债券等避险工具需求大增。"
+   }
+  },
+  {
+   "id": "51f7df118fd5",
+   "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+   "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T16:47:11.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "民主党将领导国会，共和党对新一轮对伊打击反应迟缓",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "两党对伊朗打击分歧",
+   "key": "民主党准备挑战特朗普军事行动",
+   "score": 3
+  },
+  {
+   "id": "34b666583ffd",
+   "title": "No Rubber Production Incentive Payment For December 2026 - MRB",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5abjhBUGc1MDl6UVVQUXlBQTlVZ2pkY2Q3TjljMGlyZnVRUlhxSDRNYU15bExzSmNBRXVkUUZZaFRndEhYUTJJOXp6eVl0d3JrSy1NUEs2MzdOVThnQTY4QXBDMA?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T16:34:48.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "2026年12月无橡胶生产奖励金 - 马来西亚橡胶局",
+   "tags": [
+    "马来西亚",
+    "经济"
+   ],
+   "short": "12月无橡胶奖励金",
+   "key": "橡胶局宣布无生产奖励金",
+   "score": 2
+  },
+  {
+   "id": "285582007ba2",
+   "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+   "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine-1",
+   "source": "France 24",
+   "feed": "France 24",
+   "cat": "world",
+   "published": "2027-01-02T16:31:46.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普称只有当美国“摧毁伊朗战争机器”时战争才会结束",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美称摧毁伊战争机器",
+   "key": "特朗普誓言彻底摧毁伊朗军事",
+   "score": 4,
+   "sum": "美国总统表明将继续推进对伊朗的军事行动，并强调只有在彻底摧毁对方的军事能力后战事才会结束。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "中东紧张局势可能长期化，对全球能源供应链和地缘政治安全构成持续威胁。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "5b63a267942c",
+   "title": "Iran: Trump vows to continue Iran war despite Democrats’ gains",
+   "url": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+   "source": "France 24",
+   "feed": "France 24",
+   "cat": "world",
+   "published": "2027-01-02T16:31:16.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "尽管民主党获得席位，特朗普誓言继续对伊战争",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "特朗普誓言续打伊战",
+   "key": "美总统表明不放弃对伊军事行动",
+   "score": 4,
+   "sum": "面对新一届民主党控制的美国国会即将就职，美国总统特朗普在佛州表示不会放弃对伊朗的军事打击，美以将继续联手行动。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "美国政坛权力更迭与中东战事的交织，可能进一步加剧全球金融市场的不确定性。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "936af912bc28",
+   "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "cat": "world",
+   "published": "2027-01-02T16:28:14.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美以恢复对伊战争，伊拉克各地袭击致至少42人死亡",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "伊拉克袭击致42死",
+   "key": "美以对伊战争波及伊拉克十省",
+   "score": 4,
+   "sum": "随着美以对伊朗的军事行动重启，伊拉克多个省份遭到袭击，造成平民和安全人员在内的至少42人死亡。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "中东战火蔓延令区域安全急剧恶化，全球能源供应安全面临严峻考验。"
+   }
+  },
+  {
+   "id": "8916086180c8",
+   "title": "Dollar may wrong-foot bears again in 2027: Investors",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWpHRjlrdG9xTVk0UWlEYUdHaFIwUndMZmdLV2NWYTk2ZzBxODBNdFBnX0d0ODk5ZHFXYW5oZUtzbjZMYUpXYjlOOFljZTlmQjVyaVNjSzU3ZWtUZTh2N3pEVnRhNmVCTWxuV1ZHMTRyQkcwcE1QNnhnenc1TDJ2LVJ3V1IxeDF1Ty1OcWxvaV9wMTRnZWF6QW9SWGw?oc=5",
+   "source": "Gulf Today",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T16:13:08.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "投资者：美元可能在2027年再次令看空者跌破眼镜",
+   "tags": [
+    "汇率",
+    "经济",
+    "美联储"
+   ],
+   "short": "美元料再度走强",
+   "key": "分析指2027年美元或超预期",
+   "score": 3
+  },
+  {
+   "id": "aefff296c8ad",
+   "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+   "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+   "source": "France 24",
+   "feed": "France 24",
+   "cat": "world",
+   "published": "2027-01-02T16:11:16.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "白宫新闻秘书沃尔兹表示美军在对伊行动中无人员伤亡",
+   "tags": [
+    "国际政治",
+    "战争冲突",
+    "中东"
+   ],
+   "short": "美军称对伊行动无伤亡",
+   "key": "白宫证实最新一轮交火无伤亡",
+   "score": 4,
+   "sum": "新任白宫新闻秘书迈克·沃尔兹在简报会上表示，美军在与伊朗的最新一轮交火中没有任何人员伤亡。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "显示美伊军事冲突持续扩大，可能引发中东局势进一步剧烈震荡。"
+   },
+   "detailTried": true,
+   "imgTried": true
+  },
   {
    "id": "88914140652f",
    "title": "Director of US National Intelligence Jay Clayton speaks on Iran",
@@ -82,6 +1016,85 @@
     "world": "中东大规模军事冲突升级可能严重扰乱全球能源供应，并对金融市场及全球经济复苏造成冲击。"
    },
    "detailTried": true,
+   "imgTried": true
+  },
+  {
+   "id": "8e7392614c43",
+   "title": "Hormuz shipping halts again as Iran threatens attacks on energy",
+   "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/hormuz-shipping-halts-again-as-iran-threatens-attacks-on-energy",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2027-01-02T15:48:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "伊朗威胁袭击能源设施 霍尔木兹海峡航运再度停摆",
+   "tags": [
+    "能源",
+    "油价",
+    "中东"
+   ],
+   "short": "霍尔木兹海峡航运中断",
+   "key": "伊朗威胁袭击能源美军停护航",
+   "score": 5,
+   "sum": "伊朗威胁对能源设施发动袭击，导致霍尔木兹海峡航运再度中断。美军已暂停为试图穿越该海峡的船只提供安全护航，而此前美军护航一直是维持海湾地区原油运输的关键因素。",
+   "impact": {
+    "my": "原油供应链受阻可能推高国际油价，进而增加国内燃油补贴压力并推升通胀风险。",
+    "sea": "高度依赖中东石油进口的东南亚多国可能面临能源成本急剧攀升的挑战。",
+    "world": "霍尔木兹海峡运输受阻可能重创全球原油供应，引发国际油价与通胀大幅反弹。"
+   },
+   "detailTried": true,
+   "detail": [
+    "由于美以两国对伊朗发动新一轮空袭，霍尔木兹海峡的航运活动陷入瘫痪，多个主要港口暂停石油和天然气装载。",
+    "知情人士透露，美军已暂停为计划穿过该海峡的船只提供安全护航，导致波斯湾的石油外运停滞。",
+    "卡塔尔能源公司和阿曼主要石油出口港宣布暂停港口运营，以应对区域内急剧恶化的安全局势。",
+    "作为对美以空袭的回应，伊朗伊斯兰革命卫队威胁将袭击德黑兰时间下午5点以后装载货物的区域油轮和港口。",
+    "国际油价在零售平台上应声飙升，布伦特原油期货价格在周末前一度上涨近10%，逼近每桶99美元。",
+    "英国海上贸易行动办公室证实，阿曼港口以北约70公里处有一艘油轮遭到袭击，船体冒出浓烟。",
+    "航运业者采取观望态度，阿联酋富查伊拉等地的船对船转运活动也受到影响，导致全球原油供应收紧。",
+    "此次航运中断给刚刚恢复的2027年初全球能源市场带来严重打击，威胁到中东地区的石油出口物流。"
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/66481978-afp__20260601__b4m49n7__v1__highres__iranusisraelwardailylife_cropped_1.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "60775ae30353",
+   "title": "At Least 161 Killed, 765 Injured In US-Israeli Airstrikes On Iran",
+   "url": "https://www.bernama.com/en/world/news.php?id=2654402",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "world",
+   "published": "2027-01-02T15:44:35.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美以空袭伊朗造成至少161人死亡765人受伤",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美以空袭伊朗致大伤亡",
+   "key": "至少161人丧命逾700伤",
+   "score": 5,
+   "sum": "美国与以色列对伊朗发动联合空袭，已造成至少161人死亡、765人受伤，中东战火急剧升级。",
+   "impact": {
+    "my": null,
+    "sea": null,
+    "world": "严重的人员伤亡可能引致伊朗展开更猛烈报复，加剧全面爆发区域战争的风险。"
+   },
+   "detailTried": true,
+   "detail": [
+    "根据德国新闻社报道，伊朗紧急救援部门负责人证实，美以空袭造成的伊朗死亡人数已上升至至少161人。",
+    "最新数据显示，这波空袭还造成765人受伤，受灾范围波及全国31个省份中的28个省。",
+    "袭击同时对当地的39所医科大学造成了破坏，伊朗此前曾报告单日死亡97人其中包括多名儿童。",
+    "此次最新伤亡通报由伊朗官方通讯社ISNA发布，死伤人数在美以恢复空袭后迅速攀升。",
+    "在此前的第一阶段冲突中，即去年2月28日至4月8日期间，伊朗已有至少3636人在空袭中丧生。",
+    "美以两国的密集轰炸导致中东局势再次陷入全面战争，人道主义危机随着袭击范围扩大而加剧。"
+   ],
    "imgTried": true
   },
   {
@@ -123,6 +1136,88 @@
    "score": 2
   },
   {
+   "id": "ddb275da84e0",
+   "title": "Malaysian National News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqOVZ0TnVWSG5Xc0NfLWswZHhYQlA2aGlCMTNDWGppUGdseXpCYmVOcEtuaW9aNkVVLTVWNFIwcWYxdlIxcUlZekRCTV95bzR1dmJRY19mSQ?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T15:38:16.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "马来西亚国家新闻社快讯",
+   "tags": [
+    "马来西亚政治"
+   ],
+   "short": "马新社快讯",
+   "key": "马新社官方新闻更新",
+   "score": 1
+  },
+  {
+   "id": "917acd52a0bf",
+   "title": "Trump says huge new attacks aim to destroy Iran’s military",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/trump-says-huge-new-attacks-aim-to-destroy-iran-s-military",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "world",
+   "published": "2027-01-02T15:28:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "特朗普称大规模新袭击旨在摧毁伊朗军事力量",
+   "tags": [
+    "国际政治",
+    "战争冲突",
+    "中东"
+   ],
+   "short": "特朗普称目标摧毁伊朗军事",
+   "key": "誓言决不允许伊朗拥有核武",
+   "score": 5,
+   "sum": "美国总统特朗普表示，美军展开的重大新一轮袭击旨在彻底摧毁伊朗的军事力量。他强调，将“伊朗永远无法拥有核武器”定义为此次行动的胜利标准。",
+   "impact": {
+    "my": "中东全面冲突升级可能促使全球避险情绪升温，对马股和令吉汇率带来间接压力。",
+    "sea": "地缘政治动荡加剧可能促使外资撤离东南亚新兴市场以寻求避险。",
+    "world": "美方强硬军事目标预示着中东战局将显著恶化，全球金融与能源市场恐面临剧烈冲击。"
+   },
+   "detailTried": true,
+   "detail": [
+    "美国总统特朗普宣布，美以联军对伊朗展开了代号为全面战争的大规模空袭，旨在彻底摧毁伊朗的军事战争机器。",
+    "特朗普在佛罗里达州海湖庄园表示，美方将持续发动攻击直至完成所有军事目标，并确保伊朗永不拥有核武器。",
+    "尽管美以两国将伊朗最高领袖莫杰塔巴列为打击目标，但伊朗外长阿拉格齐向媒体坚称莫杰塔巴目前依然安全。",
+    "伊朗官方证实，最高国家安全委员会副秘书阿里·巴盖里及前核谈代表赛义德·贾利利等官员在空袭中丧生。",
+    "伊朗卫生部通报，全国已有161人死亡、逾700人受伤，福尔多和纳坦兹等核设施也遭到袭击。",
+    "美军证实向海湾的一处伊朗岛屿投掷了被称为“炸弹之母”的最大型非核炸弹，以摧毁其军事基础设施。",
+    "沙特阿拉伯、阿联酋、科威特及伊拉克也报告了因冲突产生的伤亡，显示战火已波及周边多个国家。",
+    "伊朗总统佩泽希齐扬谴责美以两国试图通过战争来压迫伊朗伟大民族，而特朗普则明确表示不再寻求外交谈判。"
+   ],
+   "img": {
+    "src": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/3c8c33a7-7bf5-4b04-b5a6-216ff27f646d-AFP__20261228__E3JD9MD__v1__MidRes__776612888_cropped_1.webp",
+    "credit": "Free Malaysia Today",
+    "kind": "A"
+   },
+   "imgTried": true
+  },
+  {
+   "id": "8794639a489a",
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&amp;at_campaign=rss",
+   "source": "BBC World",
+   "feed": "BBC World",
+   "cat": "world",
+   "published": "2027-01-02T15:20:32.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美军动用非核巨弹炸弹之母袭击伊朗法尔斯岛",
+   "tags": [
+    "战争冲突",
+    "中东",
+    "国际政治"
+   ],
+   "short": "美动用炸弹之母轰伊朗",
+   "key": "使用军火库最强常规武器",
+   "score": 4,
+   "_img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
+  },
+  {
    "id": "b95825a26259",
    "title": "Majikan sedia ambil warga emas bekerja jika ada keperluan, kemahiran, kata MEF",
    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/majikan-sedia-ambil-warga-emas-bekerja-jika-ada-keperluan-kemahiran-kata-mef",
@@ -141,6 +1236,24 @@
    "short": "雇主会：愿按需聘用长者",
    "key": "雇主对聘用资深长者持开放态度",
    "score": 2
+  },
+  {
+   "id": "db3000f56f56",
+   "title": "Historic election gains put new faces in power as Congress convenes",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+   "source": "Reuters",
+   "feed": "Reuters World",
+   "cat": "world",
+   "published": "2027-01-02T15:08:43.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美国新一届国会开幕 选举历史性突破助新面孔执政",
+   "tags": [
+    "国际政治"
+   ],
+   "short": "美新一届国会宣誓就职",
+   "key": "选举大捷催生政坛新领导层",
+   "score": 3
   },
   {
    "id": "fe4d19691b63",
@@ -315,6 +1428,26 @@
     "kind": "A"
    },
    "imgTried": true
+  },
+  {
+   "id": "ccba736d01b5",
+   "title": "Laos seeks broader Belt and Road ties with China beyond infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmpPUVNhSW8wU0ozaG4xVWNtUjF6QXVsOUVyWWlxOUx4UzBCbXI1U0xQSFd5RmdESnRlYy1rYWpBTV9CTzNCUDBGVk42bjVPNmZ2TzB1ajJsajE5Q3JPaEktcnhCMHg5Z2tldzhnWjRLcFRIZmI2bXZYQkFlZVFPMzdiWTg4ZHRDMG9qbFNKdEJFa1BxY2I0ZG01Yk9HRkg1Z2lpY0dneHJlRHE0cDN6dURfb1c3VTNBX25tUGlCSjFwRnk4UVhlUXZhdEhnQQ?oc=5",
+   "source": "The Star",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2027-01-02T14:55:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "老挝寻求超越基建范畴 进一步深化与中国一带一路合作",
+   "tags": [
+    "东盟",
+    "中国经济",
+    "贸易"
+   ],
+   "short": "老挝深化对华一带一路合作",
+   "key": "两国合作由基建向多领域拓展",
+   "score": 3
   },
   {
    "id": "7fd148f6d3c7",
@@ -511,6 +1644,54 @@
    "short": "朝圣团密切关注局势",
    "key": "大马旅行社关注西亚动向",
    "score": 2
+  },
+  {
+   "id": "ba643c7c8c3e",
+   "title": "Beri peluang, sokongan kepada anak muda untuk cipta kejayaan, kata Anwar",
+   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/beri-peluang-sokongan-kepada-anak-muda-untuk-cipta-kejayaan-kata-anwar",
+   "source": "Free Malaysia Today",
+   "feed": "Free Malaysia Today",
+   "cat": "malaysia",
+   "published": "2027-01-02T14:30:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "安华促社会支持青年发展 勉励借鉴前辈坚毅精神",
+   "tags": [
+    "马来西亚政治",
+    "就业",
+    "教育"
+   ],
+   "short": "安华促全力支持青年发展",
+   "key": "吁年轻人以先辈坚毅纪律为榜样",
+   "score": 2
+  },
+  {
+   "id": "9bc8fecee992",
+   "title": "Indonesian stocks lose 40% as costly oil and a weak rupiah weigh on the economy",
+   "url": "https://ceo.com.pl/en/indonesia-stock-market-rupiah-oil-economic-outlook-2027/",
+   "source": "CEO Magazyn",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T14:27:33.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "印尼股市重挫40% 高油价与弱势印尼盾重创经济",
+   "tags": [
+    "股市",
+    "印尼",
+    "汇率"
+   ],
+   "short": "印尼股市狂泻40%",
+   "key": "高油价与印尼盾贬值拖累经济",
+   "score": 4,
+   "sum": "由于国际高油价和印尼盾汇率持续疲软对经济造成沉重打击，印尼股市遭遇重挫，跌幅高达40%。",
+   "impact": {
+    "my": "邻国资产价格剧烈震荡可能波及马股投资情绪，令区域新兴市场资金面临外流压力。",
+    "sea": "印尼经济与股市遭受重创，可能对东盟区域整体金融稳定性构成连锁冲击。",
+    "world": null
+   },
+   "detailTried": true,
+   "imgTried": true
   },
   {
    "id": "1ca0eaa6c5b6",
@@ -796,6 +1977,26 @@
    }
   },
   {
+   "id": "0c1a81cf17bf",
+   "title": "Bitcoin falls below $47,000 after US-Israel strikes on Iran intensify market fears | Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/bitcoin-falls-below-47-000-after-us-israel-strikes-on-iran-intensify-market-fears-101798896756690.html",
+   "source": "Hindustan Times",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T13:51:07.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美以空袭伊朗加剧恐慌 比特币跌破47000美元大关",
+   "tags": [
+    "加密货币",
+    "战争冲突",
+    "中东"
+   ],
+   "short": "比特币跌破4.7万美元",
+   "key": "中东局势恶化引发避险抛售",
+   "score": 4
+  },
+  {
    "id": "10b0a2cf3587",
    "title": "Heavy snowfall grounds more than 130 flights in Japan",
    "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/heavy-snowfall-grounds-more-than-130-flights-in-japan",
@@ -951,6 +2152,46 @@
    "short": "特朗普空袭伊朗决策",
    "key": "总统任期末期动作",
    "score": 2
+  },
+  {
+   "id": "94839a38e508",
+   "title": "Thailand urges restraint in Middle East as embassies prepare aid for 120,000 nationals",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa29zZUZPcTZ4eWZwYV90TWJVVnZkX3FJUmZyclEydzFYNnRGU0xRN19waGt0LW1kV1pzcnlRdTZ5bnJldTBxTVlEeEg2cUZUVUFUN0Rnak50WVoxMDlaVHA2WEFFVGlqU0p4UDJoTllicEhwaEJDZkM2VjJNYnpyazM3UWJjRzlfNUI4SDMtdUVYWXplaXp4UkI1UnYzUmIyOFZDYS01UHB6dnF3SEtZVXN2VkNsUEhIdzZoT0lsbDJ4R1E1RUozenRIb0U3bGpyLWVLYmVPcmJweWVNX29PTjZB?oc=5",
+   "source": "The Star",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2027-01-02T13:04:00.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "泰国呼吁中东各方克制 使馆拟协助撤离12万本国公民",
+   "tags": [
+    "泰国",
+    "中东",
+    "国际政治"
+   ],
+   "short": "泰国呼吁中东局势保持克制",
+   "key": "使馆着手准备撤离12万侨民",
+   "score": 3
+  },
+  {
+   "id": "363fd6c1f87a",
+   "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+   "url": "https://www.rappler.com/world/middle-east/air-travel-chaos-spreads-renewed-united-states-iran-hostilities/",
+   "source": "Rappler",
+   "feed": "Rappler",
+   "cat": "world",
+   "published": "2027-01-02T13:02:13.000Z",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "ai": true,
+   "zh": "美伊重开战火导致中东航空瘫痪 多国领空全面清空",
+   "tags": [
+    "交通",
+    "战争冲突",
+    "中东"
+   ],
+   "short": "美伊冲突致中东航路大乱",
+   "key": "多国领空关闭航班追踪一片空白",
+   "score": 4
   },
   {
    "id": "2cc5657068d4",
@@ -1156,6 +2397,18 @@
    "score": 3
   },
   {
+   "id": "aa4e34fd3473",
+   "title": "Trump's re-escalation of the Iran war could change how investors need to play the next two years",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUTFJRk03UVoydTdHVHVudWx0QlF2VTd4QlZ1UDR6NlBqUFhNOVJ5T19MeXN5SW50VWJhdWtjMUtEVEMtRk9qY21qTl9YckNGeFJMNnhMZmtTbjU2bVZGaDRuLU1PNV9neTdtNWRkZE14eXVsd0pDMlg4ZEd1MTRsZ254VFhqWTIxbzdhZmYxVkdVcm4wMXhMQU5qeHptVmxpaWhUOFUyLXRNeTdtZHpUWVpCMjF0ZWVES2NocUdqT0ZITkdsbG0yM0o2VWptVjVJRGlXWmVidmxzcDZMYnBYUFVIUXBTcXc?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T11:44:57.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "192092f8d617",
    "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
@@ -1180,6 +2433,18 @@
    "score": 3
   },
   {
+   "id": "5def168a57da",
+   "title": "Malaysia Airlines batal penerbangan Jeddah dan Madinah sehingga 5 Januari, Doha sehingga 8 Januari",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR2JsSUduOGpIVE1NUzhUa0puUmRIdU5zdGQ1ZFhUb1JPWjNIRVpZRXNXZmU2bFhGUllvS253aTRXdnQwYUk3bkNscVJvZkhkemlTUVByQ2YyTDg3ZUd4blR5Ykw3ZmMtQ2xLT0oxdG16NlFPRjZMMjIyVURHSVJ1QU5UVlJFandwTzdtaTFUalRiaEdOVWpkREVSbnQxc3lkaHdVUzRIQUFYQnd4SklDRjBHa04zcnpXdmdCTVNEYlJNUdIBxwFBVV95cUxNd2JmM3BLQ1NXdkZoSnZrR0xRT0xSRjM5dkZQaGN5cDYzTldCU1VoczRYZDV2QjFNVktRVlZEOEE5S0JoWjhheUpYQ2xuTDAzU3Y0Ry1nUy1GWVNzZ3ZORldwOTBnUlhjcWNjOHpHOXZMMjI3emxiRmdodXRCaDkxNmwxV0plS0RNMktsWi0yQWJTTFRUR0Z4aTRvN19RQmRpZnA3MmFvUjJmSEdGVm1YR3BCSDEtaTZPcmJhVlRldGZHd19tUENz?oc=5",
+   "source": "Berita Harian",
+   "feed": "Berita Harian",
+   "cat": "malaysia",
+   "published": "2027-01-02T11:31:38.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "fb12842a5b7e",
    "title": "Air spaces closed, flights diverted in Mideast",
    "url": "https://www.bangkokpost.com/world/3380637/air-spaces-closed-flights-diverted-in-mideast",
@@ -1201,6 +2466,18 @@
    "published": "2027-01-02T11:27:48.000Z",
    "desc": "",
    "fetched": "2027-01-02T16:08:11.321Z",
+   "score": 3
+  },
+  {
+   "id": "ddc2fc7ee98d",
+   "title": "Iran confirms senior official Ali Bagheri killed in US-Israel strikes - Middle East and Africa",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmYyay0tbTdVYUpmM3NESWxmQWZEMHZZeXBaSWlWX05fUWhmc01XZUpnVlpwWW9HaHJCUmxGOVRPMTdHUkdldmhNZzN2dG5fOEh6dXRGajFQZ2tqSU5qM2hteE96N2lrVWxRSjUwS1E5TjdGTEswcEppV19BVm5kY01nNUZoX3YyV1gwYzh4WUZaZnR3ajg3Z2dhUTMybzFmOHJjcDZ6Rnpsbk9wYmFpVTBwYkdoU1BJ?oc=5",
+   "source": "The Jakarta Post",
+   "feed": "Jakarta Post",
+   "cat": "sea",
+   "published": "2027-01-02T11:27:30.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -1237,6 +2514,18 @@
    "published": "2027-01-02T10:58:25.000Z",
    "desc": "",
    "fetched": "2027-01-02T16:08:11.321Z",
+   "score": 3
+  },
+  {
+   "id": "4a28e8574437",
+   "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+   "source": "Forex.com",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T10:56:09.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -1384,6 +2673,18 @@
    "score": 3
   },
   {
+   "id": "e18d9bf5b68e",
+   "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2Q2X3ZFS2p0MGtnbHBVWUd6RkRoY3VEX3JDb0g2bVVFUUw2T0o5SldLUHNINFhHUWFFeE5YUkdZa2xKRVVMU3ZSTzFhYUhDSFRvcGRScnZOaUd5UUsxc0hOZXRJUjF1Z21nV2FpX1NsOEx3RnUxak1VZlVnamdaYVhCdERkSGl6b1RacWJmdzBiQlkyQ1Q2TlFlSEZ0emNoUmJUbVNpRlNDbW8?oc=5",
+   "source": "AP News",
+   "feed": "AP News",
+   "cat": "world",
+   "published": "2027-01-02T10:00:00.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "ebbe4244de5d",
    "title": "[Forum] Revamped Overseas MediSave Scheme offers choice while upholding clinical standards",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWdXcjFVekhkbUVGdGdYMnFTNXJpLVY2T0w2RFA3ZFU3OGgteFFUQkU5djZ1bXRkNmRhQXZUb3dwLVdLSG9oallKR01HTDBlTGZZdlZCaDJ0UU4xc1dZUzJ2WFhCZi1pMy1DR3J3V1lDRER1NEhTTXZyZ3d5WGk3QlhvbWZoT2l0UFVBTFZiS19qejFZdGlHRnZac01hVURqSnJHbTQ2OEI3V2lhSmd5WUo3X1BBYzVnWUF0RVpOVXhTR2U3TVBr?oc=5",
@@ -1465,7 +2766,8 @@
    "published": "2027-01-02T09:30:00.000Z",
    "desc": "UMNO Youth chief Akmal Saleh acknowledged that he had failed to check the image before publishing it.",
    "fetched": "2027-01-02T16:08:11.321Z",
-   "score": 3
+   "score": 3,
+   "sum": "UMNO Youth chief Akmal Saleh acknowledged that he had failed to check the image before publishing it."
   },
   {
    "id": "8af36f95e1ec",
@@ -1477,7 +2779,8 @@
    "published": "2027-01-02T09:29:00.000Z",
    "desc": "Traffic was scarce on Bangkok streets on Saturday due to the exodus of residents to the provinces to celebrate the New Year holidays. (Photos: Pattarapong Chatpattarasill)",
    "fetched": "2027-01-02T16:08:11.321Z",
-   "score": 3
+   "score": 3,
+   "sum": "Traffic was scarce on Bangkok streets on Saturday due to the exodus of residents to the provinces to celebrate the New Year holidays. (Photos: Pattarapong Chatp"
   },
   {
    "id": "335eb82ce732",
@@ -1489,7 +2792,8 @@
    "published": "2027-01-02T09:21:00.000Z",
    "desc": "The Indonesian President is expected to visit India in the second half of January.",
    "fetched": "2027-01-02T16:08:11.321Z",
-   "score": 3
+   "score": 3,
+   "sum": "The Indonesian President is expected to visit India in the second half of January."
   },
   {
    "id": "8df762aa5877",
@@ -1501,7 +2805,8 @@
    "published": "2027-01-02T09:15:34.000Z",
    "desc": "Social Watch Philippines says the questioned items include P101.3 billion in funds under the control and discretion of the Office of the President",
    "fetched": "2027-01-02T16:08:11.321Z",
-   "score": 3
+   "score": 3,
+   "sum": "Social Watch Philippines says the questioned items include P101.3 billion in funds under the control and discretion of the Office of the President"
   },
   {
    "id": "5931ac25334d",
@@ -1513,6 +2818,30 @@
    "published": "2027-01-02T09:13:23.000Z",
    "desc": "",
    "fetched": "2027-01-02T16:08:11.321Z",
+   "score": 3
+  },
+  {
+   "id": "e56d0550ca89",
+   "title": "Iran Bans Oil Tanker Docking In Persian Gulf, Sea Of Oman After US-Israeli Attacks",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54VlQ5NFJrT0pxXzctbzZvbjNIanJWZkNTaGRaTkx2U0JNbjQxYUk4cFRNU19LSFV5eWoyME9NVGVScVhUNTNDd0Q4SkF3RzJKWm5RRHNEdDdkN2dyZGtZbVFn?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T09:12:31.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
+   "id": "35f7d4cb78a9",
+   "title": "Iran’s Response To US-Israeli Attacks Will Be ‘Crushing’: Iranian President",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LRHZwa3Q2UlhySlNqazVBSHJfYXhNMnVGNlRoUlJjc3dQLUltNmFydDNHX215YzBsVUFmbUdEbkJFWU5zZW9kb1hOZGM0NHM5dDFrblFFUGtjR280cWNORUx3?oc=5",
+   "source": "Bernama",
+   "feed": "Bernama",
+   "cat": "malaysia",
+   "published": "2027-01-02T09:12:28.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -1540,6 +2869,18 @@
    "score": 3
   },
   {
+   "id": "85213a22ebcb",
+   "title": "‘Hard as an iron plate’: Chinese travellers bemoan airlines’ thin seats, cost-cutting",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVU16bFduVEgwcjZLbkx6NXZLM0lVc2NBcXFwaVNEOWpPc1NWcVdOLXhfbnF0YnBabWZDQXBES1F1Ym5HY3RSNWNNbDQtM0FaWGpGSkcyT0hsSEpMQnBoQXU4U1gwTXhtZ3ltWVBwVDZ0dXkzcklmMFBGWUMxSFV3Y0MzMFY0VmdscFktUzM0bHVoZ2IwUk5qcjdyUUtTSC1zYzhfRGlfMjY5eG1CRm1fZDZSRzNsN01fM0Z2eEhPRXlQZk8zQncwZVdHdS03dw?oc=5",
+   "source": "South China Morning Post",
+   "feed": "SCMP China",
+   "cat": "china",
+   "published": "2027-01-02T09:00:09.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "eaee0a3eb7d3",
    "title": "‘Hard as an iron plate’: Chinese air travellers bemoan thin seats, cost-cutting",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVU16bFduVEgwcjZLbkx6NXZLM0lVc2NBcXFwaVNEOWpPc1NWcVdOLXhfbnF0YnBabWZDQXBES1F1Ym5HY3RSNWNNbDQtM0FaWGpGSkcyT0hsSEpMQnBoQXU4U1gwTXhtZ3ltWVBwVDZ0dXkzcklmMFBGWUMxSFV3Y0MzMFY0VmdscFktUzM0bHVoZ2IwUk5qcjdyUUtTSC1zYzhfRGlfMjY5eG1CRm1fZDZSRzNsN01fM0Z2eEhPRXlQZk8zQncwZVdHdS03d9IBzgFBVV95cUxQT1o4T0YwS0l5UTc1eFZET0YwZkI4QzFHWHBVcGc4QjB1WWVCVlhsT2NobmdfMXV2TlhGMmJUb3E4dmozdjlqdTBsZlQzTmNWN0FNX1JPSHgxMFcwUHZMQlVJVVR4Qy1pM3F1UVRYWFlZVDIyUUFZZ3hXZ1d5aDZyZGc1TkF2X2gwdjlsRlZmUGRjendmN3FIVXNPNnZrSGVqZlhPNTZsS2hTaEp4VGdhTFIxZWtoVUxndXJZUXF6WUkteE5veklqRkFNVmJqZw?oc=5",
@@ -1561,7 +2902,8 @@
    "published": "2027-01-02T09:00:03.000Z",
    "desc": "Two South Korean tour guides are under investigation for allegedly smuggling 4,300 packages of e-cigarette liquid and 424 heated tobacco sticks into Vietnam through Da Nang International Airport.",
    "fetched": "2027-01-02T16:08:11.322Z",
-   "score": 3
+   "score": 3,
+   "sum": "Two South Korean tour guides are under investigation for allegedly smuggling 4,300 packages of e-cigarette liquid and 424 heated tobacco sticks into Vietnam thr"
   },
   {
    "id": "ff57c0aa3e71",
@@ -1813,6 +3155,18 @@
    "score": 3
   },
   {
+   "id": "71e5bfed01d0",
+   "title": "Articles by Foo Choo Wei | Lianhe Zaobao",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nTTd2TVpsWmkyNE9wUUVkQV95QkFpNG53dnFTYjJWSXJoOVJfQkJjQy1TdmdUemJnNWhDc0xDSjJnQlp2Wkkyc29aaHN6TFl0V21tMjVodFpIbVdqN1VpQlpYT3hlQQ?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2027-01-02T08:19:19.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "b0cf2492ff16",
    "title": "USD, Rate Expectations High for FOMC",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmZqY0F6QVl6SDRKNEJyR1hlcFNzTnkyVWhSY0NYWFRFM190aHBnSVpMM1V4SDdnZzByOGZJaEM2bUZHaWZkSVF2NlpZdlNjclkteHk4SnJxcGJzVnBOSlFlV2pBR2FpSTFRTS13MEd4YXBIOFNfaGJDcTJtN3o2NV96Znowdw?oc=5",
@@ -1872,8 +3226,7 @@
    ],
    "short": "伊朗区域影响力受考验",
    "key": "盟友武装面临国家管控",
-   "score": 3,
-   "_img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33efa0-1798565792.jpg?resize=1920%2C1440"
+   "score": 3
   },
   {
    "id": "605701f93cd1",
@@ -2194,7 +3547,8 @@
    "published": "2027-01-02T07:42:57.000Z",
    "desc": "This comes despite geopolitical uncertainties, changing global trade patterns - Loke.",
    "fetched": "2027-01-02T16:08:11.322Z",
-   "score": 3
+   "score": 3,
+   "sum": "This comes despite geopolitical uncertainties, changing global trade patterns - Loke."
   },
   {
    "id": "fc7d94474f0c",
@@ -2405,8 +3759,7 @@
    ],
    "short": "韩料伊战对能源影响微",
    "key": "即时供应料保持稳定",
-   "score": 2,
-   "_img": "https://dam.mediacorp.sg/image/upload/s--uE_dmw2q--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2027-01-02T072017Z_1_LYNXMPEN0109P_RTROPTP_3_IRAN-CRISIS-IRAQ.JPG?itok=geHRrfzJ"
+   "score": 2
   },
   {
    "id": "ca973bac50e1",
@@ -2539,6 +3892,18 @@
    "short": "评中俄默许美对古巴动武",
    "key": "分析指华盛顿在拉美动作频频",
    "score": 2
+  },
+  {
+   "id": "703fd024d1cd",
+   "title": "49th ASEAN Summit kicks off in Philippines",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXJBeXA3ekRvNWVsc3VwcGRKUl80Ni1fSl9CaFdxMzVEa2JFUjUzeDF3WVRtTGY5STNTLUJBWGl1V2JTaVJYbXFSX3BkaHh0QVphRXNUV3RHRnJFUUtzOGpkN1ZWRnk0bzJYNTJIaDlwSzgwMmp4Z28tOGhtSzdZbl9ZS00?oc=5",
+   "source": "Cityairnews",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2027-01-02T06:59:55.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
   },
   {
    "id": "0c613ad0b373",
@@ -2887,7 +4252,8 @@
    "published": "2027-01-02T06:01:22.000Z",
    "desc": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
    "fetched": "2027-01-02T16:08:11.322Z",
-   "score": 3
+   "score": 3,
+   "sum": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine"
   },
   {
    "id": "7e2bf199f848",
@@ -2899,7 +4265,8 @@
    "published": "2027-01-02T05:56:44.000Z",
    "desc": "PM again calls the attacks violations of international law, urges return to negotiations.",
    "fetched": "2027-01-02T16:08:11.322Z",
-   "score": 3
+   "score": 3,
+   "sum": "PM again calls the attacks violations of international law, urges return to negotiations."
   },
   {
    "id": "633e161553db",
@@ -2939,6 +4306,18 @@
    ],
    "short": "大马房市面临滞销压力",
    "key": "建筑成本高企冲击房市",
+   "score": 3
+  },
+  {
+   "id": "50fc0e0b3043",
+   "title": "Johor",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0swWGdIdjhoVHpuMXlYUkM3RVNtOHdORURUU1RJRmppQUpRb2g3ZUU0dFdMZVVHeGZoOE5zVjQ1dDJzZ0ExTkZJbkNHc0xtbzA3VTZrWHFzYTNkTmVUUmpIdW5OVUNYWEZud3MtN0ZwaHMxcEljend2dGZVYkh0czZxTQ?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2027-01-02T05:47:38.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -3019,7 +4398,8 @@
    "published": "2027-01-02T05:05:29.000Z",
    "desc": "Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion.",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion."
   },
   {
    "id": "306046e2ab1c",
@@ -3031,7 +4411,8 @@
    "published": "2027-01-02T05:05:25.000Z",
    "desc": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to sett"
   },
   {
    "id": "1cb856e627f6",
@@ -3115,7 +4496,8 @@
    "published": "2027-01-02T04:48:19.000Z",
    "desc": "Staffing shortage comes 2 months after Parliament was told hospital needed at least 10 additional doctors.",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "Staffing shortage comes 2 months after Parliament was told hospital needed at least 10 additional doctors."
   },
   {
    "id": "e867207cf519",
@@ -3175,7 +4557,8 @@
    "published": "2027-01-02T04:35:53.000Z",
    "desc": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks."
   },
   {
    "id": "1ea670039d01",
@@ -3235,7 +4618,8 @@
    "published": "2027-01-02T04:26:32.000Z",
    "desc": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。"
   },
   {
    "id": "80c84bbeba1d",
@@ -3271,7 +4655,8 @@
    "published": "2027-01-02T04:21:37.000Z",
    "desc": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting "
   },
   {
    "id": "8005c4a70eed",
@@ -3283,7 +4668,8 @@
    "published": "2027-01-02T04:09:19.000Z",
    "desc": "Hanoi has ordered major ride-hailing and delivery platforms, including Grab, Be, GSM and Lalamove, to prevent gasoline-powered motorbikes and high-emission cars from accepting bookings or entering the city's central low-emission zone.",
    "fetched": "2027-01-02T08:59:09.905Z",
-   "score": 3
+   "score": 3,
+   "sum": "Hanoi has ordered major ride-hailing and delivery platforms, including Grab, Be, GSM and Lalamove, to prevent gasoline-powered motorbikes and high-emission cars"
   },
   {
    "id": "a062b641c12a",
@@ -3345,6 +4731,18 @@
    "published": "2027-01-02T04:00:19.000Z",
    "desc": "",
    "fetched": "2027-01-02T08:59:09.905Z",
+   "score": 3
+  },
+  {
+   "id": "aaabc888315e",
+   "title": "Langkawi Welcomes First Guest Arrival Onboard Disney Cruise Line",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGFrTl83VGR0N3JUUV9OVVZ2ekNFekVrdWVnY0hWVTZTWW9tb3E1Z1JwWVlaMVh5YVQxQ1Iwd2hfTkRPN3ZQZEFqV3NJYVp4UU5BWHVNdXM3RWV0TFlSS21rQ2FDNWJDSk81bDVsNXM0WkhmWm1vZmRsbHpuUGlwMlBRazg0QW5JY3ZnaXM5TVRDeGw0VV9obExKNEt3ZEtKanozSU9NR0NPaHBoMkE?oc=5",
+   "source": "BusinessToday Malaysia",
+   "feed": "SEA news",
+   "cat": "sea",
+   "published": "2027-01-02T03:57:34.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -3472,6 +4870,18 @@
    "sum": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in p"
   },
   {
+   "id": "ba99f831d88f",
+   "title": "Thinking Aloud",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSOTJnRTVFazRkcVJ1Y3BydFYwNUdUNkVTS0lSSmVMRUNocjhtalJMalRMelA1alJNYjVqZF9SNHpTSWltNHBYX2MwSXo1LUdvbm5vM2loMFZSdDFjclZiRHVnUUw0d2pkOTFJ?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2027-01-02T03:20:47.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "2c49570d03e4",
    "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
    "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
@@ -3483,6 +4893,18 @@
    "fetched": "2027-01-02T08:59:09.905Z",
    "score": 3,
    "sum": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President"
+  },
+  {
+   "id": "b42c23b40336",
+   "title": "3 Oil And Gas Stocks With Cash Flow Leverage To Higher Crude Prices",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnJfQXZKaElLeTlRandzZ0lBX3lqN0oxRTJUMU1jUUFHdTRIM3pNb2lFeVB1aFdIZXk4NFZkZ0ZjcVBFX3BUQm4zeHVqN0YxR3AzcVZnVlR3UU0zc0pMeHlQMUVGS0FkUlJOMW9CcDRUQmJjekotTzk5SGV5b1hOMzVPMlk?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Global markets",
+   "cat": "finance",
+   "published": "2027-01-02T03:12:00.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
   },
   {
    "id": "de49f14569e1",
@@ -4273,6 +5695,18 @@
    "score": 3
   },
   {
+   "id": "d11c5db47e9a",
+   "title": "Gang Dong-won",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RSkRrdnpFazNGVzlSS1FqT1ZVTXlhVE9WYzNSdUdzbFBKSS1vM24ySGlENVBpZzVFZEJCRlIxc3dVd3BuZTlKZV81NkhUTzkzSUhiN2FIODZkVjhRQzdyYg?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2027-01-02T00:36:51.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
+  },
+  {
    "id": "a58257888e7d",
    "title": "NST CRIME WATCH: Drugs on the high seas, loan shark arson and shootings dominate week [WATCH]",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWF9lWUxGWE5wNXNyRmlnaVJYNmJqR3Q4YlA3R2R0dTZDV1ZKR1d4Vy1SMGJoLTl0eU1NMEFNZ051LWlFcEtLWjVWM3pPYklTVTYwLUhoNGZrdkhDMVRublZreXlia2NYaEczY0RtLXBkTVNkRmR0VUZPUzAxWUN6WnQwaXZ4QUZNZ1ROX1kxM0dzXzFCaWFQRGJTdWhYNzBfWmdPRWI1V2FGZmktQ2V0QU1lVDVxbk9UcERDVk91VdIBxAFBVV95cUxOM3UxSG13T1BwcVM3aERiWG5sd0lsamhxSHVWb0NCS1lLRVhxaVdPMEZsSndHZVRaNU45RVhyTEtLd2ZlMHhybHJzX09KZ2J2R0c4Y09VR1dMVEdHN0EzN3AtMGdmZW11OTEtTll5MzlIZ2JqM3A2aTcyOEdUbVdrRVN3VmxMWk1nblhsM0kyUFBtVndQbmM0TTFFRlRCOV8tTE1DU2VTcDFkYTB6NkFrc1VNdTZsNk1qbGhPbk5SYktJVk9l?oc=5",
@@ -4691,6 +6125,18 @@
    "short": "私院面临医疗账单考验",
    "key": "医疗费用透明度与收费引关注",
    "score": 2
+  },
+  {
+   "id": "60f2a0d83744",
+   "title": "Lee Hui Ying",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwbnFUdy1WZHJuNUhmdG5nMkFodUVGOW9iWHd5SXc2bF84Z3dsSDdldVMtWFRYUzd5cWk4aWJmOUMxajdvc2k0MnNyTEJxT3Z5cmNvSHJ4R2xkZ3QxT3VZ?oc=5",
+   "source": "联合早报",
+   "feed": "联合早报",
+   "cat": "world",
+   "published": "2027-01-01T23:25:00.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
+   "score": 3
   },
   {
    "id": "144941057bcc",
@@ -5131,6 +6577,18 @@
    "published": "2027-01-01T22:29:00.000Z",
    "desc": "",
    "fetched": "2027-01-02T08:59:09.905Z",
+   "score": 3
+  },
+  {
+   "id": "7cd6d99066fe",
+   "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+   "source": "Reuters",
+   "feed": "Reuters World",
+   "cat": "world",
+   "published": "2027-01-01T22:24:37.000Z",
+   "desc": "",
+   "fetched": "2027-01-02T21:31:17.664Z",
    "score": 3
   },
   {
@@ -21454,930 +22912,6 @@
    "desc": "",
    "fetched": "2026-12-30T19:23:44.020Z",
    "score": 3
-  },
-  {
-   "id": "5f923d5f08da",
-   "title": "Penang Hill Visitor Faints On Funicular, PHC Denies Ventilation Issues",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zS3hkbnVsa2JfaGtOanpkMzUzSHY3blpkcERpaDBNLUxXZXV5ZHc0UmsweW9UeS1uRHpSRWhfT2NyQW4wQk1kOHNZU21PSnNlbjdXX2Exdzh2ZkFaMWU2ck1tTVU?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T17:10:58.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "449f48fe8e5b",
-   "title": "Cuban President Says US Strikes Damaged Stove, Cookware Plants In Havana",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40VWVkUlpuclM2WGtMQ0NqTm5pVnVQQzhrVlc4U0ZxUmdldjZGU3JJN2dsUFItb1VDX2hLcUpBR2d0dlJ6ZmFjbzFwbnM0NFJQcmlWNWU2ZGhiR2E2YUdfOHdR?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T17:07:48.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "34d250bc1087",
-   "title": "Wall Street and Global Stocks Slip as Investors Await Fed Minutes",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOElXYWtER3JZbkl5Z0Y0dkVKWk1vTzlIYjhERndkeWJ0OGR1b3VTVXd3R1hJX24wV3pGbDJVM0FZQklHZDNRbGNweGF1VC1pMW1DY0pjV21ycWtoUmduOUtKbnVVdkRsYlpDc0F5OUQ1RE5nTGNZdTY5YS1HVGVzSFktMnVxRmNTdk9vZEZUcWNJVTVDQVRCSw?oc=5",
-   "source": "Share Talk",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-30T17:07:46.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "b19c01910750",
-   "title": "Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkS2pMMWtRSmJ3RVdFMExfMGhWZmMwSUlXY3pNZkFtbThkemlLVWJhOVBYazdkUnJnREtrTjN6NEF1THZoakVtNDRmRmRTVDZtcmhmbXVVQkQteUNWVXduOVdR?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T17:07:46.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "4b64cb8d706b",
-   "title": "Senior RMAF Officer Held Over Alleged Misuse Of Military Assets For Smuggling",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckxsamhvaFBpOXIwal8wczNCQzlHWTFRMzd0bzJaSkZqOG43WkdCUXhjMnBKZGQ3TVVzMWZCZ0NCa0lMcjJlZlhKQVd5RzBIV1BqYVJ5Z3NGZw?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T17:07:43.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "b5201e0bef00",
-   "title": "The worst hacks, breaches, and cyberattacks of 2026",
-   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-   "source": "TechCrunch",
-   "feed": "TechCrunch",
-   "cat": "tech",
-   "published": "2026-12-30T17:05:00.000Z",
-   "desc": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents a",
-   "detailTried": true,
-   "detail": [
-    "2026年全球网络安全形势极其严峻，网络攻击因人工智能的兴起而变得更加具有破坏性和难以防御。",
-    "伊朗黑客为报复美以两国的军事打击，对美国和欧洲的供水系统、医疗设备制造商及能源设施展开了大规模网络袭击。",
-    "美国政府效率部（DOGE）在接管期间被指控存在严重疏漏，社会保障局数据库疑似被上传至不安全的第三方服务器，恐酿成美国史上最大数据泄露案。",
-    "由于长年累月的技术债务和未及时进行系统现代化升级，许多网络安全主管在面对持续不断的攻击时感到精疲力竭。",
-    "网络犯罪分子和勒索软件集团利用开源漏洞，不断对企业和民用基础设施发起勒索与攻击。",
-    "美国联邦调查局（FBI）的招聘网站遭到黑客入侵并泄露人员记录，美军记录与中央情报局（CIA）也未能幸免于难。",
-    "网络安全专家预计，随着自动化攻击工具的普及，2027年网络攻击事件可能还会进一步达到高峰。",
-    "各机构和政府急需加强数字防御能力，以应对日益复杂的网络战和混合战争威胁。"
-   ]
-  },
-  {
-   "id": "24fd2cb4060f",
-   "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-   "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
-   "source": "France 24",
-   "feed": "France 24",
-   "cat": "world",
-   "published": "2026-12-30T17:00:07.000Z",
-   "desc": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for",
-   "detailTried": true
-  },
-  {
-   "id": "663ca9166cfb",
-   "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T17:00:00.000Z",
-   "desc": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-   "detailTried": true,
-   "detail": [
-    "国际社会在2026年遭遇了创纪录的人道主义危机，全球不稳定局势和人类代价正在显著上升。",
-    "目前全球有近2.5亿人急需紧急人道主义援助，超过1.15万人被迫流离失所。",
-    "全球范围内正在进行大约130场武装冲突，其中主要战争超过十几场，创下二战以来的最高纪录。",
-    "国际危机组织总裁兼首席执行官康福特·埃罗指出，过去致力于推动和平的国家领导人如今反而助长了不稳定局势。",
-    "红十字国际委员会主席米里亚娜·斯波利亚里奇表示，当前国际战争法正在遭到严重侵蚀与破坏。",
-    "专家们在采访中共同探讨了当前的和平前景、地缘政治格局以及战争法制的失效问题。",
-    "相关危机的持续恶化对全球安全构成了长期且严峻的挑战。"
-   ]
-  },
-  {
-   "id": "0e27e3a1435a",
-   "title": "10 developments that shaped Vietnam in 2026",
-   "url": "https://e.vnexpress.net/news/news/10-developments-that-shaped-vietnam-in-2026-5161839.html",
-   "source": "VnExpress",
-   "feed": "VnExpress",
-   "cat": "sea",
-   "published": "2026-12-30T17:00:00.000Z",
-   "desc": "In 2026, Vietnam formed a new government, pushed quarterly growth close to 10%, and passed $1 trillion in trade.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "In 2026, Vietnam formed a new government, pushed quarterly growth close to 10%, and passed $1 trillion in trade."
-  },
-  {
-   "id": "beb192c27760",
-   "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-   "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T16:57:55.000Z",
-   "desc": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities."
-  },
-  {
-   "id": "1a1ecc670328",
-   "title": "Glocal Travel & Tours First In Malaysia To Secure Umrah And Haj Franchise Licence",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uaFhXTDlZV1BIYVBLTlZZbFplS1RLQmoybVhTZ3JyMEUwNW1rZ1o0aW1GUi1sRTdCUm01UVlucm5iWF9aN1lxdE42SGlmbTdfTy1WWXVsaHVUOENNM0Z3?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:56:35.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "8a60dc40bcd9",
-   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "tech",
-   "published": "2026-12-30T16:54:00.000Z",
-   "fetched": "2026-12-31T00:59:09.165Z",
-   "ai": true,
-   "zh": "马斯克称因“被污染数据”争议在SpaceX和特斯拉切断Anthropic",
-   "tags": [
-    "人工智能",
-    "科技公司"
-   ],
-   "short": "马斯克切断Anthropic",
-   "key": "旗下公司因数据争议停用",
-   "score": 3
-  },
-  {
-   "id": "5cafadab6b85",
-   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "url": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-30T16:54:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "a94b4c9b6b62",
-   "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-   "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T16:51:37.000Z",
-   "desc": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate."
-  },
-  {
-   "id": "06ae0b1032e9",
-   "title": "Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFJRC0yN2ZDVVUxamZLTGxsN2hjaXpzWXpobG5NelUxSDNUQzUtTWZwZWp3aHJtTjBWQ0lIcUljYUV6TVlRdVpDTVJHV3BBOWl6djJhMzY4MG9XNmtBR3VraEEyMzBzVW5uSEs5SzJTWWFiN1FUeFhVRFRDR2N4ZzBCZU5fcV9HYU1ZcXI5MGd3YnJ3LUNfaGdLSnFMNklCVmMxR3NB?oc=5",
-   "source": "AP News",
-   "feed": "AP News",
-   "cat": "world",
-   "published": "2026-12-30T16:47:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T16:16:25.061Z",
-   "score": 3
-  },
-  {
-   "id": "7da3bf2cda7f",
-   "title": "Geothermal promises to start reshaping the grid in 2027",
-   "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-   "source": "TechCrunch",
-   "feed": "TechCrunch",
-   "cat": "tech",
-   "published": "2026-12-30T16:45:00.000Z",
-   "desc": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Geothermal power made big strides in the past year, setting it up for a big 2027."
-  },
-  {
-   "id": "7b202102a3e2",
-   "title": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
-   "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
-   "source": "CNA Asia",
-   "feed": "CNA Asia",
-   "cat": "sea",
-   "published": "2026-12-30T16:41:00.000Z",
-   "desc": "Anwar had given his former deputy Ahmad Zahid Hamidi until Dec 31 to decide whether to accept the new role of minister in the Prime Minister’s Department. Five UMNO ministers and five deputy ministers also had until Dec 31 to accept the offer to remain in their posts.&nbsp;",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Anwar had given his former deputy Ahmad Zahid Hamidi until Dec 31 to decide whether to accept the new role of minister in the Prime Minister’s Department. Five "
-  },
-  {
-   "id": "90f9e3febe0f",
-   "title": "Maybank Singapore's cyberattack exploited authentication gaps",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GbUJpaURNMjk1TS1yOXdOcXNmLU94Z3BwZ3g2dVBoN21zaXFaMzRNcTc2RXotQ0xjWEFfMTY3TTZrQU4xUmlTMVNucUhQNFdO?oc=5",
-   "source": "The Edge Malaysia",
-   "feed": "The Edge Malaysia",
-   "cat": "finance",
-   "published": "2026-12-30T16:40:10.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T16:16:25.061Z",
-   "score": 3
-  },
-  {
-   "id": "914d7e4e3ce6",
-   "title": "Trump overturns Obama's openings to Iran and Cuba",
-   "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
-   "source": "France 24",
-   "feed": "France 24",
-   "cat": "world",
-   "published": "2026-12-30T16:35:02.000Z",
-   "desc": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explai"
-  },
-  {
-   "id": "c1aa31ec365f",
-   "title": "Umno defers decision on cabinet posts to Jan 9, says 'status quo' decree not honoured",
-   "url": "https://www.malaysiakini.com/news/917474-umno-defers-decision-on-cabinet-posts-to-jan-9-says-status-quo-decree-not-honoured",
-   "source": "Malaysiakini",
-   "feed": "Malaysiakini",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:32:23.000Z",
-   "desc": "UPDATED 1.33AM | Azalina says party reps should stay in their govt positions.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "UPDATED 1.33AM | Azalina says party reps should stay in their govt positions."
-  },
-  {
-   "id": "9573d1032c0c",
-   "title": "Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkliaG5Hakk3ZHpLLXoxRUV2RHpLYTRYUnJOSGx0UmEtcDc1dzJ6bGlPWmlDRW1QY0t3bFJqcEJsQjAyNUFFRHRPNDdFbnNhSWpKQWNPdTlnOHdYSU4yNzJxMGIxOWd4MjdPcm5vZ2dUSXB0alp6clRrV2QzcmEzb0xod3BPampSWFV0clh0dlA1bnlqMVF3a2pOM0FzWE5S?oc=5",
-   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-   "feed": "SEA news",
-   "cat": "sea",
-   "published": "2026-12-30T16:28:14.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "3e37b25af671",
-   "title": "Umno insists 'status quo' decree violated, defers final decision to Jan 9 assembly",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xdEJtZ2plYzl2RGxtNzJyT3dZVmMxcXp5Q2czRjd4VVRhWXIzWEFpVURkdFZIWjNpN3M0QjlnbXZLV1ZtYjVPWFdZejFGV0Rp?oc=5",
-   "source": "The Edge Malaysia",
-   "feed": "The Edge Malaysia",
-   "cat": "finance",
-   "published": "2026-12-30T16:28:13.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "b287d6556313",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-30T16:27:31.000Z",
-   "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
-  },
-  {
-   "id": "445eaa5ce624",
-   "title": "Snow hut built at foot of Tokyo Tower",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaTEluSkRqcjhndW9WOG94aTZUbEdsQXQtWkpYbWR5c3lnaGFIX04zbThVdnZwcndJdVp3cmdlNWgtOEhjZTFwZENpeWhXWTF4VHVycnpVWFJZNDBfR2U5S05ONA?oc=5",
-   "source": "NHKニュース",
-   "feed": "NHK World",
-   "cat": "world",
-   "published": "2026-12-30T16:26:36.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "75e9d3f3fd33",
-   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T16:23:27.000Z",
-   "desc": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said."
-  },
-  {
-   "id": "1f1461288c46",
-   "title": "AS serang Cuba - Trump - Berita Harian (BHarian Online)",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfQmxpeWVTUFBILWJxemZfZUNZcTF5WFhxaml2NkFiQXQxMmFtZldDcmRtLV9sWGQ4VDdmbG5QQnVkOTktemVtQmw5aVNFM1VCNU1pMVVR?oc=5",
-   "source": "Berita Harian",
-   "feed": "Berita Harian",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:21:39.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "198499dd9507",
-   "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-   "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-   "source": "France 24",
-   "feed": "France 24",
-   "cat": "world",
-   "published": "2026-12-30T16:20:24.000Z",
-   "desc": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 p"
-  },
-  {
-   "id": "937c84083a13",
-   "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-   "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-   "source": "France 24",
-   "feed": "France 24",
-   "cat": "world",
-   "published": "2026-12-30T16:15:27.000Z",
-   "desc": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, whi"
-  },
-  {
-   "id": "1e90c8eb08dc",
-   "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "source": "Reuters",
-   "feed": "Global markets",
-   "cat": "finance",
-   "published": "2026-12-30T16:13:43.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "0c4692b5070c",
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-30T16:12:12.000Z",
-   "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
-  },
-  {
-   "id": "ba1cdd5f8a23",
-   "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-   "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-   "source": "France 24",
-   "feed": "France 24",
-   "cat": "world",
-   "published": "2026-12-30T16:12:07.000Z",
-   "desc": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hou"
-  },
-  {
-   "id": "5c4d755c7a4f",
-   "title": "Umno buat keputusan muktamad pada perhimpunan khas 9 Jan ini",
-   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/umno-serah-keputusan-pada-perhimpunan-khas-9-jan-ini",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:10:00.000Z",
-   "desc": "Pemimpin Umno enggan beri komen ketika meninggalkan Menara Dato Onn selepas mesyuarat MKT.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Pemimpin Umno enggan beri komen ketika meninggalkan Menara Dato Onn selepas mesyuarat MKT."
-  },
-  {
-   "id": "9c2a43ec6385",
-   "title": "Sacked Kenny Chua tells Sabah STAR leaders to ‘craft a better allegation’ over supposed plot to topple Jeffrey Kitingan",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQWJzQWJrdmR6WnI3M2J4b1hQODA1dkFPSzJPdlNhNmlUYzdTdmx5VjdUZ3N1bHZuTmNhLTV2M3JhWHRQblEwTkZ4dGI5OWRrSTdBNUJtZFMwY2hzVHF3TEMzbDNWaG5fQ0RyU1dxY3kydjRQd1RlRWRIeXJNX3ZpU3FtT1RYbHRQczMtS3RfQ1dxRVBNNnJyMFREOGhXNU44SVVneDlacjcyUHM5RzhybFNaTlFoOUJNZkxvQUNnaGdZUkJEbzN3ZkNKb2xVLTh3RTdCZGdYcmozRE53SzFobFZEcFdMUG91NFptSWwycWxydWJzQUpLTi13b1VOanFhaGFLd0xB0gGLAkFVX3lxTFBCMlFPbElmb1JZQ2gyZzRWdkxqdzhMQW15eVhwVW1MNFQ5UExkbTEtR2paazM0M3BlZm1pODh6cjkwYzV5SWlROEo4MlUxQktzd1hIYUZmMC1hdjVHemtwQnE1bHlGUGtkQjcwSEhURVlSLUNlX2lsWjBoZkRscDFxSGxKeTY3ODNseGl3SVlwaE1hQjJKWktYc3Y3MFllUElEOEdCaFVRTjdIZ0wwdWE0dFl2X1BpRzNWNWJCVGZJUk5ES1RRa3k1U0MtbGpRMTZ6RWlfYlhUMVpVRkFLajV4WTJXSXV5RXVtdG5FYnYtcmJvTGRPdlBWSVZsX0pRSHN1RFBQc0ZId2JJcw?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:09:53.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "231ac047dac8",
-   "title": "UMNO kicks decision to return to Anwar’s Cabinet to Jan 9",
-   "url": "https://www.straitstimes.com/asia/se-asia/umno-kicks-decision-to-return-to-anwars-cabinet-to-jan-9",
-   "source": "The Straits Times",
-   "feed": "The Straits Times",
-   "cat": "sea",
-   "published": "2026-12-30T16:09:32.000Z",
-   "desc": "A special general assembly is to be held on Jan 9.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "A special general assembly is to be held on Jan 9."
-  },
-  {
-   "id": "f7e658bbb152",
-   "title": "No Infectious Disease Outbreaks Reported At Flood Evacuation Centres - MOH",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oN3dVaUV3aDhscHhWUjEwMF9oeExIOFpGeDNHNVRBUVRFSnplWUt4dlNOTlpZRGFpd2RmUDRqZHpnMW9BMl9fT2NwWXNiOG9NaXpVSEhVcVZJUQ?oc=5",
-   "source": "Bernama",
-   "feed": "Bernama",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:08:13.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "2911ce6eac30",
-   "title": "Beyond certification: Positioning Malaysia's halal businesses for regional growth",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0twUVRnaS00VlZyUzdpbGl1QWgzZ0NRZGJiUGtPbDg2aE1NMUxySWFZNDBNZTBOMkRoWUI3Q0xVb3V6UTRjUXVTSk9NT0dabm9Yd1VsQTRxYldVekJBYVF6bWNPUUcybXI4bHpMVk92cDJ3UzZQTmtDdjNJYWw0Z3dnQkQwQjRSd2JYSzZMMDYtR2xxZlJGdTRwVHJhaURYU1NOa3NoTTI0ZXhvU3laRFFGZEgzVjRkMWVmWGFBajBhR1RRUWRtNHhn?oc=5",
-   "source": "KLSE Screener",
-   "feed": "SEA news",
-   "cat": "sea",
-   "published": "2026-12-30T16:06:55.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "b21982bda5e6",
-   "title": "Emirati business women hit new record in 2026 ― despite gender bias",
-   "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
-   "source": "DW",
-   "feed": "DW",
-   "cat": "world",
-   "published": "2026-12-30T16:04:00.000Z",
-   "desc": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is dr"
-  },
-  {
-   "id": "21866012fb90",
-   "title": "Umno leadership defers Cabinet decision to Jan 9 assembly",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-leadership-defers-to-jan-9-assembly-to-decide-next-move",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:03:00.000Z",
-   "desc": "Party leaders tight-lipped as they leave Menara Dato Onn after a supreme council meeting lasting nearly four hours.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Party leaders tight-lipped as they leave Menara Dato Onn after a supreme council meeting lasting nearly four hours."
-  },
-  {
-   "id": "593fe50454f2",
-   "title": "Anwar zahir penghargaan buat rakyat Malaysia, imbau kenangan 2026",
-   "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/anwar-zahir-penghargaan-buat-rakyat-malaysia-imbau-kenangan-2026",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T16:02:11.000Z",
-   "desc": "Dalam hantaran FB menjelang tahun baharu 2027, PM berkata, segala pengalaman dan peristiwa sepanjang 2026 akan jadi kenangan, sebahagian lipatan sejarah.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Dalam hantaran FB menjelang tahun baharu 2027, PM berkata, segala pengalaman dan peristiwa sepanjang 2026 akan jadi kenangan, sebahagian lipatan sejarah."
-  },
-  {
-   "id": "0776528c15a7",
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:56:32.000Z",
-   "desc": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control."
-  },
-  {
-   "id": "3cbd27580261",
-   "title": "Russia to redeploy up to 4,000 troops to Kaliningrad",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/russia-to-redeploy-up-to-4-000-troops-to-kaliningrad",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:55:08.000Z",
-   "desc": "Nato's International Military Staff chief Remigijus Baltrenas said the planned troop reinforcement was part of the Kremlin's strategic communication.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Nato's International Military Staff chief Remigijus Baltrenas said the planned troop reinforcement was part of the Kremlin's strategic communication."
-  },
-  {
-   "id": "b9e720525159",
-   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "source": "TechCrunch",
-   "feed": "TechCrunch",
-   "cat": "tech",
-   "published": "2026-12-30T15:43:18.000Z",
-   "desc": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
-  },
-  {
-   "id": "96145571e820",
-   "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:41:12.000Z",
-   "desc": "President Miguel Diaz-Canel denied that Cuba's weapons ever posed a threat to the US and vowed to defend the 1959 revolution.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "President Miguel Diaz-Canel denied that Cuba's weapons ever posed a threat to the US and vowed to defend the 1959 revolution."
-  },
-  {
-   "id": "8c4c849f4c98",
-   "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-30T15:37:55.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "1b934094cadb",
-   "title": "Indonesia's 2026 kaleidoscope: A year of turmoil and unexpected turns",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTmVfZUFMS1ZVbUdHRjVTMUlBcUxTaHJCWWJacERjVmhNWFVNYXpRNDZaajR1QWlpSExLZm1raHNVUzROS0JaczFrZ2lLQ2piNF9WUlNRMkF5ZFo4TWFUdnh2cFpJSWJjdFNIRERiVjA1cWY0dm9tZFZZZWFCeFRjSGFNbnlGUGotNFppTDZNWEE2Sk1xVUxNdjlDZktMdTZCNjQzYVJ2czc3RUlwTERDRU9mWXF5eVVq?oc=5",
-   "source": "The Jakarta Post",
-   "feed": "Jakarta Post",
-   "cat": "sea",
-   "published": "2026-12-30T15:36:56.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "ead962cedc64",
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-30T15:35:16.000Z",
-   "desc": "The latest attacks have drawn condemnation from countries around the world.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "The latest attacks have drawn condemnation from countries around the world."
-  },
-  {
-   "id": "f455a6121712",
-   "title": "Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFlxQlZhWmVFN0J4bHBydGJ3TkN3dmZ6Mk1CQjk5QkI5RGZSLWlwZW1qLVdrU1VHcFV2TjdTWlg5QVVKMkprVUdudkM4dGpvaHpHUVQxc2FkckxmUDdQMVBhODV6WjlrOWk2RzFVd3IzSndVcXROeVZFdzJRNFNwUHFqcnhUMVVpSUtQbVlfLWxCdG1fQldYVkJQR0ExSW5DVUgw?oc=5",
-   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-   "feed": "SEA news",
-   "cat": "sea",
-   "published": "2026-12-30T15:33:13.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "26053bd54fa1",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss",
-   "source": "BBC World",
-   "feed": "BBC World",
-   "cat": "world",
-   "published": "2026-12-30T15:32:19.000Z",
-   "desc": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-  },
-  {
-   "id": "4bf6fb45a1cc",
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:31:35.000Z",
-   "desc": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv."
-  },
-  {
-   "id": "c84682214386",
-   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters Markets",
-   "cat": "finance",
-   "published": "2026-12-30T15:28:04.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "b796b82e280f",
-   "title": "What we know about the hack that hit Google's AI models",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
-   "source": "Reuters",
-   "feed": "Reuters Markets",
-   "cat": "finance",
-   "published": "2026-12-30T15:27:29.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "d790ec403df2",
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-   "source": "TechCrunch",
-   "feed": "TechCrunch",
-   "cat": "tech",
-   "published": "2026-12-30T15:27:00.000Z",
-   "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-  },
-  {
-   "id": "9f3e87d9ab2c",
-   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:25:56.000Z",
-   "desc": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia."
-  },
-  {
-   "id": "dcbb0aacc11b",
-   "title": "Akmal: Anwar's Cabinet reshuffle not minor as Umno lost 2 key posts",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qczY2REdKOExpZ1NvMmxRVS1yd0g2SFFOYWlRSWpJMmp0ejVTbHdaQkpwTmVHRUtQWjA2MUlUdHlXdFFxcGRyT1BSQ25SaW82?oc=5",
-   "source": "The Edge Malaysia",
-   "feed": "The Edge Malaysia",
-   "cat": "finance",
-   "published": "2026-12-30T15:24:54.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "41f4a66d4985",
-   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-   "source": "The Verge",
-   "feed": "The Verge",
-   "cat": "tech",
-   "published": "2026-12-30T15:23:46.000Z",
-   "desc": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child"
-  },
-  {
-   "id": "169324421cca",
-   "title": "From Reducing Impact to Regeneration: Vinhomes Green Paradise Explores Whether Future Cities Can Give Back to Nature",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbVdUcVg5bWJIV3ZPOFR6YmRtWTRTd29zLTYyWk9XT3BEd2htaVpYaklJQUVHd1c0Sm5BSnIza0JoWTRKUTdiTjVzZ0Y2ZjRibkVMTUh4YTNwc1FlQk05OEc2NzI4OEEtZ2c?oc=5",
-   "source": "Sin Chew Daily",
-   "feed": "星洲日报",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:22:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "67c9d78c9b40",
-   "title": "Public voting brings international audiences into discussion of Vinhomes Green Paradise and the cities future generations will inherit",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xX0VsNXh6VWE5azB3ekJTZWljc2p2VmtSQ2h6OURXUTFlcHBRUFhTcnY2TDB0ME9lbS1Gc0RjbjNLa3RDMm44ZGhuRGc0cl8zVDQyZXpuZ2RXS21MVXZObGgtM2s5eEphaWc?oc=5",
-   "source": "Sin Chew Daily",
-   "feed": "星洲日报",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:20:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "ab28b82ca1fd",
-   "title": "Vinhomes Green Paradise plans 104 schools and rail link to central Ho Chi Minh City under integrated, life-cycle development model",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43b0kyMUdYdk01M1Y2VkhfOHBWa1BDdDR0cHdySUFuYjcwZFhBTUY1LXR6bmZuQ2VQMkZzSXUwZjNGcWlLT1NncHZrSEFBWjNSeFNTZkM3WHlyNUZ1WmcwUHZodGRDMkVTZWc?oc=5",
-   "source": "Sin Chew Daily",
-   "feed": "星洲日报",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:17:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-31T07:51:44.198Z",
-   "score": 3
-  },
-  {
-   "id": "bae04f32f262",
-   "title": "Dollar gains before Fed meeting minutes",
-   "url": "https://www.channelnewsasia.com/business/dollar-gains-fed-meeting-minutes-6743421",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-30T15:14:07.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "77eab3e1c310",
-   "title": "Dollar holds gains after Fed meeting minutes",
-   "url": "https://www.channelnewsasia.com/business/dollar-fed-meeting-minutes-6743421",
-   "source": "CNA Business",
-   "feed": "CNA Business",
-   "cat": "finance",
-   "published": "2026-12-30T15:14:00.000Z",
-   "fetched": "2026-12-31T00:59:09.165Z",
-   "ai": true,
-   "zh": "美联储会议纪要公布后美元保持涨幅",
-   "tags": [
-    "美联储",
-    "利率",
-    "通胀"
-   ],
-   "short": "美联储纪要后美元企稳",
-   "key": "市场评估未来利率走势与通胀",
-   "score": 4,
-   "sum": "在美国中央银行公布会议纪要后，交易员正评估应对高通胀的未来加息路径，美元汇率保持近期涨幅。",
-   "impact": {
-    "my": "可能令令吉兑美元汇率面对持续震荡或贬值压力，进而影响进口成本。",
-    "sea": "可能导致东南亚区域货币汇率承压，外资加速回流美国市场。",
-    "world": "可能强化全球金融市场对美联储维持高利率的预期，影响全球资本流动与资产价格。"
-   },
-   "detailTried": true,
-   "detail": [
-    "美国联邦储备局公布的最新货币政策会议纪要显示，绝大多数决策者认为有必要在2027年进一步加息以对抗高通胀。",
-    "受美联储偏向鹰派的前景以及人工智能领域投资资金流入的推动，美元兑主要货币汇率保持强劲，并创下22个月来的新高。",
-    "交易员目前预计美联储在1月下次会议上加息25个基点的可能性高达85%，明年全年预计将有两到三次的加息幅度。",
-    "与此同时，日本日元兑美元汇率略有回升，但由于美日巨大的利率差距，市场持续揣测日本当局可能再次出手干预汇市以支撑日元。",
-    "在其他主要货币方面，欧元兑美元汇率走软，并正迈向自2015年以来表现最糟的年度跌幅，而英镑和澳元也呈现下跌趋势。",
-    "国际地缘政治紧张局势持续发酵，中国对美国针对古巴的打击表示谴责，美国总统特朗普则称此举旨在驱逐西半球的共产主义。",
-    "随着2026年接近尾声，市场交易量逐渐清淡，投资者正密切关注全球热点地区的动向以及可能引发市场剧烈波动的突发事件。"
-   ],
-   "img": {
-    "src": "https://dam.mediacorp.sg/image/upload/s--AygkAeJl--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T151407Z_1_LYNXMPEMBT0XU_RTROPTP_3_USA-DOLLAR-AI-OUTLOOK-ANALYSIS.JPG?itok=18gxTdm_",
-    "credit": "CNA Business",
-    "kind": "A"
-   },
-   "imgTried": true
-  },
-  {
-   "id": "f4458a1561d4",
-   "title": "India's astrologers losing customers to AI apps",
-   "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
-   "source": "DW",
-   "feed": "DW",
-   "cat": "world",
-   "published": "2026-12-30T15:14:00.000Z",
-   "desc": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-ol"
-  },
-  {
-   "id": "c5f122a399c4",
-   "title": "Singapore units of three China-fined brokerages are financially independent: MAS",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzBSTXFyLVJiOEVud0xNWVpaSE1TLXdVdjZqNjBKWVg2bUg3TVdscWQxZ1dReGNpdldzWkZPNTY4RmtqdG9KMC1oOFMwQTIyUmlUaG9vY1YyUTV4MnBTaTAtVkdrLXI1cWgyUnkwalZxZGVSYlAtODJVaUdNVkNNOTh3TXlib09rMDZucXhGNWVnWGx6WXBsVVFISnJiX19XOWNTT1NzSWs0Yi1HNFVqQ3d6aTVMRjVTcDhzeTRmRmFpYWN3NzFVR0oyQ0lNMU5RMkE?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-30T15:11:12.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "11a803f573a9",
-   "title": "Vietnam police arrest four over 13 tigers kept illegally",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXY5VjN4X281cFF0ZXNDS2t3aHYtOGNpR09vcHJkbkZYMlprQkdDWUtWQzh3QjFRSEIxbUV0WXJrS0E3UUVGUGwzVDc4N3h5eEJTMVN4Y2ZIMEZnWFE3WjVIQ0hqeWc0QnlvZUFNRmRsN2piaFVXdWJPSXN0UG9HN3dmdWFjZEtiWEFRTlMtcmljXzFqSExlUXNKU0s0V3BURno4YVZNVGRVRVk3MnR0bVoyZkJpUQ?oc=5",
-   "source": "联合早报",
-   "feed": "联合早报",
-   "cat": "world",
-   "published": "2026-12-30T15:09:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "3b925770f935",
-   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:08:04.000Z",
-   "desc": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it."
-  },
-  {
-   "id": "699fcef424bd",
-   "title": "Trump says ‘strong feeling’ Putin wants to end Ukraine war",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/trump-says-strong-feeling-putin-wants-to-end-ukraine-war",
-   "source": "Free Malaysia Today",
-   "feed": "Free Malaysia Today",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:06:00.000Z",
-   "desc": "The US president made the remarks after he spoke to his Russian counterpart about the conflict.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "The US president made the remarks after he spoke to his Russian counterpart about the conflict."
-  },
-  {
-   "id": "c5430fc7f949",
-   "title": "PKR leader urges police probe into Akmal's Jalur Gemilang blunder",
-   "url": "https://www.malaysiakini.com/news/917472-pkr-leader-urges-police-probe-into-akmals-jalur-gemilang-blunder",
-   "source": "Malaysiakini",
-   "feed": "Malaysiakini",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:04:39.000Z",
-   "desc": "Ng says authorities shouldn't give Umno leader special treatment.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Ng says authorities shouldn't give Umno leader special treatment."
-  },
-  {
-   "id": "0f77414f1704",
-   "title": "Johari Ghani misses key Umno meeting over Cabinet shake-up, reportedly on holiday abroad",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdmxrcGdBMW5SaFY5WTJpOGowMnl3QmZMVE9MdnNFZWtTWmVETFdLNTNrOWxHY0llVGY2VE95OW1IRTBuWXh2TFVSdUxrMkpWMGlHNWxiSXFCNWNjQUpoV25OLVl0RTNQamZqak9xMmlkMGhnc2pMMElpSVI3Uldoa2FOam1rWF9WRDk0MExhQm5waTF6bnBxbFZiUExKaW9qY0lOc3o4aXNTZXJIV3l1YW9XaVBPd0piaVJOemYwcmd6Z3FrSHd1eE9aWDVkZDFRRllyeWRZcFUtdDhMbWfSAeMBQVVfeXFMT3ROcnE1ZnNCTnZGWDRzdXRMc3hwWlpKOVZ6bHVCanYwYW5fUG9xTkM3Sk9wbDA3RlVuSnN2eElIeXo2cm8xbnZDOGxPTUU2Z1dkdHl6Nng2R3FEeVh6N3RmdzBocDBKa0ZYODlfMEVHVUUzRmxVSGhwZV9VVjNURklqWWZ0MFE3MkMwWEVsZHlHSm5fMEhZOHc0WjQ0N1A4N2ZlQjJBZWM4RVlFSnpXeUt4RWNMbUJBem8zTVFBaDE4aVRwbGY1MEpwZXhLcTg5UHYteFdNUVNORTc3WlhtUS1RUGc?oc=5",
-   "source": "Malay Mail",
-   "feed": "Malay Mail",
-   "cat": "malaysia",
-   "published": "2026-12-30T15:04:00.000Z",
-   "desc": "",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3
-  },
-  {
-   "id": "6398e1d109b4",
-   "title": "Germany questions legality of US strikes on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:02:12.000Z",
-   "desc": "Germany has said the US strikes on Cuba have no basis in international law.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Germany has said the US strikes on Cuba have no basis in international law."
-  },
-  {
-   "id": "220a06dd1902",
-   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-   "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "cat": "world",
-   "published": "2026-12-30T15:00:00.000Z",
-   "desc": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-   "fetched": "2026-12-30T19:23:44.020Z",
-   "score": 3,
-   "sum": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war."
   }
  ]
 }
